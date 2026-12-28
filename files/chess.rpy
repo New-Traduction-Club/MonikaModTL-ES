@@ -15,7 +15,7 @@ translate spanish game_chess_3507e2a3:
 translate spanish game_chess_5e027179:
 
     # m 2wfx "You removed the save again."
-    m 2wfx "Has borrado la partida de nuevo."
+    m 2wfx "Has vuelto a borrar la partida."
 
 # game/chess.rpy:785
 translate spanish game_chess_8bc6286c:
