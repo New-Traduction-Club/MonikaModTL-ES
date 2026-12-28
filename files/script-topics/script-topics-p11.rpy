@@ -75,7 +75,7 @@ translate spanish monika_orchestra_no_choice_c21235dd:
 translate spanish monika_orchestra_no_choice_2a72f6cc:
 
     # m 3eua "For example, it can help relieve stress, and also gives you a sense of achievement."
-    m 3eua "Por ejemplo, puede ayudar a aliviar el estrés y también te da una sensación de superación."
+    m 3eua "Por ejemplo, puede ayudar a aliviar el estrés y también te da una sensación de logro."
 
 # game/script-topics.rpy:8285
 translate spanish monika_orchestra_no_choice_3e9ab055:
@@ -279,7 +279,7 @@ translate spanish monika_otaku_5070f0af:
 translate spanish monika_otaku_16c90682:
 
     # m 1hua "Don't worry, I'm not one to judge, ehehe~"
-    m 1hua "No te preocupes, no soy quien para juzgar, je, je, je."
+    m 1hua "No te preocupes, no soy quién para juzgar, je, je, je."
 
 # game/script-topics.rpy:8391
 translate spanish monika_otaku_f1acaa59:
@@ -309,7 +309,7 @@ translate spanish monika_otaku_323f45a9:
 translate spanish monika_otaku_6975f99c:
 
     # m "It's not like the moment you watch anime is the moment you become a 'shut-in' for the rest of your life."
-    m "Tampoco es que en el momento en que ves anime te conviertas en alguien asocial para el resto de tu vida."
+    m "Tampoco es que en el momento en que ves anime te conviertas en una persona encerrada en casa para el resto de tu vida."
 
 # game/script-topics.rpy:8396
 translate spanish monika_otaku_2ebdfdf9:
@@ -681,7 +681,7 @@ translate spanish monika_writingtip2_f19d1eb5:
 translate spanish monika_writingtip2_83be680e:
 
     # m "After all, you have to remember that nobody ever starts out at their best. Not even someone like Tolkien, or Sir Terry Pratchett."
-    m "Después de todo, tienes que recordar que nadie empieza siendo el mejor. Ni siquiera alguien como Tolkien o Sir Terry Pratchett."
+    m "Después de todo, tienes que recordar que nadie empieza dando lo mejor de sí. Ni siquiera alguien como Tolkien o Sir Terry Pratchett."
 
 # game/script-topics.rpy:8499
 translate spanish monika_writingtip2_1eaa826f:
@@ -1017,7 +1017,7 @@ translate spanish monika_writingtip5_1e401232:
 translate spanish monika_writingtip5_10d10302:
 
     # m 3eua "Like writing prose if you're a poet, or free verse if you normally write rhyme."
-    m 3eua "Como escribir prosa si eres poeta o verso libre si normalmente escribes rimas."
+    m 3eua "Como escribir prosa si eres poeta o verso libre si normalmente escribes con rima."
 
 # game/script-topics.rpy:8612
 translate spanish monika_writingtip5_88b592f8:
@@ -1083,7 +1083,7 @@ translate spanish monika_writingtip5_253e37c1:
 translate spanish monika_writingtip6_50551e48:
 
     # m 3eub "It's time for another...{w=0.2}Writing Tip of the Day!"
-    m 3eub "Es hora de otro... {w=0.2}¡Consejo de escritura del día!"
+    m 3eub "Es hora de otro... {w=0.2}¡consejo poemil del día!"
 
 # game/script-topics.rpy:8642
 translate spanish monika_writingtip6_a342563f:
@@ -1107,7 +1107,7 @@ translate spanish monika_writingtip6_1a18df09:
 translate spanish monika_writingtip6_129b4fc5:
 
     # m 3etd "What might it tell your reader about their personality if they use a fancy page with a floral print? {w=0.2}Or crumpled notebook paper?"
-    m 3etd "¿Qué podría decirles a tus lectores sobre su personalidad usar un papel elegante con estampado floral? {w=0.2}¿O una hoja de cuaderno arrugada?"
+    m 3etd "¿Qué les diría a tus lectores sobre la personalidad de un personaje que use un papel elegante con estampado floral? {w=0.2}¿O una hoja de cuaderno arrugada?"
 
 # game/script-topics.rpy:8646
 translate spanish monika_writingtip6_8ba6ee43:
@@ -1263,7 +1263,7 @@ translate spanish monika_selfharm_631124f6:
 translate spanish monika_selfharm_e9768ef6:
 
     # m 1eka "No matter what troubles you're going through, I know you can pull through it!"
-    m 1eka "No importa por qué problemas estés pasando, ¡sé que puedes superarlos!"
+    m 1eka "Sean cuales sean los problemas por los que estés pasando, ¡sé que puedes superarlos!"
 
 # game/script-topics.rpy:8684
 translate spanish monika_selfharm_54157e57:

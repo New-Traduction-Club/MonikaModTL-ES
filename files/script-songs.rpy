@@ -813,7 +813,7 @@ translate spanish mas_song_nobody_makes_sense_9614a0f8:
 translate spanish mas_song_nobody_makes_sense_1c0b0859:
 
     # extend 1hub "{i}but I still hope I could keep on smiling with you~{/i}"
-    extend 1hub "{i}pero espero seguir pudiendo sonreír contigo{/i}"
+    extend 1hub "{i}pero espero poder seguir sonriendo contigo{/i}"
 
 # game/script-songs.rpy:827
 translate spanish mas_song_nobody_makes_sense_a9691066:
@@ -831,7 +831,7 @@ translate spanish mas_song_nobody_makes_sense_86fbd078:
 translate spanish mas_song_nobody_makes_sense_2ce8444f:
 
     # extend 3hksdlb "{i}I still hope I could keep on smiling with you~{/i}"
-    extend 3hksdlb "{i}espero seguir pudiendo sonreír contigo{/i}"
+    extend 3hksdlb "{i}espero poder seguir sonriendo contigo{/i}"
 
 # game/script-songs.rpy:830
 translate spanish mas_song_nobody_makes_sense_d68c0e32:
@@ -855,7 +855,7 @@ translate spanish mas_song_nobody_makes_sense_732d59ef:
 translate spanish mas_song_nobody_makes_sense_6921ba25:
 
     # m 1ekbfb "I really hope I can keep on smiling with you forever~"
-    m 1ekbfb "Espero de verdad que podamos seguir sonriendo juntos siempre."
+    m 1ekbfb "Espero de verdad que podamos seguir sonriendo junt[end_letter_gender]s siempre."
 
 # game/script-songs.rpy:850
 translate spanish mas_song_yozurina_21b40601:
@@ -2433,7 +2433,7 @@ translate spanish mas_song_cant_help_falling_in_love_323f6092:
 translate spanish mas_song_cant_help_falling_in_love_602fe0a8:
 
     # m 1dub "{cps=16}{i}~Only fools rush in~{/i}{/cps}"
-    m 1dub "{cps=16}{i}Que solo los tontos se enamoran a la primera{/i}{/cps}"
+    m 1dub "{cps=16}{i}Que solo los tontos se precipitan{/i}{/cps}"
 
 # game/script-songs.rpy:1395
 translate spanish mas_song_cant_help_falling_in_love_ef71393a:
@@ -2529,7 +2529,7 @@ translate spanish mas_song_cant_help_falling_in_love_second_verse_4d5b29f4:
 translate spanish mas_song_cant_help_falling_in_love_second_verse_c12deae4:
 
     # extend 3ekbsb "{cps=24}{i} are meant to be~{/i}{/cps}"
-    extend 3ekbsb "{cps=24}{i} están destinadas a ser{/i}{/cps}"
+    extend 3ekbsb "{cps=24}{i} están destinadas a ser así{/i}{/cps}"
 
 # game/script-songs.rpy:1446
 translate spanish mas_song_cant_help_falling_in_love_third_verse_24381382:
@@ -3159,7 +3159,7 @@ translate spanish mas_song_wonderwall_lyrics_d7c361ff:
 translate spanish mas_song_wonderwall_lyrics_41c326ba:
 
     # m 1hubsb "{i}~You're my wonderwall~{/i}"
-    m 1hubsb "{i}Eres mi muro de las maravillas{/i}"
+    m 1hubsb "{i}Eres mi wonderwall{/i}"
 
 # game/script-songs.rpy:1699
 translate spanish mas_song_when_youre_gone_9efb3f4e:
@@ -4275,7 +4275,7 @@ translate spanish mas_monika_plays_or_942c0157:
 translate spanish mas_monika_plays_or_9ea16724:
 
     # m 1ekbsa "{i}{cps=16}And make it love,{w=0.6} but in our reality{/cps}{/i}{w=0.6}{nw}"
-    m 1ekbsa "{i}{cps=16}Y hacerlo amor,{w=0.6} pero en nuestra realidad{/cps}{/i}{w=0.6}{nw}"
+    m 1ekbsa "{i}{cps=16}Y convertirlo en amor,{w=0.6} pero en nuestra realidad{/cps}{/i}{w=0.6}{nw}"
 
 # game/script-songs.rpy:2285
 translate spanish mas_monika_plays_or_a92950c0:

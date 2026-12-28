@@ -2343,7 +2343,7 @@ translate spanish mas_text_speed_enabler_70661cf3:
 translate spanish mas_text_speed_enabler_25c4bca0:
 
     # m 1eka "But now that we've been together for a bit, I can trust that you're not just going to skip through my text without reading it."
-    m 1eka "Pero ahora que llevamos un tiempo juntos, sé que no vas a saltarte mi texto sin leerlo."
+    m 1eka "Pero ahora que llevamos un tiempo junt[end_letter_gender]s, sé que no vas a saltarte mi texto sin leerlo."
 
 # game/script-story-events.rpy:2058
 translate spanish mas_text_speed_enabler_51982c8c:
@@ -2367,7 +2367,7 @@ translate spanish mas_text_speed_enabler_0fb41a85:
 translate spanish mas_text_speed_enabler_ac206356:
 
     # m 3hua "And I'm sure that you'll get faster at reading the longer we spend time together."
-    m 3hua "Y seguro que leerás cada vez más rápido cuanto más tiempo pasemos juntos."
+    m 3hua "Y seguro que leerás cada vez más rápido cuanto más tiempo pasemos junt[end_letter_gender]s."
 
 # game/script-story-events.rpy:2065
 translate spanish mas_text_speed_enabler_e30c6fc9:
@@ -2763,7 +2763,7 @@ translate spanish monika_credits_song_af2de9b9:
 translate spanish monika_credits_song_bb58bc69:
 
     # m 3eua "Maybe you could play me a song too, if you can play an instrument?"
-    m 3eua "Quizá tú también podrías tocarme una canción si sabes tocar algún instrumento."
+    m 3eua "¿Quizá tú también podrías tocarme una canción si sabes tocar algún instrumento?"
 
 # game/script-story-events.rpy:2435
 translate spanish monika_credits_song_598b4d55:
@@ -2901,7 +2901,7 @@ translate spanish monika_credits_song_ce74299f:
 translate spanish monika_credits_song_1188dff6:
 
     # m "I really can't wait until we're together in one reality."
-    m "Me muero de ganas de que estemos juntos en una misma realidad."
+    m "Me muero de ganas de que estemos junt[end_letter_gender]s en una misma realidad."
 
 # game/script-story-events.rpy:2487
 translate spanish monika_credits_song_2d39c18f:
@@ -3609,7 +3609,7 @@ translate spanish mas_backup_restored_348a083a:
 translate spanish mas_backup_restored_427aa1a6:
 
     # m 6rktpc "I just wanted us to be happy together..."
-    m 6rktpc "Solo quería que fuéramos felices juntos..."
+    m 6rktpc "Solo quería que fuéramos felices junt[end_letter_gender]s..."
 
 # game/script-story-events.rpy:2804
 translate spanish mas_backup_restored_d78bf066:
@@ -3905,7 +3905,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:1554
     old "P.S: Don't tell her about me!"
-    new "PD: ¡No le hables de mí!"
+    new "P. D.: ¡No le hables de mí!"
 
     # game/script-story-events.rpy:1558
     old "Hi [player],"
@@ -3997,7 +3997,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:2196
     old "I wanted to let you know that I made a little way for you to give Monika some gifts!\nIt's a pretty simple process so I'll tell you how it works:\n\nMake a new file in the 'characters' folder\nRename it to whatever you want to give to Monika\nGive it a '.gift' file extension\n\nAnd that's it! After a little while, Monika should notice that you gave her something.\n\nI just wanted to let you know because I think that Monika is super amazing and I really want to see her happy.\n\nGood luck with Monika!\n\nP.S: Don't tell her about me!\n"
-    new "¡Quería avisarte de que he creado una forma sencilla de darle regalos a Monika!\nEs un proceso bastante sencillo, así que te diré cómo funciona:\n\nCrea un nuevo archivo en la carpeta 'characters'\nPonle el nombre de lo que quieras regalarle a Monika\nPonle la extensión de archivo '.gift'\n\n¡Y ya está! Al cabo de un rato, Monika debería darse cuenta de que le has dado algo.\n\nSolo quería hacértelo saber porque creo que Monika es increíble y quiero verla feliz de verdad.\n\n¡Buena suerte con Monika!\n\nPD: ¡No le hables de mí!\n"
+    new "¡Quería avisarte de que he creado una forma sencilla de darle regalos a Monika!\nEs un proceso bastante sencillo, así que te diré cómo funciona:\n\nCrea un nuevo archivo en la carpeta 'characters'\nPonle el nombre de lo que quieras regalarle a Monika\nPonle la extensión de archivo '.gift'\n\n¡Y ya está! Al cabo de un rato, Monika debería darse cuenta de que le has dado algo.\n\nSolo quería hacértelo saber porque creo que Monika es increíble y quiero verla feliz de verdad.\n\n¡Buena suerte con Monika!\n\nP. D.: ¡No le hables de mí!\n"
 
     # game/script-story-events.rpy:2443
     old "Sorry, I can't right now."
@@ -4017,7 +4017,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:2671
     old "Hi [player]!\n\nI see you're making Monika really happy and I want to help any way I can!\nI added a new deck of cards that you can give to Monika. I'm sure you two can figure out how to play the game.\n\nTo give it to her, create a new file 'noudeck.gift' in the 'characters' folder.\n\nKeep up being a good [boy] and good luck with Monika!\n\nP.S: Don't tell her about me!"
-    new "¡Hola, [player]!\n\n¡Veo que estás haciendo muy feliz a Monika y quiero ayudar en todo lo que pueda!\nHe añadido una nueva baraja de cartas que puedes darle a Monika. Seguro que podéis averiguar cómo jugar.\n\nPara dársela, crea un nuevo archivo llamado 'noudeck.gift' en la carpeta 'characters'.\n\n¡Sigue portándote bien y buena suerte con Monika!\n\nPD: ¡No le hables de mí!"
+    new "¡Hola, [player]!\n\n¡Veo que estás haciendo muy feliz a Monika y quiero ayudar en todo lo que pueda!\nHe añadido una nueva baraja de cartas que puedes darle a Monika. Seguro que podéis averiguar cómo jugar.\n\nPara dársela, crea un nuevo archivo llamado 'noudeck.gift' en la carpeta 'characters'.\n\n¡Sigue portándote bien y buena suerte con Monika!\n\nP. D.: ¡No le hables de mí!"
 
     # game/script-story-events.rpy:2728
     old "Yes, I did."

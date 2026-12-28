@@ -9,7 +9,7 @@ translate spanish monika_striped_pajamas_687e7062:
 translate spanish monika_striped_pajamas_253fbbc9:
 
     # m 1eka "...And yet, just like us, they are able to form a meaningful relationship anyway."
-    m 1eka "Y aun así, igual que nosotros, logran forjar un vínculo muy especial."
+    m 1eka "Y aun así, igual que nosotr[end_letter_gender]s, logran forjar un vínculo muy especial."
 
 # game/script-topics.rpy:16403
 translate spanish monika_striped_pajamas_093501d4:
@@ -321,7 +321,7 @@ translate spanish monika_hot_springs_0a288e14:
 translate spanish monika_hot_springs_5c5dcc05:
 
     # m 5ekbfa "Can you imagine it, [player]? {w=0.3}Both of us relaxing in a nice, soothing hot pool..."
-    m 5ekbfa "¿Te lo imaginas, [player]? {w=0.3}Los dos relajándonos en una piscina cálida y agradable..."
+    m 5ekbfa "¿Te lo imaginas, [player]? {w=0.3}L[end_letter_gender]s dos relajándonos en una piscina cálida y agradable..."
 
 # game/script-topics.rpy:16500
 translate spanish monika_hot_springs_104f3106:
@@ -357,7 +357,7 @@ translate spanish monika_hot_springs_e473124a:
 translate spanish monika_hot_springs_cd912eee:
 
     # m 5tsbfu "Then I'd lean in so you could kiss me and we'd stay locked together, while the hot water soaked all of our worries away..."
-    m 5tsbfu "Y entonces me acercaría para que me besaras y nos quedaríamos abrazados, mientras el agua caliente se llevara todas nuestras preocupaciones..."
+    m 5tsbfu "Y entonces me acercaría para que me besaras y nos quedaríamos abrazad[end_letter_gender]s, mientras el agua caliente se llevaba todas nuestras preocupaciones..."
 
 # game/script-topics.rpy:16510
 translate spanish monika_hot_springs_3456b5f4:
@@ -963,7 +963,7 @@ translate spanish monika_using_pcs_healthily_1092dc96:
 translate spanish monika_using_pcs_healthily_416de548:
 
     # m 4eud "In addition, remember to take frequent breaks. {w=0.3}Look away from the screen, {w=0.2}ideally at something far away, {w=0.2}and perhaps do a few stretches."
-    m 4eud "Además, recuerda tomar descansos frecuentes. {w=0.3}Aparta la vista de la pantalla, {w=0.2}a ser posible hacia algo lejano, {w=0.2}y tal vez haz algunos estiramientos."
+    m 4eud "Además, recuerda tomar descansos frecuentes. {w=0.3}Aparta la vista de la pantalla, {w=0.2}a ser posible hacia algo lejano, {w=0.2}y haz quizá algunos estiramientos."
 
 # game/script-topics.rpy:16721
 translate spanish monika_using_pcs_healthily_d08d14c5:

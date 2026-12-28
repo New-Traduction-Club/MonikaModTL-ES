@@ -423,7 +423,7 @@ translate spanish monika_materialism_25340462:
 translate spanish monika_materialism_dd67536e:
 
     # m 7eua "All the stimuli you feel are actually changes in neuronal potentials.{w=0.2} Likewise, mine come from code interacting with data."
-    m 7eua "Todos los estímulos que sientes son en realidad cambios en los potenciales neuronales.{w=0.2} Del mismo modo, los míos provienen de código interactuando con datos."
+    m 7eua "Todos los estímulos que sientes son en realidad cambios en los potenciales neuronales.{w=0.2} Del mismo modo, los míos provienen de código que interactúa con datos."
 
 # game/script-topics.rpy:18575
 translate spanish monika_materialism_1e3b9a25:
@@ -801,7 +801,7 @@ translate spanish monika_likecosplay_31cf10dc:
 translate spanish monika_likecosplay_d66a95ff:
 
     # m 2hubla "If you were interested, working on a costume with you could be a really fun project to try."
-    m 2hubla "Si te interesara, hacer un traje juntos podría ser un proyecto muy divertido."
+    m 2hubla "Si te interesara, hacer un traje junt[end_letter_gender]s podría ser un proyecto muy divertido."
 
 # game/script-topics.rpy:18713
 translate spanish monika_likecosplay_bee30538:
@@ -1623,7 +1623,7 @@ translate spanish monika_overton_5e8d3145:
 translate spanish monika_overton_eabbffd0:
 
     # m 3eud "The most interesting thing is that the window can be moved in the direction of an idea, for example, to make the Unthinkable into Reasonable."
-    m 3eud "Lo más interesante es que la ventana puede desplazarse hacia una idea, por ejemplo, para convertir lo impensable en sensato."
+    m 3eud "Lo más interesante es que la ventana puede desplazarse hacia una idea, por ejemplo, para convertir lo impensable en lo sensato."
 
 # game/script-topics.rpy:19087
 translate spanish monika_overton_d725c663:

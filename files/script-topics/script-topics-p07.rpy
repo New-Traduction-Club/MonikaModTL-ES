@@ -465,7 +465,7 @@ translate spanish monika_hygiene_0870c7c6:
 translate spanish monika_hygiene_fa1532af:
 
     # m "If you have any friends suffering from depression..."
-    m "Si tienes algún amigo que sufra depresión..."
+    m "Si tienes amigos que sufran depresión..."
 
 # game/script-topics.rpy:5717
 translate spanish monika_hygiene_fdc8fc48:

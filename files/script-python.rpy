@@ -213,7 +213,7 @@ translate spanish monika_ptod_tip002_caae874a:
 translate spanish monika_ptod_tip002_797d95d0:
 
     # m "Python uses a variety of other types as well, but I think these ones are enough for today."
-    m "Python usa otra variedad de tipos también, pero creo que con estos es suficiente por hoy."
+    m "Python también usa otros tipos, pero creo que con estos es suficiente por hoy."
 
 # game/script-python.rpy:271
 translate spanish monika_ptod_tip002_b43554c2:
@@ -465,7 +465,7 @@ translate spanish monika_ptod_tip005_d79dc422:
 translate spanish monika_ptod_tip005_1967a689:
 
     # m "Since we immediately have at least one comparison evaluating to {b}False{/b}, it doesn't matter what the second comparison evaluates to."
-    m "Como tenemos de inmediato al menos una comparación que se evalúa como {b}False{/b}, no importa cuál sea el resultado de la segunda."
+    m "Como ya tenemos al menos una comparación que se evalúa como {b}False{/b}, no importa cuál sea el resultado de la segunda."
 
 # game/script-python.rpy:481
 translate spanish monika_ptod_tip005_7e7f5c99:
@@ -633,7 +633,7 @@ translate spanish monika_ptod_tip005_b19bcd5d:
 translate spanish monika_ptod_tip005_6fe4657c:
 
     # m "The 'not' operator is applied to 'e', which inverts its {b}False{/b} value to {b}True{/b}."
-    m "El operador 'not' se aplica a 'e', lo cual invierte su valor {b}False{/b} a {b}True{/b}."
+    m "El operador 'not' se aplica a 'e', lo cual convierte su valor {b}False{/b} en {b}True{/b}."
 
 # game/script-python.rpy:550
 translate spanish monika_ptod_tip005_57fa0f17:

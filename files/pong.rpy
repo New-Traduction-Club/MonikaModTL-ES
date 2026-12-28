@@ -579,7 +579,7 @@ translate spanish mas_pong_dlg_loser_3772217d:
 translate spanish mas_pong_dlg_loser_3db132c3:
 
     # m 1kua "Now we're even, [player]!"
-    m 1kua "¡Ahora sí que estamos igualados, [player]!"
+    m 1kua "¡Ahora sí que estamos igualad[end_letter_gender]s, [player]!"
 
 # game/pong.rpy:908
 translate spanish mas_pong_dlg_loser_5687489f:
@@ -609,7 +609,7 @@ translate spanish mas_pong_dlg_loser_0a10b185:
 translate spanish mas_pong_dlg_loser_034ba3fa:
 
     # m 2tfu "Let's find out how good you really are, [player]!"
-    m 2tfu "¡Averiguemos lo maños[end_letter_gender] que eres en verdad, [player]!"
+    m 2tfu "¡Averiguemos lo buen[end_letter_gender] que eres en verdad, [player]!"
 
 # game/pong.rpy:924
 translate spanish mas_pong_dlg_loser_f9dcf4f9:

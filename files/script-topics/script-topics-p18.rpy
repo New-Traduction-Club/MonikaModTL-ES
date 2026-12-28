@@ -429,7 +429,7 @@ translate spanish monika_player_appearance_eye_color_green_316d5f28:
 translate spanish monika_player_appearance_eye_color_hazel_377ed945:
 
     # m 1eub "Oh, hazel eyes? Those are so interesting! It's such an earthly color. It really makes you feel steady and reassured..."
-    m 1eub "¡Ah! ¿Ojos color avellana? ¡Son muy interesantes! Es un color muy terrenal. De verdad que te transmite estabilidad y seguridad..."
+    m 1eub "¡Ah! ¿Ojos color avellana? ¡Son muy interesantes! Es un color muy terroso. De verdad que te transmite estabilidad y seguridad..."
 
 # game/script-topics.rpy:13366
 translate spanish monika_player_appearance_eye_color_hazel_4b5bcd86:
@@ -753,7 +753,7 @@ translate spanish monika_players_control_aba07d7f:
 translate spanish monika_players_control_10f5859e:
 
     # m 5ekbfa "There's no better way to enjoy a game than to be with the one I love."
-    m 5ekbfa "No hay mejor manera de disfrutar de un juego que estando con la persona que quiero."
+    m 5ekbfa "No hay mejor manera de disfrutar de un juego que estar con la persona que quiero."
 
 # game/script-topics.rpy:13531
 translate spanish monika_backpacking_4a65f3a5:

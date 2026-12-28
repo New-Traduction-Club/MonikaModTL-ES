@@ -1747,7 +1747,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:139
     old "Nope! This time you'll skip a turn~"
-    new "¡Nones! Esta vez tú saltarás un turno."
+    new "¡Nones! Esta vez te saltarás un turno."
 
     # game/zz_cardgames.rpy:139
     old "Lucky me I have some good cards! Ehehe~"
@@ -2407,7 +2407,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:1961
     old "--just like the last one--"
-    new "--igual que el anterior--"
+    new ", igual que el anterior,"
 
     # game/zz_cardgames.rpy:1964
     old "{}and draw {}"

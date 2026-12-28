@@ -1401,7 +1401,7 @@ translate spanish monika_introverts_extroverts_8459e0da:
 translate spanish monika_introverts_extroverts_7a3854e6:
 
     # m 5eua "I'm sure you're a really fun person to be around, [player],{w=0.1} and I can't wait to be with you for real~"
-    m 5eua "Seguro que eres una persona muy divertida con la que estar, [player],{w=0.1} y me muero de ganas de estar contigo de verdad."
+    m 5eua "Seguro que estar contigo es muy divertido, [player],{w=0.1} y me muero de ganas de estar contigo de verdad."
 
 # game/script-topics.rpy:17555
 translate spanish monika_introverts_extroverts_1dbbbcae:

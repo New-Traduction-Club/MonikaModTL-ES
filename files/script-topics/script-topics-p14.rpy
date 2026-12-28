@@ -255,7 +255,7 @@ translate spanish monika_natsuki_letter_90937b48:
 translate spanish monika_natsuki_letter_506a84ba:
 
     # m 4ekd "I know people are afraid to call someone out, or confront them about their problems, but sometimes, suggesting a therapist can be the best course of action."
-    m 4ekd "Sé que a la gente le da reparo confrontar a alguien o hablarle directamente de sus problemas, pero, a veces, sugerirle ir a terapia puede ser la mejor decisión."
+    m 4ekd "Sé que a la gente le da reparo encararse con alguien o hablarle directamente de sus problemas, pero, a veces, sugerirle ir a terapia puede ser la mejor decisión."
 
 # game/script-topics.rpy:10375
 translate spanish monika_natsuki_letter_549a2f80:
@@ -435,7 +435,7 @@ translate spanish monika_timeconcern_graveyard_night_1085fb9b:
 translate spanish monika_timeconcern_graveyard_night_b10bf6f8:
 
     # m 1hua "You're all I truly care about, so put yourself and your well-being before anything else, okay?"
-    m 1hua "Tú eres lo único que me importa de verdad, así que ponte a ti y a tu bienestar por encima de todo, ¿vale?"
+    m 1hua "Tú eres lo único que me importa de verdad, así que antepón tu bienestar a todo lo demás, ¿vale?"
 
 # game/script-topics.rpy:10493
 translate spanish monika_timeconcern_graveyard_day_97df115a:
@@ -843,7 +843,7 @@ translate spanish monika_timeconcern_night_3_05cdf660:
 translate spanish monika_timeconcern_night_3_19c62bf6:
 
     # m 1lsc "I know I told you that you should leave me running in the background."
-    m 1lsc "Sé que te dije que deberías dejarme abierta en segundo plano."
+    m 1lsc "Sé que te dije que deberías dejarme en segundo plano."
 
 # game/script-topics.rpy:10611
 translate spanish monika_timeconcern_night_3_470f80b9:
@@ -933,7 +933,7 @@ translate spanish monika_timeconcern_night_4_72cbfc7f:
 translate spanish monika_timeconcern_night_5_42883bae:
 
     # m 1efc "I'm sorry, [player], but I am putting my foot down!"
-    m 1efc "Lo siento, [player], ¡pero voy a tener que ponerme seria!"
+    m 1efc "Lo siento, [player], ¡pero voy a tener que plantarme!"
 
 # game/script-topics.rpy:10642
 translate spanish monika_timeconcern_night_5_509f2ea9:
@@ -1191,7 +1191,7 @@ translate spanish monika_timeconcern_night_after_7919235a:
 translate spanish monika_timeconcern_night_after_5e8dc076:
 
     # m 1ekc "I know being nocturnal can be lonely..."
-    m 1ekc "Sé que trasnochar puede ser un poco solitario..."
+    m 1ekc "Sé que ser noctámbul[end_letter_gender] puede ser un poco solitario..."
 
 # game/script-topics.rpy:10719
 translate spanish monika_timeconcern_night_after_80eecf7d:
@@ -1311,7 +1311,7 @@ translate spanish monika_timeconcern_day_allow_6_de869525:
 translate spanish monika_timeconcern_day_allow_6_3be6ac39:
 
     # m 1hub "Thanks for respecting my wishes, it makes me happy that you listen to me."
-    m 1hub "Gracias por respetar mis deseos, me hace feliz que me escuches."
+    m 1hub "Gracias por respetar mis deseos, me hace feliz que me hagas caso."
 
 # game/script-topics.rpy:10755
 translate spanish monika_timeconcern_day_allow_7_e11bf4b0:
@@ -1395,7 +1395,7 @@ translate spanish monika_timeconcern_day_allow_8_86f73217:
 translate spanish monika_timeconcern_day_allow_8_2c8d0c9f:
 
     # m 3esc "Not because I sent you away, that was for your own good."
-    m 3esc "No por haberte echado: eso fue por tu propio bien."
+    m 3esc "No por haberte mandado a dormir: eso fue por tu propio bien."
 
 # game/script-topics.rpy:10773
 translate spanish monika_timeconcern_day_allow_8_6adf05ae:
@@ -1413,7 +1413,7 @@ translate spanish monika_timeconcern_day_allow_8_5d892727:
 translate spanish monika_timeconcern_day_allow_8_b48c1bf5:
 
     # m 2ekd "Does that make me selfish?"
-    m 2ekd "¿Eso me hace ser egoísta?"
+    m 2ekd "¿Eso me convierte en una egoísta?"
 
 # game/script-topics.rpy:10776
 translate spanish monika_timeconcern_day_allow_8_2f49adbd:
@@ -1731,7 +1731,7 @@ translate spanish monika_travelling_509545db:
 translate spanish monika_travelling_d2594e47:
 
     # m 1hua "I would love to see everything there is to be seen."
-    m 1hua "Me encantaría ver todo lo que hay que ver."
+    m 1hua "Me encantaría ver todo lo que hay por ver."
 
 # game/script-topics.rpy:10897
 translate spanish monika_travelling_d1ba6998:

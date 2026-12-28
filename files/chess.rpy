@@ -267,7 +267,7 @@ translate spanish mas_chess_start_chess_231fdb4f:
 translate spanish mas_chess_start_chess_436c0307:
 
     # m 1eua "[undo_count] undos, not bad at all. If we keep practicing together, I'm sure we can lower that~"
-    m 1eua "[undo_count] jugadas deshechas, ni tan mal. Si seguimos practicando juntos, seguro que podemos bajarlas."
+    m 1eua "[undo_count] jugadas deshechas, ni tan mal. Si seguimos practicando junt[end_letter_gender]s, seguro que podemos bajarlas."
 
 # game/chess.rpy:1163
 translate spanish mas_chess_start_chess_f10da59f:

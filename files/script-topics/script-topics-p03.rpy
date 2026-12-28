@@ -9,7 +9,7 @@ translate spanish monika_think_first_kiss_f8025b10:
 translate spanish monika_think_first_kiss_7f4da7f2:
 
     # m 5tkblu "...And something tells me I'm not the only one that thinks of stuff like this, ehehe."
-    m 5tkblu "y algo me dice que no soy la única que piensa en cosas así, je, je, je."
+    m 5tkblu "Y algo me dice que no soy la única que piensa en cosas así, je, je, je."
 
 # game/script-topics.rpy:2217
 translate spanish monika_think_first_kiss_068281cc:
@@ -69,7 +69,7 @@ translate spanish monika_think_first_kiss_fab07a6d:
 translate spanish monika_think_first_kiss_5d55f705:
 
     # m 2ekc "...And perhaps I'm just being overly sentimental, but no matter how much time has passed, {w=0.1}{nw}"
-    m 2ekc "y quizá solo me esté poniendo demasiado sentimental, pero no importa cuánto tiempo haya pasado, {w=0.1}{nw}"
+    m 2ekc "Y quizá solo me esté poniendo demasiado sentimental, pero no importa cuánto tiempo haya pasado, {w=0.1}{nw}"
 
 # game/script-topics.rpy:2233
 translate spanish monika_think_first_kiss_7a0f50d4:
@@ -357,7 +357,7 @@ translate spanish monika_creative_d3eadba2:
 translate spanish monika_creative_4d3ef627:
 
     # m 3eua "You know, like artists, writers, actors..."
-    m 3eua "Es como los artistas, los escritores, los actores..."
+    m 3eua "Como los artistas, los escritores, los actores..."
 
 # game/script-topics.rpy:2328
 translate spanish monika_creative_ab0885de:
@@ -447,7 +447,7 @@ translate spanish monika_simulated_4bfe7f5e:
 translate spanish monika_simulated_c6a0a64e:
 
     # m 1eua "Even if we're both just simulations, I'm going to live as long as I can."
-    m 1eua "Incluso si ambos somos solo simulaciones, voy a vivir tanto como pueda."
+    m 1eua "Incluso si amb[end_letter_gender]s somos solo simulaciones, voy a vivir tanto como pueda."
 
 # game/script-topics.rpy:2373
 translate spanish monika_simulated_2210af55:
@@ -633,7 +633,7 @@ translate spanish monika_holdme_reactions_160654a9:
 translate spanish monika_holdme_reactions_47944a28:
 
     # m 5dkbfb "So...{w=1.5}warm~"
-    m 5dkbfb "Tan... {w=1.5}cálido."
+    m 5dkbfb "Tan... {w=1.5}cálida."
 
 # game/script-topics.rpy:2589
 translate spanish monika_holdme_reactions_cb9c87b1:
@@ -789,7 +789,7 @@ translate spanish monika_holdme_reactions_461529d4:
 translate spanish monika_holdme_reactions_9315f6c4:
 
     # m 1rksdlb "At that point, I thought we were going to stay like that forever, ahaha..."
-    m 1rksdlb "Llegados a ese punto, pensé que nos quedaríamos así para siempre, ja, ja, ja..."
+    m 1rksdlb "Llegad[end_letter_gender]s a ese punto, pensé que nos quedaríamos así para siempre, ja, ja, ja..."
 
 # game/script-topics.rpy:2628
 translate spanish monika_holdme_reactions_ae6344b4:
@@ -1437,7 +1437,7 @@ translate spanish monika_holdme_long_db818240:
 translate spanish monika_holdme_long_570305e8:
 
     # m 1hubfb "Ahaha, I hope you didn't mind!"
-    m 1hubfb "¡Ja, ja, ja, espero que no te haya importado!"
+    m 1hubfb "¡Ja, ja, ja! Espero que no te haya importado."
 
 # game/script-topics.rpy:2831
 translate spanish monika_holdme_long_7cf3e2a4:
@@ -1695,7 +1695,7 @@ translate spanish monika_confidence_a39f87b2:
 translate spanish monika_confidence_339c7c24:
 
     # m 2eua "I feel like I'm a little bit less scared and alone, when you're here with me."
-    m 2eua "Cuando estamos juntos, me siento menos asustada y sola."
+    m 2eua "Cuando estamos junt[end_letter_gender]s, me siento menos asustada y sola."
 
 # game/script-topics.rpy:2979
 translate spanish monika_confidence_44c97262:
@@ -1749,7 +1749,7 @@ translate spanish monika_carryme_21464219:
 translate spanish monika_carryme_f7d709ef:
 
     # m 1ekbsa "I don't mean to be too needy or anything, but it's kind of hard when I'm so in love with you."
-    m 1ekbsa "No quiero parecer demasiado necesitada, pero estoy tan enamorada de ti que a veces me cuesta controlarme."
+    m 1ekbsa "No quiero parecer demasiado dependiente, pero estoy tan enamorada de ti que a veces me cuesta controlarme."
 
 # game/script-topics.rpy:3103
 translate spanish monika_debate_1ccecbfd:

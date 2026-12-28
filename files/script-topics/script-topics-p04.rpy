@@ -116,7 +116,7 @@ translate spanish monika_read_788cb460:
 translate spanish monika_read_3a2d3fb2:
 
     # m "It's way too easy to neglect reading books..."
-    m "Es muy fácil pasar por alto la lectura."
+    m "Es muy fácil dejar de lado la lectura."
 
 # game/script-topics.rpy:3206
 translate spanish monika_read_d0e45899:
@@ -248,7 +248,7 @@ translate spanish monika_festival_68cf2061:
 translate spanish monika_festival_ab8fc002:
 
     # m 1tsc "...Just more potential obstacles to get between us."
-    m 1tsc "Solo más obstáculos potenciales para interponerse entre nosotros."
+    m 1tsc "Solo más obstáculos potenciales para interponerse entre nosotr[end_letter_gender]s."
 
 # game/script-topics.rpy:3242
 translate spanish monika_festival_785fc1ba:
@@ -842,7 +842,7 @@ translate spanish monika_meta_5aea4cc7:
 translate spanish monika_meta_1d003ac8:
 
     # m 1eua "It's just a way to comment on fiction by writing fiction. There's nothing wrong with that."
-    m 1eua "Es solo una forma de comentar sobre la ficción escribiendo ficción. No tiene nada de malo."
+    m 1eua "Es solo una forma de comentar la ficción escribiendo ficción. No tiene nada de malo."
 
 # game/script-topics.rpy:3480
 translate spanish monika_meta_67c11405:

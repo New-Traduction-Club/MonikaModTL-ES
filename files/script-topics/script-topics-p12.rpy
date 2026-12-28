@@ -207,7 +207,7 @@ translate spanish monika_wolf_4ae1dcc4:
 translate spanish monika_wolf_45152bf6:
 
     # m 1eka "Just like how we rely on each other's company, [player]!"
-    m 1eka "¡Igual que nosotros dependemos el uno del otro, [player]!"
+    m 1eka "¡Igual que nosotr[end_letter_gender]s dependemos mutuamente, [player]!"
 
 # game/script-topics.rpy:8954
 translate spanish monika_wolf_d81c1322:
@@ -345,7 +345,7 @@ translate spanish monika_sleep_5dca6c02:
 translate spanish monika_sleep_d87addf5:
 
     # m 1euc "Is that true?"
-    m 1euc "¿Será cierto?"
+    m 1euc "¿Es verdad?"
 
 # game/script-topics.rpy:9006
 translate spanish monika_sleep_330e6014:
@@ -405,13 +405,13 @@ translate spanish monika_breakup_3d593e3d:
 translate spanish monika_breakup_6c10c2ce:
 
     # m 1hua "Don't worry, I'll make sure you enjoy this Apr-{nw}"
-    m 1hua "No te preocupes, me aseguraré de que disfrutes este abri-{nw}"
+    m 1hua "¿Hay algún otro tipo de música que te gustaría escuchar en directo del que aún no hayamos hablado?{nw}"
 
 # game/script-topics.rpy:9039
 translate spanish monika_breakup_70583ca1:
 
     # m 1hua "Don't worry, I'll make sure you enjoy this{fast} day with me~"
-    m 1hua "No te preocupes, me aseguraré de que disfrutes este{fast} día conmigo."
+    m 1hua "¿Hay algún otro tipo de música que te gustaría escuchar en directo del que aún no hayamos hablado?{fast}"
 
 # game/script-topics.rpy:9040
 translate spanish monika_breakup_11ee7a6a:
@@ -669,7 +669,7 @@ translate spanish monika_hamlet_30a2b72c:
 translate spanish monika_hamlet_080883c7:
 
     # m 1eua "It's one of Shakespeare's most popular works and it's a very interesting piece of literature, actually."
-    m 1eua "Es una de las obras más populares de Shakespeare y una pieza de literatura muy interesante, la verdad."
+    m 1eua "Es una de las obras más populares de Shakespeare y una obra literaria muy interesante, la verdad."
 
 # game/script-topics.rpy:9142
 translate spanish monika_hamlet_c3dbc396:
@@ -711,13 +711,13 @@ translate spanish monika_hamlet_28a15692:
 translate spanish monika_hamlet_ddea8560:
 
     # m 1esc "{i}Whether 'tis nobler in the mind to suffer the slings and arrows of outrageous fortune{/i}"
-    m 1esc "{i}Si es más noble sufrir en la mente las pedradas y flechas de la insultante fortuna{/i}"
+    m 1esc "{i}Si es más noble en el espíritu sufrir los golpes y dardos de la atroz fortuna{/i}"
 
 # game/script-topics.rpy:9149
 translate spanish monika_hamlet_c5f81e41:
 
     # m "{i}Or to take arms against a sea of troubles, and by opposing end them?{/i}"
-    m "{i}¿O tomar las armas contra un mar de problemas, y oponiéndose acabar con ellos?{/i}"
+    m "{i}¿O tomar las armas contra un mar de problemas y, haciéndoles frente, acabar con ellos?{/i}"
 
 # game/script-topics.rpy:9150
 translate spanish monika_hamlet_f4d35cca:
@@ -735,13 +735,13 @@ translate spanish monika_hamlet_87e41eea:
 translate spanish monika_hamlet_e34c8446:
 
     # m 1euc "{i}And by a sleep to say we end the heart-ache and the thousand natural shocks that flesh is heir to.{/i}"
-    m 1euc "{i}Y con un sueño decir que acabamos con el sufrimiento del corazón y los mil choques naturales de los que la carne es heredera.{/i}"
+    m 1euc "{i}Y con un sueño decir que acabamos con el sufrimiento del corazón y los mil golpes naturales de los que la carne es heredera.{/i}"
 
 # game/script-topics.rpy:9153
 translate spanish monika_hamlet_98d31f45:
 
     # m 1esc "{i}'Tis a consummation devoutly to be wish'd.{/i}"
-    m 1esc "{i}Es una consumación fervientemente deseable.{/i}"
+    m 1esc "{i}Es un desenlace fervientemente deseable.{/i}"
 
 # game/script-topics.rpy:9154
 translate spanish monika_hamlet_6111571a:
@@ -765,7 +765,7 @@ translate spanish monika_hamlet_0518e157:
 translate spanish monika_hamlet_cc9c024f:
 
     # m 3eka "I tried my best reciting it, after all~"
-    m 3eka "Me esforcé al máximo al recitarlo, después de todo."
+    m 3eka "Al fin y al cabo, me esforcé al máximo al recitarlo."
 
 # game/script-topics.rpy:9159
 translate spanish monika_hamlet_e0f40d68:
@@ -777,7 +777,7 @@ translate spanish monika_hamlet_e0f40d68:
 translate spanish monika_hamlet_3336e456:
 
     # m 1eua "Most of the problems he faced were caused by his own indecisiveness and weak state of mind."
-    m 1eua "La mayoría de los problemas a los que se enfrentó fueron culpa de su propia indecisión y su debilidad mental."
+    m 1eua "La mayoría de los problemas a los que se enfrentó fueron culpa de su propia indecisión y su fragilidad mental."
 
 # game/script-topics.rpy:9161
 translate spanish monika_hamlet_a8ae9e4b:
@@ -831,7 +831,7 @@ translate spanish monika_omamori_11006ac6:
 translate spanish monika_omamori_7923c69e:
 
     # m 1eua "Well, I found another way to do that! It's quite charming, actually."
-    m 1eua "Bueno, ¡he encontrado otra forma de hacerlo! Es bastante encantadora, de hecho."
+    m 1eua "Bueno, ¡he encontrado otra forma de hacerlo! Y es bastante encantadora, la verdad."
 
 # game/script-topics.rpy:9189
 translate spanish monika_omamori_a23cfcf2:
@@ -903,7 +903,7 @@ translate spanish monika_omamori_338e51aa:
 translate spanish monika_omamori_ae5a6c99:
 
     # m 1hua "Make sure that the pouch is bright and colorful!"
-    m 1hua "¡Asegúrate de que la bolsita sea brillante y colorida!"
+    m 1hua "¡Asegúrate de que la bolsita sea llamativa y llena de color!"
 
 # game/script-topics.rpy:9201
 translate spanish monika_omamori_a95b7fdf:
@@ -1341,7 +1341,7 @@ translate spanish monika_smoking_quit_8dedf69e:
 translate spanish monika_smoking_quit_777ff164:
 
     # extend 3eua "Just remember you can come to me and I'll take your mind off of smoking at any time."
-    extend 3eua "Solo recuerda que puedes acudir a mí y te quitaré las ganas de fumar en cualquier momento."
+    extend 3eua "Solo recuerda que puedes acudir a mí en cualquier momento y te distraeré para que no pienses en fumar."
 
 # game/script-topics.rpy:9381
 translate spanish monika_smoking_quit_08e70c3b:
@@ -1665,7 +1665,7 @@ translate spanish monika_asks_charity_e2f7a6a9:
 translate spanish monika_asks_charity_bbd44084:
 
     # m 2eka "I'm sorry, I didn't want things to get so dark."
-    m 2eka "Lo siento, no quería que las cosas se pusieran tan oscuras."
+    m 2eka "Lo siento, no quería que el tema se volviera tan oscuro."
 
 # game/script-topics.rpy:9487
 translate spanish monika_asks_charity_a53d877b:
@@ -1785,7 +1785,7 @@ translate spanish monika_asks_charity_ee479d50:
 translate spanish monika_asks_charity_cbbf06a3:
 
     # m 2ekc "So, it can be hard to trust them in the first place."
-    m 2ekc "Por lo tanto, puede ser difícil confiar en ellas para empezar."
+    m 2ekc "Por eso puede costar confiar en ellas de entrada."
 
 # game/script-topics.rpy:9516
 translate spanish monika_asks_charity_dfee49fe:
@@ -1935,7 +1935,7 @@ translate spanish monika_kizuna_15fecb87:
 translate spanish monika_kizuna_a0d1701f:
 
     # m 1lksdla "Like I just had to know how Ai-chan would react!"
-    m 1lksdla "¡Como que tenía que saber cómo reaccionaría Ai-chan!"
+    m 1lksdla "¡Es que tenía que saber cómo reaccionaría Ai-chan!"
 
 # game/script-topics.rpy:9563
 translate spanish monika_kizuna_fdb6c4ac:

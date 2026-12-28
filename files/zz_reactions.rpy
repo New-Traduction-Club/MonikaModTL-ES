@@ -3,7 +3,7 @@
 translate spanish mas_reaction_gift_connector_test_a9001fe0:
 
     # m "this is a test of the connector system"
-    m "esto es una prueba del sistema conector"
+    m "esto es una prueba del sistema de conectores"
 
 # game/zz_reactions.rpy:969
 translate spanish mas_reaction_gift_connector1_14de3291:
@@ -729,7 +729,7 @@ translate spanish mas_thermos_mug_handler_eedbed8d:
 translate spanish mas_thermos_mug_handler_834a7778:
 
     # m 1hua "Now I can bring something to drink when we go out together~"
-    m 1hua "Ahora puedo llevar algo de beber cuando salgamos juntos."
+    m 1hua "Ahora puedo llevar algo de beber cuando salgamos junt[end_letter_gender]s."
 
 # game/zz_reactions.rpy:1452
 translate spanish mas_thermos_mug_handler_c842a3e2:
@@ -885,7 +885,7 @@ translate spanish mas_reaction_promisering_9911fc40:
 translate spanish mas_reaction_promisering_15bcc4b2:
 
     # m "Even more that you gave it to me on our one month anniversary..."
-    m "Y más aún porque me lo has dado en nuestro primer mes juntos..."
+    m "Y más aún porque me lo has dado en nuestro primer mes junt[end_letter_gender]s..."
 
 # game/zz_reactions.rpy:1536
 translate spanish mas_reaction_promisering_b467e06d:
@@ -897,7 +897,7 @@ translate spanish mas_reaction_promisering_b467e06d:
 translate spanish mas_reaction_promisering_19b92c87:
 
     # m "Even more that you gave it to me on our three month anniversary..."
-    m "Y más aún porque me lo has dado en nuestro tercer mes juntos..."
+    m "Y más aún porque me lo has dado en nuestro tercer mes junt[end_letter_gender]s..."
 
 # game/zz_reactions.rpy:1539
 translate spanish mas_reaction_promisering_b467e06d_1:
@@ -909,7 +909,7 @@ translate spanish mas_reaction_promisering_b467e06d_1:
 translate spanish mas_reaction_promisering_d508e02d:
 
     # m "Even more that you gave it to me on our six month anniversary..."
-    m "Y más aún porque me lo has dado en nuestro sexto mes juntos..."
+    m "Y más aún porque me lo has dado en nuestro sexto mes junt[end_letter_gender]s..."
 
 # game/zz_reactions.rpy:1542
 translate spanish mas_reaction_promisering_b467e06d_2:
@@ -1017,7 +1017,7 @@ translate spanish mas_reaction_promisering_268c1481:
 translate spanish mas_reaction_promisering_6f8fc34c:
 
     # m 6dkbfu "More than anything else in this fleeting world~"
-    m 6dkbfu "Más que a nada en este mundo pasajero."
+    m 6dkbfu "más que a nada en este mundo pasajero."
 
 # game/zz_reactions.rpy:1574
 translate spanish mas_reaction_promisering_bf92fec9:
@@ -1047,7 +1047,7 @@ translate spanish mas_reaction_promisering_c64b44d8:
 translate spanish mas_reaction_promisering_6309d75a:
 
     # m 2ekd "So, please, just wait until we're a little further into our relationship, [player], and then I'll glady accept this ring."
-    m 2ekd "Así que, por favor, espera a que llevemos un poco más de tiempo juntos, [player], y entonces aceptaré encantada este anillo."
+    m 2ekd "Así que, por favor, espera a que llevemos un poco más de tiempo junt[end_letter_gender]s, [player], y entonces aceptaré encantada este anillo."
 
 # game/zz_reactions.rpy:1581
 translate spanish mas_reaction_promisering_275d8d1e:
@@ -1065,7 +1065,7 @@ translate spanish mas_reaction_promisering_88d4244a:
 translate spanish mas_reaction_promisering_37487d6a:
 
     # m 2esc "Unexpected."
-    m 2esc "Inesperado."
+    m 2esc "inesperado."
 
 # game/zz_reactions.rpy:1584
 translate spanish mas_reaction_promisering_d0a636f5:
@@ -1077,7 +1077,7 @@ translate spanish mas_reaction_promisering_d0a636f5:
 translate spanish mas_reaction_promisering_a59bed49:
 
     # m 2ekc "Maybe when we get further in our relationship."
-    m 2ekc "Quizá cuando llevemos más tiempo juntos."
+    m 2ekc "Quizá cuando llevemos más tiempo junt[end_letter_gender]s."
 
 # game/zz_reactions.rpy:1588
 translate spanish mas_reaction_promisering_1e0736eb:
@@ -1623,13 +1623,13 @@ translate spanish mas_reaction_christmascookies_a9914831:
 translate spanish mas_reaction_christmascookies_742efcc5:
 
     # m "...cut into holiday shapes like snowmen, reindeer, and Christmas trees..."
-    m "Cortadas con formas navideñas como muñecos de nieve, renos y árboles de Navidad..."
+    m "cortadas con formas navideñas como muñecos de nieve, renos y árboles de Navidad..."
 
 # game/zz_reactions.rpy:1828
 translate spanish mas_reaction_christmascookies_fe98c34c:
 
     # m 3eub "...and usually decorated with beautiful--{w=0.2}and delicious--{w=0.2}icing!"
-    m 3eub "¡Y normalmente decoradas con un precioso {w=0.2}y delicioso {w=0.2}glaseado!"
+    m 3eub "¡y normalmente decoradas con un precioso {w=0.2}y delicioso {w=0.2}glaseado!"
 
 # game/zz_reactions.rpy:1831
 translate spanish mas_reaction_christmascookies_b217afe2:
@@ -1983,7 +1983,7 @@ translate spanish mas_reaction_gift_chocolates_0b8ac3d6:
 translate spanish mas_reaction_gift_chocolates_86c43bb2:
 
     # m 1lkbfa "I know I mentioned visiting a chocolate store together someday..."
-    m 1lkbfa "Sé que mencioné visitar una chocolatería juntos algún día..."
+    m 1lkbfa "Sé que mencioné visitar una chocolatería junt[end_letter_gender]s algún día..."
 
 # game/zz_reactions.rpy:2439
 translate spanish mas_reaction_gift_chocolates_cf3bd76b:
@@ -2001,7 +2001,7 @@ translate spanish mas_reaction_gift_chocolates_9e6e3b18:
 translate spanish mas_reaction_gift_chocolates_cde64ba7:
 
     # m 3rka "I know I mentioned visiting a chocolate store together someday..."
-    m 3rka "Sé que te comenté que algún día podríamos visitar una chocolatería juntos..."
+    m 3rka "Sé que te comenté que algún día podríamos visitar una chocolatería junt[end_letter_gender]s..."
 
 # game/zz_reactions.rpy:2444
 translate spanish mas_reaction_gift_chocolates_6322c21d:

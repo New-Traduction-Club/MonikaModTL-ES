@@ -75,7 +75,7 @@ translate spanish mas_monika_islands_progress_ce0ffffc:
 translate spanish mas_monika_islands_progress_305b7ce6:
 
     # m 2lsp "I'm still learning how to code and this engine being inconsistent doesn't help me..."
-    m 2lsp "Aún estoy aprendiendo a programar, y que el motor del juego sea tan inestable no ayuda mucho..."
+    m 2lsp "Aún estoy aprendiendo a programar, y que el motor del juego dé tantos problemas no ayuda mucho..."
 
 # game/script-islands-event.rpy:2051
 translate spanish mas_monika_islands_progress_3873e363:
@@ -255,7 +255,7 @@ translate spanish mas_island_cherry_blossom2_febc5d00:
 translate spanish mas_island_cherry_blossom2_32ea68a8:
 
     # m "I don't know the taste myself, but I'm sure it can't be as sweet as you."
-    m "Nunca los he probado, pero seguro que no son tan dulces como tú."
+    m "No sé a qué saben, pero seguro que no son tan dulces como tú."
 
 # game/script-islands-event.rpy:2382
 translate spanish mas_island_cherry_blossom2_45d9cd96:
@@ -285,7 +285,7 @@ translate spanish mas_island_cherry_blossom3_03680d74:
 translate spanish mas_island_cherry_blossom3_c4b163bf:
 
     # m "Even if it's bare now, it'll blossom again soon."
-    m "Aunque esté desnudo ahora, volverá a florecer pronto."
+    m "Aunque ahora no tenga flores, volverá a florecer pronto."
 
 # game/script-islands-event.rpy:2393
 translate spanish mas_island_cherry_blossom3_b1190179:
@@ -603,13 +603,13 @@ translate spanish mas_island_day3_b373632d:
 translate spanish mas_island_day3_5d6ab400:
 
     # m "I bet I could land a shot on you a few islands away."
-    m "Seguro que podría darte un bolazo desde un par de islas más allá."
+    m "Seguro que podría darte un bolazo desde unas islas más allá."
 
 # game/script-islands-event.rpy:2520
 translate spanish mas_island_day3_ebc242fe:
 
     # m "Some healthy competition never hurt anyone, right?"
-    m "Un poco de competencia sana nunca hizo daño a nadie, ¿verdad?"
+    m "Un poco de competición sana nunca hizo daño a nadie, ¿verdad?"
 
 # game/script-islands-event.rpy:2523
 translate spanish mas_island_day3_20d3bbb0:
@@ -831,7 +831,7 @@ translate spanish mas_island_daynight2_b8417c9c:
 translate spanish mas_island_daynight2_a63c2e09:
 
     # m "{i}~Take it all in on your stride~{/i}"
-    m "{i}Tómatelo todo con calma{/i}"
+    m "{i}Afronta todo a tu paso{/i}"
 
 # game/script-islands-event.rpy:2597
 translate spanish mas_island_daynight2_390f9abc:
@@ -903,7 +903,7 @@ translate spanish mas_island_bookshelf1_0823f6f7:
 translate spanish mas_island_bookshelf1_f3f9578a:
 
     # m "It's the books that worry me a bit."
-    m "Son los libros lo que me preocupa un poco."
+    m "Lo que me preocupa un poco son los libros."
 
 # game/script-islands-event.rpy:2638
 translate spanish mas_island_bookshelf1_63b8c014:
@@ -969,7 +969,7 @@ translate spanish mas_island_bookshelf2_445d5105:
 translate spanish mas_island_bookshelf2_9e0315b2:
 
     # m "Though I wouldn't venture out without a warm coat, a thick scarf, and a snug pair of gloves."
-    m "Aunque no me atrevería a salir sin un abrigo caliente, una bufanda gruesa y un par de guantes cómodos."
+    m "Aunque no me atrevería a salir sin un buen abrigo, una bufanda gruesa y unos guantes calentitos."
 
 # game/script-islands-event.rpy:2660
 translate spanish mas_island_bookshelf2_64f30ad1:
@@ -1065,7 +1065,7 @@ translate spanish mas_island_spooky_ambience_ca0e74d5:
 translate spanish mas_island_spooky_ambience_ddbd6d02:
 
     # m "Although, I don't mind just enjoying the ambience with you for now."
-    m "Aunque no me importa disfrutar del ambiente contigo por ahora."
+    m "Aunque me basta con disfrutar del ambiente contigo por ahora."
 
 # game/script-islands-event.rpy:2694
 translate spanish mas_island_bloodfall_09ad6983:
@@ -1083,7 +1083,7 @@ translate spanish mas_island_bloodfall_919a0b57:
 translate spanish mas_island_bloodfall_262bc979:
 
     # m "Wait, I don't want to ruin the magic for you!{w=0.2} Forget I said that, please!"
-    m "Espera, ¡no quiero arruinarte la magia! {w=0.2} ¡Olvida que he dicho eso, por favor!"
+    m "Espera, ¡no quiero arruinar la magia! {w=0.2} ¡Olvida lo que he dicho, por favor!"
 
 # game/script-islands-event.rpy:2702
 translate spanish mas_island_pumpkins_070366f4:
@@ -1143,7 +1143,7 @@ translate spanish mas_island_gravestones_0b1ebf79:
 translate spanish mas_island_gravestones_530d6d0f:
 
     # m "It would be pretty spooky if those three were still haunting our happy ending, wouldn't it?"
-    m "Daría muy mal rollo que esas tres siguieran acechando nuestro final feliz, ¿a que sí?"
+    m "Daría mucho miedo que esas tres siguieran rondando nuestro final feliz, ¿a que sí?"
 
 # game/script-islands-event.rpy:2719
 translate spanish mas_island_gravestones_88c761ea:
@@ -1173,7 +1173,7 @@ translate spanish mas_island_gravestones_582b43f8:
 translate spanish mas_island_gravestones_3f5e4089:
 
     # m "I guess I just thought I shouldn't leave them out."
-    m "Así que pensé que no estaría de más ponerlas."
+    m "Así que pensé que no debía dejarlas fuera."
 
 translate spanish strings:
 

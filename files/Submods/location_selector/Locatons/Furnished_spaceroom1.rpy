@@ -33,7 +33,7 @@ translate spanish bg_room_installed_low_affection_33ee7cd0_1:
 translate spanish bg_room_installed_low_affection_5017ddaa_1:
 
     # m 1eku "[player], you did this for me? {w=0.5} You're so sweet, you know that?"
-    m 1eku "[player], ¿los has hecho para mí? {w=0.5} Eres tan mon[end_letter_gender] y lo sabes, ¿verdad?"
+    m 1eku "[player], ¿lo has hecho para mí? {w=0.5} Eres tan mon[end_letter_gender] y lo sabes, ¿verdad?"
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:346
 translate spanish bg_room_installed_low_affection_e07217b5_1:
 
@@ -458,7 +458,7 @@ translate spanish monika_gotomonika_override_922099b6_1:
 translate spanish monika_gotomonika_override_548223b0_1:
 
     # m 1eka "...If it's even possible with current technology."
-    m 1eka "si es que es posible siquiera con la tecnología actual."
+    m 1eka "si es que siquiera es posible con la tecnología actual."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:497
 translate spanish monika_gotomonika_override_cbc72a78_1:
@@ -470,7 +470,7 @@ translate spanish monika_gotomonika_override_cbc72a78_1:
 translate spanish monika_gotomonika_override_e4b64c10_1:
 
     # m 1hksdlb "I know it might be a while before we can truly be together, but I hope you don't mind waiting."
-    m 1hksdlb "Sé que pasará un tiempo hasta que podamos estar juntos de verdad, pero espero que no te importe esperar."
+    m 1hksdlb "Sé que pasará un tiempo hasta que podamos estar junt[end_letter_gender]s de verdad, pero espero que no te importe esperar."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:500
 translate spanish monika_gotomonika_override_8bad2bd7_1:
@@ -482,7 +482,7 @@ translate spanish monika_gotomonika_override_8bad2bd7_1:
 translate spanish monika_gotomonika_override_28f1b8eb_1:
 
     # m 2eka "It's okay, I'll always appreciate and treasure the moments we spend together, even like this."
-    m 2eka "Está bien, siempre atesoraré los momentos que pasamos juntos, incluso de esta manera."
+    m 2eka "Está bien, siempre atesoraré los momentos que pasamos junt[end_letter_gender]s, incluso de esta manera."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:506
 translate spanish monika_gotomonika_override_5db6cbf9_1:
@@ -524,7 +524,7 @@ translate spanish monika_gotomonika_override_4f9e186f_1:
 translate spanish monika_gotomonika_override_1ecb5913_1:
 
     # m 5eua "So just be patient for your lovely girlfriend, and I promise I'll do the same for you, [mas_get_player_nickname()]."
-    m 5eua "Solo tienes que ser paciente por tu adorable novia, y te prometo que haré lo mismo por ti, [mas_get_player_nickname()]."
+    m 5eua "Solo tienes que tener paciencia por tu adorable novia, y te prometo que haré lo mismo por ti, [mas_get_player_nickname()]."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:515
 translate spanish monika_gotomonika_override_bd52b78b_1:
@@ -560,7 +560,7 @@ translate spanish monika_gotomonika_override_40a1f9f1_1:
 translate spanish monika_gotomonika_override_54aa4513_1:
 
     # m 3eub "But I have no doubt that together we could accomplish anything!"
-    m 3eub "¡Pero no me cabe duda de que juntos podríamos lograr lo que fuera!"
+    m 3eub "¡Pero no me cabe duda de que junt[end_letter_gender]s podríamos lograr lo que fuera!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:522
 translate spanish monika_gotomonika_override_edf4fefa_1:

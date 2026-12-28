@@ -61,7 +61,7 @@ translate spanish strings:
 
     # game/import_ddlc.rpy:298
     old "Player names do not match. Which would you like to keep?"
-    new "Los nombres de los jugadores no coinciden. ¿Cuál quieres conservar?"
+    new "Los nombres no coinciden. ¿Cuál quieres conservar?"
 
     # game/import_ddlc.rpy:298
     old "[ddlc_persistent.playername]"

@@ -345,7 +345,7 @@ translate spanish monika_dogs_bf665593:
 translate spanish monika_dogs_29a5aec6:
 
     # m 4eka "You never know how much a casual dismissal might hurt someone."
-    m 4eka "Nunca sabes cuánto puede dolerle a alguien que lo despachen con un comentario despectivo."
+    m 4eka "Nunca sabes cuánto puede dolerle a alguien que despachen así lo que le importa."
 
 # game/script-topics.rpy:7670
 translate spanish monika_dogs_89788a41:
@@ -525,7 +525,7 @@ translate spanish monika_fruits_afce7c74:
 translate spanish monika_rock_53e007a0:
 
     # m 3esa "You wanna know a cool form of literature?"
-    m 3esa "¿Sabes qué forma de literatura es genial?"
+    m 3esa "¿Quieres saber una forma de literatura que mola mucho?"
 
 # game/script-topics.rpy:7741
 translate spanish monika_rock_f56b6254:
@@ -615,7 +615,7 @@ translate spanish monika_rock_ffc18e11:
 translate spanish monika_rock_e9ca1f6b:
 
     # m 3eua "It's kinda funny how rock and roll started out as an evolution of blues and jazz music."
-    m 3eua "Es un poco gracioso cómo el rock and roll empezó como una evolución del blues y el jazz."
+    m 3eua "Es curioso cómo el rock and roll empezó como una evolución del blues y el jazz."
 
 # game/script-topics.rpy:7756
 translate spanish monika_rock_a6bb03d7:
@@ -1137,7 +1137,7 @@ translate spanish monika_immortal_046b3275:
 translate spanish monika_immortal_3e8f3097:
 
     # m 3eka "Eventually, the difference between us would be huge if I stayed eighteen forever."
-    m 3eka "Con el tiempo, la diferencia entre nosotros sería enorme si me quedara con dieciocho años para siempre."
+    m 3eka "Con el tiempo, la diferencia entre nosotr[end_letter_gender]s sería enorme si me quedara con dieciocho años para siempre."
 
 # game/script-topics.rpy:7918
 translate spanish monika_immortal_ef8771f9:
@@ -1701,7 +1701,7 @@ translate spanish monika_meditation_6f27f3b8:
 translate spanish monika_meditation_3a4be8a4:
 
     # m 1eub "Whether it's a guided video, a breath counting trick, or something else..."
-    m 1eub "Ya sea un vídeo guiado, un truco para contar la respiración o cualquier otra cosa..."
+    m 1eub "Ya sea un vídeo guiado, un truco de contar respiraciones o cualquier otra cosa..."
 
 # game/script-topics.rpy:8128
 translate spanish monika_meditation_9220814e:

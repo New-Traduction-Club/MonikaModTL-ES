@@ -77,7 +77,7 @@ translate spanish strings:
 
     # game/screens.rpy:52
     old "Thank you, [player]!\nLet's spend more time together~"
-    new "¡Gracias, [player]!\nSigamos pasando más tiempo juntos."
+    new "¡Gracias, [player]!\nSigamos pasando más tiempo junt[end_letter_gender]s."
 
     # game/screens.rpy:53
     old "Leaving without saying goodbye, [player]?"
@@ -229,7 +229,7 @@ translate spanish strings:
 
     # game/screens.rpy:1450
     old "Display"
-    new "Mostrar"
+    new "Pantalla"
 
     # game/screens.rpy:1451
     old "Window"
@@ -453,7 +453,7 @@ translate spanish strings:
 
     # game/screens.rpy:2386
     old "Timeout occured while checking for updates. Try again later."
-    new "Expiró la búsqueda de actualizaciones. Inténtalo más tarde."
+    new "Se agotó el tiempo de espera al buscar actualizaciones. Inténtalo más tarde."
 
     # game/screens.rpy:2394
     old "Install"

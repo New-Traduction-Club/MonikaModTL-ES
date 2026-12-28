@@ -141,7 +141,7 @@ translate spanish mas_fun_fact_menu_currency_6c6bdbb5:
 translate spanish mas_fun_fact_menu_currency_d8383959:
 
     # m 2dsc "No matter how good the food is in a restaurant, they'll be shutting down quick if they're beaten by their competition."
-    m 2dsc "No importa lo buena que sea la comida en un restaurante, cerrarán enseguida si la competencia les supera."
+    m 2dsc "No importa lo buena que sea la comida en un restaurante, cerrarán enseguida si la competencia los supera."
 
 # game/script-fun-facts.rpy:128
 translate spanish mas_fun_fact_menu_currency_09a6d614:
@@ -1131,7 +1131,7 @@ translate spanish mas_fun_fact_getting_older_83cf717f:
 translate spanish mas_fun_fact_getting_older_4dac0c21:
 
     # m 1eka "So I'll always cherish our moments together, no matter how long or short they are."
-    m 1eka "Así que siempre atesoraré nuestros momentos juntos, sin importar lo largos o cortos que sean."
+    m 1eka "Así que siempre atesoraré nuestros momentos junt[end_letter_gender]s, sin importar lo largos o cortos que sean."
 
 # game/script-fun-facts.rpy:603
 translate spanish mas_fun_fact_getting_older_ec01fa2b:
@@ -1215,7 +1215,7 @@ translate spanish mas_fun_fact_dancing_plague_5944d168:
 translate spanish mas_fun_fact_dancing_plague_f61b7e03:
 
     # extend 1eubla "I guess I wouldn't mind if it was with you."
-    extend 1eubla " Supongo que no me importaría si fuera contigo."
+    extend 1eubla " supongo que no me importaría si fuera contigo."
 
 # game/script-fun-facts.rpy:636
 translate spanish mas_fun_fact_dancing_plague_b8e8f752:
@@ -1311,19 +1311,19 @@ translate spanish mas_fun_fact_arrhichion_7f25b40a:
 translate spanish mas_fun_fact_arrhichion_3667fa7e:
 
     # m 1eua "Reigning champion Arrhichion was fighting in a pankration match when his competitor started to choke him out using both his hands and legs."
-    m 1eua "El campeón vigente, Arrhichion, estaba luchando en un combate de pancracio cuando su rival empezó a estrangularlo con las manos y las piernas."
+    m 1eua "El campeón vigente, Arriquión, estaba luchando en un combate de pancracio cuando su rival empezó a estrangularlo con las manos y las piernas."
 
 # game/script-fun-facts.rpy:694
 translate spanish mas_fun_fact_arrhichion_f867828e:
 
     # m 3eua "Instead of yielding, Arrhichion still aimed for the win by dislocating his opponent's toe."
-    m 3eua "En lugar de rendirse, Arrhichion buscó la victoria dislocándole un dedo del pie a su rival."
+    m 3eua "En lugar de rendirse, Arriquión buscó la victoria dislocándole un dedo del pie a su rival."
 
 # game/script-fun-facts.rpy:695
 translate spanish mas_fun_fact_arrhichion_02e589c7:
 
     # m 3ekd "His opponent quit from the pain, but when they went to announce Arrhichion as the victor they found him dead from suffocation."
-    m 3ekd "Su rival se rindió por el dolor, pero cuando fueron a proclamar a Arrhichion vencedor, lo encontraron muerto por asfixia."
+    m 3ekd "Su rival se rindió por el dolor, pero cuando fueron a proclamar a Arriquión vencedor, lo encontraron muerto por asfixia."
 
 # game/script-fun-facts.rpy:696
 translate spanish mas_fun_fact_arrhichion_166120f3:
@@ -1341,7 +1341,7 @@ translate spanish mas_fun_fact_arrhichion_39d8a978:
 translate spanish mas_fun_fact_arrhichion_1c514e54:
 
     # m 1etc "But I wonder...{w=0.2}if we could ask Arrhichion now if he thought it was worth it, what would he say?"
-    m 1etc "Pero me pregunto...{w=0.2} si pudiéramos preguntarle a Arrhichion ahora si creyó que había valido la pena, ¿qué diría?"
+    m 1etc "Pero me pregunto...{w=0.2} si pudiéramos preguntarle a Arriquión ahora si creyó que había valido la pena, ¿qué diría?"
 
 # game/script-fun-facts.rpy:737
 translate spanish mas_fun_fact_antarctica_brain_3201c6ec:
@@ -1539,7 +1539,7 @@ translate spanish mas_fun_fact_synesthesia_db2ab4d3:
 translate spanish mas_fun_fact_synesthesia_e3b6a243:
 
     # m 1hua "That's kind of a wordy explanation, ehehe...{w=0.2} Let's find an example!"
-    m 1hua "Es una explicación un poco enrevesada, je, je, je...{w=0.2} ¡Busquemos un ejemplo!"
+    m 1hua "Es una explicación un poco larga, je, je, je...{w=0.2} ¡Busquemos un ejemplo!"
 
 # game/script-fun-facts.rpy:809
 translate spanish mas_fun_fact_synesthesia_520901e3:

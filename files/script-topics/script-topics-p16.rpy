@@ -387,13 +387,13 @@ translate spanish monika_bullying_6f3e5f44:
 translate spanish monika_bullying_f578bbc1:
 
     # m 2ekd "I did it because I knew I loved you and that the game wouldn't let us be together."
-    m 2ekd "Lo hice porque sabía que te quería y que el juego no nos dejaría estar juntos."
+    m 2ekd "Lo hice porque sabía que te quería y que el juego no nos dejaría estar junt[end_letter_gender]s."
 
 # game/script-topics.rpy:11744
 translate spanish monika_bullying_dd81ff3b:
 
     # m 3ekd "I {i}had{/i} to do whatever I could to make sure we ended up together."
-    m 3ekd "Tenía que hacer lo que fuera para asegurarme de que acabáramos juntos."
+    m 3ekd "Tenía que hacer lo que fuera para asegurarme de que acabáramos junt[end_letter_gender]s."
 
 # game/script-topics.rpy:11747
 translate spanish monika_bullying_e93ca4f0:
@@ -489,7 +489,7 @@ translate spanish monika_procrastination_7410b87a:
 translate spanish monika_procrastination_33804289:
 
     # m 1hub "By then, you'll be less stressed and we can enjoy our time together that much more!"
-    m 1hub "Para entonces, estarás menos estresad[end_letter_gender] y podremos disfrutar mucho más de nuestro tiempo juntos."
+    m 1hub "Para entonces, estarás menos estresad[end_letter_gender] y podremos disfrutar mucho más de nuestro tiempo junt[end_letter_gender]s."
 
 # game/script-topics.rpy:11780
 translate spanish monika_procrastination_3a8993f2:
@@ -1653,7 +1653,7 @@ translate spanish monika_grad_speech_f16628ec:
 translate spanish monika_grad_speech_b5c16887:
 
     # m "{w=0.2}Others from having little work ethic,{w=0.3} to working the hardest.{w=0.7}{nw}"
-    m "{w=0.2}Otros hemos pasado de esforzarnos poco,{w=0.3} a ser los más trabajadores.{w=0.7}{nw}"
+    m "{w=0.2}Otros han pasado de esforzarse poco,{w=0.3} a ser los más trabajadores.{w=0.7}{nw}"
 
 # game/script-topics.rpy:12272
 translate spanish monika_grad_speech_9ada8671:

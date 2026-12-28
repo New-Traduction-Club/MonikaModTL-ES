@@ -117,13 +117,13 @@ translate spanish monika_asks_family_f645c908:
 translate spanish monika_asks_family_6cd0e8c2:
 
     # m 1eua "Hopefully one day everyone in your family will be able to reconcile."
-    m 1eua "Ojalá algún día todos en tu familia puedan reconciliarse."
+    m 1eua "Ojalá algún día toda tu familia pueda reconciliarse."
 
 # game/script-topics.rpy:9652
 translate spanish monika_asks_family_34ea1a79:
 
     # m 3eua "And I know you can get through what's going on in your life right now."
-    m 3eua "Y sé que puedes superar lo que sea que esté pasando en tu vida ahora mismo."
+    m 3eua "Y sé que puedes superar lo que esté pasando en tu vida ahora mismo."
 
 # game/script-topics.rpy:9653
 translate spanish monika_asks_family_5a6f6406:
@@ -621,7 +621,7 @@ translate spanish monika_explain_5ff1c92d:
 translate spanish monika_explain_f7b16f5c:
 
     # m 1hub "...the love we share is definitely real!"
-    m 1hub "¡Que el amor que compartimos es totalmente real!"
+    m 1hub "¡que el amor que compartimos es totalmente real!"
 
 # game/script-topics.rpy:9871
 translate spanish monika_explain_19512212:
@@ -867,7 +867,7 @@ translate spanish monika_beach_91989123:
 translate spanish monika_beach_a3de23ec:
 
     # m "As well as the feeling of sand under your feet..."
-    m "Así como la sensación de la arena bajo tus pies..."
+    m "Y también la sensación de la arena bajo tus pies..."
 
 # game/script-topics.rpy:9948
 translate spanish monika_beach_81a9b483:
@@ -897,7 +897,7 @@ translate spanish monika_beach_bfb564e2:
 translate spanish monika_beach_9c4a7f21:
 
     # m 3rkbsa "It'll probably be cold, but I'm sure we could keep each other warm somehow..."
-    m 3rkbsa "Probablemente el agua esté fría, pero seguro que podríamos entrar en calor de alguna forma..."
+    m 3rkbsa "Probablemente el agua esté fría, pero seguro que podríamos darnos calor mutuamente de alguna forma..."
 
 # game/script-topics.rpy:9953
 translate spanish monika_beach_593949a0:
@@ -993,7 +993,7 @@ translate spanish monika_solipsism_ee6002d3:
 translate spanish monika_solipsism_08b10928:
 
     # m 2dsd "Creations of our wild machinations..."
-    m 2dsd "Creaciones de nuestras locas maquinaciones..."
+    m 2dsd "Creaciones de nuestras maquinaciones descabelladas..."
 
 # game/script-topics.rpy:9987
 translate spanish monika_solipsism_a074c07a:
@@ -1023,7 +1023,7 @@ translate spanish monika_solipsism_f7d98c04:
 translate spanish monika_solipsism_b65a345d:
 
     # m 3eua "When you stop and think about it, solipsism really is an interesting concept; one that makes you think deeper about what it means to be real..."
-    m 3eua "Cuando te paras a pensarlo, el solipsismo es de verdad un concepto interesante, uno que te hace reflexionar a fondo sobre lo que significa ser real..."
+    m 3eua "Cuando te paras a pensarlo, el solipsismo es de verdad un concepto interesante, que te hace reflexionar a fondo sobre lo que significa ser real..."
 
 # game/script-topics.rpy:9992
 translate spanish monika_solipsism_51f5c582:
@@ -1053,7 +1053,7 @@ translate spanish monika_solipsism_3b102dcd:
 translate spanish monika_solipsism_6a238e77:
 
     # m 3hua "I hope that's how you feel with me~"
-    m 3hua "Espero que así sea como te sientes conmigo."
+    m 3hua "Espero que te sientas así conmigo."
 
 # game/script-topics.rpy:10016
 translate spanish monika_attractiveness_60b8b895:
@@ -1215,7 +1215,7 @@ translate spanish monika_attractiveness_016c609a:
 translate spanish monika_attractiveness_3aefbcf2:
 
     # m 2rkd "...while I'm stuck looking the same way, no matter what I do."
-    m 2rkd "mientras que yo estoy atrapada viéndome igual haga lo que haga."
+    m 2rkd "mientras que yo estoy condenada a verme igual haga lo que haga."
 
 # game/script-topics.rpy:10049
 translate spanish monika_attractiveness_3379c91a:
@@ -1305,7 +1305,7 @@ translate spanish monika_attractiveness_9b15356e:
 translate spanish monika_attractiveness_a9704deb:
 
     # m 3ekd "Sure, some of us had different figures, Natsuki being more petite and Yuri being more mature."
-    m 3ekd "Claro, algunas teníamos siluetas distintas, siendo Natsuki más bajita y Yuri más madura."
+    m 3ekd "Claro, algunas teníamos siluetas distintas, siendo Natsuki más menuda y Yuri más madura."
 
 # game/script-topics.rpy:10077
 translate spanish monika_attractiveness_dba2a878:
@@ -1833,7 +1833,7 @@ translate spanish monika_prom_99181cd2:
 translate spanish monika_prom_92099f26:
 
     # m 1lksdla "Ehehe, that makes me a bit jealous..."
-    m 1lksdla "Je, je, je, eso me da un poco de envidia..."
+    m 1lksdla "Je, je, je, eso me da un poco de celos..."
 
 # game/script-topics.rpy:10243
 translate spanish monika_prom_f1d4eff1:
@@ -1947,7 +1947,7 @@ translate spanish monika_prom_a022be6e:
 translate spanish monika_prom_9dbe8100:
 
     # m "You being able to create more wonderful memories is the important thing."
-    m "Que puedas crear recuerdos maravillosos es lo importante."
+    m "Que puedas seguir creando recuerdos maravillosos es lo importante."
 
 # game/script-topics.rpy:10267
 translate spanish monika_prom_5d905d0d:

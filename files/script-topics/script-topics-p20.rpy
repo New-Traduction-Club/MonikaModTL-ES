@@ -27,7 +27,7 @@ translate spanish monika_sleigh_6f20934e:
 translate spanish monika_sleigh_51cd3203:
 
     # m 1ekbfa "The warmth of your body against mine, wrapped within the gentle cloth~"
-    m 1ekbfa "El calor de tu cuerpo contra el mío, envueltos en esa tela tan suave..."
+    m 1ekbfa "El calor de tu cuerpo contra el mío, envuelt[end_letter_gender]s en esa tela tan suave..."
 
 # game/script-topics.rpy:15096
 translate spanish monika_sleigh_ab366120:
@@ -279,7 +279,7 @@ translate spanish monika_enjoyingspring_ba8ac50f:
 translate spanish monika_enjoyingspring_eaf7e537:
 
     # m 5eubla "We can always go for walks together in the rain, we just have to bring an umbrella big enough for two."
-    m 5eubla "Siempre podemos dar paseos junt[end_letter_gender]s bajo la lluvia, solo tendríamos que llevar un paraguas lo bastante grande para los dos."
+    m 5eubla "Siempre podemos dar paseos junt[end_letter_gender]s bajo la lluvia, solo tendríamos que llevar un paraguas lo bastante grande para l[end_letter_gender]s dos."
 
 # game/script-topics.rpy:15176
 translate spanish monika_enjoyingspring_f482f9ff:
@@ -1143,7 +1143,7 @@ translate spanish monika_we_01c651c6:
 translate spanish monika_we_1d060edb:
 
     # m 3eud "While it was written in 1921, it ended up being one of the first books banned in Zamyatin's native Soviet Union."
-    m 3eud "Aunque se escribió en 1921, acabó siendo uno de los primeros libros prohibidos en la Unión Soviética natal de Zamiatin."
+    m 3eud "Aunque se escribió en 1921, acabó siendo uno de los primeros libros prohibidos en la Unión Soviética, el país natal de Zamiatin."
 
 # game/script-topics.rpy:15453
 translate spanish monika_we_9c57b0df:
@@ -1707,7 +1707,7 @@ translate spanish monika_scamming_c113cd3d:
 translate spanish monika_scamming_b8911088:
 
     # m 7ekd "Falling for a scam does {i}not{/i} mean you're stupid, or a loser, or anything else...{w=0.3}{nw}"
-    m 7ekd "Caer en una estafa no significa que seas tont[end_letter_gender], ingenu[end_letter_gender] ni nada por el estilo... {w=0.3}{nw}"
+    m 7ekd "Caer en una estafa no significa que seas tont[end_letter_gender], fracasad[end_letter_gender] ni nada por el estilo... {w=0.3}{nw}"
 
 # game/script-topics.rpy:15616
 translate spanish monika_scamming_50ba7fef:
@@ -1827,19 +1827,19 @@ translate spanish monika_auroras_e155ff6a:
 translate spanish monika_auroras_95e43aa4:
 
     # m 1dkbsa "Just imagine the two of us..."
-    m 1dkbsa "Imagínanos a los dos..."
+    m 1dkbsa "Imagínanos a l[end_letter_gender]s dos..."
 
 # game/script-topics.rpy:15651
 translate spanish monika_auroras_410d99bc:
 
     # m "Lying on a soft mattress of snow, holding hands..."
-    m "Tumbados en un suave manto de nieve, cogidos de la mano..."
+    m "Tumbad[end_letter_gender]s en un suave manto de nieve, cogid[end_letter_gender]s de la mano..."
 
 # game/script-topics.rpy:15652
 translate spanish monika_auroras_86a8219d:
 
     # m 1subsu "Looking up at those dazzling lights in the sky, dancing just for us..."
-    m 1subsu "Mirando hacia esas luces deslumbrantes en el cielo, bailando solo para nosotros..."
+    m 1subsu "Mirando hacia esas luces deslumbrantes en el cielo, bailando solo para nosotr[end_letter_gender]s..."
 
 # game/script-topics.rpy:15653
 translate spanish monika_auroras_be122ff4:

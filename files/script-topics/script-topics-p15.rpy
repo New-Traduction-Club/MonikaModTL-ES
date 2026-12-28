@@ -495,7 +495,7 @@ translate spanish monika_fastfood_f478699d:
 translate spanish monika_dreaming_eb0ca2a4:
 
     # m 1eua "Did you know that it's possible to be aware of when you're having a dream?"
-    m 1eua "¿Sabías que es posible darse cuenta de cuándo estás soñando?"
+    m 1eua "¿Sabías que es posible darse cuenta de que estás soñando?"
 
 # game/script-topics.rpy:11175
 translate spanish monika_dreaming_71453f0d:
@@ -507,7 +507,7 @@ translate spanish monika_dreaming_71453f0d:
 translate spanish monika_dreaming_5f249410:
 
     # m 3eub "If I remember correctly, a man named Stephen LaBerge developed a method for people to become aware of when they're dreaming."
-    m 3eub "Si no recuerdo mal, un hombre llamado Stephen LaBerge desarrolló un método para que la gente sea consciente de cuándo está soñando."
+    m 3eub "Si no recuerdo mal, un hombre llamado Stephen LaBerge desarrolló un método para que la gente sea consciente de que está soñando."
 
 # game/script-topics.rpy:11177
 translate spanish monika_dreaming_954d55cc:
@@ -531,7 +531,7 @@ translate spanish monika_dreaming_f4c1519d:
 translate spanish monika_dreaming_9002faba:
 
     # m 1eua "Using the MILD technique, oneironauts learn to recognize certain dream signs to help them realize when they're dreaming."
-    m 1eua "Mediante la técnica MILD, los onironautas aprenden a reconocer ciertas señales oníricas que les ayudan a darse cuenta de cuándo están soñando."
+    m 1eua "Mediante la técnica MILD, los onironautas aprenden a reconocer ciertas señales oníricas que les ayudan a darse cuenta de que están soñando."
 
 # game/script-topics.rpy:11181
 translate spanish monika_dreaming_27276555:
@@ -639,13 +639,13 @@ translate spanish monika_dreaming_cb022bc8:
 translate spanish monika_yellowwp_324c2056:
 
     # m 1eua "Hey [player], have you ever read {i}The Yellow Wallpaper{/i}?{nw}"
-    m 1eua "Oye, [player], ¿has leído alguna vez {i}El tapiz amarillo{/i}?{nw}"
+    m 1eua "Oye, [player], ¿has leído alguna vez {i}El papel pintado amarillo{/i}?{nw}"
 
 # game/script-topics.rpy:11222
 translate spanish monika_yellowwp_04df2eb4:
 
     # m "Hey [player], have you ever read {i}The Yellow Wallpaper{/i}?{fast}" nointeract
-    m "Oye, [player], ¿has leído alguna vez {i}El tapiz amarillo{/i}?{fast}" nointeract
+    m "Oye, [player], ¿has leído alguna vez {i}El papel pintado amarillo{/i}?{fast}" nointeract
 
 # game/script-topics.rpy:11225
 translate spanish monika_yellowwp_51f803bb:
@@ -861,7 +861,7 @@ translate spanish monika_immortality_f145a28e:
 translate spanish monika_immortality_44e4ed74:
 
     # extend 3eksdlc "but after seeing enough people you care about die, would you really want to keep going through that over and over?"
-    extend 3eksdlc "pero después de ver morir a suficientes personas que te importan, ¿de verdad querrías seguir pasando por eso una y otra vez?"
+    extend 3eksdlc "pero después de ver morir a tanta gente que te importa, ¿de verdad querrías seguir pasando por eso una y otra vez?"
 
 # game/script-topics.rpy:11285
 translate spanish monika_immortality_a8b6ca29:
@@ -891,7 +891,7 @@ translate spanish monika_immortality_902f53c3:
 translate spanish monika_immortality_90e0ac43:
 
     # m 1lksdla "Wow, I didn't mean for that to get so dark. Sorry, [player]."
-    m 1lksdla "Vaya, no quería ponerme tan tétrica. Lo siento, [player]."
+    m 1lksdla "Vaya, no quería ponerme tan sombría. Lo siento, [player]."
 
 # game/script-topics.rpy:11290
 translate spanish monika_immortality_245eb2b4:
@@ -903,7 +903,7 @@ translate spanish monika_immortality_245eb2b4:
 translate spanish monika_immortality_34b55f9f:
 
     # m 1ekbsa "No matter how much or little time you may have left, spending that time with you would be worth more than a billion years without you."
-    m 1ekbsa "No importa cuánto o qué poco tiempo te quede, pasar ese tiempo contigo valdría más que mil millones de años sin ti."
+    m 1ekbsa "Te quede el tiempo que te quede, pasar ese tiempo contigo valdría más que mil millones de años sin ti."
 
 # game/script-topics.rpy:11292
 translate spanish monika_immortality_3e4c8de8:
@@ -1821,7 +1821,7 @@ translate spanish monika_bullying_4d5a56fe:
 translate spanish monika_bullying_de859f45:
 
     # m 4ekc "I'm sure you've heard a lot about it lately, but bullying has become a real problem in today's society, especially among kids."
-    m 4ekc "Seguro que has oído hablar mucho de ello últimamente, pero el acoso escolar se ha convertido en un verdadero problema en la sociedad actual, sobre todo entre los niños."
+    m 4ekc "Seguro que has oído hablar mucho de ello últimamente, pero el acoso se ha convertido en un verdadero problema en la sociedad actual, sobre todo entre los niños."
 
 # game/script-topics.rpy:11623
 translate spanish monika_bullying_41887056:

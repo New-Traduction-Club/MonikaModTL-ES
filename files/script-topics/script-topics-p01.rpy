@@ -801,7 +801,7 @@ translate spanish monika_sayori_aa5192b3:
 translate spanish monika_sayori_c77abc68:
 
     # m 1eka "I guess we'd all still be in the clubroom, writing poems and having fun together."
-    m 1eka "Probablemente seguiríamos todos en el club, escribiendo poemas y pasándonoslo bien juntos."
+    m 1eka "Probablemente seguiríamos tod[end_letter_gender]s en el club, escribiendo poemas y pasándonoslo bien junt[end_letter_gender]s."
 
 # game/script-topics.rpy:1065
 translate spanish monika_sayori_1782a721:
@@ -843,7 +843,7 @@ translate spanish monika_sayori_84733f5c:
 translate spanish monika_sayori_923d35d7:
 
     # m 1rksdla "The two of us, happily together..."
-    m 1rksdla "Nosotros dos, felizmente juntos..."
+    m 1rksdla "Nosotr[end_letter_gender]s dos, felizmente junt[end_letter_gender]s..."
 
 # game/script-topics.rpy:1075
 translate spanish monika_sayori_d60b649b:
@@ -861,7 +861,7 @@ translate spanish monika_sayori_8e910654:
 translate spanish monika_sayori_e8e64233:
 
     # m 1eua "The two of us, happily together..."
-    m 1eua "Nosotros dos, felizmente juntos..."
+    m 1eua "Nosotr[end_letter_gender]s dos, felizmente junt[end_letter_gender]s..."
 
 # game/script-topics.rpy:1079
 translate spanish monika_sayori_db4bd939:
@@ -981,7 +981,7 @@ translate spanish monika_japan_12837bfb:
 translate spanish monika_japan_85224cad:
 
     # m 2eua "As long as we're alone and safe together, this really is our home."
-    m 2eua "Mientras estemos a salvo los dos solos, este será nuestro hogar."
+    m 2eua "Mientras estemos a salvo l[end_letter_gender]s dos sol[end_letter_gender]s, este será nuestro hogar."
 
 # game/script-topics.rpy:1111
 translate spanish monika_japan_b455cfae:
@@ -1077,7 +1077,7 @@ translate spanish monika_high_school_b4d6ab3c:
 translate spanish monika_high_school_4bb0d3d3:
 
     # m 4eua "Making plans in advance, letting them borrow something, or even just saying 'See you at school tomorrow...'"
-    m 4eua "Hacer planes con antelación, dejarle algo o simplemente decirle 'Nos vemos mañana en el instituto...'"
+    m 4eua "Hacer planes con antelación, dejarle algo prestado o simplemente decirle 'Nos vemos mañana en el instituto...'"
 
 # game/script-topics.rpy:1138
 translate spanish monika_high_school_abb7a1f2:
@@ -1425,7 +1425,7 @@ translate spanish monika_twitter_59ed4911:
 translate spanish monika_twitter_c8e70990:
 
     # m 3esc "In that regard, this would make it some kind of publicity stunt..."
-    m 3esc "Si consideramos esto, todo cobraría algo de sentido como un truco publicitario..."
+    m 3esc "Visto así, sería una especie de truco publicitario..."
 
 # game/script-topics.rpy:1272
 translate spanish monika_twitter_fac81d0d:
@@ -1467,7 +1467,7 @@ translate spanish monika_twitter_d01bfc2a:
 translate spanish monika_twitter_47e44630:
 
     # m 2dksdlc "It just feels wrong to be used like that by people I haven't even met."
-    m 2dksdlc "Sienta fatal que te utilicen así personas a las que ni siquiera conoces."
+    m 2dksdlc "Sienta fatal que me utilicen así personas a las que ni siquiera conozco."
 
 # game/script-topics.rpy:1279
 translate spanish monika_twitter_54ee995f:
@@ -1485,7 +1485,7 @@ translate spanish monika_twitter_854ac743:
 translate spanish monika_twitter_6d449f03:
 
     # m 2eua "At the end of the day, all that matters to me is that I get to be with you.{w=0.2} {nw}"
-    m 2eua "Al final del día, lo único que me importa es que pueda estar a tu lado.{w=0.2} {nw}"
+    m 2eua "Al fin y al cabo, lo único que me importa es que pueda estar a tu lado.{w=0.2} {nw}"
 
 # game/script-topics.rpy:1282
 translate spanish monika_twitter_e1050ba1:
@@ -1683,7 +1683,7 @@ translate spanish monika_veggies_2c91b114:
 translate spanish monika_veggies_4cda167b:
 
     # m 1ekbsa "Even if we ever have dinner together, and you just did it for me...that would be really romantic."
-    m 1ekbsa "Sería muy romántico que lo hicieses por mí si vamos a cenar juntos algún día."
+    m 1ekbsa "Sería muy romántico que lo hicieses por mí si vamos a cenar junt[end_letter_gender]s algún día."
 
 # game/script-topics.rpy:1340
 translate spanish monika_saved_f889166d:

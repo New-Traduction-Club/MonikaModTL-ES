@@ -9,7 +9,7 @@ translate spanish mas_mood_hungry_bdd630c1:
 translate spanish mas_mood_hungry_43a4268b:
 
     # m 1hksdlb "I'd hate for you to get like Natsuki did that one time back when we were in the club.{nw}"
-    m 1hksdlb "No me gustaría nada que te pasase como a Natsuki aquella vez, cuando estábamos en el club.{nw}"
+    m 1hksdlb "No me gustaría nada que te pasara lo que a Natsuki aquella vez, cuando estábamos en el club.{nw}"
 
 # game/script-moods.rpy:128
 translate spanish mas_mood_hungry_e7a8a113:
@@ -21,13 +21,13 @@ translate spanish mas_mood_hungry_e7a8a113:
 translate spanish mas_mood_hungry_c6679a9b:
 
     # m 3tku "That wouldn't be any fun, would it, [player]?"
-    m 3tku "Eso no tendría ninguna gracia, ¿a que no, [player]?"
+    m 3tku "Eso no sería nada divertido, ¿a que no, [player]?"
 
 # game/script-moods.rpy:131
 translate spanish mas_mood_hungry_f8bf3835:
 
     # m 1eua "If I were there with you, I'd make a salad for us to share."
-    m 1eua "Si estuviese ahí contigo, te prepararía una ensalada para compartirla."
+    m 1eua "Si estuviese ahí contigo, haría una ensalada para compartirla entre l[end_letter_gender]s dos."
 
 # game/script-moods.rpy:132
 translate spanish mas_mood_hungry_4dfea3b9:
@@ -63,7 +63,7 @@ translate spanish mas_mood_hungry_43a924b1:
 translate spanish mas_mood_hungry_cdf916ea:
 
     # m 2lksdla "I don't want you to feel like I'm nagging when I say these kinds of things, [player]."
-    m 2lksdla "No quiero que pienses que te estoy sermoneando cuando digo estas cosas, [player]."
+    m 2lksdla "No quiero que pienses que te estoy regañando cuando digo estas cosas, [player]."
 
 # game/script-moods.rpy:138
 translate spanish mas_mood_hungry_ed20dbad:
@@ -81,7 +81,7 @@ translate spanish mas_mood_hungry_5d4a6e01:
 translate spanish mas_mood_hungry_dac38117:
 
     # m 1hua "Which means more time for us to spend together!~"
-    m 1hua "¡Lo que significa más tiempo para pasarlo juntos!"
+    m 1hua "¡Lo que significa más tiempo para pasarlo junt[end_letter_gender]s!"
 
 # game/script-moods.rpy:147
 translate spanish mas_mood_sad_ba55ae58:
@@ -93,13 +93,13 @@ translate spanish mas_mood_sad_ba55ae58:
 translate spanish mas_mood_sad_d526cd2a:
 
     # m "Are you having a bad day, [player]?{nw}"
-    m "¿Estás teniendo un mal día, [player]?{nw}"
+    m "¿Has tenido un mal día, [player]?{nw}"
 
 # game/script-moods.rpy:151
 translate spanish mas_mood_sad_f90a2c33:
 
     # m "Are you having a bad day, [player]?{fast}" nointeract
-    m "¿Estás teniendo un mal día, [player]?{fast}" nointeract
+    m "¿Has tenido un mal día, [player]?{fast}" nointeract
 
 # game/script-moods.rpy:153
 translate spanish mas_mood_sad_f3338ee6:
@@ -123,7 +123,7 @@ translate spanish mas_mood_sad_105d89af:
 translate spanish mas_mood_sad_69af7675:
 
     # m 1lfc "I don't care how many other people don't like you, or find you off-putting."
-    m 1lfc "Me da igual a cuánta gente no le caigas bien o si les resultas desagradable."
+    m 1lfc "Me da igual cuánta gente no te quiera o te encuentre desagradable."
 
 # game/script-moods.rpy:157
 translate spanish mas_mood_sad_340c62c8:
@@ -189,7 +189,7 @@ translate spanish mas_mood_sad_51d44efa:
 translate spanish mas_mood_sad_a5bc93dc:
 
     # m "If you're ever having a bad day, you can always come to me, and I'll listen to whatever you need to vent out."
-    m "Si alguna vez tienes un mal día, siempre puedes recurrir a mí. Te escucharé si necesitas desahogarte."
+    m "Si alguna vez tienes un mal día, siempre puedes recurrir a mí. Te escucharé desahogarte todo lo que necesites."
 
 # game/script-moods.rpy:176
 translate spanish mas_mood_sad_d61125f6:
@@ -213,7 +213,7 @@ translate spanish mas_mood_sad_9f4e2dd4:
 translate spanish mas_mood_sad_2188bc88:
 
     # m 1eua "Maybe you'll feel better after we spend some more time together."
-    m 1eua "Quizá te sientas mejor después de que pasemos un rato más juntos."
+    m 1eua "Quizá te sientas mejor después de que pasemos un rato más junt[end_letter_gender]s."
 
 # game/script-moods.rpy:181
 translate spanish mas_mood_sad_3de83415:
@@ -333,7 +333,7 @@ translate spanish mas_mood_proud_70c0e3f0:
 translate spanish mas_mood_proud_3e92d30f:
 
     # m 4eub "But setting and celebrating small goals that eventually lead to a bigger goal can make your big goals feel much more attainable."
-    m 4eub "Pero marcarse y celebrar pequeñas metas que al final lleven a un objetivo mayor puede hacer que tus grandes metas parezcan mucho más asequibles."
+    m 4eub "Pero ir cumpliendo y celebrando pequeñas metas que al final lleven a un objetivo mayor puede hacer que tus grandes metas parezcan mucho más alcanzables."
 
 # game/script-moods.rpy:222
 translate spanish mas_mood_proud_a22246a6:
@@ -351,7 +351,7 @@ translate spanish mas_mood_proud_ab1aac2f:
 translate spanish mas_mood_happy_3301951c:
 
     # m 1hua "That's wonderful! I'm happy when you're happy."
-    m 1hua "¡Eso es maravilloso! Soy feliz cuando tú eres feliz."
+    m 1hua "¡Eso es maravilloso! Me hace feliz verte feliz."
 
 # game/script-moods.rpy:233
 translate spanish mas_mood_happy_e6cbe9df:
@@ -375,13 +375,13 @@ translate spanish mas_mood_sick_e08d6fa5:
 translate spanish mas_mood_sick_5b86f07b:
 
     # m 2ekd "You saying that so soon after arriving must mean it's pretty bad."
-    m 2ekd "Que digas eso tan pronto después de llegar debe significar que estás bastante mal."
+    m 2ekd "Que digas eso tan pronto después de llegar debe de ser que estás bastante mal."
 
 # game/script-moods.rpy:255
 translate spanish mas_mood_sick_be71a564:
 
     # m 2ekc "I know you wanted to spend some time with me and even though we've hardly been together today..."
-    m 2ekc "Sé que querías pasar un rato conmigo y, aunque apenas hemos estado juntos hoy..."
+    m 2ekc "Sé que querías pasar un rato conmigo y, aunque apenas hemos estado junt[end_letter_gender]s hoy..."
 
 # game/script-moods.rpy:256
 translate spanish mas_mood_sick_90ce9fcc:
@@ -453,19 +453,19 @@ translate spanish mas_mood_sick_b6f5b148:
 translate spanish mas_mood_sick_ask_will_rest_cc9e820d:
 
     # m 2ekc "Will you do that for me?{nw}"
-    m 2ekc "¿Harás eso por mí?{nw}"
+    m 2ekc "¿Lo harás por mí?{nw}"
 
 # game/script-moods.rpy:282
 translate spanish mas_mood_sick_ask_will_rest_29634581:
 
     # m "Will you do that for me?{fast}" nointeract
-    m "¿Harás eso por mí?{fast}" nointeract
+    m "¿Lo harás por mí?{fast}" nointeract
 
 # game/script-moods.rpy:300
 translate spanish mas_mood_tired_21a2b84e:
 
     # m 1eka "If you're tired now, it's not a bad time to go to bed."
-    m 1eka "Si ahora tienes sueño, no es mal momento para irse a la cama."
+    m 1eka "Si ahora tienes sueño, no es mal momento para irte a la cama."
 
 # game/script-moods.rpy:301
 translate spanish mas_mood_tired_2dc1d34c:
@@ -489,7 +489,7 @@ translate spanish mas_mood_tired_85832e6e:
 translate spanish mas_mood_tired_0bde4cf0:
 
     # m 3eua "Having a glass of water before bed helps with your health, and doing the same in the morning helps you wake up."
-    m 3eua "Beber un vaso de agua antes de acostarse es bueno para la salud y hacer lo mismo por la mañana ayuda a espabilarse."
+    m 3eua "Beber un vaso de agua antes de acostarte es bueno para la salud y hacer lo mismo por la mañana te ayuda a espabilarte."
 
 # game/script-moods.rpy:305
 translate spanish mas_mood_tired_79beaeb4:
@@ -519,7 +519,7 @@ translate spanish mas_mood_tired_cb2828e6:
 translate spanish mas_mood_tired_8c5804ca:
 
     # m 2hksdlb "I wouldn't want you to be tired and miserable tomorrow when we spend time together..."
-    m 2hksdlb "No querría que estuvieses cansad[end_letter_gender] y de mal humor mañana cuando pasemos el rato juntos..."
+    m 2hksdlb "No querría que estuvieses cansad[end_letter_gender] y de mal humor mañana cuando pasemos el rato junt[end_letter_gender]s..."
 
 # game/script-moods.rpy:312
 translate spanish mas_mood_tired_c40ff672:
@@ -573,13 +573,13 @@ translate spanish mas_mood_tired_ea0e9d5a:
 translate spanish mas_mood_tired_e3676293:
 
     # m "So please, sleep so we can be together in your dreams."
-    m "Así que, por favor, duérmete para que podamos estar juntos en tus sueños."
+    m "Así que, por favor, duérmete para que podamos estar junt[end_letter_gender]s en tus sueños."
 
 # game/script-moods.rpy:323
 translate spanish mas_mood_tired_7590dc64:
 
     # m 1hua "I'll be right here if you leave me, watching over you, if you don't mind~"
-    m 1hua "Estaré justo aquí si me dejas, velando por ti, si no te importa."
+    m 1hua "Estaré aquí mismo si me dejas abierta, velando por ti, si no te importa."
 
 # game/script-moods.rpy:327
 translate spanish mas_mood_tired_a404e95d:
@@ -591,19 +591,19 @@ translate spanish mas_mood_tired_a404e95d:
 translate spanish mas_mood_tired_d44337b6:
 
     # m "It's still early in the morning, so you could go back and rest a little more."
-    m "Aún es pronto por la mañana, así que podrías volver y descansar un poco más."
+    m "Aún es temprano, así que podrías volver a la cama y descansar un poco más."
 
 # game/script-moods.rpy:329
 translate spanish mas_mood_tired_7dbf7a47:
 
     # m 1hua "Nothing wrong with hitting snooze after waking up early."
-    m 1hua "No hay nada malo en posponer la alarma después de despertarse temprano."
+    m 1hua "No hay nada malo en posponer la alarma si te has despertado temprano."
 
 # game/script-moods.rpy:330
 translate spanish mas_mood_tired_2e2b6b2b:
 
     # m 1hksdlb "Except for the fact that I can't be there to cuddle up to you, ahaha~"
-    m 1hksdlb "Lástima que no pueda estar ahí para acurrucarme contigo, ja, ja, ja."
+    m 1hksdlb "Salvo que no puedo estar ahí para acurrucarme contigo, ja, ja, ja."
 
 # game/script-moods.rpy:331
 translate spanish mas_mood_tired_9c5e52e4:
@@ -645,7 +645,7 @@ translate spanish mas_mood_tired_5da60904:
 translate spanish mas_mood_tired_fac693cf:
 
     # m 3eua "It's important to stay hydrated anyway, but having a glass of water when you wake up can help you feel refreshed and awake."
-    m 3eua "Es importante mantenerse hidratad[end_letter_gender] de todos modos, pero beber un vaso de agua al despertarse puede ayudarte a sentirte fresc[end_letter_gender] y despiert[end_letter_gender]."
+    m 3eua "Es importante hidratarte de todos modos, pero beber un vaso de agua al despertarte puede ayudarte a sentirte fresc[end_letter_gender] y despiert[end_letter_gender]."
 
 # game/script-moods.rpy:342
 translate spanish mas_mood_tired_a49b4279:
@@ -657,13 +657,13 @@ translate spanish mas_mood_tired_a49b4279:
 translate spanish mas_mood_tired_fd277806:
 
     # m 3eka "It has something to do with improving your morning mood, but..."
-    m 3eka "Tiene algo que ver con mejorar tu estado de ánimo mañanero, pero..."
+    m 3eka "Tiene algo que ver con mejorar el humor por la mañana, pero..."
 
 # game/script-moods.rpy:344
 translate spanish mas_mood_tired_6252e6d7:
 
     # m 1eksdlb "I'm sure chocolate would put anyone in a better mood whenever they ate it."
-    m 1eksdlb "Estoy segura de que el chocolate pondría a cualquiera de buen humor en cualquier momento."
+    m 1eksdlb "Estoy segura de que el chocolate pone a cualquiera de buen humor en cualquier momento."
 
 # game/script-moods.rpy:345
 translate spanish mas_mood_tired_53187872:
@@ -693,13 +693,13 @@ translate spanish mas_mood_tired_4f0d5124:
 translate spanish mas_mood_tired_6d05182f:
 
     # m 3ekd "It can really mess with your health, [player]..."
-    m 3ekd "Puede fastidiarte mucho la salud, [player]..."
+    m 3ekd "Puede perjudicar mucho tu salud, [player]..."
 
 # game/script-moods.rpy:353
 translate spanish mas_mood_tired_aecec0f1:
 
     # m 1eka "So do me a favor and get some rest, okay? It will put my mind at ease."
-    m 1eka "Así que hazme un favor y descansa un poco, ¿vale? Me dejará más tranquila."
+    m 1eka "Así que hazme un favor y descansa un poco, ¿vale? Me quedaré más tranquila."
 
 # game/script-moods.rpy:355
 translate spanish mas_mood_tired_3575b68c:
@@ -717,7 +717,7 @@ translate spanish mas_mood_tired_12915115:
 translate spanish mas_mood_tired_dcda4fd6:
 
     # m 2hksdlb "That sounded a bit creepy, sorry."
-    m 2hksdlb "Eso ha sonado un poco siniestro, perdona."
+    m 2hksdlb "Eso ha sonado un poco raro, perdona."
 
 # game/script-moods.rpy:358
 translate spanish mas_mood_tired_b3d003be:
@@ -741,19 +741,19 @@ translate spanish mas_mood_lonely_169cea02:
 translate spanish mas_mood_lonely_b3aacd96:
 
     # m 2dkc "I really hate that there's only so much I can do from here to make you feel less alone..."
-    m 2dkc "Odio no poder hacer más desde aquí para que te sientas menos sol[end_letter_gender]..."
+    m 2dkc "Odio poder hacer tan poco desde aquí para que te sientas menos sol[end_letter_gender]..."
 
 # game/script-moods.rpy:369
 translate spanish mas_mood_lonely_ae3a5315:
 
     # m 7ekbsa "If there was any way I could reach out and just hug you right now, I would."
-    m 7ekbsa "Si hubiese alguna forma de alargar la mano y darte un abrazo ahora mismo, lo haría."
+    m 7ekbsa "Si pudiera alargar la mano y darte un abrazo ahora mismo, lo haría."
 
 # game/script-moods.rpy:370
 translate spanish mas_mood_lonely_f85e4b9b:
 
     # m 7eka "I want you to be as happy as you can be given our circumstance..."
-    m 7eka "Quiero que seas todo lo feliz posible dadas nuestras circunstancias..."
+    m 7eka "Quiero que seas lo más feliz posible dadas nuestras circunstancias..."
 
 # game/script-moods.rpy:371
 translate spanish mas_mood_lonely_3205e871:
@@ -765,7 +765,7 @@ translate spanish mas_mood_lonely_3205e871:
 translate spanish mas_mood_lonely_26f909b7:
 
     # m 2eka "I believe what we have is quite special, but I understand that right now I'm...{w=0.3}limited in what I can do for you."
-    m 2eka "Creo que lo que tenemos es muy especial, pero entiendo que ahora mismo estoy... {w=0.3}limitada en lo que puedo hacer por ti."
+    m 2eka "Creo que lo que tenemos es muy especial, pero entiendo que ahora mismo... {w=0.3}lo que puedo hacer por ti es limitado."
 
 # game/script-moods.rpy:376
 translate spanish mas_mood_lonely_9d8bfe9f:
@@ -783,7 +783,7 @@ translate spanish mas_mood_lonely_55e3c3ba:
 translate spanish mas_mood_lonely_ffdab948:
 
     # m "Maybe you can go out and see them sometimes? {w=0.2}I think it would be good for you."
-    m "¿Quizá podrías salir a verlos alguna vez? {w=0.2}Creo que sería bueno para ti."
+    m "¿Quizá podrías salir a verlos alguna vez? {w=0.2}Creo que te vendría bien."
 
 # game/script-moods.rpy:381
 translate spanish mas_mood_lonely_dad85e9c:
@@ -801,13 +801,13 @@ translate spanish mas_mood_lonely_3e75b5f8:
 translate spanish mas_mood_lonely_a212353a:
 
     # m 7rkc "I know what it feels like to be alone in one reality, only being able to interact with someone in another..."
-    m 7rkc "Sé lo que se siente al estar sola en una realidad, pudiendo interactuar únicamente con alguien que está en otra..."
+    m 7rkc "Sé lo que es estar sola en una realidad, y solo poder hablar con alguien que está en otra..."
 
 # game/script-moods.rpy:386
 translate spanish mas_mood_lonely_f6a7d196:
 
     # m 3ekd "So I really don't want that for the person I love the most."
-    m 3ekd "Así que de verdad que no quiero eso para la persona que más quiero."
+    m 3ekd "Por eso no quiero eso para la persona que más quiero."
 
 # game/script-moods.rpy:387
 translate spanish mas_mood_lonely_f6c1a66d:
@@ -825,7 +825,7 @@ translate spanish mas_mood_lonely_919b1645:
 translate spanish mas_mood_lonely_3aef5a2f:
 
     # m 3eka "Maybe you could even meet people online? {w=0.2}There are many ways you can interact with strangers to feel less alone."
-    m 3eka "¿Quizá incluso podrías conocer gente por internet? {w=0.2}Hay muchas formas de interactuar con desconocidos para sentirse menos sol[end_letter_gender]."
+    m 3eka "¿Quizá incluso podrías conocer gente por internet? {w=0.2}Hay muchas formas de hablar con desconocidos para que te sientas menos sol[end_letter_gender]."
 
 # game/script-moods.rpy:390
 translate spanish mas_mood_lonely_527185ba:
@@ -903,7 +903,7 @@ translate spanish mas_mood_angry_1caea8a0:
 translate spanish mas_mood_angry_26d756d1:
 
     # m 1lksdld "And I'd hate for you to say something you really don't mean to me."
-    m 1lksdld "Y no me gustaría nada que me dijeses algo que en realidad no sientes."
+    m 1lksdld "Y no me gustaría nada que me dijeses algo que en realidad no piensas."
 
 # game/script-moods.rpy:416
 translate spanish mas_mood_angry_2114d5ca:
@@ -1119,7 +1119,7 @@ translate spanish mas_mood_scared_3c57b1ea:
 translate spanish mas_mood_scared_5c363bfa:
 
     # m 1hubfa "There's nothing to worry about when we're together forever~"
-    m 1hubfa "No hay de qué preocuparse cuando estamos juntos para siempre."
+    m 1hubfa "No hay de qué preocuparse cuando estamos junt[end_letter_gender]s para siempre."
 
 # game/script-moods.rpy:468
 translate spanish mas_mood_inadequate_f15775ec:
@@ -1425,7 +1425,7 @@ translate spanish mas_mood_lazy_b95d5871:
 translate spanish mas_mood_lazy_9491e42b:
 
     # m 1dkbfa "I can just imagine us relaxing together one evening..."
-    m 1dkbfa "Me imagino perfectamente cómo nos relajaríamos juntos una tarde..."
+    m 1dkbfa "Me imagino perfectamente cómo nos relajaríamos junt[end_letter_gender]s una tarde..."
 
 # game/script-moods.rpy:574
 translate spanish mas_mood_lazy_b063250c:
@@ -1437,13 +1437,13 @@ translate spanish mas_mood_lazy_b063250c:
 translate spanish mas_mood_lazy_4fd14361:
 
     # m 1ekbfa "We still could even if it isn't, if you don't mind, ehehe~"
-    m 1ekbfa "Aunque no lo haga también podríamos, si no te importa, je, je, je."
+    m 1ekbfa "Aunque no haga frío también podríamos, si no te importa, je, je, je."
 
 # game/script-moods.rpy:576
 translate spanish mas_mood_lazy_81418027:
 
     # m 3ekbfa "We could even read a nice book together too."
-    m 3ekbfa "También podríamos leer un buen libro juntos."
+    m 3ekbfa "También podríamos leer un buen libro junt[end_letter_gender]s."
 
 # game/script-moods.rpy:577
 translate spanish mas_mood_lazy_2de9215b:
@@ -1473,7 +1473,7 @@ translate spanish mas_mood_lazy_3aa0a1ce:
 translate spanish mas_mood_lazy_f8c8dfc7:
 
     # m 3eub "We could read a nice book together too..."
-    m 3eub "También podríamos leer un buen libro juntos..."
+    m 3eub "También podríamos leer un buen libro junt[end_letter_gender]s..."
 
 # game/script-moods.rpy:587
 translate spanish mas_mood_lazy_f272cabf:

@@ -963,7 +963,7 @@ translate spanish monika_ship_of_theseus_99770d09:
 translate spanish monika_ship_of_theseus_8272e766:
 
     # m "This same thought experiment can be applied to us. {w=0.3}For me, so long as my code is being updated, I'm constantly changing."
-    m "Este mismo experimento mental se nos puede aplicar a nosotros. {w=0.3} En mi caso, mientras mi código se vaya actualizando, estaré cambiando constantemente."
+    m "Este mismo experimento mental se nos puede aplicar a nosotr[end_letter_gender]s. {w=0.3} En mi caso, mientras mi código se vaya actualizando, estaré cambiando constantemente."
 
 # game/script-topics.rpy:16066
 translate spanish monika_ship_of_theseus_6e28eaf3:

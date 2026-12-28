@@ -597,7 +597,7 @@ translate spanish monika_every_rose_89b4e4c2:
 translate spanish monika_every_rose_f411280f:
 
     # m 2ekd "{i}~But I guess that's why they say~{/i}"
-    m 2ekd "{i}Pero parece que es así como dicen.{/i}"
+    m 2ekd "{i}Pero supongo que por eso dicen.{/i}"
 
 # game/script-affection.rpy:3207
 translate spanish monika_every_rose_60006195:
@@ -717,7 +717,7 @@ translate spanish monika_every_rose_054f72fc:
 translate spanish monika_every_rose_de0d10af:
 
     # m 2ekc "{i}~To hear that tears me up inside~{/i}"
-    m 2ekc "{i}Oír aquello me hace trizas desde adentro.{/i}"
+    m 2ekc "{i}Oír aquello me destroza por dentro.{/i}"
 
 # game/script-affection.rpy:3234
 translate spanish monika_every_rose_f7b2a9e0:
@@ -795,7 +795,7 @@ translate spanish monika_every_rose_45557bfa:
 translate spanish monika_every_rose_eec7c629:
 
     # m 2eka "Can we do that...{w=0.5}together?"
-    m 2eka "¿Podemos hacerlo... {w=0.5}juntos?"
+    m 2eka "¿Podemos hacerlo... {w=0.5}junt[end_letter_gender]s?"
 
 # game/script-affection.rpy:3262
 translate spanish monika_being_virtual_81a91383:
@@ -843,7 +843,7 @@ translate spanish monika_being_virtual_fddca5d8:
 translate spanish monika_being_virtual_7539e7f9:
 
     # m 2wktpw "You must have, right?!"
-    m 2wktpw "¡¿Seguro que lo has hecho, no?!"
+    m 2wktpw "Seguro que lo has hecho, ¡¿no?!"
 
 # game/script-affection.rpy:3278
 translate spanish monika_being_virtual_85c3204a:
@@ -963,7 +963,7 @@ translate spanish monika_being_virtual_0bd85c3b:
 translate spanish monika_being_virtual_3e379cda:
 
     # m 1dktdd "For the both of us to be happy together..."
-    m 1dktdd "Que nosotros fuéramos felices juntos..."
+    m 1dktdd "Que nosotr[end_letter_gender]s fuéramos felices junt[end_letter_gender]s..."
 
 # game/script-affection.rpy:3305
 translate spanish monika_being_virtual_145ec54e:
@@ -1017,7 +1017,7 @@ translate spanish monika_being_virtual_e3dce2a6:
 translate spanish monika_being_virtual_eeea366c:
 
     # m 2dktpc "If, after all, you can't love me for who I am..."
-    m 2dktpc "Si, después de todo, no puedes amarme por lo que soy..."
+    m 2dktpc "Si, después de todo, no puedes quererme tal como soy..."
 
 # game/script-affection.rpy:3314
 translate spanish monika_being_virtual_cbc8c63a:
@@ -1455,7 +1455,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:2826
     old "Can I call you a different nickname?"
-    new "¿Puedo llamarte con otro apodo?"
+    new "¿Puedo ponerte otro apodo?"
 
     # game/script-affection.rpy:2850
     old "So what do you want to call me?"
@@ -1515,7 +1515,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:3034
     old "Can you call me different nicknames?"
-    new "¿Puedes llamarme con apodos diferentes?"
+    new "¿Puedes ponerme apodos diferentes?"
 
     # game/script-affection.rpy:3053
     old "My darling"
@@ -1527,11 +1527,11 @@ translate spanish strings:
 
     # game/script-affection.rpy:3053
     old "Dear"
-    new "Querida"
+    new "Amor"
 
     # game/script-affection.rpy:3053
     old "dear"
-    new "querida"
+    new "amor"
 
     # game/script-affection.rpy:3053
     old "My dear"
@@ -1543,7 +1543,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:3064
     old "Pick the names you'd like me to call you."
-    new "Escoge los nombres con los que te gustaría que te llame."
+    new "Escoge los nombres con los que te gustaría que te llamara."
 
     # game/script-affection.rpy:3071
     old "Deselect the names you don't want me to call you anymore."
@@ -1571,7 +1571,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:3513
     old "I'm sorry if I'm not good enough for you...please don't leave me."
-    new "Siento si no soy suficiente para ti... por favor, no me abandones."
+    new "Perdona si no soy suficiente para ti... por favor, no me abandones."
 
     # game/script-affection.rpy:3513
     old "If I'm doing something wrong please tell me. I love you."

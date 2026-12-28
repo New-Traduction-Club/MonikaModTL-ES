@@ -573,7 +573,7 @@ translate spanish monika_outdoors_17e1af25:
 translate spanish monika_mountain_694ba47c:
 
     # m 1eua "Have you ever been in the mountains, [player]?"
-    m 1eua "¿Has estado alguna vez en la montaña, [player]?"
+    m 1eua "¿Has estado alguna vez en las montañas, [player]?"
 
 # game/script-topics.rpy:5095
 translate spanish monika_mountain_b3c189eb:
@@ -1047,7 +1047,7 @@ translate spanish monika_nsfw_d85a74e1:
 translate spanish monika_nsfw_0cae6609:
 
     # m 1hubfa "That's how much I love you~"
-    m 1hubfa "¡Eso es lo mucho que te quiero!"
+    m 1hubfa "¡Así de mucho te quiero!"
 
 # game/script-topics.rpy:5273
 translate spanish monika_impression_8c4dd6b0:

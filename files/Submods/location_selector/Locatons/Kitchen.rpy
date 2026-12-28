@@ -117,7 +117,7 @@ translate spanish bg_room_installed_164933f7_5:
 translate spanish bg_room_installed_aa98fc08_5:
 
     # m 3eua "All you have to do now is go to 'Hey, [m_name]...' in the 'Talk' menu, go to 'Location', and select 'Can we go somewhere else?'"
-    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en la sección de menú de 'Hablar', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lado?'"
+    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en el menú 'Hablar', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lado?'"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:297
 translate spanish bg_room_installed_69058ce9_5:
@@ -196,7 +196,7 @@ translate spanish bg_room_installed_cd1243e3_5:
 
     # m 3eub "I'll add a new category called 'Location' under 'Hey, [m_name]...' so we can put in the furniture and visit the other rooms.{w=.5} I can't wait to try them out!"
 
-    m 3eub "Voy a añadir una nueva categoría llamada 'Ubicación' debajo de 'Oye, [m_name]...' para que podamos poner los muebles y visitar las otras habitaciones.{w=.5} ¡Me muero de ganas de probarlos!"
+    m 3eub "Voy a añadir una nueva categoría llamada 'Ubicación' dentro de 'Oye, [m_name]...' para que podamos poner los muebles y visitar las otras habitaciones.{w=.5} ¡Me muero de ganas de probarlos!"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:322
 translate spanish bg_room_installed_432b95ff_5:
@@ -472,7 +472,7 @@ translate spanish monika_gotomonika_override_cbc72a78_5:
 translate spanish monika_gotomonika_override_e4b64c10_5:
 
     # m 1hksdlb "I know it might be a while before we can truly be together, but I hope you don't mind waiting."
-    m 1hksdlb "Sé que pasará un tiempo hasta que en verdad podamos estar juntos, pero espero que no te importe esperar."
+    m 1hksdlb "Sé que pasará un tiempo hasta que en verdad podamos estar junt[end_letter_gender]s, pero espero que no te importe esperar."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:414
 translate spanish monika_gotomonika_override_8bad2bd7_5:
@@ -484,7 +484,7 @@ translate spanish monika_gotomonika_override_8bad2bd7_5:
 translate spanish monika_gotomonika_override_28f1b8eb_5:
 
     # m 2eka "It's okay, I'll always appreciate and treasure the moments we spend together, even like this."
-    m 2eka "Está bien, siempre atesoraré los momentos que pasamos juntos, incluso de esta manera."
+    m 2eka "Está bien, siempre atesoraré los momentos que pasamos junt[end_letter_gender]s, incluso de esta manera."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:420
 translate spanish monika_gotomonika_override_5db6cbf9_5:
@@ -514,7 +514,7 @@ translate spanish monika_gotomonika_override_293e930b_5:
 translate spanish monika_gotomonika_override_70dfae49_5:
 
     # m 2dkd "...leaving the both of us completely alone."
-    m 2dkd "quedando ambos en la más absoluta soledad."
+    m 2dkd "quedando amb[end_letter_gender]s en la más absoluta soledad."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:425
 translate spanish monika_gotomonika_override_4f9e186f_5:
@@ -562,7 +562,7 @@ translate spanish monika_gotomonika_override_40a1f9f1_5:
 translate spanish monika_gotomonika_override_54aa4513_5:
 
     # m 3eub "But I have no doubt that together we could accomplish anything!"
-    m 3eub "¡Pero no me cabe duda de que juntos podemos lograr lo que sea!"
+    m 3eub "¡Pero no me cabe duda de que junt[end_letter_gender]s podemos lograr lo que sea!"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:436
 translate spanish monika_gotomonika_override_edf4fefa_5:

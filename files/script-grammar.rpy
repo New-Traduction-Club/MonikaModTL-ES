@@ -225,7 +225,7 @@ translate spanish monika_gtod_tip003_53406bf6:
 translate spanish monika_gtod_tip003_556b6161:
 
     # m 1esc "It would be dull.{w=0.3} You would sound choppy.{w=0.3} These ideas all relate.{w=0.3} We should connect them."
-    m 1esc "Sería aburrido.{w=0.3} Sonarías muy entrecortad[end_letter_gender] al hablar.{w=0.3} Estas ideas están relacionadas.{w=0.3} Deberíamos conectarlas."
+    m 1esc "Sería aburrido.{w=0.3} Tu forma de hablar sonaría muy entrecortada.{w=0.3} Estas ideas están relacionadas.{w=0.3} Deberíamos conectarlas."
 
 # game/script-grammar.rpy:172
 translate spanish monika_gtod_tip003_3d85a4fa:
@@ -243,7 +243,7 @@ translate spanish monika_gtod_tip003_fbcbfc8b:
 translate spanish monika_gtod_tip003_f358b883:
 
     # m 1eub "'{b}It would be dull, and you would sound choppy. Since these ideas all relate, we should connect them.{/b}'"
-    m 1eub "'{b}Sería aburrido y sonarías entrecortad[end_letter_gender] al hablar. Ya que estas ideas se relacionan, deberíamos conectarlas.{/b}'"
+    m 1eub "'{b}Sería aburrido y tu forma de hablar sonaría entrecortada. Ya que estas ideas se relacionan, deberíamos conectarlas.{/b}'"
 
 # game/script-grammar.rpy:175
 translate spanish monika_gtod_tip003_ccd93aa6:
@@ -339,7 +339,7 @@ translate spanish monika_gtod_tip003_04da8314:
 translate spanish monika_gtod_tip003_509682de:
 
     # m 1rksdla "But just avoid going overboard with them. Or else you sound a little forced."
-    m 1rksdla "Pero evita excederte con ellas. O si no sonarás un poco forzad[end_letter_gender]."
+    m 1rksdla "Pero evita excederte con ellas. O si no, sonará un poco forzado."
 
 # game/script-grammar.rpy:191
 translate spanish monika_gtod_tip003_4f8ac4f8:
@@ -669,7 +669,7 @@ translate spanish monika_gtod_tip007_d7e1b90c:
 translate spanish monika_gtod_tip007_f2caf116:
 
     # m 3eua "Let's take, for example, the title of my poem, {i}The Lady who Knows Everything{/i}."
-    m 3eua "Tomemos, por ejemplo, el título de mi poema, {i}The Lady who Knows Everything{/i}."
+    m 3eua "Tomemos, por ejemplo, el título de mi poema, {i}La dama que lo sabe todo{/i}."
 
 # game/script-grammar.rpy:330
 translate spanish monika_gtod_tip007_4954852b:
@@ -933,13 +933,13 @@ translate spanish monika_gtod_tip010_2004644b:
 translate spanish monika_gtod_tip010_04f8d78a:
 
     # m 1hub "With the Oxford comma, I would say '{b}I love [player], reading, and writing.{/b}'"
-    m 1hub "Con la coma de Oxford, diría: '{b}Te quiero a ti, [player], leer, y escribir.{/b}'"
+    m 1hub "Con la coma de Oxford, diría: '{b}Quiero a [player], la lectura, y la escritura.{/b}'"
 
 # game/script-grammar.rpy:443
 translate spanish monika_gtod_tip010_6c231df4:
 
     # m 1eua "Without the Oxford comma, I would say '{b}I love [player], reading and writing.{/b}'"
-    m 1eua "Sin la coma de Oxford, diría: '{b}Te quiero a ti, [player], leer y escribir.{/b}'"
+    m 1eua "Sin la coma de Oxford, diría: '{b}Quiero a [player], la lectura y la escritura.{/b}'"
 
 # game/script-grammar.rpy:444
 translate spanish monika_gtod_tip010_6be40e6a:

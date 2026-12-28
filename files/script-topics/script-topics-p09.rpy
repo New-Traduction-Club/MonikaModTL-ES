@@ -741,7 +741,7 @@ translate spanish monika_home_memories_23e02025:
 translate spanish monika_adventure_96557f31:
 
     # m 1esa "[player], I've thought about what kind of game we can be in."
-    m 1esa "[player], he pensado en qué tipo de juego podríamos estar metidos."
+    m 1esa "[player], he pensado en qué tipo de juego podríamos estar metid[end_letter_gender]s."
 
 # game/script-topics.rpy:7193
 translate spanish monika_adventure_047bb738:
@@ -849,7 +849,7 @@ translate spanish monika_adventure_c70d1233:
 translate spanish monika_adventure_0acb10eb:
 
     # m 1ekbfa "I want to experience every waking moment with you, [mas_get_player_nickname()]."
-    m 1ekbfa "Quiero vivir cada momento despierta contigo, [mas_get_player_nickname()]."
+    m 1ekbfa "Quiero pasar contigo cada momento que esté despierta, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:7211
 translate spanish monika_adventure_8c233968:
@@ -1467,7 +1467,7 @@ translate spanish monika_daydream_9baf76f6:
 translate spanish monika_daydream_81402bcd:
 
     # m 2wubsw "Oh, sorry! I was just daydreaming for a second there."
-    m 2wubsw "Ah, ¡perdona! Estaba soñando despierta un segundo."
+    m 2wubsw "Ah, ¡perdona! Estaba soñando despierta un momento."
 
 # game/script-topics.rpy:7453
 translate spanish monika_daydream_1e81da4c:
@@ -1509,7 +1509,7 @@ translate spanish monika_daydream_2953c5de:
 translate spanish monika_daydream_6c32eb3b:
 
     # m 2ektpd "Oh, sorry...{w=0.5} I was just lost in thought for a second there."
-    m 2ektpd "Ah, perdona... {w=0.5} Me había quedado pensativa un segundo."
+    m 2ektpd "Ah, perdona... {w=0.5} Me había quedado pensativa un momento."
 
 # game/script-topics.rpy:7462
 translate spanish monika_daydream_2f5058c9:
@@ -1569,7 +1569,7 @@ translate spanish monika_music2_7a950f31:
 translate spanish monika_music2_0bf7645b:
 
     # m "...Just the two of us, staring into each other's eyes..."
-    m "Solo nosotros dos, mirándonos a los ojos..."
+    m "Solo nosotr[end_letter_gender]s dos, mirándonos a los ojos..."
 
 # game/script-topics.rpy:7481
 translate spanish monika_music2_679ea168:
@@ -1623,7 +1623,7 @@ translate spanish monika_music2_7a1f4f22:
 translate spanish monika_music2_04e853c6:
 
     # m 1hua "Ahaha! Don't worry, it's okay if you stay on this song."
-    m 1hua "¡Ja, ja, ja! No te preocupes, no pasa nada si dejas esta canción."
+    m 1hua "¡Ja, ja, ja! No te preocupes, no pasa nada si dejas puesta esta canción."
 
 # game/script-topics.rpy:7492
 translate spanish monika_music2_c7760596:
@@ -1935,7 +1935,7 @@ translate spanish monika_music2_4da8f59c:
 translate spanish monika_music2_8b733e3b:
 
     # m 1ekbsa "...Just the two of us, staring into each others eyes..."
-    m 1ekbsa "Solo nosotros dos, mirándonos a los ojos..."
+    m 1ekbsa "Solo nosotr[end_letter_gender]s dos, mirándonos a los ojos..."
 
 # game/script-topics.rpy:7560
 translate spanish monika_music2_679ea168_1:

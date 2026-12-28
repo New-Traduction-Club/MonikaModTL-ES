@@ -111,7 +111,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:1885
     old "That's a really unique color, [player]."
-    new "Es un color de lo más peculiar, [player]."
+    new "Es un color de lo más especial, [player]."
 
     # game/zz_spriteobjects.rpy:1918
     old "That's a lovely color!"

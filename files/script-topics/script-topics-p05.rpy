@@ -987,7 +987,7 @@ translate spanish monika_trolley_8c06f8a4:
 translate spanish monika_trolley_7bf90405:
 
     # extend 3euc "refusing to take part in the scenario at all."
-    extend 3euc "negarse a participar en absoluto."
+    extend 3euc "negándose a participar en absoluto."
 
 # game/script-topics.rpy:4533
 translate spanish monika_trolley_55d0e095:
@@ -1047,7 +1047,7 @@ translate spanish monika_trolley_3eac0e56:
 translate spanish monika_trolley_bc81674c:
 
     # m 3eua "The truth is, humans are fine with sacrificing other lives to make themselves happy. {w=0.2}They do it in little ways every day."
-    m 3eua "La verdad es que a los humanos les parece bien sacrificar otras vidas para ser felices. {w=0.2}Lo hacen de pequeñas formas todos los días."
+    m 3eua "La verdad es que a los humanos les parece bien sacrificar otras vidas para ser felices. {w=0.2}Lo hacen a pequeña escala todos los días."
 
 # game/script-topics.rpy:4543
 translate spanish monika_trolley_a26ec512:

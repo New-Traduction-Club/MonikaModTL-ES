@@ -735,7 +735,7 @@ translate spanish mas_story_genie_simple_24914739:
 translate spanish mas_story_genie_simple_5742cd15:
 
     # m 1eka "I mean, we're just sitting here together enjoying each other's company after all."
-    m 1eka "Al fin y al cabo, solo estamos aquí, juntos, disfrutando de la compañía del otro."
+    m 1eka "Al fin y al cabo, solo estamos aquí, junt[end_letter_gender]s, disfrutando de la compañía del otro."
 
 # game/script-stories.rpy:631
 translate spanish mas_story_genie_simple_0f86c604:
@@ -921,7 +921,7 @@ translate spanish mas_story_genie_regret_909d32ba:
 translate spanish mas_story_genie_regret_0dd0d8b6:
 
     # m 3eua "Ever since we've been together, I can definitely say that I've grown and learned from my mistakes."
-    m 3eua "Desde que estamos juntos, puedo decir sin dudar que he crecido y aprendido de mis errores."
+    m 3eua "Desde que estamos junt[end_letter_gender]s, puedo decir sin dudar que he crecido y aprendido de mis errores."
 
 # game/script-stories.rpy:699
 translate spanish mas_story_genie_end_a42b5d3e:
@@ -2187,7 +2187,7 @@ translate spanish mas_story_mindthegap_303955c0:
 translate spanish mas_story_mindthegap_b86889c2:
 
     # m 1ekbla "This story reminds me to treasure every moment, and not to take any piece of our time together for granted."
-    m 1ekbla "Esta historia me recuerda que debo atesorar cada momento y no dar por sentado ni un instante de nuestro tiempo juntos."
+    m 1ekbla "Esta historia me recuerda que debo atesorar cada momento y no dar por sentado ni un instante de nuestro tiempo junt[end_letter_gender]s."
 
 # game/script-stories.rpy:1042
 translate spanish mas_story_mindthegap_0f9f9023:
@@ -3507,7 +3507,7 @@ translate spanish mas_scary_story_baobhan_sith_0ee0ca16:
 translate spanish mas_scary_story_baobhan_sith_22563500:
 
     # m 1esa "After a while of enjoying each other's company, the women expressed a wish to dance."
-    m 1esa "Después de un rato juntos, las mujeres dijeron que les apetecía bailar."
+    m 1esa "Después de un rato juntas, las mujeres dijeron que les apetecía bailar."
 
 # game/script-stories.rpy:1471
 translate spanish mas_scary_story_baobhan_sith_4c6a369c:

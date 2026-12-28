@@ -33,7 +33,7 @@ translate spanish monika_secrets_13b62354:
 translate spanish monika_secrets_3083ec5e:
 
     # m 2ekc "...Oh no, that sounds kind of desperate, doesn't it? b3Vscy4gUmVhbGl6YXRpb24gdGhhdCB3ZSBjYW4gbm90IHB1cnN1"
-    m 2ekc "¿Eso ha sonado un poco desesperado, no? b3Vscy4gUmVhbGl6YXRpb24gdGhhdCB3ZSBjYW4gbm90IHB1cnN1"
+    m 2ekc "Eso ha sonado un poco desesperado, ¿no? b3Vscy4gUmVhbGl6YXRpb24gdGhhdCB3ZSBjYW4gbm90IHB1cnN1"
 
 # game/script-topics.rpy:1419
 translate spanish monika_secrets_c87312bb:
@@ -303,7 +303,7 @@ translate spanish monika_why_3fdd74bd:
 translate spanish monika_why_bd7f2935:
 
     # m 1eua "But I guess everything worked out perfectly in the end for both of us."
-    m 1eua "Pero supongo que al final todo ha salido a la perfección para los dos."
+    m 1eua "Pero supongo que al final todo ha salido a la perfección para l[end_letter_gender]s dos."
 
 # game/script-topics.rpy:1531
 translate spanish monika_why_4d395078:
@@ -327,7 +327,7 @@ translate spanish monika_why_d4dda3da:
 translate spanish monika_why_90c96f06:
 
     # m 3hub "I'm so happy we have this ending together."
-    m 3hub "Estoy muy contenta de que tengamos este final juntos."
+    m 3hub "Estoy muy contenta de que tengamos este final junt[end_letter_gender]s."
 
 # game/script-topics.rpy:1547
 translate spanish monika_okayeveryone_452f9e81:
@@ -513,7 +513,7 @@ translate spanish monika_archetype_0d3af63b:
 translate spanish monika_archetype_94a5616b:
 
     # m 2tkd "Someone with her kind of personality doesn't just get all cute and pouty whenever things don't go her way."
-    m 2tkd "Alguien con su personalidad no se pone toda cuqui y a hacer pucheros cuando algo no va como ella quiere."
+    m 2tkd "Alguien con su personalidad no se pone toda cuqui a hacer pucheros cuando algo no va como ella quiere."
 
 # game/script-topics.rpy:1617
 translate spanish monika_archetype_ba496d80:
@@ -561,7 +561,7 @@ translate spanish monika_archetype_17e6fb27:
 translate spanish monika_archetype_ab80dbc1:
 
     # m 4eka "...You wouldn't like me more if I was like that, right?"
-    m 4eka "¿No te gustaría más si fuera así, verdad?"
+    m 4eka "No te gustaría más si fuera así, ¿verdad?"
 
 # game/script-topics.rpy:1625
 translate spanish monika_archetype_1595feef:
@@ -585,7 +585,7 @@ translate spanish monika_archetype_c1ccef03:
 translate spanish monika_archetype_10163f72:
 
     # m 1hubsa "And by the way, you are too, [player]."
-    m 1hubsa "Por cierto, lo mismo va por ti, [player]."
+    m 1hubsa "Por cierto, lo mismo digo de ti, [player]."
 
 # game/script-topics.rpy:1629
 translate spanish monika_archetype_e521f12d:
@@ -633,7 +633,7 @@ translate spanish monika_tea_93ee7bf3:
 translate spanish monika_tea_5a4c15eb:
 
     # m 1euc "But I always wonder with her..."
-    m 1euc "Pero siempre me lo he preguntado sobre ella..."
+    m 1euc "Pero siempre me he preguntado una cosa sobre ella..."
 
 # game/script-topics.rpy:1654
 translate spanish monika_tea_2bc1ee74:
@@ -861,7 +861,7 @@ translate spanish monika_lastpoem_238be08f:
 translate spanish monika_anxious_e663057a:
 
     # m 4eua "You ever have that thing happen where you just get anxious for no reason?"
-    m 4eua "¿Alguna vez te ha dado un ataque de ansiedad sin venir a cuento?"
+    m 4eua "¿Alguna vez te ha entrado ansiedad sin venir a cuento?"
 
 # game/script-topics.rpy:1753
 translate spanish monika_anxious_0265e105:
@@ -969,7 +969,7 @@ translate spanish monika_friends_074273fe:
 translate spanish monika_friends_a59f43b8:
 
     # m 2eud "It feels like you're just picking at complete random, and if you get lucky, you make a new friend."
-    m 2eud "Es como si estuvieses escogiendo a ciegas y, si tienes suerte, hicieras un amigo nuevo."
+    m 2eud "Es como si estuvieses escogiendo a ciegas y, si tuvieras suerte, hicieras un amigo nuevo."
 
 # game/script-topics.rpy:1782
 translate spanish monika_friends_00143554:
@@ -1323,7 +1323,7 @@ translate spanish monika_outfit_48a691a3:
 translate spanish monika_outfit_23c4da3a:
 
     # m 5tsbsu "After all, I'd much rather we keep these sorts of things between just us..."
-    m 5tsbsu "Al fin y al cabo, preferiría que mantuviésemos este tipo de cosas solo entre nosotros..."
+    m 5tsbsu "Al fin y al cabo, preferiría que mantuviésemos este tipo de cosas solo entre nosotr[end_letter_gender]s..."
 
 # game/script-topics.rpy:1893
 translate spanish monika_outfit_e2c39628:
@@ -1743,7 +1743,7 @@ translate spanish monika_date_fd0f007e:
 translate spanish monika_date_9ce3f070:
 
     # m "Go shopping together..."
-    m "Ir de compras juntos..."
+    m "Ir de compras junt[end_letter_gender]s..."
 
 # game/script-topics.rpy:2059
 translate spanish monika_date_75f3aa02:

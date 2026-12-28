@@ -705,7 +705,7 @@ translate spanish monika_good_tod_0e40a93c:
 translate spanish monika_good_tod_29820640:
 
     # m 1eub "It's the perfect time to ready yourself and tackle the day ahead."
-    m 1eub "Es el momento perfecto para prepararse y afrontar el día que tienes por delante."
+    m 1eub "Es el momento perfecto para prepararte y afrontar el día que tienes por delante."
 
 # game/script-topics.rpy:6400
 translate spanish monika_good_tod_92cde779:
@@ -789,7 +789,7 @@ translate spanish monika_good_tod_20176bcc:
 translate spanish monika_good_tod_deef2d54:
 
     # m 1eub "An entire day where anything and everything could happen, for better or worse."
-    m 1eub "Un día entero donde puede pasar cualquier cosa, para bien o para mal."
+    m 1eub "Un día entero en el que puede pasar cualquier cosa, para bien o para mal."
 
 # game/script-topics.rpy:6417
 translate spanish monika_good_tod_2ab08390:
@@ -891,7 +891,7 @@ translate spanish monika_good_tod_3fb281a2:
 translate spanish monika_good_tod_e98690d3:
 
     # m 3eua "Evenings are the perfect time to catch up on whatever you were doing the previous day."
-    m 3eua "Las noches son el momento perfecto para ponerse al día con lo que estuvieras haciendo el día anterior."
+    m 3eua "Las noches son el momento perfecto para retomar lo que estuvieras haciendo el día anterior."
 
 # game/script-topics.rpy:6445
 translate spanish monika_good_tod_8964b212:
@@ -1161,7 +1161,7 @@ translate spanish monika_penname_fab0d270:
 translate spanish monika_penname_2a25e5e7:
 
     # m "It really gives the writer the protection of anonymity and gives them a lot of creative freedom."
-    m "En realidad, le da al escritor la protección del anonimato y mucha libertad creativa."
+    m "De verdad, le da al escritor la protección del anonimato y mucha libertad creativa."
 
 # game/script-topics.rpy:6567
 translate spanish monika_penname_99961c94:
@@ -1659,7 +1659,7 @@ translate spanish monika_zombie_84ffc537:
 translate spanish monika_nuclear_war_7e8588b3:
 
     # m 1euc "Do you ever think about how close the world is to ending at any time?"
-    m 1euc "¿Alguna vez piensas en lo cerca que está el mundo de acabarse en cualquier momento?"
+    m 1euc "¿Alguna vez piensas en lo cerca que está de acabarse el mundo en cualquier momento?"
 
 # game/script-topics.rpy:6767
 translate spanish monika_nuclear_war_58515228:
@@ -1677,7 +1677,7 @@ translate spanish monika_nuclear_war_aa22d346:
 translate spanish monika_nuclear_war_60a47c5c:
 
     # m 1esc "You probably have a nuclear missile pointed at where you live right now, ready to be launched."
-    m 1esc "Probablemente tengas un misil nuclear apuntando ahora mismo hacia donde vives, listo para ser lanzado."
+    m 1esc "Probablemente haya un misil nuclear apuntando ahora mismo hacia donde vives, listo para ser lanzado."
 
 # game/script-topics.rpy:6770
 translate spanish monika_nuclear_war_551559d4:
