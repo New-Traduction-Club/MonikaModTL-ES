@@ -981,7 +981,7 @@ translate spanish mas_mood_angry_708ca48b:
 translate spanish mas_mood_angry_fd3bdfdb:
 
     # m 1hua "Remember: A happy [player] makes a happy Monika!"
-    m 1hua "Recuerda: ¡un[end_letter_gender] [player] feliz hace una Monika feliz!"
+    m 1hua "Recuerda: ¡si [player] es feliz, Monika también es feliz!"
 
 # game/script-moods.rpy:435
 translate spanish mas_mood_scared_8357e1c5:

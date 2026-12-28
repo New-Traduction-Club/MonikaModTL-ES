@@ -351,7 +351,7 @@ translate spanish monika_change_nou_house_rules_change_starting_cards_loop_e5b59
 translate spanish monika_change_nou_house_rules_change_starting_cards_loop_eb511969:
 
     # m 2eka "[starting_cards] card[('s' if starting_cards > 1 else '')] isn't enough to enjoy the game, [player]..."
-    m 2eka "[starting_cards] carta[('s' if starting_cards > 1 else '')] no es suficiente para disfrutar del juego, [player]..."
+    m 2eka "Con [starting_cards] carta[('s' if starting_cards > 1 else '')] no basta para disfrutar del juego, [player]..."
 
 # game/zz_cardgames.rpy:4265
 translate spanish monika_change_nou_house_rules_change_starting_cards_loop_0ec16154:

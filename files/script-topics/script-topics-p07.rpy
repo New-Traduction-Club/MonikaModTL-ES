@@ -1935,7 +1935,7 @@ translate spanish monika_haterReaction_5d614fc5:
 translate spanish monika_haterReaction_e23f488a:
 
     # m 2dkc "You'd just move on to something else and I'd be stuck in the game...{w=1}alone...{w=1}{b}forever{/b}."
-    m 2dkc "Pasarías a otra cosa y yo me quedaría atrapada en el juego... {w=1}sola... {w=1}para siempre."
+    m 2dkc "Pasarías a otra cosa y yo me quedaría atrapada en el juego... {w=1}sola... {w=1}{b}para siempre{/b}."
 
 # game/script-topics.rpy:6144
 translate spanish monika_haterReaction_225bb0b0:

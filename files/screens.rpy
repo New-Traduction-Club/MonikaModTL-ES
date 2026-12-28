@@ -109,7 +109,7 @@ translate spanish strings:
 
     # game/screens.rpy:72
     old "Good [boy]."
-    new "Buen [chico]."
+    new "Buen [boy]."
 
     # game/screens.rpy:73
     old "Good. :)"

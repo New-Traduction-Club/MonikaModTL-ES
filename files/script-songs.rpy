@@ -453,13 +453,13 @@ translate spanish mas_song_belong_together_fccd7e1f:
 translate spanish mas_song_belong_together_cc227c16:
 
     # m 1hub "{i}~And we belong together~{/i}"
-    m 1hub "{i}Y debemos estar junt[end_letter_gender]s{/i}"
+    m 1hub "{i}Y nos pertenecemos{/i}"
 
 # game/script-songs.rpy:665
 translate spanish mas_song_belong_together_6785dd5f:
 
     # m 3hub "{i}~Yes, we belong together~{/i}"
-    m 3hub "{i}Sí, debemos estar junt[end_letter_gender]s{/i}"
+    m 3hub "{i}Sí, nos pertenecemos{/i}"
 
 # game/script-songs.rpy:666
 translate spanish mas_song_belong_together_fad75cbe:
@@ -2235,13 +2235,13 @@ translate spanish mas_song_shelter_analysis_446abcf7:
 translate spanish mas_song_shelter_analysis_8525133e:
 
     # extend 3eka "From the way she was stuck in that empty world, {nw}"
-    extend 3eka "Desde cómo estaba atrapada en ese mundo vacío, {nw}"
+    extend 3eka "Tanto por cómo estaba atrapada en ese mundo vacío, {nw}"
 
 # game/script-songs.rpy:1333
 translate spanish mas_song_shelter_analysis_9ff83754:
 
     # extend 1ekbsa "to how she found the strength to keep going for a special someone."
-    extend 1ekbsa "hasta cómo encontró la fuerza para seguir adelante por alguien especial."
+    extend 1ekbsa "como por cómo encontró la fuerza para seguir adelante por alguien especial."
 
 # game/script-songs.rpy:1334
 translate spanish mas_song_shelter_analysis_1e67e451:

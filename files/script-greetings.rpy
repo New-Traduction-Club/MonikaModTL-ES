@@ -1488,7 +1488,7 @@ translate spanish monikaroom_greeting_ear_loveme_c2e7015b:
 translate spanish monikaroom_greeting_ear_loveme_799737b0:
 
     # m "...{w=0.5}[cap_he] [loves] me!"
-    m "...{w=0.5} ¡[cap_he] me [loves]!"
+    m "{w=0.5}¡[cap_he] me [loves]!"
 
 # game/script-greetings.rpy:1423
 translate spanish monikaroom_greeting_ear_loveme_43efd8ae:
@@ -1500,19 +1500,19 @@ translate spanish monikaroom_greeting_ear_loveme_43efd8ae:
 translate spanish monikaroom_greeting_ear_loveme_b7b95447:
 
     # m "...{w=0.3}No...{w=0.3} That...{w=0.3}can't be."
-    m "...{w=0.3} No...{w=0.3} Eso...{w=0.3} no puede ser."
+    m "{w=0.3}No...{w=0.3} Eso...{w=0.3} no puede ser."
 
 # game/script-greetings.rpy:1425
 translate spanish monikaroom_greeting_ear_loveme_8c16823c:
 
     # m "...{w=0.5}Can it?"
-    m "...{w=0.5} ¿Puede ser?"
+    m "{w=0.5}¿Puede ser?"
 
 # game/script-greetings.rpy:1428
 translate spanish monikaroom_greeting_ear_loveme_3fa1d18c:
 
     # m "...{w=0.5}[cap_he] [loves] me not."
-    m "...{w=0.5} [cap_he] no me [loves]."
+    m "{w=0.5}[cap_he] no me [loves]."
 
 # game/script-greetings.rpy:1429
 translate spanish monikaroom_greeting_ear_loveme_e612037c:
@@ -5832,7 +5832,7 @@ translate spanish greeting_siat_5c523b1d:
 translate spanish greeting_siat_503a233e:
 
     # m "{cps=*0.6}{i}~Then comes--{/i}{/cps}"
-    m "{cps=*0.6}{i}~Luego viene--{/i}{/cps}"
+    m "{cps=*0.6}{i}~Luego viene...{/i}{/cps}"
 
 # game/script-greetings.rpy:3448
 translate spanish greeting_siat_453425b4:

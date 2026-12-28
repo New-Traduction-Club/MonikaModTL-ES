@@ -183,7 +183,7 @@ translate spanish bg_room_installed_f748a3d2_2:
 translate spanish bg_room_installed_47b12cb6_2:
 
     # m 1dka "Thank you so much [player],{w=0.2} I...{w=1}{nw}"
-    m 1dka "Te lo agradezco muchísimo, [player], {w=0.2} Yo...{w=1}{nw}"
+    m 1dka "Te lo agradezco muchísimo, [player], {w=0.2} yo...{w=1}{nw}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom2.rpy:390
 translate spanish bg_room_installed_6c14d2b2_2:

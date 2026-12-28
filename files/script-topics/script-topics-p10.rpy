@@ -405,7 +405,7 @@ translate spanish monika_cats_c1547efe:
 translate spanish monika_cats_00dce2f9:
 
     # m 1tku "They {i}really{/i} loved cats, [player]."
-    m 1tku "Sí que adoraban a los gatos con locura."
+    m 1tku "Sí que adoraban a los gatos con locura, [player]."
 
 # game/script-topics.rpy:7690
 translate spanish monika_cats_107ccc7e:

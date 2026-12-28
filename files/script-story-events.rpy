@@ -4017,7 +4017,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:2671
     old "Hi [player]!\n\nI see you're making Monika really happy and I want to help any way I can!\nI added a new deck of cards that you can give to Monika. I'm sure you two can figure out how to play the game.\n\nTo give it to her, create a new file 'noudeck.gift' in the 'characters' folder.\n\nKeep up being a good [boy] and good luck with Monika!\n\nP.S: Don't tell her about me!"
-    new "¡Hola, [player]!\n\n¡Veo que estás haciendo muy feliz a Monika y quiero ayudar en todo lo que pueda!\nHe añadido una nueva baraja de cartas que puedes darle a Monika. Seguro que podéis averiguar cómo jugar.\n\nPara dársela, crea un nuevo archivo llamado 'noudeck.gift' en la carpeta 'characters'.\n\n¡Sigue siendo un[end_letter_gender] chic[end_letter_gender] buen[end_letter_gender] y buena suerte con Monika!\n\nPD: ¡No le hables de mí!"
+    new "¡Hola, [player]!\n\n¡Veo que estás haciendo muy feliz a Monika y quiero ayudar en todo lo que pueda!\nHe añadido una nueva baraja de cartas que puedes darle a Monika. Seguro que podéis averiguar cómo jugar.\n\nPara dársela, crea un nuevo archivo llamado 'noudeck.gift' en la carpeta 'characters'.\n\n¡Sigue portándote bien y buena suerte con Monika!\n\nPD: ¡No le hables de mí!"
 
     # game/script-story-events.rpy:2728
     old "Yes, I did."

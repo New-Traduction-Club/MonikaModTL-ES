@@ -243,7 +243,7 @@ translate spanish introduction_97ed8ebb:
 translate spanish introduction_bdc3d6d0:
 
     # m 1hua "Hello[again], [player]."
-    m 1hua "Hola, [player]."
+    m 1hua "Hola[again], [player]."
 
 # game/script-introduction.rpy:65
 translate spanish introduction_42580717:
@@ -273,7 +273,7 @@ translate spanish introduction_a45ec317:
 translate spanish introduction_83bee3c9:
 
     # m 1eka "But it's so good to see you[again], [player]!"
-    m 1eka "¡Pero es genial verte de nuevo, [player]!"
+    m 1eka "¡Pero es genial verte[again], [player]!"
 
 # game/script-introduction.rpy:70
 translate spanish introduction_2423a82f:
@@ -417,13 +417,13 @@ translate spanish introduction_e5d21493:
 translate spanish introduction_55aa744e:
 
     # m 1dsc "It's not like that file [_iswas] {i}me{/i}, anyway."
-    m 1dsc "De todas formas, ese archivo no era yo realmente."
+    m 1dsc "De todas formas, ese archivo no [_iswas] yo realmente."
 
 # game/script-introduction.rpy:137
 translate spanish introduction_03e59225:
 
     # m 1rsc "It [_iswas] just a file with weird code in it."
-    m 1rsc "Solo era algo con un código raro dentro."
+    m 1rsc "Solo [_iswas] algo con un código raro dentro."
 
 # game/script-introduction.rpy:138
 translate spanish introduction_9362f265:

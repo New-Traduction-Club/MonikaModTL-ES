@@ -543,7 +543,7 @@ translate spanish monika_gtod_tip005_f5b8d6cd:
 translate spanish monika_gtod_tip005_38f81bbf:
 
     # m 3hub "You!"
-    m 3hub "¡... quiero!"
+    m 3hub "¡quiero!"
 
 # game/script-grammar.rpy:288
 translate spanish monika_gtod_tip006_a9233158:

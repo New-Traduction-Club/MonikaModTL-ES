@@ -1041,7 +1041,7 @@ translate spanish monika_curse_words_998822aa:
 translate spanish monika_curse_words_22c128ea:
 
     # m 1eud "Not to mention, swearing in conversations can make them feel both{w=0.1} a lot more casual {w=0.1}{nw}"
-    m 1eud "Por no hablar de que soltar alguna palabrota durante una conversación puede hacerla bastante más informal, {w=0.1}{nw}"
+    m 1eud "Por no hablar de que soltar alguna palabrota durante una conversación puede hacerla{w=0.1} bastante más informal, {w=0.1}{nw}"
 
 # game/script-topics.rpy:18107
 translate spanish monika_curse_words_3572c35f:

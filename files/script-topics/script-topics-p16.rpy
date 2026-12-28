@@ -1407,7 +1407,7 @@ translate spanish monika_grad_speech_ignored_lock_bb31cb93:
 translate spanish monika_grad_speech_ignored_lock_1a23e82e:
 
     # m 6ektsc "[player]?{w=0.5} You...{w=0.5}you weren't...{w=0.5}listening...{w=0.5}again?{w=1}{nw}"
-    m 6ektsc "¿[player]?{w=0.5} Tú... {w=0.5}no estabas... {w=0.5}escuchando... {w=0.5}otra vez?{w=1}{nw}"
+    m 6ektsc "¿[player]?{w=0.5} ¿Tú... {w=0.5}no estabas... {w=0.5}escuchando... {w=0.5}otra vez?{w=1}{nw}"
 
 # game/script-topics.rpy:12220
 translate spanish monika_grad_speech_ignored_lock_dcc6b344:

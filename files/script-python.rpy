@@ -405,7 +405,7 @@ translate spanish monika_ptod_tip005_d5752c02:
 translate spanish monika_ptod_tip005_dd879535:
 
     # m 1eua "It's also possible to chain multiple comparison expressions together by using the keywords {b}and{/b} and {b}or{/b}. These are also known as {i}logical operators{/i}."
-    m 1eua "También es posible encadenar varias expresiones de comparación usando las palabras clave {b}and{/b} y {b}or{/b}, conocidos como operadores lógicos."
+    m 1eua "También es posible encadenar varias expresiones de comparación usando las palabras clave {b}and{/b} y {b}or{/b}, conocidas como operadores lógicos."
 
 # game/script-python.rpy:457
 translate spanish monika_ptod_tip005_c2ce3117:
