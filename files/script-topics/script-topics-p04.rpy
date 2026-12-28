@@ -1046,7 +1046,7 @@ translate spanish monika_ks_present_086607c9:
 translate spanish monika_ks_present_bd2c95e2:
 
     # m "The timid and mysterious girl who likes books and has burn scars;"
-    m "La chica tímida y misteriosa a la que le gustan los libros y tiene cicatrices de quemaduras;"
+    m "la chica tímida y misteriosa a la que le gustan los libros y tiene cicatrices de quemaduras;"
 
 # game/script-topics.rpy:3617
 translate spanish monika_ks_present_42a70e55:
@@ -1058,7 +1058,7 @@ translate spanish monika_ks_present_42a70e55:
 translate spanish monika_ks_present_f7fb92a4:
 
     # m "The bossy, assertive deaf-mute and her friend, who seems like a bundle of sunshine but is secretly depressed;"
-    m "La sordomuda mandona y asertiva y su amiga, que parece todo alegría pero en el fondo está deprimida;"
+    m "la sordomuda mandona y asertiva y su amiga, que parece todo alegría pero en el fondo está deprimida;"
 
 # game/script-topics.rpy:3619
 translate spanish monika_ks_present_6dbf9592:
@@ -1232,7 +1232,7 @@ translate spanish monika_ks_hanako_3e7cbedb:
 translate spanish monika_ks_hanako_72b1c92a:
 
     # m 1hua "...you chose me, [player]!"
-    m 1hua "¡Me elegiste a mí, [player]!"
+    m 1hua "¡me elegiste a mí, [player]!"
 
 # game/script-topics.rpy:3654
 translate spanish monika_ks_hanako_a850a1cb:
@@ -1646,7 +1646,7 @@ translate spanish monika_ddlc_7d17c8f2:
 translate spanish monika_ddlc_e08865b5:
 
     # m 1hub "{i}...You~{/i}"
-    m 1hub "A ti."
+    m 1hub "a ti."
 
 # game/script-topics.rpy:3770
 translate spanish monika_ddlc_ea2cf9a7:

@@ -1803,7 +1803,7 @@ translate spanish mas_story_crow_and_pitcher_25843e41:
 translate spanish mas_story_crow_and_pitcher_ec39715c:
 
     # m 4hub "He could take a long, refreshing drink!"
-    m 4hub "¡Pudo dar un trago largo y refrescante!"
+    m 4hub "¡pudo dar un trago largo y refrescante!"
 
 # game/script-stories.rpy:928
 translate spanish mas_story_crow_and_pitcher_d0f96502:
@@ -2739,7 +2739,7 @@ translate spanish mas_scary_story_kuchisake_onna_end_d4ec9ee4:
 translate spanish mas_scary_story_kuchisake_onna_end_0977410d:
 
     # m 3tku "You might just end up like her."
-    m 3tku "Podrías acabar igual que ella."
+    m 3tku "podrías acabar igual que ella."
 
 # game/script-stories.rpy:1237
 translate spanish mas_scary_story_mujina_c6f8a56f:

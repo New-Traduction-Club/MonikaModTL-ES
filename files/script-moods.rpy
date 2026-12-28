@@ -777,7 +777,7 @@ translate spanish mas_mood_lonely_9d8bfe9f:
 translate spanish mas_mood_lonely_55e3c3ba:
 
     # m 3eka "You should give them a call, or perhaps send them a message and ask how they're doing..."
-    m 3eka "Deberías llamarles, o quizá enviarles un mensaje y preguntarles qué tal les va..."
+    m 3eka "Deberías llamarlos, o quizá enviarles un mensaje y preguntarles qué tal les va..."
 
 # game/script-moods.rpy:378
 translate spanish mas_mood_lonely_ffdab948:

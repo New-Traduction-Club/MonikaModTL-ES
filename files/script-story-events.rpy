@@ -885,7 +885,7 @@ translate spanish mas_unlock_chess_40f647a9:
 translate spanish mas_unlock_chess_71892096:
 
     # m 1hub "You {i}really{/i} seem to enjoy playing [games] with me!"
-    m 1hub "¡Se nota que te encanta jugar a [games] conmigo!"
+    m 1hub "¡se nota que te encanta jugar a [games] conmigo!"
 
 # game/script-story-events.rpy:930
 translate spanish mas_unlock_chess_1153d3b2:
@@ -1083,7 +1083,7 @@ translate spanish mas_unlock_hangman_5625ff73:
 translate spanish mas_unlock_hangman_b2fadeda:
 
     # m 1hub "I made Hangman!"
-    m 1hub "¡He creado el juego del ahorcado!"
+    m 1hub "¡he creado el juego del ahorcado!"
 
 # game/script-story-events.rpy:1007
 translate spanish mas_unlock_hangman_aa125152:
@@ -1131,7 +1131,7 @@ translate spanish mas_unlock_hangman_3e44ed1e:
 translate spanish mas_unlock_hangman_9663b149:
 
     # m "They die because you didn't guess the right letters."
-    m "Muere porque no has adivinado las letras correctas."
+    m "muere porque no has adivinado las letras correctas."
 
 # game/script-story-events.rpy:1018
 translate spanish mas_unlock_hangman_61735e65:
@@ -1839,7 +1839,7 @@ translate spanish mas_new_character_file_c93e9498:
 translate spanish mas_new_character_file_152a3adf:
 
     # m 1esc "I'm going to delete it."
-    m 1esc "Voy a borrarlo."
+    m 1esc "voy a borrarlo."
 
 # game/script-story-events.rpy:1732
 translate spanish mas_new_character_file_2416b0d9:

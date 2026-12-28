@@ -99,7 +99,7 @@ translate spanish monika_1984_6d7932a7:
 translate spanish monika_1984_d8c7b1a1:
 
     # m 2lksdlc "Anything that could be used to oppose them."
-    m 2lksdlc "Cualquier cosa que pudiera usarse para oponerse a ellos."
+    m 2lksdlc "cualquier cosa que pudiera usarse para oponerse a ellos."
 
 # game/script-topics.rpy:8925
 translate spanish monika_1984_5ca2c9c9:

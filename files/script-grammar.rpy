@@ -297,7 +297,7 @@ translate spanish monika_gtod_tip003_3de0321e:
 translate spanish monika_gtod_tip003_9207a50b:
 
     # m 3eub "{i}Whether{/i} you realize it {i}or{/i} not, we use them all the time...like in this sentence!"
-    m 3eub "Tanto si te das cuenta como si no, las usamos a todas horas... ¡Como en esta frase!"
+    m 3eub "Tanto si te das cuenta como si no, las usamos a todas horas... ¡como en esta frase!"
 
 # game/script-grammar.rpy:184
 translate spanish monika_gtod_tip003_7ff84e9b:

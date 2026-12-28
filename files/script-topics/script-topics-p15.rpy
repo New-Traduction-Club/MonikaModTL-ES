@@ -33,7 +33,7 @@ translate spanish monika_dating_905be208:
 translate spanish monika_dating_61cdf754:
 
     # extend 1ekbfu "I'm honored to be your first, [player]."
-    extend 1ekbfu " Es un honor ser la primera, [player]."
+    extend 1ekbfu " es un honor ser la primera, [player]."
 
 # game/script-topics.rpy:11013
 translate spanish monika_dating_f50738df:

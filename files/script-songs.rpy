@@ -3915,7 +3915,7 @@ translate spanish mas_song_fly_me_to_the_moon_34f35126:
 translate spanish mas_song_fly_me_to_the_moon_6f92d70a:
 
     # extend 3fkbsb "{i}I {w=0.2}love {w=0.2}you~{/i}"
-    extend 3fkbsb "{i}{w=0.2}te {w=0.2}quiero~{/i}"
+    extend 3fkbsb "{i}{w=0.2}te {w=0.2}quiero{/i}"
 
 # game/script-songs.rpy:2010
 translate spanish mas_song_fly_me_to_the_moon_bb8b8e76:

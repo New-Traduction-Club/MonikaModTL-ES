@@ -1377,7 +1377,7 @@ translate spanish monika_promisering_297b7aae:
 translate spanish monika_promisering_fded047b:
 
     # m 1dubfu "That we truly will be together forever..."
-    m 1dubfu "De que de verdad estaremos junt[end_letter_gender]s para siempre..."
+    m 1dubfu "de que de verdad estaremos junt[end_letter_gender]s para siempre..."
 
 # game/script-topics.rpy:8004
 translate spanish monika_promisering_7f6c476a:
