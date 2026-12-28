@@ -518,7 +518,7 @@ translate spanish monika_route_48e4a3d5:
 translate spanish monika_route_fc534e08:
 
     # m "...Just hanging out together in the clubroom, sharing poetry."
-    m "pasando el rato junt[end_letter_gender]s en el club, compartiendo poemas."
+    m "pasando el rato juntos en el club, compartiendo poemas."
 
 # game/script-topics.rpy:3337
 translate spanish monika_route_132bb3df:

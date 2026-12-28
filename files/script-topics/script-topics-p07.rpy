@@ -261,7 +261,7 @@ translate spanish monika_metaparents_b98b98a7:
 translate spanish monika_metaparents_94f8cb6e:
 
     # m 3euc "None of us seem to have any parents at all."
-    m 3euc "Parece que ningun[end_letter_gender] de nosotr[end_letter_gender]s tiene padres."
+    m 3euc "Parece que ninguno de nosotros tiene padres."
 
 # game/script-topics.rpy:5673
 translate spanish monika_metaparents_edbba7aa:
