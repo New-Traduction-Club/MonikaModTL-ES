@@ -2259,7 +2259,7 @@ translate spanish mas_d25_monika_christmaslights_bedf1da0:
 translate spanish mas_d25_monika_christmaslights_9b514ced:
 
     # m 2dubsu "I can already imagine us, outside of your house...sitting on our porch together..."
-    m 2dubsu "Ya me imagino fuera de tu casa... sentad[end_letter_gender]s junt[end_letter_gender]s en el porche..."
+    m 2dubsu "Ya nos imagino fuera de tu casa... sentad[end_letter_gender]s junt[end_letter_gender]s en el porche..."
 
 # game/script-holidays.rpy:3015
 translate spanish mas_d25_monika_christmaslights_566ce60e:
@@ -9887,7 +9887,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5918
     old "The One"
-    new "El único"
+    new "Mi únic[end_letter_gender]"
 
     # game/script-holidays.rpy:5918
     old " My dearest [player],"

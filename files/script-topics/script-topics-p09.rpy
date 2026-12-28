@@ -1083,7 +1083,7 @@ translate spanish monika_panties_be9bf5c5:
 translate spanish monika_panties_8c713718:
 
     # m 1tfu "Admit it, you got a little excited, right?"
-    m 1tfu "Admítelo, te has excitad[end_letter_gender] un poco, ¿a que sí?"
+    m 1tfu "Admítelo, te has excitado un poco, ¿a que sí?"
 
 # game/script-topics.rpy:7278
 translate spanish monika_panties_ce66895f:

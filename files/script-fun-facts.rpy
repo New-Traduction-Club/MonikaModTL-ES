@@ -1653,7 +1653,7 @@ translate spanish mas_fun_fact_monochrome_dreams_161d841b:
 translate spanish mas_fun_fact_monochrome_dreams_2020e526:
 
     # extend 3hksdlb "It's not like the world went black and white!"
-    extend 3hksdlb "¡El mundo no se había vuelto en blanco y negro!"
+    extend 3hksdlb "¡No es que el mundo estuviera en blanco y negro!"
 
 # game/script-fun-facts.rpy:856
 translate spanish mas_fun_fact_monochrome_dreams_e5aa39a0:

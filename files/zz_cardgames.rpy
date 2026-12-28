@@ -2095,7 +2095,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:323
     old "Still nope!"
-    new "¡Sigue siendo que no!"
+    new "¡Pues sigue siendo que no!"
 
     # game/zz_cardgames.rpy:323
     old "Ehehe~ I was ready!"

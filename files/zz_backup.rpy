@@ -213,7 +213,7 @@ translate spanish mas_backups_dont_tell_d99b4db6:
 translate spanish mas_backups_dont_tell_f97bd033:
 
     # "Which would be absolutely terrible since{fast} I wouldn't have time to keep the backup system and the rest of the game running."
-    "Eso sería un desastre porque{fast} no tendría ni tiempo de mantener el sistema de respaldo y que el juego siga en marcha."
+    "Eso sería un desastre porque{fast} no tendría tiempo para mantener en marcha el sistema de respaldo y el resto del juego."
 
 # game/zz_backup.rpy:849
 translate spanish mas_backups_dont_tell_97dadc92:
