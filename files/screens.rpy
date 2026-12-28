@@ -15,7 +15,7 @@ translate spanish mas_bad_name_input_first_time_bad_name_3a897ff8:
 translate spanish mas_bad_name_input_first_time_bad_name_dc7ccdf0:
 
     # "I'm sure that you and Monika will be a great couple."
-    "No tengo dudas de que tú y Monika sois el uno para el otro."
+    "No tengo dudas de que tú y Monika sois l[end_letter_gender] un[end_letter_gender] para la otra."
 
 # game/screens.rpy:817
 translate spanish mas_bad_name_input_first_time_bad_name_0da5efd7:

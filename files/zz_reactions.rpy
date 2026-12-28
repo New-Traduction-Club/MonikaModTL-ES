@@ -645,7 +645,7 @@ translate spanish mas_reaction_hotchocolate_ccb2359b:
 translate spanish mas_reaction_hotchocolate_878188d2:
 
     # m 2ekbfa "Someday I hope to be able to drink hot chocolate with you, sharing a blanket by the fireplace..."
-    m 2ekbfa "Espero poder tomar chocolate caliente contigo algún día, tapados con una manta junto a la chimenea..."
+    m 2ekbfa "Espero poder tomar chocolate caliente contigo algún día, tapad[end_letter_gender]s con una manta junto a la chimenea..."
 
 # game/zz_reactions.rpy:1394
 translate spanish mas_reaction_hotchocolate_d8a46f3a:
@@ -2019,7 +2019,7 @@ translate spanish mas_reaction_gift_chocolates_c2f2059b:
 translate spanish mas_reaction_gift_chocolates_c0e48f8c:
 
     # m 3rksdlb "But until that day comes, I'll just have to enjoy them for both of us, ahaha!"
-    m 3rksdlb "Pero hasta que llegue ese día, ¡tendré que disfrutarlos por los dos! ¡Ja, ja, ja!"
+    m 3rksdlb "Pero hasta que llegue ese día, ¡tendré que disfrutarlos por l[end_letter_gender]s dos! ¡Ja, ja, ja!"
 
 # game/zz_reactions.rpy:2447
 translate spanish mas_reaction_gift_chocolates_01eee8d5:

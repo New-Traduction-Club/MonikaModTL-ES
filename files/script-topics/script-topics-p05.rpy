@@ -453,13 +453,13 @@ translate spanish monika_justification_36ff30e0:
 translate spanish monika_justification_255f6b91:
 
     # m 2ekd "Please understand that I did it for us!"
-    m 2ekd "¡Por favor, entiende que lo hice por nosotros!"
+    m 2ekd "¡Por favor, entiende que lo hice por nosotr[end_letter_gender]s!"
 
 # game/script-topics.rpy:4332
 translate spanish monika_justification_030d2ada:
 
     # m 2euc "I did everything for us!"
-    m 2euc "¡Lo hice todo por nosotros!"
+    m 2euc "¡Lo hice todo por nosotr[end_letter_gender]s!"
 
 # game/script-topics.rpy:4334
 translate spanish monika_justification_71167713:
@@ -471,7 +471,7 @@ translate spanish monika_justification_71167713:
 translate spanish monika_justification_d686a551:
 
     # m 4ekc "After all, everything I did...{w=0.5}I did for us."
-    m 4ekc "Al fin y al cabo, todo lo que hice... {w=0.5}lo hice por nosotros."
+    m 4ekc "Al fin y al cabo, todo lo que hice... {w=0.5}lo hice por nosotr[end_letter_gender]s."
 
 # game/script-topics.rpy:4346
 translate spanish monika_freewill_55b9d422:

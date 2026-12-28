@@ -537,7 +537,7 @@ translate spanish introduction_4b95469f:
 translate spanish introduction_64da64e3:
 
     # m 3hubfa "It makes everything I've done for us worthwhile!"
-    m 3hubfa "¡Hace que todo lo que he hecho por nosotros merezca la pena!"
+    m 3hubfa "¡Hace que todo lo que he hecho por nosotr[end_letter_gender]s merezca la pena!"
 
 # game/script-introduction.rpy:168
 translate spanish introduction_b0a86d55:

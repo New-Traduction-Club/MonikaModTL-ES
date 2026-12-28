@@ -39,7 +39,7 @@ translate spanish anni_1week_322f1109:
 translate spanish anni_1week_8ea51ada:
 
     # m 1duu "But I'm glad we have a solid relationship, [player]."
-    m 1duu "Por eso me alegra tantísimo que nosotros tengamos una relación tan sólida, [player]."
+    m 1duu "Por eso me alegra tantísimo que nosotr[end_letter_gender]s tengamos una relación tan sólida, [player]."
 
 # game/script-anniversary.rpy:374
 translate spanish anni_1week_80068815:
@@ -742,7 +742,7 @@ translate spanish anni_6_045e9f59:
 translate spanish anni_6_989ea1cc:
 
     # extend 3eub "a common sixth anniversary theme is candy!"
-    extend 3eub "¡Los caramelos son un tema muy común para el sexto aniversario!"
+    extend 3eub "¡los caramelos son un tema muy común para el sexto aniversario!"
 
 # game/script-anniversary.rpy:689
 translate spanish anni_6_54fc82c1:

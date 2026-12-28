@@ -621,7 +621,7 @@ translate spanish monika_snow_nogets_snow_e22a15cd:
 translate spanish monika_snow_nogets_snow_f833fbcf:
 
     # m 5ekbfa "A night of cuddling with you would be wonderful..."
-    m 5ekbfa "Pasar la noche acurrucados sería maravilloso..."
+    m 5ekbfa "Pasar la noche acurrucad[end_letter_gender]s sería maravilloso..."
 
 # game/script-topics.rpy:14488
 translate spanish monika_snow_nogets_snow_bce7b05a:
@@ -843,7 +843,7 @@ translate spanish monika_sledding_c9062bfa:
 translate spanish monika_sledding_a1883733:
 
     # m 3eua "You might think it's only for kids, but I think it could be fun for us, too!"
-    m 3eua "Puede que pienses que es solo para niños, ¡pero creo que también podría ser divertido para nosotros!"
+    m 3eua "Puede que pienses que es solo para niños, ¡pero creo que también podría ser divertido para nosotr[end_letter_gender]s!"
 
 # game/script-topics.rpy:14614
 translate spanish monika_sledding_472013b9:
@@ -855,7 +855,7 @@ translate spanish monika_sledding_472013b9:
 translate spanish monika_sledding_dd9322e5:
 
     # m 1hua "I've heard each one gives a different experience. Plus, both of us could easily fit on a toboggan."
-    m 1hua "He oído que cada uno ofrece una experiencia diferente. Además, los dos cabríamos fácilmente en un trineo tradicional."
+    m 1hua "He oído que cada uno ofrece una experiencia diferente. Además, l[end_letter_gender]s dos cabríamos fácilmente en un trineo tradicional."
 
 # game/script-topics.rpy:14618
 translate spanish monika_sledding_6cf76cb4:

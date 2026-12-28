@@ -405,19 +405,19 @@ translate spanish monika_gtod_tip004_30fe1720:
 translate spanish monika_gtod_tip004_29565698:
 
     # m 3euc "For example, if I wanted to keep two ideas together, such as '{b}You're here{/b}' and '{b}I'm happy{/b},' I could write them as..."
-    m 3euc "Por ejemplo, si quisiera mantener dos ideas juntas, como '{b}Estás aquí{/b}' y '{b}Soy feliz{/b}', podría escribirlas como..."
+    m 3euc "Por ejemplo, si quisiera mantener dos ideas juntas, como '{b}Estás aquí{/b}' y '{b}Estoy feliz{/b}', podría escribirlas como..."
 
 # game/script-grammar.rpy:223
 translate spanish monika_gtod_tip004_3a2c6f52:
 
     # m 3eud "'{b}You're here; I'm happy{/b}' instead of '{b}You're here, and I'm happy{/b}' or '{b}You're here. I'm happy{/b}.'"
-    m 3eud "'{b}Estás aquí; soy feliz{/b}' en lugar de '{b}Estás aquí y soy feliz{/b}' o '{b}Estás aquí. Soy feliz.{/b}'"
+    m 3eud "'{b}Estás aquí; estoy feliz{/b}' en lugar de '{b}Estás aquí y estoy feliz{/b}' o '{b}Estás aquí. Estoy feliz.{/b}'"
 
 # game/script-grammar.rpy:224
 translate spanish monika_gtod_tip004_53d4afb0:
 
     # m 1eub "All three sentences convey the same message, but in comparison, '{b}You're here; I'm happy{/b}' connects the two clauses at a happy medium."
-    m 1eub "Las tres frases transmiten el mismo mensaje, pero en comparación, '{b}Estás aquí; soy feliz{/b}' conecta las dos cláusulas en un punto medio."
+    m 1eub "Las tres frases transmiten el mismo mensaje, pero en comparación, '{b}Estás aquí; estoy feliz{/b}' conecta las dos cláusulas en un punto medio."
 
 # game/script-grammar.rpy:225
 translate spanish monika_gtod_tip004_977aae40:

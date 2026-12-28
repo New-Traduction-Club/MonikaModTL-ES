@@ -351,7 +351,7 @@ translate spanish monika_hot_springs_aa96fc8d:
 translate spanish monika_hot_springs_e473124a:
 
     # m "The heat of the water slowly taking over, making our hearts beat faster..."
-    m "El calor del agua apoderándose poco a poco de nosotros, haciendo que nuestros corazones latan más deprisa..."
+    m "El calor del agua apoderándose poco a poco de nosotr[end_letter_gender]s, haciendo que nuestros corazones latan más deprisa..."
 
 # game/script-topics.rpy:16509
 translate spanish monika_hot_springs_cd912eee:

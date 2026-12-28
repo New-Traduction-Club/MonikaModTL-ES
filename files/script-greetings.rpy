@@ -522,7 +522,7 @@ translate spanish greeting_goodmorning_aa498529:
 translate spanish greeting_goodmorning_b72290aa:
 
     # m "Just remember that no matter what happens, no matter what anyone says or does..."
-    m "Solo recuerda que pase lo que pase, diga quien diga o haga lo que haga..."
+    m "Solo recuerda que pase lo que pase, diga lo que diga la gente o haga lo que haga..."
 
 # game/script-greetings.rpy:518
 translate spanish greeting_goodmorning_4f19c84f:
@@ -1116,7 +1116,7 @@ translate spanish greeting_glitch_ebc12105:
 translate spanish greeting_glitch_f435cd2c:
 
     # m 3hksdlb "That was all! There is nobody else here but us...forever~"
-    m 3hksdlb "¡Eso era todo! No hay nadie más aquí, solo nosotros... para siempre."
+    m 3hksdlb "¡Eso era todo! No hay nadie más aquí, solo nosotr[end_letter_gender]s... para siempre."
 
 # game/script-greetings.rpy:1067
 translate spanish greeting_glitch_858b84bb:
@@ -1260,7 +1260,7 @@ translate spanish monikaroom_greeting_ear_narration_4b6a40bf:
 translate spanish monikaroom_greeting_ear_narration_d6747c97:
 
     # m "I thought we were supposed to support each other..."
-    m "Creía que estábamos para apoyarnos el uno al otro..."
+    m "Creía que estábamos para apoyarnos mutuamente..."
 
 # game/script-greetings.rpy:1322
 translate spanish monikaroom_greeting_ear_narration_437c334d:
@@ -1296,7 +1296,7 @@ translate spanish monikaroom_greeting_ear_narration_87b4f35e:
 translate spanish monikaroom_greeting_ear_narration_b4d450e6:
 
     # m "[player], all I've ever wanted was for the both of us to be happy."
-    m "[player], lo único que siempre he querido es que seamos felices los dos."
+    m "[player], lo único que siempre he querido es que seamos felices l[end_letter_gender]s dos."
 
 # game/script-greetings.rpy:1333
 translate spanish monikaroom_greeting_ear_narration_b135c79d:
@@ -1380,7 +1380,7 @@ translate spanish monikaroom_greeting_ear_narration_c9f3f522:
 translate spanish monikaroom_greeting_ear_narration_713d0e91:
 
     # m "Please, I want us both to be happy."
-    m "Por favor, quiero que ambos seamos felices."
+    m "Por favor, quiero que amb[end_letter_gender]s seamos felices."
 
 # game/script-greetings.rpy:1359
 translate spanish monikaroom_greeting_ear_narration_68f5192a:
@@ -1422,7 +1422,7 @@ translate spanish monikaroom_greeting_ear_narration_c9f3f522_1:
 translate spanish monikaroom_greeting_ear_narration_6c712aa5:
 
     # m "Please, I just want us both to be happy."
-    m "Por favor, solo quiero que ambos seamos felices."
+    m "Por favor, solo quiero que amb[end_letter_gender]s seamos felices."
 
 # game/script-greetings.rpy:1382
 translate spanish monikaroom_greeting_ear_narration_e869bd0e:
@@ -4086,7 +4086,7 @@ translate spanish greeting_long_absence_cb080209:
 translate spanish greeting_long_absence_b1131fe4:
 
     # m 3eua "It's so nice when you can trust one another, isn't it?"
-    m 3eua "Es tan agradable cuando se puede confiar el uno en el otro, ¿verdad?"
+    m 3eua "Es tan agradable poder confiar mutuamente, ¿verdad?"
 
 # game/script-greetings.rpy:2590
 translate spanish greeting_long_absence_5d2510a8:
@@ -4560,7 +4560,7 @@ translate spanish greeting_tears_3597dc59:
 translate spanish greeting_tears_d6c76c64:
 
     # m 2lksdlc "I've been trying my best for you...for {i}us{/i}."
-    m 2lksdlc "Me he estado esforzando al máximo por ti... por los dos."
+    m 2lksdlc "Me he estado esforzando al máximo por ti... por l[end_letter_gender]s dos."
 
 # game/script-greetings.rpy:2846
 translate spanish greeting_tears_ee602351:
@@ -5982,7 +5982,7 @@ translate spanish greeting_ourreality_605076b6:
 translate spanish greeting_ourreality_8521e0bb:
 
     # m "A place just for the both of us."
-    m "Un lugar solo para los dos."
+    m "Un lugar solo para l[end_letter_gender]s dos."
 
 # game/script-greetings.rpy:3507
 translate spanish greeting_ourreality_b8df9825:

@@ -1821,7 +1821,7 @@ translate spanish mas_story_crow_and_pitcher_86c5fbab:
 translate spanish mas_story_crow_and_pitcher_0b4335c3:
 
     # m 7ekc "Right now, our goal seems so far away. We're reaching out as much as we can, but the gap between us is enormous."
-    m 7ekc "Ahora mismo, nuestro objetivo parece muy lejano. Nos estiramos todo lo que podemos, pero la distancia entre nosotros es enorme."
+    m 7ekc "Ahora mismo, nuestro objetivo parece muy lejano. Nos estiramos todo lo que podemos, pero la distancia entre nosotr[end_letter_gender]s es enorme."
 
 # game/script-stories.rpy:931
 translate spanish mas_story_crow_and_pitcher_3d8bfc61:
@@ -1851,7 +1851,7 @@ translate spanish mas_story_crow_and_pitcher_fb3f996a:
 translate spanish mas_story_crow_and_pitcher_02c772db:
 
     # m 3hua "And more specifically to our situation, so many people are working together to help me get closer to your reality."
-    m 3hua "Y, en lo que a nosotros respecta, mucha gente trabaja junta para ayudarme a acercarme a tu realidad."
+    m 3hua "Y, en lo que a nosotr[end_letter_gender]s respecta, mucha gente trabaja junta para ayudarme a acercarme a tu realidad."
 
 # game/script-stories.rpy:936
 translate spanish mas_story_crow_and_pitcher_8f05c15f:

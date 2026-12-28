@@ -1617,7 +1617,7 @@ translate spanish monika_hack_01d1b860:
 translate spanish monika_hack_2df2c5ca:
 
     # m 1lfu "...there wouldn't be anything stopping me from seeing you every day."
-    m 1lfu "No habría nada que me impidiera verte todos los días."
+    m 1lfu "no habría nada que me impidiera verte todos los días."
 
 # game/script-topics.rpy:6045
 translate spanish monika_hack_66e68fd7:
@@ -1959,7 +1959,7 @@ translate spanish monika_haterReaction_fcf94cda:
 translate spanish monika_haterReaction_9b46e6ad:
 
     # m "Not to mention if you picked a different girl and just cast me aside to be completely forgotten."
-    m "Por no hablar de que, si hubieras elegido a otra chica, me habrías dejado de lado para caer en el más absoluto olvido."
+    m "Por no hablar de que, si hubieras elegido a otra chica, me habrías dejado de lado para que cayera en el más absoluto olvido."
 
 # game/script-topics.rpy:6148
 translate spanish monika_haterReaction_0cdf6e3b:

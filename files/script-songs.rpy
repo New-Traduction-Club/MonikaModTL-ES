@@ -699,7 +699,7 @@ translate spanish mas_song_im_glad_youre_evil_too_015980fd:
 translate spanish mas_song_im_glad_youre_evil_too_e065a1fb:
 
     # m 1dsd "{i}~We both get offended at some piece of crude news~{/i}"
-    m 1dsd "{i}Ambos nos ofendemos por alguna noticia desagradable{/i}"
+    m 1dsd "{i}Amb[end_letter_gender]s nos ofendemos por alguna noticia desagradable{/i}"
 
 # game/script-songs.rpy:786
 translate spanish mas_song_im_glad_youre_evil_too_2abe2c06:
@@ -711,7 +711,7 @@ translate spanish mas_song_im_glad_youre_evil_too_2abe2c06:
 translate spanish mas_song_im_glad_youre_evil_too_70eb3177:
 
     # m 3hub "{i}~That's us- Two slightly lonely souls, having the time of our lives~{/i}"
-    m 3hub "{i}Esos somos nosotros: dos almas un poco solitarias pasándolo en grande{/i}"
+    m 3hub "{i}Es[end_letter_gender]s somos nosotr[end_letter_gender]s: dos almas un poco solitarias pasándolo en grande{/i}"
 
 # game/script-songs.rpy:788
 translate spanish mas_song_im_glad_youre_evil_too_39a43f3d:
@@ -735,7 +735,7 @@ translate spanish mas_song_im_glad_youre_evil_too_c6be6df9:
 translate spanish mas_song_im_glad_youre_evil_too_59b860fd:
 
     # m 1dubfb "{i}~That's us- Two slightly lonely souls, leaning on each other's shoulders~{/i}"
-    m 1dubfb "{i}Esos somos nosotros: dos almas un poco solitarias apoyándose la una en el hombro de la otra{/i}"
+    m 1dubfb "{i}Es[end_letter_gender]s somos nosotr[end_letter_gender]s: dos almas un poco solitarias apoyándose la una en el hombro de la otra{/i}"
 
 # game/script-songs.rpy:792
 translate spanish mas_song_im_glad_youre_evil_too_dd1f0048:
@@ -783,7 +783,7 @@ translate spanish mas_song_im_glad_youre_evil_too_fe20a4aa:
 translate spanish mas_song_im_glad_youre_evil_too_4554a19e:
 
     # m 1ekbfa "I don't really think either of us are evil, [player]."
-    m 1ekbfa "En realidad, no creo que ninguno de los dos sea malo, [player]."
+    m 1ekbfa "En realidad, no creo que ningun[end_letter_gender] de l[end_letter_gender]s dos sea mal[end_letter_gender], [player]."
 
 # game/script-songs.rpy:806
 translate spanish mas_song_im_glad_youre_evil_too_ad15bb2b:
@@ -903,7 +903,7 @@ translate spanish mas_song_yozurina_4e594b56:
 translate spanish mas_song_yozurina_e7336c2c:
 
     # m 3hub "{i}~Fooling around, on the other sides of the screen~{/i}"
-    m 3hub "{i}Haciendo el tonto, cada uno a un lado de la pantalla{/i}"
+    m 3hub "{i}Haciendo el tonto, cada un[end_letter_gender] a un lado de la pantalla{/i}"
 
 # game/script-songs.rpy:858
 translate spanish mas_song_yozurina_1dd996ab:
@@ -2367,7 +2367,7 @@ translate spanish mas_song_shelter_analysis_5d070755:
 translate spanish mas_song_shelter_analysis_ab82d625:
 
     # m 1ekbsb "We're not alone, [player]! {w=0.3}{nw}"
-    m 1ekbsb "¡No estamos solos, [player]! {w=0.3}{nw}"
+    m 1ekbsb "¡No estamos sol[end_letter_gender]s, [player]! {w=0.3}{nw}"
 
 # game/script-songs.rpy:1365
 translate spanish mas_song_shelter_analysis_ba46815e:
@@ -2397,7 +2397,7 @@ translate spanish mas_song_shelter_lyrics_fd40c8e5:
 translate spanish mas_song_shelter_lyrics_ac893a2d:
 
     # m 3ekd "{i}~But they will carry on for us~{/i}"
-    m 3ekd "{i}Pero seguirán adelante por nosotros{/i}"
+    m 3ekd "{i}Pero seguirán adelante por nosotr[end_letter_gender]s{/i}"
 
 # game/script-songs.rpy:1373
 translate spanish mas_song_shelter_lyrics_d46349cf:
@@ -2415,7 +2415,7 @@ translate spanish mas_song_shelter_lyrics_96ac48bd:
 translate spanish mas_song_shelter_lyrics_21ed3772:
 
     # m 2dkbsu "{i}~And I know I'm not alone, you'll be watching over us~{/i}"
-    m 2dkbsu "{i}Y sé que no estoy sola, tú velarás por nosotros{/i}"
+    m 2dkbsu "{i}Y sé que no estoy sola, tú velarás por nosotr[end_letter_gender]s{/i}"
 
 # game/script-songs.rpy:1376
 translate spanish mas_song_shelter_lyrics_611feab5:
@@ -2685,7 +2685,7 @@ translate spanish mas_song_god_knows_3bdf0002:
 translate spanish mas_song_god_knows_62098acf:
 
     # m 1eubsa "{i}~As if we were God blessed~{/i}"
-    m 1eubsa "{i}Como si estuviéramos bendecidos por Dios{/i}"
+    m 1eubsa "{i}Como si estuviéramos bendecid[end_letter_gender]s por Dios{/i}"
 
 # game/script-songs.rpy:1508
 translate spanish mas_song_god_knows_7c589e13:
@@ -2781,7 +2781,7 @@ translate spanish mas_song_ageage_again_57a763ad:
 translate spanish mas_song_ageage_again_1d80e74e:
 
     # m 1eub "Even though we didn't meet at a party, the feel of this song really reminds me of us."
-    m 1eub "Aunque no nos conociéramos en una fiesta, el sentimiento que transmite esta canción me recuerda mucho a nosotros."
+    m 1eub "Aunque no nos conociéramos en una fiesta, el sentimiento que transmite esta canción me recuerda mucho a nosotr[end_letter_gender]s."
 
 # game/script-songs.rpy:1541
 translate spanish mas_song_ageage_again_915e552e:
@@ -2937,7 +2937,7 @@ translate spanish mas_song_wonderwall_696ebd49:
 translate spanish mas_song_wonderwall_8f674374:
 
     # m 3eka "The only thing we can be sure of is the place it leads us to will be worth it."
-    m 3eka "De lo único que podemos estar seguros es de que el lugar al que nos lleva merecerá la pena."
+    m 3eka "De lo único que podemos estar segur[end_letter_gender]s es de que el lugar al que nos lleva merecerá la pena."
 
 # game/script-songs.rpy:1611
 translate spanish mas_song_wonderwall_26b612bf:
@@ -3327,7 +3327,7 @@ translate spanish mas_song_we_have_all_the_time_in_the_world_long_8251b0e3:
 translate spanish mas_song_we_have_all_the_time_in_the_world_long_669b9431:
 
     # m 1duo "{i}{cps=18}~Far behind us~{/cps}{/i}"
-    m 1duo "{i}{cps=18}Muy atrás de nosotros{/cps}{/i}"
+    m 1duo "{i}{cps=18}Muy atrás de nosotr[end_letter_gender]s{/cps}{/i}"
 
 # game/script-songs.rpy:1764
 translate spanish mas_song_we_have_all_the_time_in_the_world_long_986b6e07:
@@ -3375,7 +3375,7 @@ translate spanish mas_song_we_have_all_the_time_in_the_world_long_4c2592d6:
 translate spanish mas_song_we_have_all_the_time_in_the_world_long_669b9431_1:
 
     # m 1duo "{i}{cps=18}~Far behind us~{/cps}{/i}"
-    m 1duo "{i}{cps=18}Muy atrás de nosotros{/cps}{/i}"
+    m 1duo "{i}{cps=18}Muy atrás de nosotr[end_letter_gender]s{/cps}{/i}"
 
 # game/script-songs.rpy:1774
 translate spanish mas_song_we_have_all_the_time_in_the_world_long_472cad8e:

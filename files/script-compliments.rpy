@@ -573,7 +573,7 @@ translate spanish mas_compliment_thanks_80105132:
 translate spanish mas_compliment_thanks_fd18caf8:
 
     # m 3ekbsa "I guess we're both lucky that we have each other, [player]~"
-    m 3ekbsa "Supongo que los dos tenemos suerte de tenernos el uno al otro, [player]."
+    m 3ekbsa "Supongo que l[end_letter_gender]s dos tenemos suerte de tenernos mutuamente, [player]."
 
 # game/script-compliments.rpy:542
 translate spanish mas_compliment_thanks_48645c18:
@@ -591,7 +591,7 @@ translate spanish mas_compliment_thanks_bb992cd1:
 translate spanish mas_compliment_thanks_4ba354c2:
 
     # m "No matter what the future may have for us both...{w=0.5}{nw}"
-    m "No importa lo que el futuro nos depare a ambos... {w=0.5}{nw}"
+    m "No importa lo que el futuro nos depare a amb[end_letter_gender]s... {w=0.5}{nw}"
 
 # game/script-compliments.rpy:545
 translate spanish mas_compliment_thanks_b72aa841:
@@ -867,7 +867,7 @@ translate spanish mas_compliment_chess_5ae671e6:
 translate spanish mas_compliment_chess_a7f5b6fe:
 
     # m 3esa "We'll both get better the more we play."
-    m 3esa "Los dos mejoraremos cuanto más juguemos."
+    m 3esa "L[end_letter_gender]s dos mejoraremos cuanto más juguemos."
 
 # game/script-compliments.rpy:722
 translate spanish mas_compliment_chess_3c4f1d89:
@@ -1915,7 +1915,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:331
     old "We are an awesome couple together!"
-    new "¡Juntos somos una pareja increíble!"
+    new "¡Junt[end_letter_gender]s somos una pareja increíble!"
 
     # game/script-compliments.rpy:331
     old "You're much more awesome!"
@@ -2183,7 +2183,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:996
     old "We don't need to feel lonely anymore!"
-    new "¡Ya no tenemos por qué sentirnos solos!"
+    new "¡Ya no tenemos por qué sentirnos sol[end_letter_gender]s!"
 
     # game/script-compliments.rpy:996
     old "I couldn't wait for you to get back!"

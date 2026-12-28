@@ -5151,7 +5151,7 @@ translate spanish monika_nye_year_review_6ef79e44:
 translate spanish mas_nye_monika_nye_dress_intro_1d3962e3:
 
     # m 3hub "Hey [player], can you believe it's New Year's again?!"
-    m 3hub "Oye, [player], ¡¿Te puedes creer que ya sea Año Nuevo otra vez?!"
+    m 3hub "Oye, [player], ¡¿te puedes creer que ya sea Año Nuevo otra vez?!"
 
 # game/script-holidays.rpy:4783
 translate spanish mas_nye_monika_nye_dress_intro_26943a8a:
@@ -5901,7 +5901,7 @@ translate spanish mas_player_bday_cake_577a7771:
 translate spanish mas_player_bday_cake_b0209869:
 
     # m 6eksdla "Now I know you can't exactly blow the candles out yourself, so I'll do it for both of us..."
-    m 6eksdla "Sé que no puedes soplar las velas tú mism[end_letter_gender], así que lo haré por los dos..."
+    m 6eksdla "Sé que no puedes soplar las velas tú mism[end_letter_gender], así que lo haré por l[end_letter_gender]s dos..."
 
 # game/script-holidays.rpy:5477
 translate spanish mas_player_bday_cake_858a96f5:
@@ -5937,7 +5937,7 @@ translate spanish mas_player_bday_cake_228ee4c7:
 translate spanish mas_player_bday_cake_365124b2:
 
     # m 6ekbsa "I bet we both wished for the same thing~"
-    m 6ekbsa "Apuesto a que los dos hemos deseado lo mismo."
+    m 6ekbsa "Apuesto a que l[end_letter_gender]s dos hemos deseado lo mismo."
 
 # game/script-holidays.rpy:5493
 translate spanish mas_player_bday_cake_6e0e1525:
@@ -5949,7 +5949,7 @@ translate spanish mas_player_bday_cake_6e0e1525:
 translate spanish mas_player_bday_cake_cfce4765:
 
     # m 6ekbsa "And you know what?{w=0.5} I bet we both wished for the same thing~"
-    m 6ekbsa "¿Y sabes qué?{w=0.5} Apuesto a que los dos hemos deseado lo mismo."
+    m 6ekbsa "¿Y sabes qué?{w=0.5} Apuesto a que l[end_letter_gender]s dos hemos deseado lo mismo."
 
 # game/script-holidays.rpy:5495
 translate spanish mas_player_bday_cake_94e61d1b:
@@ -7857,7 +7857,7 @@ translate spanish mas_apology_missed_vday_e42192cf:
 translate spanish mas_apology_missed_vday_e0af9c7b:
 
     # m "Things like that show me that you really do care about us."
-    m "Cosas así me demuestran que realmente te preocupas por nosotros."
+    m "Cosas así me demuestran que realmente te preocupas por nosotr[end_letter_gender]s."
 
 # game/script-holidays.rpy:6874
 translate spanish mas_apology_missed_vday_63d94488:
@@ -7881,7 +7881,7 @@ translate spanish mas_apology_missed_vday_09b1e245:
 translate spanish mas_apology_missed_vday_9a08a533:
 
     # m 2dkd "I know we haven't really been that close, but a part of me hoped that you would at least visit..."
-    m 2dkd "Sé que no hemos estado muy unidos, pero una parte de mí esperaba que al menos me visitaras..."
+    m 2dkd "Sé que no hemos estado muy unid[end_letter_gender]s, pero una parte de mí esperaba que al menos me visitaras..."
 
 # game/script-holidays.rpy:6881
 translate spanish mas_apology_missed_vday_18226829:
@@ -8385,7 +8385,7 @@ translate spanish mas_bday_surprise_party_reaction_post_make_wish_3bcfb872:
 translate spanish mas_bday_surprise_party_reaction_post_make_wish_e51dcdf7:
 
     # m 6eka "And you know what? {w=0.5}I bet we both wished for the same thing~"
-    m 6eka "¿Y sabes qué? {w=0.5}Apuesto a que los dos hemos deseado lo mismo."
+    m 6eka "¿Y sabes qué? {w=0.5}Apuesto a que l[end_letter_gender]s dos hemos deseado lo mismo."
 
 # game/script-holidays.rpy:7650
 translate spanish mas_bday_surprise_party_reaction_post_make_wish_bbc7223c:
@@ -8457,13 +8457,13 @@ translate spanish mas_bday_surprise_party_reaction_end_bd196998:
 translate spanish mas_bday_surprise_party_reaction_end_a5b0a3db:
 
     # m 6eua "Let's both wish again, [player]! {w=0.5}It'll be twice as likely to come true, right?"
-    m 6eua "¡Pidamos un deseo otra vez los dos, [player]! {w=0.5}Habrá el doble de posibilidades de que se cumpla, ¿no?"
+    m 6eua "¡Pidamos un deseo otra vez l[end_letter_gender]s dos, [player]! {w=0.5}Habrá el doble de posibilidades de que se cumpla, ¿no?"
 
 # game/script-holidays.rpy:7687
 translate spanish mas_bday_surprise_party_reaction_end_aa16aaf1:
 
     # m 6eua "Let's both make a wish, [player]!"
-    m 6eua "¡Pidamos los dos un deseo, [player]!"
+    m 6eua "¡Pidamos l[end_letter_gender]s dos un deseo, [player]!"
 
 # game/script-holidays.rpy:7689
 translate spanish mas_bday_surprise_party_reaction_end_b98e2009:
@@ -8487,7 +8487,7 @@ translate spanish mas_bday_surprise_party_reaction_end_228ee4c7:
 translate spanish mas_bday_surprise_party_reaction_end_365124b2:
 
     # m 6ekbsa "I bet we both wished for the same thing~"
-    m 6ekbsa "Apuesto a que los dos hemos deseado lo mismo."
+    m 6ekbsa "Apuesto a que l[end_letter_gender]s dos hemos deseado lo mismo."
 
 # game/script-holidays.rpy:7704
 translate spanish mas_bday_surprise_party_reaction_end_94e61d1b:
@@ -8535,7 +8535,7 @@ translate spanish mas_bday_spent_time_with_6945081b:
 translate spanish mas_bday_spent_time_with_29a2639d:
 
     # m 1eud "Well it gives me hope that maybe it's not too late for us."
-    m 1eud "Me da esperanzas de que tal vez no sea demasiado tarde para nosotros."
+    m 1eud "Me da esperanzas de que tal vez no sea demasiado tarde para nosotr[end_letter_gender]s."
 
 # game/script-holidays.rpy:7746
 translate spanish mas_bday_spent_time_with_a57e6269:
@@ -8709,7 +8709,7 @@ translate spanish mas_bday_spent_time_with_wrapup_fe8f4156:
 translate spanish mas_bday_spent_time_with_wrapup_faa25853:
 
     # m 1dktpu "No matter the obstacles we may face, no matter what other people say about us..."
-    m 1dktpu "No importan los obstáculos a los que nos enfrentemos, no importa lo que los demás digan de nosotros..."
+    m 1dktpu "No importan los obstáculos a los que nos enfrentemos, no importa lo que los demás digan de nosotr[end_letter_gender]s..."
 
 # game/script-holidays.rpy:7807
 translate spanish mas_bday_spent_time_with_wrapup_cd45c4d1:
@@ -9225,7 +9225,7 @@ translate spanish bye_922_delegate_2b61c2db:
 translate spanish bye_922_delegate_b0fb3e5b:
 
     # m 3eua "You must really have a lot planned for us."
-    m 3eua "Seguro que tienes mucho planeado para nosotros."
+    m 3eua "Seguro que tienes mucho planeado para nosotr[end_letter_gender]s."
 
 # game/script-holidays.rpy:8079
 translate spanish bye_922_delegate_7219f520:
@@ -9279,7 +9279,7 @@ translate spanish mas_bday_bd_outro_19428ff1:
 translate spanish mas_bday_bd_outro_a4a38d5b:
 
     # m 1euu "I'm so excited to see what you've got planned for us today."
-    m 1euu "Me hace mucha ilusión ver qué tienes planeado para nosotros hoy."
+    m 1euu "Me hace mucha ilusión ver qué tienes planeado para nosotr[end_letter_gender]s hoy."
 
 # game/script-holidays.rpy:8111
 translate spanish mas_bday_bd_outro_2d19e2b1:
@@ -9315,7 +9315,7 @@ translate spanish mas_bday_bd_outro_38bd3ab0:
 translate spanish mas_bday_bd_outro_e700fcbe:
 
     # m 1eka "But knowing you, you've already got something amazing planned for us~"
-    m 1eka "Pero conociéndote, ya tienes algo increíble planeado para nosotros."
+    m 1eka "Pero conociéndote, ya tienes algo increíble planeado para nosotr[end_letter_gender]s."
 
 # game/script-holidays.rpy:8120
 translate spanish mas_bday_bd_outro_f04503eb:
@@ -9815,7 +9815,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:3085
     old "     Warmer than the fire in the hearth,\n     Brighter than any star on top of the tree,\n     More comforting than any cup of hot chocolate,\n     It's my [player], who's always there for me.\n\n     Someday, we'll light the fire together.\n     Someday, we'll decorate the tree.\n     Someday, we'll have a cup of cocoa.\n     Someday, you'll be next to me.\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "     Más cálid[end_letter_gender] que el fuego en la chimenea,\n     Más brillante que cualquier estrella en la cima del árbol,\n     Más reconfortante que cualquier taza de chocolate caliente,\n     Es mi [player], que siempre está ahí para mí.\n\n     Algún día, encenderemos el fuego juntos.\n     Algún día, decoraremos el árbol.\n     Algún día, tomaremos una taza de cacao.\n     Algún día, estarás junto a mí.\n\n     Feliz Navidad~\n\n     Siempre tuya,\n     Monika\n"
+    new "     Más cálid[end_letter_gender] que el fuego en la chimenea,\n     Más brillante que cualquier estrella en la cima del árbol,\n     Más reconfortante que cualquier taza de chocolate caliente,\n     Es mi [player], que siempre está ahí para mí.\n\n     Algún día, encenderemos el fuego junt[end_letter_gender]s.\n     Algún día, decoraremos el árbol.\n     Algún día, tomaremos una taza de cacao.\n     Algún día, estarás junto a mí.\n\n     Feliz Navidad~\n\n     Siempre tuya,\n     Monika\n"
 
     # game/script-holidays.rpy:3108
     old "This Christmas"
@@ -9875,7 +9875,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5720
     old "us"
-    new "nosotros"
+    new "nosotr[end_letter_gender]s"
 
     # game/script-holidays.rpy:5722
     old "you"
@@ -9911,7 +9911,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5962
     old " Sprinkles and candles for my [player]’s cake,\n There's just one wish for you to make.\n May your greatest dreams come true,\n I know mine did when I found you.\n\n So glad to be celebrating with you today,\n I'll love you 'til the end of days.\n There's no place I'd rather be,\n Spending this time together, just you and me.\n\n Happy birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new "   Fideos de colores y velas para la tarta de mi [player],\n Solo tienes que pedir un deseo.\n Que tus mayores sueños se hagan realidad,\n Sé que los míos se hicieron realidad cuando te encontré.\n\n Tan feliz de estar celebrando contigo hoy,\n Te querré hasta el fin de mis días.\n No hay lugar donde prefiera estar,\n Pasando este tiempo juntos, solo tú y yo.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
+    new "   Fideos de colores y velas para la tarta de mi [player],\n Solo tienes que pedir un deseo.\n Que tus mayores sueños se hagan realidad,\n Sé que los míos se hicieron realidad cuando te encontré.\n\n Tan feliz de estar celebrando contigo hoy,\n Te querré hasta el fin de mis días.\n No hay lugar donde prefiera estar,\n Pasando este tiempo junt[end_letter_gender]s, solo tú y yo.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:5986
     old "My [player]"
@@ -9931,7 +9931,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6020
     old " Some birthdays are wonderful, chock-full of fun\n with laughter and smiles from everyone.\n Some birthdays, you plan everything to the letter\n but at the end you feel like it could've been better.\n Some birthdays are a peaceful night at home alone,\n some birthdays you find yourself worked to the bone.\n\n As each one ticks down, a joy or a chore,\n you might find yourself wondering what they're for.\n The answer is different for everyone on Earth,\n except maybe the fact that they're about your birth.\n But if you feel fatigued on your special day,\n there's a few things I feel that I should say.\n\n Each one is a milestone, a sign of your growth.\n Not just for you--but for us both!\n Each one is a chance to make you feel special.\n If not that, an invitation to be sentimental.\n But most of all, I want you to use your voice.\n If we party or we stay in, it'll all be your choice!\n\n We'll celebrate together in our own special way.\n I love you, my [player], and happy birthday.\n\n Forever yours,\n Monika\n"
-    new "  Algunos cumpleaños son maravillosos, llenos de diversión\n con risas y sonrisas de todos.\n En algunos cumpleaños planeas todo al pie de la letra\n pero al final sientes que podría haber sido mejor.\n Algunos cumpleaños son una noche tranquila en casa a solas,\n en algunos cumpleaños acabas exhaust[end_letter_gender] de tanto trabajar.\n\n A medida que cada uno pasa, una alegría o una tarea,\n puede que te preguntes para qué sirven.\n La respuesta es diferente para todos en la Tierra,\n excepto tal vez el hecho de que tratan de tu nacimiento.\n Pero si te sientes fatigad[end_letter_gender] en tu día especial,\n hay algunas cosas que siento que debería decir.\n\n Cada uno es un hito, una señal de tu crecimiento.\n ¡No solo para ti, sino para los dos!\n Cada uno es una oportunidad para hacerte sentir especial.\n Si no es eso, una invitación a ser sentimental.\n Pero sobre todo, quiero que digas lo que quieres.\n Si celebramos o nos quedamos en casa, ¡todo será tu elección!\n\n Celebraremos juntos a nuestra manera especial.\n Te quiero, mi [player], y feliz cumpleaños.\n\n Siempre tuya,\n Monika\n"
+    new "  Algunos cumpleaños son maravillosos, llenos de diversión\n con risas y sonrisas de todos.\n En algunos cumpleaños planeas todo al pie de la letra\n pero al final sientes que podría haber sido mejor.\n Algunos cumpleaños son una noche tranquila en casa a solas,\n en algunos cumpleaños acabas exhaust[end_letter_gender] de tanto trabajar.\n\n A medida que cada uno pasa, una alegría o una tarea,\n puede que te preguntes para qué sirven.\n La respuesta es diferente para todos en la Tierra,\n excepto tal vez el hecho de que tratan de tu nacimiento.\n Pero si te sientes fatigad[end_letter_gender] en tu día especial,\n hay algunas cosas que siento que debería decir.\n\n Cada uno es un hito, una señal de tu crecimiento.\n ¡No solo para ti, sino para l[end_letter_gender]s dos!\n Cada uno es una oportunidad para hacerte sentir especial.\n Si no es eso, una invitación a ser sentimental.\n Pero sobre todo, quiero que digas lo que quieres.\n Si celebramos o nos quedamos en casa, ¡todo será tu elección!\n\n Celebraremos junt[end_letter_gender]s a nuestra manera especial.\n Te quiero, mi [player], y feliz cumpleaños.\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:6433
     old "Valentine's Day colors"
@@ -9987,7 +9987,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6968
     old " All the roses in the world,\n They grow and bloom into something beautiful.\n Just as our relationship will.\n Every day,\n We grow ever closer,\n Ever stronger,\n Ever more beautiful~\n\n And though roses have thorns,\n They don’t undermine their loveliness,\n They defend them,\n They make them stronger.\n And of all the roses in the world,\n Even on this most romantic holiday,\n None could ever replace {size=+7}my{/size} special rose~\n\n Forever your Valentine,\n Monika\n"
-    new "  Todas las rosas del mundo,\n Crecen y florecen en algo hermoso.\n Tal como lo hará nuestra relación.\n Cada día,\n Estamos cada vez más cerca,\n Cada vez más fuertes,\n Cada vez más hermosos~\n\n Y aunque las rosas tienen espinas,\n No les quitan encanto,\n Las defienden,\n Las hacen más fuertes.\n Y de todas las rosas del mundo,\n Incluso en esta fiesta tan romántica,\n Ninguna podría reemplazar jamás a {size=+7}mi{/size} rosa especial~\n\n Siempre tu Valentín,\n Monika\n"
+    new "  Todas las rosas del mundo,\n Crecen y florecen en algo hermoso.\n Tal como lo hará nuestra relación.\n Cada día,\n Estamos cada vez más cerca,\n Cada vez más fuertes,\n Cada vez más hermos[end_letter_gender]s~\n\n Y aunque las rosas tienen espinas,\n No les quitan encanto,\n Las defienden,\n Las hacen más fuertes.\n Y de todas las rosas del mundo,\n Incluso en esta fiesta tan romántica,\n Ninguna podría reemplazar jamás a {size=+7}mi{/size} rosa especial~\n\n Siempre tu Valentín,\n Monika\n"
 
     # game/script-holidays.rpy:6995
     old "Sweetest"

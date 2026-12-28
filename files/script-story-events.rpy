@@ -753,7 +753,7 @@ translate spanish birthdate_set_3c7b7064:
 translate spanish birthdate_set_78f441bb:
 
     # m 1tsu "I guess we really are meant to be together, ehehe..."
-    m 1tsu "Supongo que está claro que estamos hechos el uno para el otro, je, je, je..."
+    m 1tsu "Supongo que está claro que estamos hech[end_letter_gender]s para estar junt[end_letter_gender]s, je, je, je..."
 
 # game/script-story-events.rpy:852
 translate spanish birthdate_set_bcad49b0:
@@ -1173,7 +1173,7 @@ translate spanish mas_unlock_piano_1ff826ee:
 translate spanish mas_unlock_piano_c22de94d:
 
     # m 2eua "I've finally added a piano to the room for us to use, [player]."
-    m 2eua "Por fin he puesto un piano en la habitación para nosotros, [player]."
+    m 2eua "Por fin he puesto un piano en la habitación para nosotr[end_letter_gender]s, [player]."
 
 # game/script-story-events.rpy:1046
 translate spanish mas_unlock_piano_d35ddca5:

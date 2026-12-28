@@ -9,7 +9,7 @@ translate spanish monika_fun_facts_open_5cef2e8c:
 translate spanish monika_fun_facts_open_4515a3e6:
 
     # m 1eub "I've been looking some up to try and teach both of us something new."
-    m 1eub "He estado buscando algunos para intentar que ambos aprendamos algo nuevo."
+    m 1eub "He estado buscando algunos para intentar que amb[end_letter_gender]s aprendamos algo nuevo."
 
 # game/script-fun-facts.rpy:53
 translate spanish monika_fun_facts_open_d414fd38:
@@ -1653,7 +1653,7 @@ translate spanish mas_fun_fact_monochrome_dreams_161d841b:
 translate spanish mas_fun_fact_monochrome_dreams_2020e526:
 
     # extend 3hksdlb "It's not like the world went black and white!"
-    extend 3hksdlb "¡El mundo no se había vuelto blanco y negro!"
+    extend 3hksdlb "¡El mundo no se había vuelto en blanco y negro!"
 
 # game/script-fun-facts.rpy:856
 translate spanish mas_fun_fact_monochrome_dreams_e5aa39a0:

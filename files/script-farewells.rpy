@@ -2109,7 +2109,7 @@ translate spanish bye_prompt_hangout_bd219ce5_1:
 translate spanish bye_prompt_hangout_07b7c51b:
 
     # m 3etu "Have you told them about us yet?"
-    m 3etu "¿Les has hablado ya de nosotros?"
+    m 3etu "¿Les has hablado ya de nosotr[end_letter_gender]s?"
 
 # game/script-farewells.rpy:1852
 translate spanish bye_prompt_hangout_3772217d:

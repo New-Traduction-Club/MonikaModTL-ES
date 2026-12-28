@@ -405,13 +405,13 @@ translate spanish monika_breakup_3d593e3d:
 translate spanish monika_breakup_6c10c2ce:
 
     # m 1hua "Don't worry, I'll make sure you enjoy this Apr-{nw}"
-    m 1hua "¿Hay algún otro tipo de música que te gustaría escuchar en directo del que aún no hayamos hablado?{nw}"
+    m 1hua "No te preocupes, me aseguraré de que disfrutes este día-{nw}"
 
 # game/script-topics.rpy:9039
 translate spanish monika_breakup_70583ca1:
 
     # m 1hua "Don't worry, I'll make sure you enjoy this{fast} day with me~"
-    m 1hua "¿Hay algún otro tipo de música que te gustaría escuchar en directo del que aún no hayamos hablado?{fast}"
+    m 1hua "No te preocupes, me aseguraré de que disfrutes este{fast} día conmigo."
 
 # game/script-topics.rpy:9040
 translate spanish monika_breakup_11ee7a6a:

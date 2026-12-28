@@ -591,7 +591,7 @@ translate spanish monika_fireworks_3fd77b02:
 translate spanish monika_fireworks_35c8ef3a:
 
     # m 5hublu "Then maybe we could share a festive snack, snuggling together on a picnic blanket~"
-    m 5hublu "Luego, quizá podríamos compartir un aperitivo, acurrucados en una manta de pícnic."
+    m 5hublu "Luego, quizá podríamos compartir un aperitivo, acurrucad[end_letter_gender]s en una manta de pícnic."
 
 # game/script-topics.rpy:18626
 translate spanish monika_fireworks_cd4ea06c:
@@ -957,7 +957,7 @@ translate spanish monika_zodiac_starsign_7efb9547:
 translate spanish monika_zodiac_starsign_98d92640:
 
     # extend 1eublu "I'd never let any silly old stars come between us."
-    extend 1eublu "nunca dejaría que unas viejas estrellas tontas se interpusieran entre nosotros."
+    extend 1eublu "nunca dejaría que unas viejas estrellas tontas se interpusieran entre nosotr[end_letter_gender]s."
 
 # game/script-topics.rpy:18803
 translate spanish monika_tragic_hero_cc6663cf:

@@ -801,7 +801,7 @@ translate spanish monika_players_friends_feels_lonely_ask_f4909ffd:
 translate spanish monika_players_friends_feels_lonely_ask_d1957a4f:
 
     # m 1dkbsa "It would be so romantic to be just us..."
-    m 1dkbsa "Sería muy romántico estar solo los dos..."
+    m 1dkbsa "Sería muy romántico estar solo l[end_letter_gender]s dos..."
 
 # game/script-topics.rpy:11921
 translate spanish monika_players_friends_feels_lonely_ask_334b64ac:
@@ -879,7 +879,7 @@ translate spanish monika_players_friends_feels_lonely_ask_d3bab3c0:
 translate spanish monika_players_friends_feels_lonely_ask_613d1303:
 
     # m 5eubfu "As always though, I don't mind it being just us."
-    m 5eubfu "Aunque, como siempre, no me importa que seamos solo nosotros dos."
+    m 5eubfu "Aunque, como siempre, no me importa que seamos solo nosotr[end_letter_gender]s dos."
 
 # game/script-topics.rpy:11954
 translate spanish monika_players_friends_feels_lonely_ask_90c3d395:

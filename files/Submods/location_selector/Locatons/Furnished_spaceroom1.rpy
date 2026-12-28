@@ -512,7 +512,7 @@ translate spanish monika_gotomonika_override_293e930b_1:
 translate spanish monika_gotomonika_override_70dfae49_1:
 
     # m 2dkd "...leaving the both of us completely alone."
-    m 2dkd "quedando ambos en la más absoluta soledad."
+    m 2dkd "quedando amb[end_letter_gender]s en la más absoluta soledad."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:511
 translate spanish monika_gotomonika_override_4f9e186f_1:

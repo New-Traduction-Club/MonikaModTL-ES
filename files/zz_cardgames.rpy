@@ -477,7 +477,7 @@ translate spanish monika_explain_nou_rules_6a6dccef:
 translate spanish monika_explain_nou_rules_10a7b1e4:
 
     # m "Then we play more rounds until one of us reaches the goal - [mas_nou.get_house_rule('points_to_win')] points."
-    m "Luego jugamos más rondas hasta que uno de nosotros alcance el objetivo: [mas_nou.get_house_rule('points_to_win')] puntos."
+    m "Luego jugamos más rondas hasta que un[end_letter_gender] de nosotr[end_letter_gender]s alcance el objetivo: [mas_nou.get_house_rule('points_to_win')] puntos."
 
 # game/zz_cardgames.rpy:4343
 translate spanish monika_explain_nou_rules_4b3538d4:
@@ -525,7 +525,7 @@ translate spanish monika_explain_nou_rules_bfdea9c3:
 translate spanish monika_explain_nou_rules_b927e9c5:
 
     # m 1eua "If one of us forgot to say 'NOU,' the other can {i}remind{/i} them. That will make the unlucky person draw 2 more cards."
-    m 1eua "Si uno de los dos se olvida de decir '¡NOU!', el otro puede recordárselo. Eso hará que quien se despiste robe 2 cartas más."
+    m 1eua "Si un[end_letter_gender] de l[end_letter_gender]s dos se olvida de decir '¡NOU!', l[end_letter_gender] otr[end_letter_gender] puede recordárselo. Eso hará que quien se despiste robe 2 cartas más."
 
 # game/zz_cardgames.rpy:4354
 translate spanish monika_explain_nou_rules_723caba0:
@@ -2291,7 +2291,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:459
     old "Ehehe~ I thought this was a simple game between lovers, not a competition..."
-    new "Je, je, je. Creía que era una simple partida entre novios, no una competición..."
+    new "Je, je, je. Creía que era una simple partida entre novi[end_letter_gender]s, no una competición..."
 
     # game/zz_cardgames.rpy:459
     old "Guess I was wrong~"

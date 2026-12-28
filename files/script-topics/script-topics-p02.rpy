@@ -1215,7 +1215,7 @@ translate spanish monika_middleschool_3b17743f:
 translate spanish monika_middleschool_e7aad35f:
 
     # m 4hua "We just need to enjoy the present and not think about the past!"
-    m 4hua "¡Tenemos que vivir el presente y no quedarnos anclados en el pasado!"
+    m 4hua "¡Tenemos que vivir el presente y no quedarnos anclad[end_letter_gender]s en el pasado!"
 
 # game/script-topics.rpy:1846
 translate spanish monika_middleschool_dcdbb5ef:

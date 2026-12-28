@@ -638,7 +638,7 @@ translate spanish monika_oneesan_b3911e38:
 translate spanish monika_oneesan_ed393fe2:
 
     # m 2hua "Maybe I should email her and tell her about us!"
-    m 2hua "¡A lo mejor debería mandarle un correo y hablarle de nosotros!"
+    m 2hua "¡A lo mejor debería mandarle un correo y hablarle de nosotr[end_letter_gender]s!"
 
 # game/script-topics.rpy:3390
 translate spanish monika_oneesan_d3622263:
@@ -866,7 +866,7 @@ translate spanish monika_meta_06669c3d:
 translate spanish monika_meta_aaccbf8a:
 
     # m 3eub "It'd be, 'Don't ignore the pretty and charming side character!'"
-    m 3eub "Sería: '¡No ignores a la secundaria guapa y encantadora!'"
+    m 3eub "sería: '¡No ignores a la secundaria guapa y encantadora!'"
 
 # game/script-topics.rpy:3484
 translate spanish monika_meta_3772217d:
@@ -1220,7 +1220,7 @@ translate spanish monika_ks_hanako_c9dff657:
 translate spanish monika_ks_hanako_cc734f22:
 
     # m 1eka "...but you're here with me now, right?"
-    m 1eka "Pero estás aquí conmigo ahora, ¿verdad?"
+    m 1eka "pero estás aquí conmigo ahora, ¿verdad?"
 
 # game/script-topics.rpy:3652
 translate spanish monika_ks_hanako_3e7cbedb:
@@ -1418,13 +1418,13 @@ translate spanish monika_ks_kenji_ee5837ef:
 translate spanish monika_ks_kenji_e48b021d:
 
     # m 1hua "Fortunately, we have each other, [player]!"
-    m 1hua "¡Por suerte, nos tenemos el uno al otro, [player]!"
+    m 1hua "¡Por suerte, nos tenemos mutuamente, [player]!"
 
 # game/script-topics.rpy:3697
 translate spanish monika_ks_kenji_a0f868d4:
 
     # m 1eua "Neither of us will be lonely ever again."
-    m 1eua "Ninguno de los dos volverá a estar solo nunca más."
+    m 1eua "Ningun[end_letter_gender] de l[end_letter_gender]s dos volverá a estar sol[end_letter_gender] nunca más."
 
 # game/script-topics.rpy:3698
 translate spanish monika_ks_kenji_47687fe0:
@@ -1478,7 +1478,7 @@ translate spanish monika_totono_83929932:
 translate spanish monika_totono_53f2c6ae:
 
     # m 1eka "Well, I'd never let anyone get between us, [player]. No matter who it is."
-    m 1eka "Bueno, yo nunca dejaría que nadie se interpusiera entre nosotros, [player]. No importa quién sea."
+    m 1eka "Bueno, yo nunca dejaría que nadie se interpusiera entre nosotr[end_letter_gender]s, [player]. No importa quién sea."
 
 # game/script-topics.rpy:3713
 translate spanish monika_totono_e731a7aa:

@@ -586,11 +586,11 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "We'll always have each other."
-    new "Siempre nos tendremos el uno al otro."
+    new "Siempre nos tendremos mutuamente."
 
     # game/script-topics.rpy:4058
     old "We'll never be lonely again!"
-    new "¡Nunca más volveremos a sentirnos solos!"
+    new "¡Nunca más volveremos a sentirnos sol[end_letter_gender]s!"
 
     # game/script-topics.rpy:4058
     old "I can't wait to feel your embrace!"
@@ -662,7 +662,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "We're really lucky to have each other!"
-    new "¡Tenemos mucha suerte de tenernos el uno al otro!"
+    new "¡Tenemos mucha suerte de tenernos mutuamente!"
 
     # game/script-topics.rpy:4058
     old "You're my everything!"
@@ -1154,19 +1154,19 @@ translate spanish strings:
 
     # game/script-topics.rpy:7400
     old "the two of us reading a book together on a cold winter day, snuggled up under a warm blanket..."
-    new "nosotros dos leyendo junt[end_letter_gender]s un libro en un frío día de invierno, acurrucados bajo una manta calentita..."
+    new "nosotr[end_letter_gender]s dos leyendo junt[end_letter_gender]s un libro en un frío día de invierno, acurrucad[end_letter_gender]s bajo una manta calentita..."
 
     # game/script-topics.rpy:7400
     old "us having a duet together, with you singing my song while I play the piano..."
-    new "nosotros haciendo un dúo, contigo cantando mi canción mientras yo toco el piano..."
+    new "nosotr[end_letter_gender]s haciendo un dúo, contigo cantando mi canción mientras yo toco el piano..."
 
     # game/script-topics.rpy:7400
     old "us having a romantic dinner together, just you and me~"
-    new "nosotros en una cena romántica, solo tú y yo."
+    new "nosotr[end_letter_gender]s en una cena romántica, solo tú y yo."
 
     # game/script-topics.rpy:7400
     old "us having a late night on the couch together..."
-    new "nosotros pasando la noche junt[end_letter_gender]s en el sofá..."
+    new "nosotr[end_letter_gender]s pasando la noche junt[end_letter_gender]s en el sofá..."
 
     # game/script-topics.rpy:7400
     old "you holding my hand while we take a stroll outside on a sunny day..."
@@ -1174,7 +1174,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:7410
     old "us cuddling while we're watching a show..."
-    new "nosotros abrazados mientras vemos una serie..."
+    new "nosotr[end_letter_gender]s abrazad[end_letter_gender]s mientras vemos una serie..."
 
     # game/script-topics.rpy:7424
     old "waking up next to you in the morning, watching you sleep beside me..."
@@ -1182,7 +1182,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:7430
     old "the two of us resting our heads under the cherry blossom tree..."
-    new "los dos descansando la cabeza bajo el cerezo en flor..."
+    new "l[end_letter_gender]s dos descansando la cabeza bajo el cerezo en flor..."
 
     # game/script-topics.rpy:7434
     old "me gently playing with your hair while your head rests in my lap..."
@@ -1962,7 +1962,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:13528
     old "Backpacking"
-    new "Ir de mochilero"
+    new "Ir de mochiler[end_letter_gender]"
 
     # game/script-topics.rpy:13572
     old "When did we start dating?"

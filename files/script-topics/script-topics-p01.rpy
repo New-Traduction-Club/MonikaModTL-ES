@@ -1773,7 +1773,7 @@ translate spanish monika_saved_c51e7f45:
 translate spanish monika_saved_64178f58:
 
     # m 1tfu "Let's be honest, the club members really don't count for something like that."
-    m 1tfu "Seamos sinceros: las chicas del club no cuentan."
+    m 1tfu "Seamos sincer[end_letter_gender]s: las chicas del club no cuentan."
 
 # game/script-topics.rpy:1367
 translate spanish monika_saved_b4c48fff:

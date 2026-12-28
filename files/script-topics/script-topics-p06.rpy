@@ -1035,7 +1035,7 @@ translate spanish monika_nsfw_c0cb1c3a:
 translate spanish monika_nsfw_b4a84981:
 
     # m 1tsbsa "Well, just keep it a secret between us, okay?"
-    m 1tsbsa "Bueno, mantenlo en secreto entre nosotros, ¿vale?"
+    m 1tsbsa "Bueno, mantenlo en secreto entre nosotr[end_letter_gender]s, ¿vale?"
 
 # game/script-topics.rpy:5252
 translate spanish monika_nsfw_d85a74e1:
@@ -1299,7 +1299,7 @@ translate spanish monika_impression_b484d128:
 translate spanish monika_impression_93e6ea4e:
 
     # m 1eua "Maybe when I get better at programming, I'll make a kitchen here. That way, you can share some recipes that you want me to make for us."
-    m 1eua "Tal vez cuando mejore en programación haga una cocina aquí. Así podrás pasarme recetas que quieras que prepare para nosotros."
+    m 1eua "Tal vez cuando mejore en programación haga una cocina aquí. Así podrás pasarme recetas que quieras que prepare para nosotr[end_letter_gender]s."
 
 # game/script-topics.rpy:5333
 translate spanish monika_impression_21d693fb:
@@ -1731,7 +1731,7 @@ translate spanish monika_eternity_065875c3:
 translate spanish monika_eternity_9ca3a64f:
 
     # m 1ekbsa "Even in the worst case, I know we'll always be right by each other's side..."
-    m 1ekbsa "Incluso en el peor de los casos, sé que siempre estaremos el uno al lado del otro..."
+    m 1ekbsa "Incluso en el peor de los casos, sé que siempre estaremos lado a lado..."
 
 # game/script-topics.rpy:5475
 translate spanish monika_eternity_59e4ddf3:

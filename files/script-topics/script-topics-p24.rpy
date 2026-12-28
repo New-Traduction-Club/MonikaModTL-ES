@@ -381,13 +381,13 @@ translate spanish monika_stargazing_fe57ca01:
 translate spanish monika_stargazing_555232df:
 
     # m 6dubsa "Picture it...{w=0.2}just the two of us, lying in a calm field watching the stars..."
-    m 6dubsa "Imagínatelo...{w=0.2} solo tú y yo, tumbados en un campo tranquilo mirando las estrellas..."
+    m 6dubsa "Imagínatelo...{w=0.2} solo tú y yo, tumbad[end_letter_gender]s en un campo tranquilo mirando las estrellas..."
 
 # game/script-topics.rpy:17868
 translate spanish monika_stargazing_adfb3308:
 
     # m 6dubsu "...holding each other close, pointing out constellations or making our own..."
-    m 6dubsu "abrazados, señalando constelaciones o inventándonos las nuestras..."
+    m 6dubsu "abrazad[end_letter_gender]s, señalando constelaciones o inventándonos las nuestras..."
 
 # game/script-topics.rpy:17869
 translate spanish monika_stargazing_ccefc2c6:
@@ -723,7 +723,7 @@ translate spanish monika_boyfriend_gossip_d63e90e8:
 translate spanish monika_boyfriend_gossip_ab0f4de8:
 
     # m 7esc "Even if such a character would have existed, we both know it wouldn't have changed a single thing."
-    m 7esc "Incluso si hubiera existido un personaje así, los dos sabemos que no habría cambiado absolutamente nada."
+    m 7esc "Incluso si hubiera existido un personaje así, l[end_letter_gender]s dos sabemos que no habría cambiado absolutamente nada."
 
 # game/script-topics.rpy:17978
 translate spanish monika_boyfriend_gossip_cf2f0670:
@@ -1413,7 +1413,7 @@ translate spanish monika_mc_is_gone_1cf5b788:
 translate spanish monika_mc_is_gone_bddb99c2:
 
     # m 2euc "By the time the two of us got to this room, he was essentially {i}gone{/i}."
-    m 2euc "Para cuando nosotros dos llegamos a esta habitación, él prácticamente había desaparecido."
+    m 2euc "Para cuando nosotr[end_letter_gender]s dos llegamos a esta habitación, él prácticamente había desaparecido."
 
 # game/script-topics.rpy:18233
 translate spanish monika_mc_is_gone_596e62c3:

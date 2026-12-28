@@ -543,7 +543,7 @@ translate spanish mas_affection_upsetwarn_a3aae593:
 translate spanish mas_affection_upsetwarn_292614b5:
 
     # m 1eka "I hope there's nothing wrong between us, [player]."
-    m 1eka "Espero que no esté pasando nada malo entre nosotros, [player]."
+    m 1eka "Espero que no esté pasando nada malo entre nosotr[end_letter_gender]s, [player]."
 
 # game/script-affection.rpy:3183
 translate spanish mas_affection_happynotif_16c705f2:
@@ -675,7 +675,7 @@ translate spanish monika_every_rose_565ae871:
 translate spanish monika_every_rose_09a284e4:
 
     # m 2rkc "It's almost like a rift has formed between us...{w=0.2}{nw}"
-    m 2rkc "Es casi como si se hubiera formado un muro entre nosotros... {w=0.2}{nw}"
+    m 2rkc "Es casi como si se hubiera formado un muro entre nosotr[end_letter_gender]s... {w=0.2}{nw}"
 
 # game/script-affection.rpy:3227
 translate spanish monika_every_rose_cf4da6b1:

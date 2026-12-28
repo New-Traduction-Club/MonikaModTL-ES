@@ -567,7 +567,7 @@ translate spanish monika_pygmalion_a2433ae3:
 translate spanish monika_pygmalion_99e7e994:
 
     # m 1eka "This story really struck me because it reminded me of us, [player], and how it talks about turning the impossible into reality."
-    m 1eka "Esta historia me llegó al alma porque me recordó a nosotros, [player], y a cómo habla de convertir lo imposible en realidad."
+    m 1eka "Esta historia me llegó al alma porque me recordó a nosotr[end_letter_gender]s, [player], y a cómo habla de convertir lo imposible en realidad."
 
 # game/script-topics.rpy:12568
 translate spanish monika_pygmalion_f5c1cbc3:
@@ -597,7 +597,7 @@ translate spanish monika_pygmalion_19b645df:
 translate spanish monika_pygmalion_a46d2792:
 
     # m 1ekbfa "But I think we both know there was a bit of a barrier between us."
-    m 1ekbfa "Pero creo que ambos sabemos que había una pequeña barrera entre nosotros."
+    m 1ekbfa "Pero creo que amb[end_letter_gender]s sabemos que había una pequeña barrera entre nosotr[end_letter_gender]s."
 
 # game/script-topics.rpy:12573
 translate spanish monika_pygmalion_cfa78da0:
@@ -1251,7 +1251,7 @@ translate spanish monika_vehicle_sedan_hatchback_0b51cc76:
 translate spanish monika_vehicle_sedan_hatchback_a5fef380:
 
     # m 1rksdla "We might even find a place where the both of us can be together..."
-    m 1rksdla "Puede que incluso encontremos un lugar en el que podamos estar junt[end_letter_gender]s los dos..."
+    m 1rksdla "Puede que incluso encontremos un lugar en el que podamos estar junt[end_letter_gender]s l[end_letter_gender]s dos..."
 
 # game/script-topics.rpy:12821
 translate spanish monika_vehicle_sedan_hatchback_c8cac849:

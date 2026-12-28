@@ -525,7 +525,7 @@ translate spanish mas_mood_tired_8c5804ca:
 translate spanish mas_mood_tired_c40ff672:
 
     # m 3eka "So do us both a favor and get to bed as soon as you can, [player]."
-    m 3eka "Así que haznos un favor a los dos y vete a la cama en cuanto puedas, [player]."
+    m 3eka "Así que haznos un favor a l[end_letter_gender]s dos y vete a la cama en cuanto puedas, [player]."
 
 # game/script-moods.rpy:315
 translate spanish mas_mood_tired_84d951d5:
