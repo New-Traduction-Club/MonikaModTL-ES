@@ -2997,7 +2997,7 @@ translate spanish mas_covid19_d14df0b7:
 translate spanish mas_covid19_08cdda80:
 
     # m 2ekd "Do you have any orders to stay at home where you live?{nw}"
-    m 2ekd "¿Donde vives hay orden de quedarse en casa?{nw}"
+    m 2ekd "Donde vives, ¿hay orden de quedarse en casa?{nw}"
 
 # game/script-story-events.rpy:2535
 translate spanish mas_covid19_392a4479:

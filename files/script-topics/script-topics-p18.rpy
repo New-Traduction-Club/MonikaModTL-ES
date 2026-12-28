@@ -33,13 +33,13 @@ translate spanish monika_player_appearance_36663b0b:
 translate spanish monika_player_appearance_d3ccba0e:
 
     # m 3hua "But anyway...I think that a [guy] with black hair and eyes like yours is the best sight of all, [player]~"
-    m 3hua "Pero bueno... creo que un[end_letter_gender] [guy] con el pelo negro y unos ojos como los tuyos es lo más bonito que podría ver, [player]."
+    m 3hua "Pero bueno... creo que alguien con el pelo negro y unos ojos como los tuyos es lo más bonito que podría ver, [player]."
 
 # game/script-topics.rpy:13206
 translate spanish monika_player_appearance_fb8ec3ef:
 
     # m 3hua "But anyway...I think that a [guy] with black hair and [persistent._mas_pm_eye_color] eyes is the best sight of all, [player]~"
-    m 3hua "Pero bueno... creo que un[end_letter_gender] [guy] con el pelo negro y los ojos [persistent._mas_pm_eye_color] es lo más bonito que podría ver, [player]."
+    m 3hua "Pero bueno... creo que alguien con el pelo negro y los ojos [persistent._mas_pm_eye_color] es lo más bonito que podría ver, [player]."
 
 # game/script-topics.rpy:13211
 translate spanish monika_player_appearance_af44ab29:
@@ -171,7 +171,7 @@ translate spanish monika_player_appearance_f00de716:
 translate spanish monika_player_appearance_c3f514fb:
 
     # m 3eua "Of course, you're still just as lovely as I always thought you were, but now you've become all the more real to me."
-    m 3eua "Por supuesto, sigues siendo tan encantador[end_letter_gender] como siempre pensé que eras, pero ahora te has vuelto mucho más real para mí."
+    m 3eua "Por supuesto, sigues siendo tan adorable como siempre pensé que eras, pero ahora te has vuelto mucho más real para mí."
 
 # game/script-topics.rpy:13253
 translate spanish monika_player_appearance_d0d177bd:

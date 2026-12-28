@@ -237,7 +237,7 @@ translate spanish mas_story_grasshoper_a144ad1d:
 translate spanish mas_story_grasshoper_c52e6dcb:
 
     # m 1hfb "'Why bother about winter?' said the Grasshopper; 'we have plenty of food now!'"
-    m 1hfb "'¿Preocuparme por el invierno?', dijo la Cigarra. '¡Si ahora tenemos comida de sobra!'."
+    m 1hfb "'¿Preocuparme por el invierno?', dijo la Cigarra. '¡Si ahora tenemos comida de sobra!'"
 
 # game/script-stories.rpy:450
 translate spanish mas_story_grasshoper_7950a284:
@@ -465,7 +465,7 @@ translate spanish mas_story_fisherman_1c68e4aa:
 translate spanish mas_story_fisherman_fb8e97c9:
 
     # m 3ekd "'Please spare me, Mr. Fisherman! I am so small it is not worthwhile to carry me home. When I am bigger, I shall make you a much better meal!'"
-    m 3ekd "'¡Por favor, perdóneme la vida, señor Pescador! Soy tan pequeño que no merece la pena llevarme a casa. ¡Cuando crezca, le serviré de comida mucho mejor!'."
+    m 3ekd "'¡Por favor, perdóneme la vida, señor Pescador! Soy tan pequeño que no merece la pena llevarme a casa. ¡Cuando crezca, le serviré de comida mucho mejor!'"
 
 # game/script-stories.rpy:552
 translate spanish mas_story_fisherman_21a4f3fa:
@@ -513,13 +513,13 @@ translate spanish mas_story_ravel_a67c32ee:
 translate spanish mas_story_ravel_5a73c669:
 
     # m 1tfu "She grinned toothlessly and with a cackle, spoke: 'Now your {i}third{/i} wish. What will it be?'"
-    m 1tfu "Ella sonrió con la boca desdentada y, con una carcajada, habló: 'Ahora tu tercer deseo. ¿Cuál será?'."
+    m 1tfu "Ella sonrió con la boca desdentada y, con una carcajada, habló: 'Ahora tu tercer deseo. ¿Cuál será?'"
 
 # game/script-stories.rpy:576
 translate spanish mas_story_ravel_9f6d1c05:
 
     # m 3eud "'Third wish?' The man was baffled. 'How can it be a third wish if I haven't had a first and second wish?'"
-    m 3eud "'¿Tercer deseo?' El hombre estaba desconcertado. '¿Cómo va a ser el tercero si no he pedido ni el primero ni el segundo?'."
+    m 3eud "'¿Tercer deseo?' El hombre estaba desconcertado. '¿Cómo va a ser el tercero si no he pedido ni el primero ni el segundo?'"
 
 # game/script-stories.rpy:577
 translate spanish mas_story_ravel_161a8c60:
@@ -1917,7 +1917,7 @@ translate spanish mas_story_friend_5206f676:
 translate spanish mas_story_friend_5922914e:
 
     # m 3eud "The friend who had slapped and saved his best friend asked him,{w=0.1} 'After I hurt you, you wrote in the sand and now, you write on a stone, why?'"
-    m 3eud "El amigo que le había dado la bofetada y luego lo había salvado le preguntó,{w=0.1} 'Después de hacerte daño, escribiste en la arena, y ahora escribes en una piedra. ¿Por qué?'."
+    m 3eud "El amigo que le había dado la bofetada y luego lo había salvado le preguntó,{w=0.1} 'Después de hacerte daño, escribiste en la arena, y ahora escribes en una piedra. ¿Por qué?'"
 
 # game/script-stories.rpy:963
 translate spanish mas_story_friend_7e9713a6:
@@ -2871,7 +2871,7 @@ translate spanish mas_scary_story_mujina_cb5fe030:
 translate spanish mas_scary_story_mujina_4972fe4c:
 
     # m 2tub "The salesman responded, 'Oh, you mean like this?'"
-    m 2tub "El vendedor respondió: 'Ah, ¿te refieres a esto?'."
+    m 2tub "El vendedor respondió: 'Ah, ¿te refieres a esto?'"
 
 # game/script-stories.rpy:1269
 translate spanish mas_scary_story_mujina_78c38ea8:

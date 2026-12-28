@@ -153,7 +153,7 @@ translate spanish monika_change_nou_house_rules_menu_loop_d40ce0dd:
 translate spanish monika_change_nou_house_rules_menu_loop_513fbb20:
 
     # m 1eua "That also applies to {i}Wild Draw Four{/i}'s, since you use {i}Draw Two{/i}'s to reflect them."
-    m 1eua "Eso también se aplica a los {i}Comodín Roba Cuatro{/i}, ya que usas los {i}Roba Dos{/i} para contrarrestarlos."
+    m 1eua "Eso también se aplica a los {i}Comodines Roba Cuatro{/i}, ya que usas los {i}Roba Dos{/i} para contrarrestarlos."
 
 # game/zz_cardgames.rpy:4135
 translate spanish monika_change_nou_house_rules_menu_loop_e4032892:
@@ -201,7 +201,7 @@ translate spanish monika_change_nou_house_rules_menu_loop_b3fcbed8:
 translate spanish monika_change_nou_house_rules_menu_loop_07ffc227:
 
     # m 3eub "It allows to reflect {i}Wild Draw Four{/i}'s and {i}Draw Two{/i}'s using a {i}Wild Draw Four{/i}."
-    m 3eub "Permite contrarrestar los {i}Comodín Roba Cuatro{/i} y los {i}Roba Dos{/i} usando un {i}Comodín Roba Cuatro{/i}."
+    m 3eub "Permite contrarrestar los {i}Comodines Roba Cuatro{/i} y los {i}Roba Dos{/i} usando un {i}Comodín Roba Cuatro{/i}."
 
 # game/zz_cardgames.rpy:4143
 translate spanish monika_change_nou_house_rules_menu_loop_4b0bda3a:
@@ -2047,11 +2047,11 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:284
     old "Sounds like a certain someone forgot to yell 'NOU'~"
-    new "Parece que cierta personita se olvidó de gritar '¡NOU!'."
+    new "Parece que cierta personita se olvidó de gritar '¡NOU!'"
 
     # game/zz_cardgames.rpy:284
     old "Looks like you'll be taking 2 cards for not saying 'NOU'~"
-    new "Parece que te vas a llevar 2 cartas por no decir '¡NOU!'."
+    new "Parece que te vas a llevar 2 cartas por no decir '¡NOU!'"
 
     # game/zz_cardgames.rpy:284
     old "I caught you! You didn't say 'NOU'!"

@@ -591,7 +591,7 @@ translate spanish monika_giving_criticism_348631fb:
 translate spanish monika_giving_criticism_9570dded:
 
     # m 3eud "Consequently, you don't have to be an expert to criticize something."
-    m 3eud "Por lo tanto, no tienes que ser un[end_letter_gender] expert[end_letter_gender] para criticar algo."
+    m 3eud "Por lo tanto, no tienes que ser expert[end_letter_gender] para criticar algo."
 
 # game/script-topics.rpy:17942
 translate spanish monika_giving_criticism_0f655240:

@@ -3147,7 +3147,7 @@ translate spanish mas_d25_spider_tinsel_1099e742:
 translate spanish mas_d25_spider_tinsel_6904227b:
 
     # m "They went to their mother and woke her up, exclaiming, 'Mother! You have to come see the Christmas tree! It's so beautiful!'"
-    m "Fueron a ver a su madre y la despertaron exclamando: '¡Madre! ¡Tienes que venir a ver el árbol de Navidad! ¡Es precioso!'."
+    m "Fueron a ver a su madre y la despertaron exclamando: '¡Madre! ¡Tienes que venir a ver el árbol de Navidad! ¡Es precioso!'"
 
 # game/script-holidays.rpy:3558
 translate spanish mas_d25_spider_tinsel_066134ad:

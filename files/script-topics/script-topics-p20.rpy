@@ -207,7 +207,7 @@ translate spanish monika_enjoyingspring_61037e2b:
 translate spanish monika_enjoyingspring_31326fcd:
 
     # m 1hub "It's like the plants are waking up and saying, 'Hello world!' Ahaha~"
-    m 1hub "Es como si las plantas se despertaran y dijeran: '¡Hola, mundo!'. Ja, ja, ja."
+    m 1hub "Es como si las plantas se despertaran y dijeran: '¡Hola, mundo!' Ja, ja, ja."
 
 # game/script-topics.rpy:15160
 translate spanish monika_enjoyingspring_62ea43ce:

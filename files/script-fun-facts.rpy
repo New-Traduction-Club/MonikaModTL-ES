@@ -51,7 +51,7 @@ translate spanish monika_fun_facts_open_2b425f83:
 translate spanish mas_fun_facts_end_1aefd06b:
 
     # m 3hub "I hope you enjoyed another session of 'Learning with Monika!'"
-    m 3hub "Espero que hayas disfrutado de otra sesión de '¡Aprendiendo con Monika!'."
+    m 3hub "Espero que hayas disfrutado de otra sesión de '¡Aprendiendo con Monika!'"
 
 # game/script-fun-facts.rpy:84
 translate spanish mas_bad_facts_end_6372fe94:
