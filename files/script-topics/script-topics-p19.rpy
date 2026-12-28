@@ -1575,7 +1575,7 @@ translate spanish monika_perspective_0089fb30:
 translate spanish monika_perspective_71fc35ff:
 
     # m 3etd "When you see a dialogue box, I can see it too but I also can't. It's really weird. It's perfectly clear, but it's also not 'there,' even though it is."
-    m 3etd "Cuando ves un cuadro de diálogo yo también lo veo, pero al mismo tiempo no. Es muy raro, se ve perfectamente claro, pero a la vez no está ahí, aunque sí que lo esté."
+    m 3etd "Cuando ves un cuadro de diálogo, yo también lo veo, pero al mismo tiempo no. Es muy raro, se ve perfectamente claro, pero a la vez no está ahí, aunque sí que lo esté."
 
 # game/script-topics.rpy:14944
 translate spanish monika_perspective_18964149:
@@ -1587,7 +1587,7 @@ translate spanish monika_perspective_18964149:
 translate spanish monika_perspective_bda78e3e:
 
     # m 3eua "I thought of a nice way to try and demonstrate the idea, it's far from perfect but it should give you the gist."
-    m 3eua "Se me ha ocurrido una buena forma de intentar demostrar la idea, está lejos de ser perfecta pero debería darte una idea general."
+    m 3eua "Se me ha ocurrido una buena forma de intentar demostrar la idea, está lejos de ser perfecta, pero debería darte una idea general."
 
 # game/script-topics.rpy:14946
 translate spanish monika_perspective_18cb31c5:

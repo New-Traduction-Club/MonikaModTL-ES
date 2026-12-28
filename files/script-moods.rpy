@@ -1521,7 +1521,7 @@ translate spanish mas_mood_lazy_7ca650d2:
 translate spanish mas_mood_lazy_c4d7b69d:
 
     # m 2tubfu "Lucky for you, I can't exactly do that yet."
-    m 2tubfu "Por suerte para ti, todavía no puedo hacer eso del todo."
+    m 2tubfu "Por suerte para ti, todavía no puedo hacer eso."
 
 # game/script-moods.rpy:597
 translate spanish mas_mood_lazy_434ba5d3:

@@ -1761,7 +1761,7 @@ translate spanish monika_grad_speech_05471d66:
 translate spanish monika_grad_speech_90bb1887:
 
     # m 2euc "{w=0.2}However,{w=0.7} even if we think that we're still at the bottom of the well of life,{w=0.3} with all that we've learned,{w=0.3} all that we're still going to learn,{w=0.3} and all the dedication we can put in just to achieve our dreams...{w=0.6}{nw}"
-    m 2euc "{w=0.2}Sin embargo,{w=0.7} incluso si pensamos que todavía estamos en el fondo del pozo de la vida,{w=0.3} con todo lo que hemos aprendido,{w=0.3} todo lo que nos queda por aprender,{w=0.3} y toda la dedicación que podemos poner para alcanzar nuestros sueños... {w=0.6}{nw}"
+    m 2euc "{w=0.2}Sin embargo,{w=0.7} incluso si pensamos que todavía estamos en el fondo del pozo de la vida,{w=0.3} con todo lo que hemos aprendido,{w=0.3} todo lo que nos queda por aprender{w=0.3} y toda la dedicación que podemos poner para alcanzar nuestros sueños... {w=0.6}{nw}"
 
 # game/script-topics.rpy:12290
 translate spanish monika_grad_speech_5c6ae0ad:
@@ -1773,7 +1773,7 @@ translate spanish monika_grad_speech_5c6ae0ad:
 translate spanish monika_grad_speech_c31cae9e:
 
     # m 4eua "{w=0.2}In all of you,{w=0.3} I see brilliant minds:{w=0.7} future doctors,{w=0.3} engineers,{w=0.3} artists,{w=0.3} tradespeople,{w=0.3} and so much more.{w=0.7}{nw}"
-    m 4eua "{w=0.2}En todos vosotros,{w=0.3} veo mentes brillantes:{w=0.7} futuros médicos,{w=0.3} ingenieros,{w=0.3} artistas,{w=0.3} profesionales de oficios,{w=0.3} y muchísimo más.{w=0.7}{nw}"
+    m 4eua "{w=0.2}En todos vosotros,{w=0.3} veo mentes brillantes:{w=0.7} futuros médicos,{w=0.3} ingenieros,{w=0.3} artistas,{w=0.3} profesionales de oficios{w=0.3} y muchísimo más.{w=0.7}{nw}"
 
 # game/script-topics.rpy:12292
 translate spanish monika_grad_speech_a89633be:

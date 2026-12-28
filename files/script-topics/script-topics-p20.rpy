@@ -693,7 +693,7 @@ translate spanish monika_unknown_a4e6fb66:
 translate spanish monika_unknown_d6e2f80e:
 
     # m 3dsd "'{i}Better the devil you know than the devil you don't.{/i}'"
-    m 3dsd "'{i}Más vale malo conocido que bueno por conocer.{/i}'"
+    m 3dsd "'{i}Más vale malo conocido que bueno por conocer{/i}'."
 
 # game/script-topics.rpy:15308
 translate spanish monika_unknown_89a889b7:

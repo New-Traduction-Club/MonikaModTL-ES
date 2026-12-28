@@ -1431,7 +1431,7 @@ translate spanish monika_holdme_long_06c06bc1:
 translate spanish monika_holdme_long_db818240:
 
     # m 1hubfa "Warm~"
-    m 1hubfa "A gusto."
+    m 1hubfa "a gusto."
 
 # game/script-topics.rpy:2829
 translate spanish monika_holdme_long_570305e8:

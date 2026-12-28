@@ -555,7 +555,7 @@ translate spanish monika_rock_2716d75b:
 translate spanish monika_rock_bd499ba5:
 
     # m 3euc "They're no different from poems, actually."
-    m 3euc "En realidad, no son tan diferentes de los poemas."
+    m 3euc "En realidad, sus canciones no son tan diferentes de los poemas."
 
 # game/script-topics.rpy:7746
 translate spanish monika_rock_ab02e50a:

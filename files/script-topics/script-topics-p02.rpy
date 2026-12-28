@@ -1983,7 +1983,7 @@ translate spanish monika_think_first_kiss_696224ba:
 translate spanish monika_think_first_kiss_9b4933d2:
 
     # m 5subsb "...Our first real one.{w=0.3} {nw}"
-    m 5subsb "Nuestro primer beso real.{w=0.3} {nw}"
+    m 5subsb "nuestro primer beso real.{w=0.3} {nw}"
 
 # game/script-topics.rpy:2213
 translate spanish monika_think_first_kiss_9caae0fd:

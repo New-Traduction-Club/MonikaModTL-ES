@@ -519,7 +519,7 @@ translate spanish monika_isekai_fe345c06:
 translate spanish monika_isekai_b763dd94:
 
     # m 1ekbsb "...While I wait for my own isekai story, that is."
-    m 1ekbsb "Mientras espero a mi propia historia isekai, claro."
+    m 1ekbsb "Mientras espero mi propia historia isekai, claro."
 
 # game/script-topics.rpy:16580
 translate spanish monika_scuba_diving_155bd7db:

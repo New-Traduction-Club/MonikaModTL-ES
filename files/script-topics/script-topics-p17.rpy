@@ -549,7 +549,7 @@ translate spanish monika_pygmalion_fd325d3a:
 translate spanish monika_pygmalion_30490dcb:
 
     # m 1eub "When he returned to his home, he kissed the statue and to his surprise, its lips felt warm."
-    m 1eub "Cuando regresó a su casa, besó a la estatua y para su sorpresa, sus labios estaban cálidos."
+    m 1eub "Cuando regresó a su casa, besó a la estatua y, para su sorpresa, sus labios estaban cálidos."
 
 # game/script-topics.rpy:12565
 translate spanish monika_pygmalion_22e8a514:
@@ -1671,7 +1671,7 @@ translate spanish monika_player_appearance_03e3f7dd:
 translate spanish monika_player_appearance_b92f2bf6:
 
     # m 2ekc "She probably felt like people talked down to her. Literally and figuratively, that is..."
-    m 2ekc "Probablemente sentía que la gente la miraba por encima del hombro. Literal y figuradamente, quiero decir..."
+    m 2ekc "Probablemente sentía que la gente le hablaba desde arriba. Literal y figuradamente, quiero decir..."
 
 # game/script-topics.rpy:13069
 translate spanish monika_player_appearance_7a0eca4b:

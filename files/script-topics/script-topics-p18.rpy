@@ -87,7 +87,7 @@ translate spanish monika_player_appearance_81903316:
 translate spanish monika_player_appearance_69834975:
 
     # m 3eua "Their hair colors technically could exist in reality, you know. I mean, I'm sure you've encountered people with dyed purple hair, or neon pink, or coral-colored..."
-    m 3eua "Técnicamente sus colores de pelo podrían existir en la realidad, ¿sabes? O sea, seguro que te has cruzado con gente con el pelo teñido de morado, rosa neón, o color coral..."
+    m 3eua "Técnicamente sus colores de pelo podrían existir en la realidad, ¿sabes? O sea, seguro que te has cruzado con gente con el pelo teñido de morado, rosa neón o color coral..."
 
 # game/script-topics.rpy:13223
 translate spanish monika_player_appearance_32fafd98:
@@ -675,7 +675,7 @@ translate spanish monika_players_control_fbd9c500:
 translate spanish monika_players_control_930decf4:
 
     # m 1hub "Like some flowers, or a few good books."
-    m 1hub "Como algunas flores, o unos cuantos libros buenos."
+    m 1hub "Como algunas flores o unos cuantos libros buenos."
 
 # game/script-topics.rpy:13494
 translate spanish monika_players_control_d8496439:
@@ -1701,7 +1701,7 @@ translate spanish monika_stoicism_c956b414:
 translate spanish monika_stoicism_69b709ff:
 
     # m "Or if you imagined the work scenario, start future projects earlier, setup schedules and reminders for those projects, and avoid distractions while you work."
-    m "O si te imaginabas la situación del trabajo, empezar los futuros proyectos antes, establecer horarios y recordatorios para esos proyectos, y evitar distracciones mientras trabajas."
+    m "O si te imaginabas la situación del trabajo, empezar los futuros proyectos antes, establecer horarios y recordatorios para esos proyectos y evitar distracciones mientras trabajas."
 
 # game/script-topics.rpy:14047
 translate spanish monika_stoicism_1e6e14b7:

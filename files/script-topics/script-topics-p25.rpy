@@ -1179,7 +1179,7 @@ translate spanish monika_hedonism_6de1c20b:
 translate spanish monika_hedonism_84ed2fc4:
 
     # m 2eub "I suggest you read it, but even if you haven't, I want to talk about the philosophy behind its core...{w=0.3}the belief of hedonism."
-    m 2eub "Te sugiero que lo leas, pero aunque no lo hayas hecho, quiero hablar de la filosofía en la que se basa... {w=0.3}la creencia del hedonismo."
+    m 2eub "Te sugiero que lo leas, pero aunque no lo hayas hecho, quiero hablar de la filosofía en la que se basa... {w=0.3}la creencia en el hedonismo."
 
 # game/script-topics.rpy:18897
 translate spanish monika_hedonism_e55ab74e:

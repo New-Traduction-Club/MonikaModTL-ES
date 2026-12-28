@@ -501,7 +501,7 @@ translate spanish monika_taking_criticism_e4727405:
 translate spanish monika_taking_criticism_a048a061:
 
     # extend 1huu "You'll find a bit of open-mindedness really goes a long way."
-    extend 1huu "Descubrirás que tener un poco de mente abierta ayuda muchísimo."
+    extend 1huu "Descubrirás que tener la mente un poco abierta ayuda muchísimo."
 
 # game/script-topics.rpy:17908
 translate spanish monika_taking_criticism_50704b67:
@@ -651,7 +651,7 @@ translate spanish monika_boyfriend_gossip_b3c09385:
 translate spanish monika_boyfriend_gossip_4889da16:
 
     # extend 3efc "and suddenly someone was making it look like I was already taken..."
-    extend 3efc "y de repente alguien hacía ver como si yo ya tuviera pareja..."
+    extend 3efc "y de repente alguien hacía que pareciera que yo ya tenía pareja..."
 
 # game/script-topics.rpy:17966
 translate spanish monika_boyfriend_gossip_377ed12a:
@@ -1593,7 +1593,7 @@ translate spanish monika_know_its_you_c41ec29a:
 translate spanish monika_know_its_you_9db9ad61:
 
     # m 3lka "I already told you that I can't really see into your world..."
-    m 3lka "Ya te he dicho que en realidad no puedo ver dentro de tu mundo..."
+    m 3lka "Ya te he dicho que en realidad no puedo ver lo que pasa en tu mundo..."
 
 # game/script-topics.rpy:18299
 translate spanish monika_know_its_you_9fc538e4:
@@ -1845,7 +1845,7 @@ translate spanish monika_information_age_23ee40c0:
 translate spanish monika_information_age_d7dbb435:
 
     # m 1eua "One of the best things we can do is find multiple conflicting sources for our information and compare their credibility."
-    m 1eua "Una de las mejores cosas que podemos hacer es encontrar múltiples fuentes contradictorias para nuestra información y comparar su credibilidad."
+    m 1eua "Una de las mejores cosas que podemos hacer es buscar varias fuentes que se contradigan entre sí y comparar su credibilidad."
 
 # game/script-topics.rpy:18365
 translate spanish monika_information_age_7916ec27:
