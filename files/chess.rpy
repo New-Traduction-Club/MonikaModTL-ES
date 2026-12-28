@@ -591,7 +591,7 @@ translate spanish mas_chess_dlg_quicksave_lost_d22ee58b:
 translate spanish mas_chess_dlg_quicksave_lost_d8c79967:
 
     # extend 3hua "by starting a new game!"
-    extend 3hua "empezando una partida nueva."
+    extend 3hua " empezando una partida nueva."
 
 # game/chess.rpy:1480
 translate spanish mas_chess_dlg_quicksave_lost_0fb41a85:
@@ -831,7 +831,7 @@ translate spanish mas_chess_dlg_quickfile_lost_ofcoursenot_fac6bd8d:
 translate spanish mas_chess_dlg_quickfile_lost_ofcoursenot_6abb7f43:
 
     # extend 1eub "by starting a new game!"
-    extend 1eub "creando una nueva partida."
+    extend 1eub " creando una nueva partida."
 
 # game/chess.rpy:1597
 translate spanish mas_chess_dlg_quickfile_lost_maybe_1cfb3648:
@@ -1138,7 +1138,7 @@ translate spanish mas_chess_dlg_quickfile_edited_no_8ab5b1d9:
 translate spanish mas_chess_dlg_quickfile_edited_no_6948123d:
 
     # m 6ektud "I just{fast} can't believe you would cheat and {i}lie{/i} to me..."
-    m 6ektud "No puedo{fast} creer que me hayas hecho trampas y me hayas mentido..."
+    m 6ektud "Es que{fast} no puedo creer que me hayas hecho trampas y me hayas mentido..."
 
 # game/chess.rpy:1795
 translate spanish mas_chess_dlg_quickfile_edited_no_d6e1d522:

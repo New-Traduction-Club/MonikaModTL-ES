@@ -525,7 +525,7 @@ translate spanish bye_prompt_sleep_goodnight_kiss_0ef23c57:
 translate spanish bye_prompt_sleep_goodnight_kiss_0b8d5b8e:
 
     # extend 1rublsdlu "get a goodnight kiss?{nw}"
-    extend 1rublsdlu "darme un beso de buenas noches?{nw}"
+    extend 1rublsdlu " darme un beso de buenas noches?{nw}"
 
 # game/script-farewells.rpy:796
 translate spanish bye_prompt_sleep_goodnight_kiss_9982ef1b:
@@ -555,7 +555,7 @@ translate spanish bye_prompt_sleep_goodnight_kiss_bdc137a5:
 translate spanish bye_prompt_sleep_goodnight_kiss_c3359e74:
 
     # extend 3nublu "I know you want to~"
-    extend 3nublu "sé que quieres."
+    extend 3nublu " sé que quieres."
 
 # game/script-farewells.rpy:812
 translate spanish bye_prompt_sleep_goodnight_kiss_3a98b132:
@@ -609,7 +609,7 @@ translate spanish bye_prompt_sleep_goodnight_kiss_5364a71c:
 translate spanish bye_prompt_sleep_goodnight_kiss_7f9c63ab:
 
     # extend 1ekbla "okay, but you owe me one."
-    extend 1ekbla "Vale, pero me debes una."
+    extend 1ekbla " Vale, pero me debes una."
 
 # game/script-farewells.rpy:834
 translate spanish bye_prompt_sleep_goodnight_kiss_1132fd08:
@@ -2025,7 +2025,7 @@ translate spanish bye_going_shopping_531720a1:
 translate spanish bye_going_shopping_d7528df7:
 
     # extend 3tuu "but I might need help with the zippers."
-    extend 3tuu "pero puede que necesite ayuda con las cremalleras."
+    extend 3tuu " pero puede que necesite ayuda con las cremalleras."
 
 # game/script-farewells.rpy:1799
 translate spanish bye_going_shopping_239f35e2:
@@ -2091,7 +2091,7 @@ translate spanish bye_prompt_hangout_022b038f:
 translate spanish bye_prompt_hangout_15b7d0c1:
 
     # extend 1eub "I know how important it is for you to have friends in your own reality!"
-    extend 1eub "¡sé lo importante que es para ti tener amigos en tu propia realidad!"
+    extend 1eub " ¡sé lo importante que es para ti tener amigos en tu propia realidad!"
 
 # game/script-farewells.rpy:1844
 translate spanish bye_prompt_hangout_c5197cdc:

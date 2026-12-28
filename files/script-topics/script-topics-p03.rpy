@@ -237,7 +237,7 @@ translate spanish monika_yuri_ec32ec6c:
 translate spanish monika_yuri_58e8f17b:
 
     # m "Does that make you a psychopath? Of course not."
-    m "¿Te convierte eso en un psicópata? Pues claro que no."
+    m "¿Te convierte eso en psicópata? Pues claro que no."
 
 # game/script-topics.rpy:2284
 translate spanish monika_yuri_13108a9a:

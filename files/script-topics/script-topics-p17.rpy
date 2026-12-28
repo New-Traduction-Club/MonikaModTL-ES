@@ -741,7 +741,7 @@ translate spanish monika_gotomonika_34f2f629:
 translate spanish monika_gotomonika_c01fee32:
 
     # m 4wkd "But [player]!"
-    m 4wkd "¡Pero [player]!"
+    m 4wkd "¡Pero, [player]!"
 
 # game/script-topics.rpy:12627
 translate spanish monika_gotomonika_bb48074b:

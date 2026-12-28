@@ -33,7 +33,7 @@ translate spanish monika_dating_905be208:
 translate spanish monika_dating_61cdf754:
 
     # extend 1ekbfu "I'm honored to be your first, [player]."
-    extend 1ekbfu "Es un honor ser la primera, [player]."
+    extend 1ekbfu " Es un honor ser la primera, [player]."
 
 # game/script-topics.rpy:11013
 translate spanish monika_dating_f50738df:
@@ -303,7 +303,7 @@ translate spanish monika_fastfood_28724d09:
 translate spanish monika_fastfood_e7768125:
 
     # extend 1dsc "Even the vegetarian options can be awful."
-    extend 1dsc "Incluso las opciones vegetarianas pueden ser horribles."
+    extend 1dsc " Incluso las opciones vegetarianas pueden ser horribles."
 
 # game/script-topics.rpy:11125
 translate spanish monika_fastfood_93d0457d:
@@ -993,7 +993,7 @@ translate spanish monika_beingevil_7013cfc8:
 translate spanish monika_beingevil_5da643a4:
 
     # m "I just hope nobody starts thinking you're evil by being here with me.{fast}" nointeract
-    m "Solo espero que nadie empiece a pensar que eres mal[end_letter_gender] por estar aquí conmigo.{fast}" nointeract
+    m "Solo espero que nadie empiece a pensar que eres malvad[end_letter_gender] por estar aquí conmigo.{fast}" nointeract
 
 # game/script-topics.rpy:11339
 translate spanish monika_beingevil_c611a4fc:
@@ -1131,7 +1131,7 @@ translate spanish monika_beingevil_5c32f388:
 translate spanish monika_beingevil_61bfd02c:
 
     # m "Y-you don't {i}really{/i} think that, do you?{fast}" nointeract
-    m "¿D-De verdad no piensas eso, a que no?{fast}" nointeract
+    m "¿D-De verdad no piensas eso?{fast}" nointeract
 
 # game/script-topics.rpy:11384
 translate spanish monika_beingevil_fdb3dae6:
@@ -1329,7 +1329,7 @@ translate spanish monika_driving_1b346816:
 translate spanish monika_driving_dfe11cdb:
 
     # m "I hope you've never had to experience that, [player], have you?{fast}" nointeract
-    m "Espero que nunca hayas tenido que vivir eso, [player], ¿verdad?{fast}" nointeract
+    m "Espero que nunca hayas tenido que pasar por eso, [player]. ¿Te ha pasado?{fast}" nointeract
 
 # game/script-topics.rpy:11467
 translate spanish monika_driving_e93005d0:

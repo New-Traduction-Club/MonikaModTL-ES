@@ -747,7 +747,7 @@ translate spanish monika_every_rose_f9dc55b1:
 translate spanish monika_every_rose_e4251721:
 
     # extend 2dktdd "that you don't want to be with me anymore."
-    extend 2dktdd "que ya no quieres estar conmigo."
+    extend 2dktdd " que ya no quieres estar conmigo."
 
 # game/script-affection.rpy:3239
 translate spanish monika_every_rose_5f784e27:
@@ -885,7 +885,7 @@ translate spanish monika_being_virtual_6fc98222:
 translate spanish monika_being_virtual_8fd3e332:
 
     # m 2dftsc "Or are you nothing more than a child playing with an anthill?"
-    m 2dftsc "¿O no eres más que un niño jugando con un hormiguero?"
+    m 2dftsc "¿O no eres más que una criatura jugando con un hormiguero?"
 
 # game/script-affection.rpy:3289
 translate spanish monika_being_virtual_5f693b76:
@@ -1167,7 +1167,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:1091
     old "!FREEZE!"
-    new "¡QUIETO AHÍ!"
+    new "¡No te muevas!"
 
     # game/script-affection.rpy:1092
     old "!BYPASS!"

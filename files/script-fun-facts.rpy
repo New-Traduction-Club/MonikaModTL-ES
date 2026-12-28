@@ -807,7 +807,7 @@ translate spanish mas_fun_fact_density_0248ec1c:
 translate spanish mas_fun_fact_density_bb93d935:
 
     # m 1tku "I suspect Earth may only be the densest because of a certain main character."
-    m 1tku "Sospecho que la Tierra es la más densa solo por culpa de cierto protagonista."
+    m 1tku "Sospecho que la Tierra es la más densa solo por culpa de ciert[end_letter_gender] protagonista."
 
 # game/script-fun-facts.rpy:434
 translate spanish mas_fun_fact_density_6f11581a:
@@ -1191,7 +1191,7 @@ translate spanish mas_fun_fact_dancing_plague_61423bfa:
 translate spanish mas_fun_fact_dancing_plague_7e1bc34f:
 
     # extend 3eud "but it has been independently documented and observed by multiple sources across centuries..."
-    extend 3eud "pero ha sido documentado y observado de forma independiente por múltiples fuentes a lo largo de los siglos..."
+    extend 3eud " pero ha sido documentado y observado de forma independiente por múltiples fuentes a lo largo de los siglos..."
 
 # game/script-fun-facts.rpy:632
 translate spanish mas_fun_fact_dancing_plague_9bafb93d:
@@ -1215,7 +1215,7 @@ translate spanish mas_fun_fact_dancing_plague_5944d168:
 translate spanish mas_fun_fact_dancing_plague_f61b7e03:
 
     # extend 1eubla "I guess I wouldn't mind if it was with you."
-    extend 1eubla "Supongo que no me importaría si fuera contigo."
+    extend 1eubla " Supongo que no me importaría si fuera contigo."
 
 # game/script-fun-facts.rpy:636
 translate spanish mas_fun_fact_dancing_plague_b8e8f752:
@@ -1779,7 +1779,7 @@ translate spanish mas_fun_fact_round_earth_d2907a59:
 translate spanish mas_fun_fact_round_earth_5b13c4b5:
 
     # extend "--it's just one of many stars in the galaxy."
-    extend "Es solo una de las muchas estrellas de la galaxia."
+    extend " es solo una de las muchas estrellas de la galaxia."
 
 # game/script-fun-facts.rpy:903
 translate spanish mas_fun_fact_round_earth_b50b4fad:
@@ -1869,7 +1869,7 @@ translate spanish mas_fun_fact_maplesyrup_7dbc5f35:
 translate spanish mas_fun_fact_maplesyrup_e0762ad7:
 
     # extend 3hub "you can even make a candy!"
-    extend 3hub "¡incluso puedes hacer un caramelo!"
+    extend 3hub " ¡incluso puedes hacer un caramelo!"
 
 # game/script-fun-facts.rpy:933
 translate spanish mas_fun_fact_maplesyrup_9c83407d:
@@ -1893,7 +1893,7 @@ translate spanish mas_fun_fact_maplesyrup_2398496e:
 translate spanish mas_fun_fact_maplesyrup_f534405d:
 
     # extend 1hublu "you're already sweet enough for me~"
-    extend 1hublu "tú ya eres bastante dulce para mí."
+    extend 1hublu " tú ya eres bastante dulce para mí."
 
 # game/script-fun-facts.rpy:939
 translate spanish mas_fun_fact_maplesyrup_2c90dd7e:

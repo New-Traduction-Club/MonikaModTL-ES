@@ -327,7 +327,7 @@ translate spanish mas_compliment_intelligent_2_f420221e:
 translate spanish mas_compliment_intelligent_2_a81f954e:
 
     # m 3hubsb "I want to learn as much as I can, if it makes you proud of me!"
-    m 3hubsb "¡Quiero aprender tanto como pueda, si eso hace que te sientas orgullosa de mí!"
+    m 3hubsb "¡Quiero aprender tanto como pueda, si eso hace que te sientas orgullos[end_letter_gender] de mí!"
 
 # game/script-compliments.rpy:368
 translate spanish mas_compliment_intelligent_2_5150a264:
@@ -717,7 +717,7 @@ translate spanish mas_compliment_hero_5a030de3:
 translate spanish mas_compliment_hero_f3890773:
 
     # m 5hubfa "You'll always be my hero, after all~"
-    m 5hubfa "Después de todo, tú siempre serás mi héroe."
+    m 5hubfa "Después de todo, tú siempre serás mi [hero]."
 
 # game/script-compliments.rpy:629
 translate spanish mas_compliment_hero_8c54b8d6:
@@ -1335,7 +1335,7 @@ translate spanish mas_compliment_humor_2_4af44170:
 translate spanish mas_compliment_humor_2_def9ec7b:
 
     # extend 3eksdld "right?"
-    extend 3eksdld "¿verdad?"
+    extend 3eksdld " ¿verdad?"
 
 # game/script-compliments.rpy:974
 translate spanish mas_compliment_humor_3_f8931356:
@@ -1407,7 +1407,7 @@ translate spanish mas_compliment_missed_cbd216cf:
 translate spanish mas_compliment_missed_6d803def:
 
     # m "Could you give me a hug? I've been feeling pretty lonely while you were away.{fast}" nointeract
-    m "¿Podrías darme un abrazo? Me he sentido bastante sola mientras estabas fuera.{fast}" nointeract
+    m "¿Podrías darme un abrazo? Me he sentido bastante sola mientras no estabas.{fast}" nointeract
 
 # game/script-compliments.rpy:1088
 translate spanish mas_compliment_missed_79689278:
@@ -1509,7 +1509,7 @@ translate spanish mas_compliment_spending_time_2_95ffb1f2:
 translate spanish mas_compliment_spending_time_2_f4ec84c9:
 
     # extend 2eku "it's everything I could've asked for."
-    extend 2eku "es todo lo que podría haber pedido."
+    extend 2eku " es todo lo que podría haber pedido."
 
 # game/script-compliments.rpy:1172
 translate spanish mas_compliment_spending_time_2_b2592d8d:
@@ -1593,7 +1593,7 @@ translate spanish mas_compliment_sweet_cc71e603:
 translate spanish mas_compliment_sweet_ff995318:
 
     # extend 3ekbsa "it's {i}you{/i} who's been so sweet to me all this time."
-    extend 3ekbsa "eres tú quien ha sido tan dulce conmigo todo este tiempo."
+    extend 3ekbsa " eres tú quien ha sido tan dulce conmigo todo este tiempo."
 
 # game/script-compliments.rpy:1216
 translate spanish mas_compliment_sweet_48a145f9:
@@ -1611,7 +1611,7 @@ translate spanish mas_compliment_sweet_f6320278:
 translate spanish mas_compliment_sweet_ef6dd4cf:
 
     # extend 1eka "I had no idea how much my words meant to you..."
-    extend 1eka "No tenía ni idea de lo mucho que significaban mis palabras para ti..."
+    extend 1eka " No tenía ni idea de lo mucho que significaban mis palabras para ti..."
 
 # game/script-compliments.rpy:1223
 translate spanish mas_compliment_sweet_834b4b90:
@@ -1931,11 +1931,11 @@ translate spanish strings:
 
     # game/script-compliments.rpy:365
     old "I'll always be proud of you."
-    new "Siempre estaré orgullosa de ti."
+    new "Siempre estaré orgullos[end_letter_gender] de ti."
 
     # game/script-compliments.rpy:365
     old "You make me feel stupid sometimes."
-    new "A veces me haces sentir tonta."
+    new "A veces me haces sentir tont[end_letter_gender]."
 
     # game/script-compliments.rpy:385
     old "Remember that we'll have a lifetime of self-improvement together!"

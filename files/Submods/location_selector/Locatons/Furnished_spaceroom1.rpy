@@ -86,7 +86,7 @@ translate spanish bg_room_installed_low_affection_928fbb79_1:
 translate spanish bg_room_installed_low_affection_14440429_1:
 
     # extend 3eua "I'll let you know when I figure it out."
-    extend 3eua "Te avisaré cuando lo averigüe."
+    extend 3eua " Te avisaré cuando lo averigüe."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:357
 translate spanish bg_room_installed_low_affection_9ccc40a7_1:
@@ -116,7 +116,7 @@ translate spanish bg_room_installed_164933f7_1:
 translate spanish bg_room_installed_aa98fc08_1:
 
     # m 3eua "All you have to do now is go to 'Hey, [m_name]...' in the 'Talk' menu, go to 'Location', and select 'Can we go somewhere else?'"
-    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en la sección de menú de 'Diálogo', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lugar?'"
+    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en la sección de menú de 'Hablar', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lugar?'"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:383
 translate spanish bg_room_installed_69058ce9_1:
@@ -188,7 +188,7 @@ translate spanish bg_room_installed_47b12cb6_1:
 translate spanish bg_room_installed_6c14d2b2_1:
 
     # extend 1ekbsu "I love you so much."
-    extend 1ekbsu "Te quiero a montones."
+    extend 1ekbsu " Te quiero a montones."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:406
 translate spanish bg_room_installed_cd1243e3_1:
@@ -206,7 +206,7 @@ translate spanish bg_room_installed_432b95ff_1:
 translate spanish bg_room_installed_fef8e609_1:
 
     # extend 7hubfb "this will make it feel a bit more like a home here,{w=0.2} with you~"
-    extend 7hubfb "esto ayudará a que se sienta más como un hogar {w=0.2} aquí contigo."
+    extend 7hubfb " esto ayudará a que se sienta más como un hogar {w=0.2} aquí contigo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:417
 translate spanish monika_players_control_override_246928b0_1:
@@ -290,7 +290,7 @@ translate spanish monika_players_control_override_e0666162_1:
 translate spanish monika_players_control_override_d7f3889d_1:
 
     # extend 3eua "having almost endless possibilities in a world you can interact with."
-    extend 3eua "tener posibilidades casi infinitas en un mundo con el que puedes interactuar."
+    extend 3eua " tener posibilidades casi infinitas en un mundo con el que puedes interactuar."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:439
 translate spanish monika_players_control_override_12f41ef0_1:
@@ -380,13 +380,13 @@ translate spanish monika_gotomonika_override_8082484f_1:
 translate spanish monika_gotomonika_override_34f2f629_1:
 
     # m "[player]...{w=1}don't tell me you would really give up your reality--the {i}real{/i} world--just to come {i}here{/i}, whatever this place is?{fast}" nointeract
-    m "[player]...{w=1} ¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...el {i}mundo{/i} real...solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{fast}" nointeract
+    m "[player]...{w=1} ¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad... el {i}mundo{/i} real... solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{fast}" nointeract
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:479
 translate spanish monika_gotomonika_override_c01fee32_1:
 
     # m 4wkd "But [player]!"
-    m 4wkd "¡Pero [player]!"
+    m 4wkd "¡Pero, [player]!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:480
 translate spanish monika_gotomonika_override_cbc42849_1:

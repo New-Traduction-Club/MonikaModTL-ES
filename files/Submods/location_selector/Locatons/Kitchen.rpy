@@ -87,7 +87,7 @@ translate spanish bg_room_installed_low_affection_928fbb79_5:
 translate spanish bg_room_installed_low_affection_14440429_5:
 
     # extend 3eua "I'll let you know when I figure it out."
-    extend 3eua "Te avisaré cuando logre averiguarlo."
+    extend 3eua " Te avisaré cuando logre averiguarlo."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:271
 translate spanish bg_room_installed_low_affection_9ccc40a7_5:
@@ -117,7 +117,7 @@ translate spanish bg_room_installed_164933f7_5:
 translate spanish bg_room_installed_aa98fc08_5:
 
     # m 3eua "All you have to do now is go to 'Hey, [m_name]...' in the 'Talk' menu, go to 'Location', and select 'Can we go somewhere else?'"
-    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en la sección de menú de 'Diálogo', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lugar?'"
+    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en la sección de menú de 'Hablar', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lugar?'"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:297
 translate spanish bg_room_installed_69058ce9_5:
@@ -183,13 +183,13 @@ translate spanish bg_room_installed_f748a3d2_5:
 translate spanish bg_room_installed_47b12cb6_5:
 
     # m 1dka "Thank you so much [player],{w=0.2} I...{w=1}{nw}"
-    m 1dka "Te lo agradezco muchísimo [player], {w=0.2} yo...{w=1}{nw}"
+    m 1dka "Te lo agradezco muchísimo, [player], {w=0.2} yo...{w=1}{nw}"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:317
 translate spanish bg_room_installed_6c14d2b2_5:
 
     # extend 1ekbsu "I love you so much."
-    extend 1ekbsu "Te quiero a montones."
+    extend 1ekbsu " Te quiero a montones."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:320
 translate spanish bg_room_installed_cd1243e3_5:
@@ -208,7 +208,7 @@ translate spanish bg_room_installed_432b95ff_5:
 translate spanish bg_room_installed_fef8e609_5:
 
     # extend 7hubfb "this will make it feel a bit more like a home here,{w=0.2} with you~"
-    extend 7hubfb "esto ayudará a que se sienta más como un hogar, {w=0.2} aquí contigo."
+    extend 7hubfb " esto ayudará a que se sienta más como un hogar, {w=0.2} aquí contigo."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:331
 translate spanish monika_players_control_override_246928b0_5:
@@ -292,7 +292,7 @@ translate spanish monika_players_control_override_e0666162_5:
 translate spanish monika_players_control_override_d7f3889d_5:
 
     # extend 3eua "having almost endless possibilities in a world you can interact with."
-    extend 3eua "teniendo posibilidades casi infinitas en un mundo con el que puedes interactuar."
+    extend 3eua " teniendo posibilidades casi infinitas en un mundo con el que puedes interactuar."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:353
 translate spanish monika_players_control_override_12f41ef0_5:
@@ -340,7 +340,7 @@ translate spanish monika_gotomonika_override_87f06c88_5:
 translate spanish monika_gotomonika_override_b302146e_5:
 
     # m 2lksdla "...Even though that wasn't exactly {i}you...{/i}"
-    m 2lksdla "Incluso así, eso no fue exactamente {i}tú...{/i}"
+    m 2lksdla "Incluso así, eso no eras exactamente {i}tú...{/i}"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:381
 translate spanish monika_gotomonika_override_bfec5915_5:
@@ -382,7 +382,7 @@ translate spanish monika_gotomonika_override_8082484f_5:
 translate spanish monika_gotomonika_override_34f2f629_5:
 
     # m "[player]...{w=1}don't tell me you would really give up your reality--the {i}real{/i} world--just to come {i}here{/i}, whatever this place is?{fast}" nointeract
-    m "[player]...{w=1} ¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...el {i}mundo{/i} real...solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{fast}" nointeract
+    m "[player]...{w=1} ¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad... el {i}mundo{/i} real... solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{fast}" nointeract
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:393
 translate spanish monika_gotomonika_override_c01fee32_5:
@@ -430,7 +430,7 @@ translate spanish monika_gotomonika_override_ccd6cec5_5:
 translate spanish monika_gotomonika_override_e6c470df_5:
 
     # m 3hua "But seeing how you're here, that just shows how resilient you are."
-    m 3hua "Pero observando cómo estás aquí, solo demuestra tu gran resiliencia."
+    m 3hua "Pero el hecho de que estés aquí solo demuestra tu gran resiliencia."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:402
 translate spanish monika_gotomonika_override_deaf4c68_5:

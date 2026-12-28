@@ -1707,7 +1707,7 @@ translate spanish mas_song_my_silver_lining_c57bb898:
 translate spanish mas_song_my_silver_lining_39f0e7fc:
 
     # m 7eua "Do you have time to listen to it now?{nw}"
-    m 7eua "¿Tienes tiempo de escucharme ahora?{nw}"
+    m 7eua "¿Tienes tiempo para escucharlo ahora?{nw}"
 
 # game/script-songs.rpy:1146
 translate spanish mas_song_my_silver_lining_286721d3:
@@ -2127,7 +2127,7 @@ translate spanish mas_song_shelter_fac7f895:
 translate spanish mas_song_shelter_f58b2329:
 
     # m 1eka "Would you like to hear more about it right now?{nw}"
-    m 1eka "¿Quieres que te lo cuente ahora?{nw}"
+    m 1eka "¿Te gustaría escuchar más al respecto ahora?{nw}"
 
 # game/script-songs.rpy:1288
 translate spanish mas_song_shelter_66b53a72:
@@ -2487,7 +2487,7 @@ translate spanish mas_song_cant_help_falling_in_love_efb2937c:
 translate spanish mas_song_cant_help_falling_in_love_5557d9dc:
 
     # extend 5hubsb " Ahaha~"
-    extend 5hubsb "Ja, ja, ja."
+    extend 5hubsb " Ja, ja, ja."
 
 # game/script-songs.rpy:1408
 translate spanish mas_song_cant_help_falling_in_love_8c1b01d3:
@@ -4215,7 +4215,7 @@ translate spanish mas_monika_plays_or_20705a9c:
 translate spanish mas_monika_plays_or_b8c282fd:
 
     # m 1hua "{i}{cps=18}When you're here,{w=0.25} {/cps}{cps=13.25}everything that we do is fun for them anyway{w=4}{/cps}{/i}{nw}"
-    m 1hua "{i}{cps=18}Cuando estás aquí,{w=0.25} {/cps}{cps=13.25}todo lo que hacemos es divertido para ellos de todos modos{w=4}{/cps}{/i}{nw}"
+    m 1hua "{i}{cps=18}Cuando estás aquí,{w=0.25} {/cps}{cps=13.25}todo lo que hacemos es divertido para ellas de todos modos{w=4}{/cps}{/i}{nw}"
 
 # game/script-songs.rpy:2272
 translate spanish mas_monika_plays_or_b8562dbd:

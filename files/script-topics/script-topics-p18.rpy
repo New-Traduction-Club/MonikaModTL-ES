@@ -729,7 +729,7 @@ translate spanish monika_players_control_e0666162:
 translate spanish monika_players_control_d7f3889d:
 
     # extend 3eua "having almost endless possibilities in a world you can interact with."
-    extend 3eua "tener posibilidades casi infinitas en un mundo con el que puedes interactuar."
+    extend 3eua " tener posibilidades casi infinitas en un mundo con el que puedes interactuar."
 
 # game/script-topics.rpy:13509
 translate spanish monika_players_control_12f41ef0:

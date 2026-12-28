@@ -255,7 +255,7 @@ translate spanish monika_metaparents_845180e0:
 translate spanish monika_metaparents_b98b98a7:
 
     # extend 3eud "your character, me, Yuri, and Sayori..."
-    extend 3eud "tu personaje, yo, Yuri y Sayori..."
+    extend 3eud " tu personaje, yo, Yuri y Sayori..."
 
 # game/script-topics.rpy:5672
 translate spanish monika_metaparents_94f8cb6e:
@@ -1713,7 +1713,7 @@ translate spanish monika_cupcake_0b510c1b:
 translate spanish monika_cupcake_f8af3e25:
 
     # extend 1eua "those cupcakes were the definition of sweetness."
-    extend 1eua "esos cupcakes eran la definición de dulzura."
+    extend 1eua " esos cupcakes eran la definición de dulzura."
 
 # game/script-topics.rpy:6073
 translate spanish monika_cupcake_6ccf8f0b:
@@ -1791,7 +1791,7 @@ translate spanish monika_cupcake_7640c400:
 translate spanish monika_cupcake_14456774:
 
     # extend 1hubsu "I'll just settle for the sweetness of your love~"
-    extend 1hubsu "me conformaré con la dulzura de tu amor."
+    extend 1hubsu " me conformaré con la dulzura de tu amor."
 
 # game/script-topics.rpy:6095
 translate spanish monika_cupcake_db95c162:
@@ -1821,13 +1821,13 @@ translate spanish monika_cupcake_d5de2c48:
 translate spanish monika_cupcake_9ab70434:
 
     # extend 5hkbsb "laughing at our mistakes...{w=0.3}{nw}"
-    extend 5hkbsb "riéndonos de nuestros errores...{w=0.3}{nw}"
+    extend 5hkbsb " riéndonos de nuestros errores...{w=0.3}{nw}"
 
 # game/script-topics.rpy:6101
 translate spanish monika_cupcake_d4cc3f58:
 
     # extend 5eub "tasting the results..."
-    extend 5eub "probando los resultados..."
+    extend 5eub " probando los resultados..."
 
 # game/script-topics.rpy:6102
 translate spanish monika_cupcake_72880be5:

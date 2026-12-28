@@ -1233,7 +1233,7 @@ translate spanish monika_attractiveness_a4104aaa:
 translate spanish monika_attractiveness_587353d9:
 
     # extend 2ekb "and I wish I could have the chance to try to make myself look as attractive to you as I could be."
-    extend 2ekb "y ojalá tuviera la oportunidad de intentar parecerte lo más atractiva posible."
+    extend 2ekb " y ojalá tuviera la oportunidad de intentar parecerte lo más atractiva posible."
 
 # game/script-topics.rpy:10055
 translate spanish monika_attractiveness_8b0c0eb9:
@@ -1281,7 +1281,7 @@ translate spanish monika_attractiveness_caaf6e6d:
 translate spanish monika_attractiveness_35e63a0c:
 
     # extend 2ekbsa "I probably shouldn't worry about it too much, should I?"
-    extend 2ekbsa "probablemente no debería preocuparme demasiado por eso, ¿verdad?"
+    extend 2ekbsa " probablemente no debería preocuparme demasiado por eso, ¿verdad?"
 
 # game/script-topics.rpy:10070
 translate spanish monika_attractiveness_8c391301:

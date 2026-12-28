@@ -849,7 +849,7 @@ translate spanish mas_reaction_promisering_e5cbd3cd:
 translate spanish mas_reaction_promisering_da9c9113:
 
     # extend 1wkbltpa "I'm sorry, [player], I just... {w=0.5}{nw}"
-    extend 1wkbltpa "Lo siento, [player], es solo que... {w=0.5}{nw}"
+    extend 1wkbltpa " Lo siento, [player], es solo que... {w=0.5}{nw}"
 
 # game/zz_reactions.rpy:1528
 translate spanish mas_reaction_promisering_2f2294e9:

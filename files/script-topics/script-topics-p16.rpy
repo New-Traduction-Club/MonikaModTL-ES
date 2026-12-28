@@ -561,7 +561,7 @@ translate spanish monika_players_friends_714cf381:
 translate spanish monika_players_friends_96c0d283:
 
     # m 1eua "Who wouldn't want to be friends with you?"
-    m 1eua "¿Quién no querría ser amig[end_letter_gender] tuy[end_letter_gender]?"
+    m 1eua "¿Quién no querría ser amigo tuyo?"
 
 # game/script-topics.rpy:11833
 translate spanish monika_players_friends_8de018cc:
@@ -1029,7 +1029,7 @@ translate spanish monika_grad_speech_call_2b3fbc91:
 translate spanish monika_grad_speech_call_67dcf723:
 
     # m "I just want to make sure that you have enough time to hear it, though. Remember, it takes about four minutes.{fast}" nointeract
-    m "Aunque solo quiero asegurarme de que tienes tiempo suficiente para escucharlo, recuerda que dura unos cuatro minutos.{fast}" nointeract
+    m "Aunque solo quiero asegurarme de que tienes tiempo suficiente para escucharlo. Recuerda que dura unos cuatro minutos.{fast}" nointeract
 
 # game/script-topics.rpy:12040
 translate spanish monika_grad_speech_call_76e31a03:

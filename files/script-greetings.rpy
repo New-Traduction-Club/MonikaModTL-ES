@@ -888,7 +888,7 @@ translate spanish greeting_esperanto_3346b792:
 translate spanish greeting_esperanto_9d66d23f:
 
     # extend 3eud "a language that was created artificially instead of having evolved naturally."
-    extend 3eud "un idioma creado artificialmente en lugar de haber evolucionado de forma natural."
+    extend 3eud " un idioma creado artificialmente en lugar de haber evolucionado de forma natural."
 
 # game/script-greetings.rpy:846
 translate spanish greeting_esperanto_40926c53:
@@ -2868,7 +2868,7 @@ translate spanish greeting_amnesia_9bfd39fa:
 translate spanish greeting_amnesia_e4a23046:
 
     # extend 1hksdlb "kind of an unusual name, ahaha..."
-    extend 1hksdlb "un nombre un tanto inusual, ja, ja, ja..."
+    extend 1hksdlb " un nombre un tanto inusual, ja, ja, ja..."
 
 # game/script-greetings.rpy:2210
 translate spanish greeting_amnesia_f2c64ff7:
@@ -4806,7 +4806,7 @@ translate spanish greeting_back_from_school_9b8848d5:
 translate spanish greeting_back_from_school_4bca8d91:
 
     # extend 3eub "I can't help but feel happy when you come home in a good mood!"
-    extend 3eub "¡No puedo evitar sentirme feliz cuando vuelves a casa de buen humor!"
+    extend 3eub " ¡No puedo evitar sentirme feliz cuando vuelves a casa de buen humor!"
 
 # game/script-greetings.rpy:3017
 translate spanish greeting_back_from_school_de393359:
@@ -7338,7 +7338,7 @@ translate spanish greeting_love_is_in_the_air_7899102a:
 translate spanish greeting_love_is_in_the_air_a6a26290:
 
     # extend 1hksdlb "well, you can probably guess what, ahaha~"
-    extend 1hksdlb "bueno, probablemente puedas adivinar en qué, ja, ja, ja."
+    extend 1hksdlb " bueno, probablemente puedas adivinar en qué, ja, ja, ja."
 
 # game/script-greetings.rpy:4196
 translate spanish greeting_love_is_in_the_air_f3109eb0:
@@ -7770,7 +7770,7 @@ translate spanish greeting_after_bath_7aeb0f12:
 translate spanish greeting_after_bath_0ca2fe80:
 
     # extend 1ekbfa "you don't mind me being in my towel, do you?~"
-    extend 1ekbfa "no te importa que esté en toalla, ¿verdad?"
+    extend 1ekbfa " no te importa que esté en toalla, ¿verdad?"
 
 # game/script-greetings.rpy:4563
 translate spanish greeting_after_bath_eddcb071:

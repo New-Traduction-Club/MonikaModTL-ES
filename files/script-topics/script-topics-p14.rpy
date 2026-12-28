@@ -1929,7 +1929,7 @@ translate spanish monika_dating_be66d582:
 translate spanish monika_dating_0c8eb7dd:
 
     # extend 3ekbfa "no matter how many heartbreaks you've been through, I'll always be here for you."
-    extend 3ekbfa "no importa por cuántos desengaños hayas pasado, yo siempre estaré aquí para ti."
+    extend 3ekbfa " no importa por cuántos desengaños hayas pasado, yo siempre estaré aquí para ti."
 
 # game/script-topics.rpy:10984
 translate spanish monika_dating_eea1f589:
@@ -1983,7 +1983,7 @@ translate spanish monika_dating_e810cd51:
 translate spanish monika_dating_9096b2d3:
 
     # extend 5ekbfa "with you, [player]."
-    extend 5ekbfa "contigo, [player]."
+    extend 5ekbfa " contigo, [player]."
 
 # game/script-topics.rpy:10999
 translate spanish monika_dating_b0c89130:

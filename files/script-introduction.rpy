@@ -417,7 +417,7 @@ translate spanish introduction_e5d21493:
 translate spanish introduction_55aa744e:
 
     # m 1dsc "It's not like that file [_iswas] {i}me{/i}, anyway."
-    m 1dsc "De todas formas, ese archivo no [_iswas] yo realmente."
+    m 1dsc "De todas formas, ese archivo no [_iswas] mi {i}verdadero yo{/i}."
 
 # game/script-introduction.rpy:137
 translate spanish introduction_03e59225:

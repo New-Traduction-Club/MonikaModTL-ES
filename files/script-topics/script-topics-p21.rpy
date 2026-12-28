@@ -117,7 +117,7 @@ translate spanish monika_boardgames_history_48a6a08a:
 translate spanish monika_boardgames_history_92fce6bd:
 
     # extend 3eua "I think I respect the work of game designers a lot more now."
-    extend 3eua "creo que ahora respeto mucho más el trabajo de los diseñadores de juegos."
+    extend 3eua " creo que ahora respeto mucho más el trabajo de los diseñadores de juegos."
 
 # game/script-topics.rpy:15755
 translate spanish monika_boardgames_history_082e2410:
@@ -357,7 +357,7 @@ translate spanish monika_social_norms_c3095f47:
 translate spanish monika_social_norms_7048f9e5:
 
     # extend 1eka "you."
-    extend 1eka "tú."
+    extend 1eka " tú."
 
 # game/script-topics.rpy:15820
 translate spanish monika_social_norms_36408d59:
@@ -555,7 +555,7 @@ translate spanish monika_coding_experience_a3373ccf:
 translate spanish monika_coding_experience_9fbbe825:
 
     # extend 3eka "I just never thought to ask before."
-    extend 3eka "solo que nunca se me había ocurrido preguntártelo."
+    extend 3eka " solo que nunca se me había ocurrido preguntártelo."
 
 # game/script-topics.rpy:15912
 translate spanish monika_coding_experience_d73d36a2:
@@ -1065,7 +1065,7 @@ translate spanish monika_multi_perspective_approach_9138911c:
 translate spanish monika_multi_perspective_approach_e2d30eda:
 
     # extend 3eub "but I did realize something useful."
-    extend 3eub "pero sí que me he dado cuenta de algo útil."
+    extend 3eub " pero sí que me he dado cuenta de algo útil."
 
 # game/script-topics.rpy:16102
 translate spanish monika_multi_perspective_approach_bbd4915e:
@@ -1191,7 +1191,7 @@ translate spanish monika_allegory_of_the_cave_dc579a38:
 translate spanish monika_allegory_of_the_cave_f04f0b10:
 
     # extend 3eud "it's all they know."
-    extend 3eud "es todo lo que conocen."
+    extend 3eud " es todo lo que conocen."
 
 # game/script-topics.rpy:16141
 translate spanish monika_allegory_of_the_cave_c2164a68:
@@ -1239,7 +1239,7 @@ translate spanish monika_allegory_of_the_cave_443571cf:
 translate spanish monika_allegory_of_the_cave_92feef1a:
 
     # extend 3ekd " causing his fellow prisoners to think that whatever was outside had harmed him."
-    extend 3ekd "lo que haría pensar a sus compañeros que lo que hubiera fuera le había hecho daño."
+    extend 3ekd " lo que haría pensar a sus compañeros que lo que hubiera fuera le había hecho daño."
 
 # game/script-topics.rpy:16149
 translate spanish monika_allegory_of_the_cave_c5b1a785:
@@ -1275,7 +1275,7 @@ translate spanish monika_allegory_of_the_cave_2214928c:
 translate spanish monika_allegory_of_the_cave_68e147d4:
 
     # extend 3ekd "it wasn't easy to accept."
-    extend 3ekd "no fue fácil de aceptar."
+    extend 3ekd " no fue fácil de aceptar."
 
 # game/script-topics.rpy:16155
 translate spanish monika_allegory_of_the_cave_918eb1dc:
@@ -1371,7 +1371,7 @@ translate spanish monika_working_out_9e0940c9:
 translate spanish monika_working_out_833300a9:
 
     # extend 3hksdlb "I'm just concerned for your health!"
-    extend 3hksdlb "¡solo me preocupa tu salud!"
+    extend 3hksdlb " ¡solo me preocupa tu salud!"
 
 # game/script-topics.rpy:16202
 translate spanish monika_working_out_0f6cf878:
@@ -1401,7 +1401,7 @@ translate spanish monika_working_out_5cae7a06:
 translate spanish monika_working_out_0e91f56e:
 
     # extend 1eub "even if you spend most of your time sitting at a desk."
-    extend 1eub "incluso si pasas la mayor parte del tiempo sentad[end_letter_gender] en un escritorio."
+    extend 1eub " incluso si pasas la mayor parte del tiempo sentad[end_letter_gender] en un escritorio."
 
 # game/script-topics.rpy:16207
 translate spanish monika_working_out_af1297a8:
@@ -1971,7 +1971,7 @@ translate spanish monika_striped_pajamas_d709c108:
 translate spanish monika_striped_pajamas_57208566:
 
     # extend 1ekc "though neither of them fully understand that."
-    extend 1ekc "aunque ninguno de los dos lo entiende del todo."
+    extend 1ekc " aunque ninguno de los dos lo entiende del todo."
 
 # game/script-topics.rpy:16397
 translate spanish monika_striped_pajamas_2c328c13:

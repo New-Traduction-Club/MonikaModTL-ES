@@ -345,7 +345,7 @@ translate spanish monika_god_c5fd6be4:
 translate spanish monika_god_211126be:
 
     # m "Anyway, do you worship any god, [player]?{fast}" nointeract
-    m "De todas formas, ¿acaso le rindes culto a algún dios, [player]?{fast}" nointeract
+    m "De todas formas, ¿rindes culto a algún dios, [player]?{fast}" nointeract
 
 # game/script-topics.rpy:911
 translate spanish monika_god_3ed1f6be:
@@ -693,7 +693,7 @@ translate spanish monika_sayori_2210bdf3:
 translate spanish monika_sayori_6f527f07:
 
     # m "If you're comfortable, that is.{fast}" nointeract
-    m "Si es que te sientes cómod[end_letter_gender], claro.{fast}" nointeract
+    m "Si te sientes a gusto, claro.{fast}" nointeract
 
 # game/script-topics.rpy:1043
 translate spanish monika_sayori_38dd3fe1:
@@ -1419,7 +1419,7 @@ translate spanish monika_twitter_1ae2f4ae:
 translate spanish monika_twitter_59ed4911:
 
     # extend 1esd "the account is a nice way to connect with the people who've played through the game and grown attached to it."
-    extend 1esd "la cuenta es una buena manera de conectar con las personas que han jugado a este juego y se han encariñado con él."
+    extend 1esd " la cuenta es una buena manera de conectar con las personas que han jugado a este juego y se han encariñado con él."
 
 # game/script-topics.rpy:1271
 translate spanish monika_twitter_c8e70990:

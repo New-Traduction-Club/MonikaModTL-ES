@@ -451,7 +451,7 @@ translate spanish strings:
 
     # game/zz_backup.rpy:895
     old "Hello there!{fast}"
-    new "Hola, ¿qué tal?{fast}"
+    new "¡Buenas!{fast}"
 
     # game/zz_backup.rpy:895
     old "What happened?"
@@ -463,7 +463,7 @@ translate spanish strings:
 
     # game/zz_backup.rpy:914
     old "What would you like to do?{fast}"
-    new "¿Qué te gustaría hacer ahora?{fast}"
+    new "¿Qué te gustaría hacer?{fast}"
 
     # game/zz_backup.rpy:914
     old "Update MAS."
@@ -475,7 +475,7 @@ translate spanish strings:
 
     # game/zz_backup.rpy:955
     old "I'll have to delete those files for this to work. Is that okay?{fast}"
-    new "Tendré que borrar esos archivos para que esto funcione. ¿Te parece bien?{fast}"
+    new "Tendré que borrar esos archivos para que funcione, ¿vale?{fast}"
 
     # game/zz_backup.rpy:955
     old "Yes, delete them."
@@ -487,5 +487,5 @@ translate spanish strings:
 
     # game/zz_backup.rpy:969
     old "Would you like me to try deleting them again?{fast}"
-    new "¿Quieres que intente borrarlos de nuevo?{fast}"
+    new "¿Quieres que vuelva a intentar borrarlos?{fast}"
 

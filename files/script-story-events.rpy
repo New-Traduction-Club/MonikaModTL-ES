@@ -2793,7 +2793,7 @@ translate spanish monika_credits_song_b479b5ac:
 translate spanish monika_credits_song_0ccca3e6:
 
     # m "In fact, I'd love to play it for you right now, if you have time...{fast}" nointeract
-    m "De hecho, me encantaría tocarla para ti ahora mismo, si tienes tiempo...{fast}" nointeract
+    m "De hecho, me encantaría tocártela ahora mismo si tienes tiempo...{fast}" nointeract
 
 # game/script-story-events.rpy:2447
 translate spanish monika_credits_song_96aca618:
@@ -2871,7 +2871,7 @@ translate spanish monika_credits_song_fd8f79e8:
 translate spanish monika_credits_song_16a67fdc:
 
     # m "I'm just so excited to finally be able to play it for you, if you have time that is...{fast}" nointeract
-    m "Estoy muy emocionada de poder tocarla por fin para ti, si tienes tiempo, claro...{fast}" nointeract
+    m "Me hace mucha ilusión poder tocarla por fin para ti, si tienes tiempo, claro...{fast}" nointeract
 
 # game/script-story-events.rpy:2476
 translate spanish monika_credits_song_96aca618_1:
@@ -3003,7 +3003,7 @@ translate spanish mas_covid19_08cdda80:
 translate spanish mas_covid19_392a4479:
 
     # m "Do you have any orders to stay at home where you live?{fast}" nointeract
-    m "¿Tienes alguna orden de quedarte en casa donde vives?{fast}" nointeract
+    m "Donde vives, ¿hay orden de quedarse en casa?{fast}" nointeract
 
 # game/script-story-events.rpy:2537
 translate spanish mas_covid19_27a574e5:
@@ -3689,7 +3689,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:391
     old "best"
-    new "el/la mejor"
+    new "l[end_letter_gender] mejor"
 
     # game/script-story-events.rpy:391
     old "cuddl"

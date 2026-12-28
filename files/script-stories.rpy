@@ -165,7 +165,7 @@ translate spanish mas_story_lies_0c2b212c:
 translate spanish mas_story_lies_f82316d7:
 
     # m 1ekc "The boy cried out 'Wolf, Wolf!' still louder than before."
-    m 1ekc "El chico gritó '¡Lobo, Lobo!' aún más fuerte que antes."
+    m 1ekc "El chico gritó '¡Lobo, Lobo!', aún más fuerte que antes."
 
 # game/script-stories.rpy:422
 translate spanish mas_story_lies_e5538cd3:
@@ -333,7 +333,7 @@ translate spanish mas_story_seeds_300d01da:
 translate spanish mas_story_seeds_0f8ce570:
 
     # m 3eud "'Why, what is he doing?' asked the others."
-    m 3eud "'¿Por qué? ¿Qué está haciendo?' preguntaron los otros."
+    m 3eud "'¿Por qué? ¿Qué está haciendo?', preguntaron los otros."
 
 # game/script-stories.rpy:498
 translate spanish mas_story_seeds_a8101c55:
@@ -357,7 +357,7 @@ translate spanish mas_story_seeds_a02dc2de:
 translate spanish mas_story_seeds_9de2e02e:
 
     # m 3hfu "'What did I tell you?' said the Swallow."
-    m 3hfu "'¿Qué os dije?' dijo la Golondrina."
+    m 3hfu "'¿Qué os dije?', dijo la Golondrina."
 
 # game/script-stories.rpy:502
 translate spanish mas_story_seeds_277a334c:
@@ -825,7 +825,7 @@ translate spanish mas_story_genie_regret_c98c7c90:
 translate spanish mas_story_genie_regret_39caae18:
 
     # extend 2ekd "some were bound to happen even without him."
-    extend 2ekd "algunos estaban destinados a ocurrir incluso sin él."
+    extend 2ekd " algunos estaban destinados a ocurrir incluso sin él."
 
 # game/script-stories.rpy:662
 translate spanish mas_story_genie_regret_04cf0f41:
@@ -2445,7 +2445,7 @@ translate spanish mas_story_knock_0427f3c2:
 translate spanish mas_story_knock_3a83bc13:
 
     # extend 1rkbla " Now what would they do with their eternity alone?"
-    extend 1rkbla "¿Qué harían ahora con su eternidad a solas?"
+    extend 1rkbla " ¿Qué harían ahora con su eternidad a solas?"
 
 # game/script-stories.rpy:1101
 translate spanish mas_story_knock_905ec016:
@@ -2619,7 +2619,7 @@ translate spanish mas_scary_story_hunter_1fbcda89:
 translate spanish mas_scary_story_hunter_31245fb0:
 
     # y "{cps=*2}I'll get you too.{/cps}{nw}"
-    y "{cps=*2}Tú serás el siguiente.{/cps}{nw}"
+    y "{cps=*2}A ti también te atraparé.{/cps}{nw}"
 
 # game/script-stories.rpy:1161
 translate spanish mas_scary_story_kuchisake_onna_d31f5e5b:
@@ -2859,7 +2859,7 @@ translate spanish mas_scary_story_mujina_f5e4ff70:
 translate spanish mas_scary_story_mujina_5be3fcae:
 
     # m 4ekd "'A m-monster! There was a girl with no face by the moat!' the merchant cried."
-    m 4ekd "'¡Un m-monstruo! ¡Había una chica sin cara junto al foso!' gritó el mercader."
+    m 4ekd "'¡Un m-monstruo! ¡Había una chica sin cara junto al foso!', gritó el mercader."
 
 # game/script-stories.rpy:1260
 translate spanish mas_scary_story_mujina_cb5fe030:

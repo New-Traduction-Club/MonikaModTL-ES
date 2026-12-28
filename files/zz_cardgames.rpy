@@ -237,7 +237,7 @@ translate spanish monika_change_nou_house_rules_no_change_914f1227:
 translate spanish monika_change_nou_house_rules_no_change_42f5c44b:
 
     # m "Maybe we could play now?{fast}" nointeract
-    m "¿Quizás podríamos jugar ahora?{fast}" nointeract
+    m "¿Jugamos ahora?{fast}" nointeract
 
 # game/zz_cardgames.rpy:4177
 translate spanish monika_change_nou_house_rules_no_change_3e8fc319:
@@ -387,7 +387,7 @@ translate spanish monika_change_nou_house_rules_change_starting_cards_loop_4eeed
 translate spanish monika_change_nou_house_rules_change_starting_cards_loop_db0148cb:
 
     # m "We can leave it at 20 cards if you'd like?{fast}" nointeract
-    m "¿Podemos dejarlo en 20 cartas si quieres?{fast}" nointeract
+    m "¿Lo dejamos en 20 cartas, si quieres?{fast}" nointeract
 
 # game/zz_cardgames.rpy:4289
 translate spanish monika_change_nou_house_rules_change_starting_cards_loop_241dfc57_1:
@@ -1883,7 +1883,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:209
     old "Ehehe~ No.{w=0.2}.{w=0.2}.{w=0.2}U!"
-    new "Je, je, je. ¡N-o-o-o... {w=0.5}U!"
+    new "Je, je, je. ¡No.{w=0.2}.{w=0.2}.{w=0.2}U!"
 
     # game/zz_cardgames.rpy:209
     old "NOU!"
@@ -2243,7 +2243,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:440
     old "I.{w=0.1}.{w=0.1}.{w=0.1}will let it slide...{w=0.3}but just this time!"
-    new "Lo... {w=0.3}dejaré pasar... {w=0.3}¡pero solo por esta vez!"
+    new "Lo.{w=0.1}.{w=0.1}.{w=0.1}dejaré pasar...{w=0.3}¡pero solo por esta vez!"
 
     # game/zz_cardgames.rpy:440
     old "You're pretty lucky!"

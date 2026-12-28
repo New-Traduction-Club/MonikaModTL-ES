@@ -633,7 +633,7 @@ translate spanish monika_tea_93ee7bf3:
 translate spanish monika_tea_5a4c15eb:
 
     # m 1euc "But I always wonder with her..."
-    m 1euc "Pero siempre me lo he preguntado de ella..."
+    m 1euc "Pero siempre me lo he preguntado sobre ella..."
 
 # game/script-topics.rpy:1654
 translate spanish monika_tea_2bc1ee74:

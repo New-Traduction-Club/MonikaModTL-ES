@@ -423,7 +423,7 @@ translate spanish monika_sayhappybirthday_f228739d:
 translate spanish monika_sayhappybirthday_4c03c341:
 
     # m "Let me know when to start.{fast}" nointeract
-    m "Avísame para empezar.{fast}" nointeract
+    m "Avísame cuando tenga que empezar.{fast}" nointeract
 
 # game/script-topics.rpy:7075
 translate spanish monika_sayhappybirthday_cc3cadab_1:

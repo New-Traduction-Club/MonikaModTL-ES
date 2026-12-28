@@ -1527,7 +1527,7 @@ translate spanish mas_d25_gift_end_7c92d817:
 translate spanish mas_d25_gift_end_996cbd19:
 
     # extend 3dku "Just being with you was all I wanted."
-    extend 3dku "Solo estar contigo era todo lo que quería."
+    extend 3dku " Solo estar contigo era todo lo que quería."
 
 # game/script-holidays.rpy:2486
 translate spanish mas_d25_gift_end_198b7d3b:
@@ -6621,7 +6621,7 @@ translate spanish mas_f14_monika_valentines_intro_b9c4b504:
 translate spanish mas_f14_monika_valentines_intro_f4d69cca:
 
     # extend 3ekbsa "but there's something that's really special about Valentine's Day."
-    extend 3ekbsa "pero hay algo que es realmente especial en el día de San Valentín."
+    extend 3ekbsa " pero hay algo que es realmente especial en el día de San Valentín."
 
 # game/script-holidays.rpy:6238
 translate spanish mas_f14_monika_valentines_intro_80b1e52a:
@@ -6663,7 +6663,7 @@ translate spanish mas_f14_monika_valentines_intro_7fbb9230:
 translate spanish mas_f14_monika_valentines_intro_71bccf3e:
 
     # extend 1eka "and I really love the time we spend together."
-    extend 1eka "y me encanta el tiempo que pasamos juntos."
+    extend 1eka " y me encanta el tiempo que pasamos juntos."
 
 # game/script-holidays.rpy:6249
 translate spanish mas_f14_monika_valentines_intro_cb8e9586:
@@ -6759,7 +6759,7 @@ translate spanish mas_f14_monika_valentines_intro_542614fd:
 translate spanish mas_f14_monika_valentines_intro_09697856:
 
     # extend 2rksdlu "it's not polite to stare, [player]..."
-    extend 2rksdlu "es de mala educación quedarse mirando, [player]..."
+    extend 2rksdlu " es de mala educación quedarse mirando, [player]..."
 
 # game/script-holidays.rpy:6295
 translate spanish mas_f14_monika_valentines_intro_39885eb9:
@@ -7419,7 +7419,7 @@ translate spanish mas_f14_happy_vday_c19cf8fc:
 translate spanish mas_f14_happy_vday_82d1bf30:
 
     # extend 5tubla "or just enjoying the time we spend together."
-    extend 5tubla "o simplemente disfrutar del tiempo que pasamos juntos."
+    extend 5tubla " o simplemente disfrutar del tiempo que pasamos juntos."
 
 # game/script-holidays.rpy:6648
 translate spanish mas_f14_happy_vday_fd36fcbb:
@@ -7461,7 +7461,7 @@ translate spanish mas_f14_happy_vday_5cf9691c:
 translate spanish mas_f14_happy_vday_8c6045bc:
 
     # extend 6lkblu "actually means a lot to hear."
-    extend 6lkblu "realmente significa mucho escucharlo."
+    extend 6lkblu " realmente significa mucho escucharlo."
 
 # game/script-holidays.rpy:6660
 translate spanish mas_f14_happy_vday_d3d6fa88:
@@ -9751,7 +9751,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:2425
     old "the"
-    new "el/la"
+    new "el"
 
     # game/script-holidays.rpy:2426
     old "should open"

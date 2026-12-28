@@ -3,7 +3,7 @@
 translate spanish monika_impermanence_e696970c:
 
     # m 1eksdld "{i}The lone and level sands stretch far away.'{/i}"
-    m 1eksdld "{i}Las solitarias y llanas arenas se extienden a lo lejos.'{/i}"
+    m 1eksdld "{i}Las solitarias y llanas arenas se extienden a lo lejos'.{/i}"
 
 # game/script-topics.rpy:17733
 translate spanish monika_impermanence_67f22633:

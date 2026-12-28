@@ -657,7 +657,7 @@ translate spanish monika_mountain_8bdbf551:
 translate spanish monika_mountain_4e7cedb0:
 
     # m "Wouldn't you like that too, [player]?{fast}" nointeract
-    m "¿A ti no te gustaría eso también, [player]?{fast}" nointeract
+    m "¿A ti también te gustaría, [player]?{fast}" nointeract
 
 # game/script-topics.rpy:5116
 translate spanish monika_mountain_107b7a2b:
