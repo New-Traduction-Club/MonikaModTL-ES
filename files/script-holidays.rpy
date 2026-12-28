@@ -8061,7 +8061,7 @@ translate spanish mas_bday_surprise_party_hint_d10f27d2:
 translate spanish mas_bday_surprise_party_hint_6f321cf4:
 
     # m 3euc "Someone left a note in the characters folder addressed to you."
-    m 3euc "Alguien ha dejado una nota en la carpeta de personajes dirigida a ti."
+    m 3euc "Alguien ha dejado una nota en la carpeta de characters dirigida a ti."
 
 # game/script-holidays.rpy:7453
 translate spanish mas_bday_surprise_party_hint_2170c0d9:
@@ -8091,7 +8091,7 @@ translate spanish mas_bday_surprise_party_hint_0420db8d:
 translate spanish mas_bday_surprise_party_hint_079c9c86:
 
     # m 2euc "Someone left a note in the characters folder addressed to you."
-    m 2euc "Alguien ha dejado una nota en la carpeta de personajes dirigida a ti."
+    m 2euc "Alguien ha dejado una nota en la carpeta de characters dirigida a ti."
 
 # game/script-holidays.rpy:7461
 translate spanish mas_bday_surprise_party_hint_e856df52:

@@ -2431,7 +2431,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:2022
     old ".. If you're brave enough~"
-    new "Si eres lo bastante valiente."
+    new " Si eres lo bastante valiente."
 
     # game/zz_cardgames.rpy:2026
     old "You need to play a {{i}}{}{{/i}} or any {} card."

@@ -1635,7 +1635,7 @@ translate spanish monika_music2_c7760596:
 translate spanish monika_music2_61fbfd49:
 
     # m 1hub "~Every day, I imagine a future where I can be with you...~"
-    m 1hub "Every day, I imagine a future where I can be with you..."
+    m 1hub "Cada día, imagino un futuro en el que puedo estar contigo..."
 
 # game/script-topics.rpy:7496
 translate spanish monika_music2_81a5048b:

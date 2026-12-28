@@ -1083,7 +1083,7 @@ translate spanish mas_affection_apology_b1a5e09a:
 translate spanish mas_affection_apology_78c11adb:
 
     # m 2lfc "If you really are sorry, write me a note called 'imsorry', and place it in the characters folder."
-    m 2lfc "Si de verdad lo sientes, escríbeme una nota que se llame 'losiento' y ponla en la carpeta de characters."
+    m 2lfc "Si de verdad lo sientes, escríbeme una nota que se llame 'imsorry' y ponla en la carpeta de characters."
 
 # game/script-affection.rpy:3450
 translate spanish mas_affection_apology_a07f93e0:
@@ -1095,7 +1095,7 @@ translate spanish mas_affection_apology_a07f93e0:
 translate spanish mas_affection_noapology_1d0d8718:
 
     # m 2efd "You still haven't written me a note called 'imsorry' in the characters folder."
-    m 2efd "Aún no me has escrito la nota de 'losiento' en la carpeta de characters."
+    m 2efd "Aún no me has escrito la nota de 'imsorry' en la carpeta de characters."
 
 # game/script-affection.rpy:3456
 translate spanish mas_affection_noapology_c35d7890:

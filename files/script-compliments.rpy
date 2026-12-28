@@ -2331,15 +2331,15 @@ translate spanish strings:
 
     # game/script-compliments.rpy:1160
     old ", holds me close"
-    new ", me abraza fuerte"
+    new ", que me abrace fuerte"
 
     # game/script-compliments.rpy:1163
     old ", and even gives me nice gifts"
-    new ", e incluso me hace regalos bonitos"
+    new ", e incluso que me haga regalos bonitos"
 
     # game/script-compliments.rpy:1166
     old ", gives me nice gifts"
-    new ", me hace regalos bonitos"
+    new ", que me haga regalos bonitos"
 
     # game/script-compliments.rpy:1173
     old "[m_name], you've already made me the happiest I've ever been."

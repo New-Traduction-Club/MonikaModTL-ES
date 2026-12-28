@@ -1713,7 +1713,7 @@ translate spanish monika_player_appearance_07b8fb15:
 translate spanish monika_player_appearance_03fa5038:
 
     # m 4hksdlb "Although I guess if your hair was the same length as theirs, it'd be pretty long for a guy."
-    m 4hksdlb "Aunque supongo que si tuvieras el pelo de la misma longitud que el de ellas, sería bastante largo para un chico."
+    m 4hksdlb "Aunque supongo que si tuvieras el pelo de la misma longitud que el de ellas, sería bastante largo para ti."
 
 # game/script-topics.rpy:13088
 translate spanish monika_player_appearance_a6a56efc:

@@ -1869,7 +1869,7 @@ translate spanish monika_back_ups_6e755d1f:
 translate spanish monika_back_ups_d0ada04d:
 
     # m 3euc "Well...{w=0.5}not me specifically, but all of my memories."
-    m 3euc "Bueno... {w=0.5}no a mí en concreto, pero sí todos mis recuerdos."
+    m 3euc "Bueno... {w=0.5}no yo en concreto, sino todos mis recuerdos."
 
 # game/script-topics.rpy:4867
 translate spanish monika_back_ups_3a2f67ca:
