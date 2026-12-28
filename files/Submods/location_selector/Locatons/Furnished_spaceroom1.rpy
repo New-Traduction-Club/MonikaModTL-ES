@@ -33,7 +33,7 @@ translate spanish bg_room_installed_low_affection_33ee7cd0_1:
 translate spanish bg_room_installed_low_affection_5017ddaa_1:
 
     # m 1eku "[player], you did this for me? {w=0.5} You're so sweet, you know that?"
-    m 1eku "[player], ¿los has hecho para mí? {w=0.5} Eres tan mon[en_letter_gender] y lo sabes, ¿verdad?"
+    m 1eku "[player], ¿los has hecho para mí? {w=0.5} Eres tan mon[end_letter_gender] y lo sabes, ¿verdad?"
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:346
 translate spanish bg_room_installed_low_affection_e07217b5_1:
 

@@ -21,7 +21,7 @@ translate spanish mas_bad_name_input_first_time_bad_name_dc7ccdf0:
 translate spanish mas_bad_name_input_first_time_bad_name_0da5efd7:
 
     # "But if you call yourself names like that...{w=0.5}{nw}"
-    "Pero si te pones ese tipo de nombres..."
+    "Pero si te pones ese tipo de nombres...{w=0.5}{nw}"
 
 # game/screens.rpy:820
 translate spanish mas_bad_name_input_first_time_bad_name_c840f554:

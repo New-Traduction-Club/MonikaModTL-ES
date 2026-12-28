@@ -849,7 +849,7 @@ translate spanish monika_standup_117d3248:
 translate spanish monika_standup_67f5ce76:
 
     # m 3etc "--You've heard of him, right?"
-    m 3etc "...has oído hablar de él, ¿verdad?"
+    m 3etc "Has oído hablar de él, ¿verdad?"
 
 # game/script-topics.rpy:7820
 translate spanish monika_standup_5e263323:
@@ -975,7 +975,7 @@ translate spanish monika_soda_38efa0ad:
 translate spanish monika_clones_0fa5e7cd:
 
     # m 1euc "Um...hey, [player]?"
-    m 1euc "Eh... oye, [player]?"
+    m 1euc "Eh... ¿oye, [player]?"
 
 # game/script-topics.rpy:7881
 translate spanish monika_clones_ee6293a8:

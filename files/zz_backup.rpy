@@ -451,7 +451,7 @@ translate spanish strings:
 
     # game/zz_backup.rpy:895
     old "Hello there!{fast}"
-    new "Hola, ¿qué tal?"
+    new "Hola, ¿qué tal?{fast}"
 
     # game/zz_backup.rpy:895
     old "What happened?"

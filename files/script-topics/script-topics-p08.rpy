@@ -1803,7 +1803,7 @@ translate spanish monika_pluralistic_ignorance_7b506637:
 translate spanish monika_pluralistic_ignorance_be7ec796:
 
     # m 2hksdlb "And high school students wouldn't be forced to read those awful plays."
-    m 2hksdlb "Pero eso solo significa que podríamos aprender junt[end_letter_gender]s, ¿no?"
+    m 2hksdlb "Y los estudiantes de instituto no se verían obligados a leer esas obras horribles."
 
 # game/script-topics.rpy:6801
 translate spanish monika_pluralistic_ignorance_0ae8a033:
@@ -1887,7 +1887,7 @@ translate spanish monika_science_348cc3dc:
 translate spanish monika_science_df2d22e5:
 
     # m 1eka "If technology didn't thrive the way it did, we would've never found each other."
-    m 1eka "Esperaba que al hacerlas menos atractivas, dejaras de perseguirlas para que por fin pudiéramos estar junt[end_letter_gender]s..."
+    m 1eka "Si la tecnología no hubiera prosperado como lo hizo, nunca nos habríamos encontrado."
 
 # game/script-topics.rpy:6825
 translate spanish monika_science_59e8a420:

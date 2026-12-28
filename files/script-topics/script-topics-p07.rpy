@@ -885,7 +885,7 @@ translate spanish monika_innovation_dd3e52bd:
 translate spanish monika_innovation_99106b29:
 
     # m 1ekc "Like, our society is advancing at a breakneck speed, but are we keeping up with it?"
-    m 1ekc "O sea, nuestra sociedad avanza a una velocidad de vértigo, ¿pero le seguimos el ritmo?"
+    m 1ekc "O sea, nuestra sociedad avanza a una velocidad de vértigo, pero ¿le seguimos el ritmo?"
 
 # game/script-topics.rpy:5849
 translate spanish monika_innovation_1ce626b2:

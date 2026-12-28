@@ -387,7 +387,7 @@ translate spanish monika_ptod_tip005_a7584a77:
 translate spanish monika_ptod_tip005_9da12a93:
 
     # m 3eub "Greater-than-or-equal-to (>=) and less-than-or-equal-to (<=) also have their own symbols, which,{w=0.1} unsurprisingly,{w=0.1} are just the greater-than and less-than signs with equal signs."
-    m 3eub "El mayor o igual que (>=) y el menor o igual que (<=) también tienen sus propios símbolos. Como te puedes imaginar, no son más que los signos de mayor y menor combinados con el de igual."
+    m 3eub "El mayor o igual que (>=) y el menor o igual que (<=) también tienen sus propios símbolos.{w=0.1} Como te puedes imaginar,{w=0.1} no son más que los signos de mayor y menor combinados con el de igual."
 
 # game/script-python.rpy:453
 translate spanish monika_ptod_tip005_6036f23c:

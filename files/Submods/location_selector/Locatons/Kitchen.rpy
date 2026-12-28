@@ -460,7 +460,7 @@ translate spanish monika_gotomonika_override_922099b6_5:
 translate spanish monika_gotomonika_override_548223b0_5:
 
     # m 1eka "...If it's even possible with current technology."
-    m 1eka "...si es que siquiera es posible con la tecnología actual."
+    m 1eka "Si... si es que siquiera es posible con la tecnología actual."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:411
 translate spanish monika_gotomonika_override_cbc72a78_5:

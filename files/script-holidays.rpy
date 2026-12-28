@@ -1737,7 +1737,7 @@ translate spanish mas_d25_monika_holiday_intro_upset_9b87f36a:
 translate spanish mas_d25_monika_holiday_intro_upset_d8eab78d:
 
     # m 1eua "If you'd just close your eyes for a moment.{w=0.5}.{w=0.5}.{nw}"
-    m 1eua "¿Te importaría cerrar los ojos un momento?"
+    m 1eua "Cierra los ojos un momento, por favor.{w=0.5}.{w=0.5}.{nw}"
 
 # game/script-holidays.rpy:2649
 translate spanish mas_d25_monika_holiday_intro_upset_4b57a37e:
@@ -7431,7 +7431,7 @@ translate spanish mas_f14_happy_vday_fd36fcbb:
 translate spanish mas_f14_happy_vday_f1596bca:
 
     # m 5eubla "Thank you for making the time for me, [player]. {w=0.2}I love you so much~"
-    m 5eubla "Gracias por sacar tiempo para mí, [player]. Te quiero muchísimo."
+    m 5eubla "Gracias por sacar tiempo para mí, [player]. {w=0.2}Te quiero muchísimo."
 
 # game/script-holidays.rpy:6653
 translate spanish mas_f14_happy_vday_f36cb505:
@@ -7941,7 +7941,7 @@ translate spanish bye_f14_cfaec15b:
 translate spanish bye_f14_1dfaab0d:
 
     # m 1ekbfa "You're the best partner I could ever hope for~"
-    m 1ekbfa "Eres mi mejor compañer[end_letter_gender] que podría desear."
+    m 1ekbfa "No podría desear mejor compañer[end_letter_gender]."
 
 # game/script-holidays.rpy:7061
 translate spanish greeting_returned_home_f14_603ab50f:
@@ -9261,7 +9261,7 @@ translate spanish bye_922_delegate_cfaec15b:
 translate spanish bye_922_delegate_4aaec80c:
 
     # m 1ekbsa "You're the best partner I could ever hope for~"
-    m 1ekbsa "Eres mi mejor compañer[end_letter_gender] que podría desear."
+    m 1ekbsa "No podría desear mejor compañer[end_letter_gender]."
 
 # game/script-holidays.rpy:8091
 translate spanish bye_922_delegate_14411fee:

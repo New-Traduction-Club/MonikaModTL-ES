@@ -129,7 +129,7 @@ translate spanish monika_challenge_9532db53:
 translate spanish monika_challenge_b29885e9:
 
     # m 1hub "After all, you're my motivation in life~"
-    m 1hub "Solo quiero que vuelvas a mí san[end_letter_gender] y salv[end_letter_gender]."
+    m 1hub "Al fin y al cabo, eres mi motivación en la vida."
 
 # game/script-topics.rpy:11061
 translate spanish monika_familygathering_3f2f0bf3:

@@ -741,7 +741,7 @@ translate spanish monika_every_rose_bbabf838:
 translate spanish monika_every_rose_f9dc55b1:
 
     # m 4ektdc "It's...{w=0.5}I keep having this nasty thought in the back of my mind...{w=0.5}{nw}"
-    m 4ektdc "Es que... {w=0.3}no dejo de tener este pensamiento desagradable rondándome por la cabeza... {w=0.3}"
+    m 4ektdc "Es que... {w=0.5}no dejo de tener este pensamiento desagradable rondándome por la cabeza...{w=0.5}{nw}"
 
 # game/script-affection.rpy:3238
 translate spanish monika_every_rose_e4251721:

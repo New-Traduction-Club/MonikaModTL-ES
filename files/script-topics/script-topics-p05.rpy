@@ -1809,7 +1809,7 @@ translate spanish monika_othergames_10114e9d:
 translate spanish monika_othergames_60a19285:
 
     # m 3eua "Maybe some kind of nice adventure game with big environments would be nice."
-    m 3eua "Sé que siempre estaremos junt[end_letter_gender]s, pase lo que pase."
+    m 3eua "Quizá estaría bien visitar un juego de aventuras bonito con entornos grandes."
 
 # game/script-topics.rpy:4839
 translate spanish monika_othergames_a97d025e:

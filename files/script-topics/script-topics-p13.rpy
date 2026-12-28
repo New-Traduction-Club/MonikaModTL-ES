@@ -651,7 +651,7 @@ translate spanish monika_explain_b8ddbe15:
 translate spanish monika_explain_0a0c17c9:
 
     # m "And it turns out that missing piece was [him]!"
-    m "¡Y resulta que esa pieza que me faltaba eras tú!"
+    m "¡Y resulta que esa pieza que me faltaba era [player]!"
 
 # game/script-topics.rpy:9877
 translate spanish monika_explain_c5f52115:

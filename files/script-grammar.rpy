@@ -147,7 +147,7 @@ translate spanish monika_gtod_tip002_57fc77c7:
 translate spanish monika_gtod_tip002_07a5b69f:
 
     # m 1esd "'{b}I visited the park, I looked at the sky, I saw many stars, I saw some constellations, one of them looked like a crab{/b}...'{w=0.5} It could go on and on."
-    m 1esd "'{b}Visité el parque, miré al cielo, vi muchas estrellas, vi algunas constelaciones, una de ellas parecía un cangrejo{/b}...' Podría seguir y seguir."
+    m 1esd "'{b}Visité el parque, miré al cielo, vi muchas estrellas, vi algunas constelaciones, una de ellas parecía un cangrejo{/b}...'{w=0.5} Podría seguir y seguir."
 
 # game/script-grammar.rpy:138
 translate spanish monika_gtod_tip002_409448ae:
@@ -997,11 +997,11 @@ translate spanish strings:
 
     # game/script-grammar.rpy:308
     old "Who vs. Whom"
-    new "Who vs. Whom"
+    new "'Quien' frente a 'a quien'"
 
     # game/script-grammar.rpy:343
     old "And I vs. And me"
-    new "And I vs. And me"
+    new "'Y yo' frente a 'y a mí'"
 
     # game/script-grammar.rpy:381
     old "Apostrophes"

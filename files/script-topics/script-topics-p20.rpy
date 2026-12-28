@@ -993,7 +993,7 @@ translate spanish monika_catch22_6c46e1bd:
 translate spanish monika_catch22_497284f5:
 
     # m 1eud "The story primarily revolves around Captain Yossarian, a bombardier that would prefer to be...{w=0.5}{nw}"
-    m 1eud "La historia gira principalmente en torno al capitán Yossarian, un artillero al que le gustaría estar... {w=0.5}{nw}"
+    m 1eud "La historia gira principalmente en torno al capitán Yossarian, un bombardero al que le gustaría estar... {w=0.5}{nw}"
 
 # game/script-topics.rpy:15409
 translate spanish monika_catch22_29944ba4:

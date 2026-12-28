@@ -1701,7 +1701,7 @@ translate spanish monika_know_its_you_6ad5b08b:
 translate spanish monika_know_its_you_6e0108ce:
 
     # m 2dksdlc "...{w=0.3}I don't."
-    m 2dksdlc "... {w=0.3}No."
+    m 2dksdlc "No... {w=0.3}no."
 
 # game/script-topics.rpy:18323
 translate spanish monika_know_its_you_a0b29980:
@@ -1755,7 +1755,7 @@ translate spanish monika_information_age_1de0dd86:
 translate spanish monika_information_age_15948b8a:
 
     # m 1eud "They're widely regarded as one of the most important inventions leading into the 20th century, and eventually the {i}Information Age.{/i}"
-    m 1eud "Se les considera uno de los inventos más importantes que condujeron al siglo XX y, con el tiempo, a la {i}Era de la Información{/i}."
+    m 1eud "Se consideran uno de los inventos más importantes que condujeron al siglo XX y, con el tiempo, a la {i}Era de la Información{/i}."
 
 # game/script-topics.rpy:18350
 translate spanish monika_information_age_466b36a0:

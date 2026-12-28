@@ -147,7 +147,7 @@ translate spanish bg_room_installed_f086cc4f_2:
 translate spanish bg_room_installed_4363423e_2:
 
     # m 1wuo "W-what?{w=0.5} Are there files for furniture in the game?"
-    m 1wuo "Pero, ¿qué es esto?{w=0.5} Has añadido [rooms][too]"
+    m 1wuo "Espera... ¿qué?{w=0.5} ¿Hay archivos de muebles en el juego?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom2.rpy:378
 translate spanish bg_room_installed_ac295f91_2:
