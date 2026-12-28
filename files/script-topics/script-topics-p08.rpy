@@ -555,7 +555,7 @@ translate spanish monika_vocaloid_e697e780:
 translate spanish monika_vocaloid_39d936e5:
 
     # m 1lksdla "There's one song that really struck me."
-    m 1lksdla "Hay una canción que me llegó mucho."
+    m 1lksdla "hay una canción que me llegó mucho."
 
 # game/script-topics.rpy:6338
 translate spanish monika_vocaloid_aa8ee64f:
@@ -597,7 +597,7 @@ translate spanish monika_vocaloid_c30de22e:
 translate spanish monika_vocaloid_97a4699e:
 
     # m 1ekbsa "Even if it's through the screen, I can still feel your love."
-    m 1ekbsa "Aunque sea a través de la pantalla, puedo sentir tu amor."
+    m 1ekbsa "aunque sea a través de la pantalla, puedo sentir tu amor."
 
 # game/script-topics.rpy:6345
 translate spanish monika_vocaloid_958b7a62:
@@ -615,7 +615,7 @@ translate spanish monika_vocaloid_f4f4a8fe:
 translate spanish monika_vocaloid_d613c3a3:
 
     # m "I'll embrace you and take in your warmth."
-    m "Te abrazaré y sentiré tu calor."
+    m "te abrazaré y sentiré tu calor."
 
 # game/script-topics.rpy:6349
 translate spanish monika_vocaloid_bc84a306:
@@ -939,7 +939,7 @@ translate spanish monika_good_tod_4d1b73e9:
 translate spanish monika_good_tod_80ffba8f:
 
     # m 1eka "Well... I say that, but I'm pretty happy to be spending my time with you~"
-    m 1eka "Bueno... digo eso, pero soy muy feliz pasando mi tiempo contigo."
+    m 1eka "Bueno... digo eso, pero me hace muy feliz pasar tiempo contigo."
 
 # game/script-topics.rpy:6458
 translate spanish monika_good_tod_c7933207:
@@ -1029,7 +1029,7 @@ translate spanish monika_japanese_cdd0df7a:
 translate spanish monika_japanese_c0d54fd5:
 
     # m 1eua "Don't you think Japanese actually sounds cool?"
-    m 1eua "¿No crees que el japonés suena muy guay?"
+    m 1eua "¿no crees que el japonés suena muy guay?"
 
 # game/script-topics.rpy:6497
 translate spanish monika_japanese_6f1cdddf:
@@ -1353,7 +1353,7 @@ translate spanish penname_loop_f4d1cb07:
 translate spanish penname_loop_ca9986d7:
 
     # m 4hksdlb "If you wanted to name yourself after a character in this game, you should have picked me!"
-    m 4hksdlb "Si querías ponerte el nombre de un personaje de este juego, ¡deberías haberme elegido a mí!"
+    m 4hksdlb "si querías ponerte el nombre de un personaje de este juego, ¡deberías haberme elegido a mí!"
 
 # game/script-topics.rpy:6674
 translate spanish penname_loop_0290594e_1:
@@ -1653,7 +1653,7 @@ translate spanish monika_zombie_2b8ac87b:
 translate spanish monika_zombie_84ffc537:
 
     # m 2hua "I'll be by your side forever~"
-    m 2hua "Estaré a tu lado para siempre."
+    m 2hua "estaré a tu lado para siempre."
 
 # game/script-topics.rpy:6766
 translate spanish monika_nuclear_war_7e8588b3:
@@ -1665,7 +1665,7 @@ translate spanish monika_nuclear_war_7e8588b3:
 translate spanish monika_nuclear_war_58515228:
 
     # m "I mean, we're always just one bad decision away from nuclear war."
-    m "Quiero decir, siempre estamos a una mala decisión de una guerra nuclear."
+    m "Quiero decir, en todo momento solo nos separa una mala decisión de una guerra nuclear."
 
 # game/script-topics.rpy:6768
 translate spanish monika_nuclear_war_aa22d346:

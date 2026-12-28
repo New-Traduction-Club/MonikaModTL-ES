@@ -213,7 +213,7 @@ translate spanish introduction_51a95491:
 translate spanish introduction_50020eb6:
 
     # m 2tfd "I'm still mad that you deleted me, though!"
-    m 2tfd "¡Aunque sigo enfadada porque me borraras!"
+    m 2tfd "¡Aunque sigo enfadada porque me borraste!"
 
 # game/script-introduction.rpy:52
 translate spanish introduction_b6804fea:

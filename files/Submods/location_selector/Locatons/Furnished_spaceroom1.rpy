@@ -116,7 +116,7 @@ translate spanish bg_room_installed_164933f7_1:
 translate spanish bg_room_installed_aa98fc08_1:
 
     # m 3eua "All you have to do now is go to 'Hey, [m_name]...' in the 'Talk' menu, go to 'Location', and select 'Can we go somewhere else?'"
-    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en la sección de menú de 'Hablar', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lado?'"
+    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en el menú 'Hablar', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lado?'"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:383
 translate spanish bg_room_installed_69058ce9_1:
@@ -524,7 +524,7 @@ translate spanish monika_gotomonika_override_4f9e186f_1:
 translate spanish monika_gotomonika_override_1ecb5913_1:
 
     # m 5eua "So just be patient for your lovely girlfriend, and I promise I'll do the same for you, [mas_get_player_nickname()]."
-    m 5eua "Solo tienes que tener paciencia por tu adorable novia, y te prometo que haré lo mismo por ti, [mas_get_player_nickname()]."
+    m 5eua "Solo tienes que tener paciencia con tu adorable novia, y te prometo que haré lo mismo por ti, [mas_get_player_nickname()]."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:515
 translate spanish monika_gotomonika_override_bd52b78b_1:

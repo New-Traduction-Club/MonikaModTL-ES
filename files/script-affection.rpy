@@ -735,7 +735,7 @@ translate spanish monika_every_rose_4c25360b:
 translate spanish monika_every_rose_bbabf838:
 
     # m 2ektpa "Ahaha...{w=0.3}maybe I'm jumping the gun a bit on this one."
-    m 2ektpa "Ja, ja, ja... {w=0.3}quizá solo me esté precipitando demasiado."
+    m 2ektpa "Ja, ja, ja... {w=0.3}quizá solo me esté precipitando un poco."
 
 # game/script-affection.rpy:3237
 translate spanish monika_every_rose_f9dc55b1:
@@ -1451,7 +1451,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:2780
     old "Infinite Monikas"
-    new "Monikas infinitas."
+    new "Monikas infinitas"
 
     # game/script-affection.rpy:2826
     old "Can I call you a different nickname?"

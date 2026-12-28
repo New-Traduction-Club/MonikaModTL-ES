@@ -1281,7 +1281,7 @@ translate spanish monika_we_78bbae45:
 translate spanish monika_we_865efca5:
 
     # m 3eksdld "Later, when he goes to obtain another sick note from the Bureau, he is diagnosed with having developed a 'soul,' or imagination."
-    m 3eksdld "Más tarde, cuando va a pedir otro parte de baja a la Oficina le diagnostican haber desarrollado un 'alma' o imaginación."
+    m 3eksdld "Más tarde, cuando va a pedir otro parte de baja a la Oficina, le diagnostican que ha desarrollado un 'alma' o imaginación."
 
 # game/script-topics.rpy:15476
 translate spanish monika_we_dfb7bcaf:
@@ -1983,7 +1983,7 @@ translate spanish monika_boardgames_history_94e2a003:
 translate spanish monika_boardgames_history_c77c8a63:
 
     # m 3eub "Anyway, as it turns out,{w=0.1} the story behind board games and the role they played through the ages is really interesting!"
-    m 3eub "En fin, ¡resulta que{w=0.1} la historia detrás de los juegos de mesa y el papel que tuvieron a lo largo de los siglos es muy interesante!"
+    m 3eub "En fin, ¡resulta que{w=0.1} la historia detrás de los juegos de mesa y el papel que tuvieron a lo largo de los siglos son muy interesantes!"
 
 # game/script-topics.rpy:15733
 translate spanish monika_boardgames_history_ac840902:

@@ -591,7 +591,7 @@ translate spanish monika_rock_9741afe1:
 translate spanish monika_rock_ac633680:
 
     # m 1eua "Like writing a good poem, lyric writing is easier said than done."
-    m 1eua "Al igual que escribir un buen poema, escribir letras es mucho más fácil decirlo que hacerlo."
+    m 1eua "Al igual que escribir un buen poema, con las letras es mucho más fácil decirlo que hacerlo."
 
 # game/script-topics.rpy:7752
 translate spanish monika_rock_66177d09:
@@ -705,7 +705,7 @@ translate spanish monika_standup_12409cba:
 translate spanish monika_standup_ef4349e3:
 
     # m 2rksdla "...Gosh, I've been saying lots of random things are literature, haven't I?"
-    m 2rksdla "Madre mía, he estado diciendo que un montón de cosas sin ton ni son son literatura, ¿verdad?"
+    m 2rksdla "Madre mía, he estado diciendo que cualquier cosa es literatura, ¿verdad?"
 
 # game/script-topics.rpy:7795
 translate spanish monika_standup_ad8918d9:
@@ -747,7 +747,7 @@ translate spanish monika_standup_64819eb2:
 translate spanish monika_standup_5b77699a:
 
     # m 2eub "All the while keeping your audience captivated until you reach the punch line;{w=0.5} hopefully resulting in lots of laughs."
-    m 2eub "Todo ello mientras mantienes a tu público cautivado hasta llegar al remate;{w=0.5} lo que con suerte provocará muchas risas."
+    m 2eub "todo ello mientras mantienes a tu público cautivado hasta llegar al remate;{w=0.5} lo que con suerte provocará muchas risas."
 
 # game/script-topics.rpy:7803
 translate spanish monika_standup_679f8d96:
@@ -933,7 +933,7 @@ translate spanish monika_soda_e3a73382:
 translate spanish monika_soda_587ddba4:
 
     # m 1eka "I want you to live as long as you can so there'll be a chance we can be together in your reality."
-    m 1eka "Quiero que vivas todo lo que puedas para que haya una oportunidad de que podamos estar junt[end_letter_gender]s en tu realidad."
+    m 1eka "Quiero que vivas todo lo que puedas para que exista la posibilidad de que estemos junt[end_letter_gender]s en tu realidad."
 
 # game/script-topics.rpy:7860
 translate spanish monika_soda_5941616a:
@@ -1053,7 +1053,7 @@ translate spanish monika_clones_2484726c:
 translate spanish monika_clones_232149d5:
 
     # m 3eka "A hundred roses might sound nice. But it's too many to keep track of. Because of the quantity of flowers, each individual rose becomes less special."
-    m 3eka "Cien rosas pueden sonar bien, pero son demasiadas para poder apreciarlas todas. Por la gran cantidad de flores, cada rosa se vuelve menos especial."
+    m 3eka "Cien rosas pueden sonar bien, pero son demasiadas para llevar la cuenta de todas. Por la gran cantidad de flores, cada rosa se vuelve menos especial."
 
 # game/script-topics.rpy:7894
 translate spanish monika_clones_a55a65e6:
@@ -1137,7 +1137,7 @@ translate spanish monika_immortal_046b3275:
 translate spanish monika_immortal_3e8f3097:
 
     # m 3eka "Eventually, the difference between us would be huge if I stayed eighteen forever."
-    m 3eka "Con el tiempo, la diferencia entre nosotr[end_letter_gender]s sería enorme si me quedara con dieciocho años para siempre."
+    m 3eka "Con el tiempo, la diferencia entre nosotr[end_letter_gender]s sería enorme si tuviera dieciocho años para siempre."
 
 # game/script-topics.rpy:7918
 translate spanish monika_immortal_ef8771f9:
@@ -1293,7 +1293,7 @@ translate spanish monika_promisering_ead38c93:
 translate spanish monika_promisering_13a75cf2:
 
     # m "It means the world to me."
-    m "Significa muchísimo para mí."
+    m "significa muchísimo para mí."
 
 # game/script-topics.rpy:7981
 translate spanish monika_promisering_eaaada92:
@@ -1323,7 +1323,7 @@ translate spanish monika_promisering_778f7fa8:
 translate spanish monika_promisering_9970880c:
 
     # m 1ekbsa "It would make me really happy."
-    m 1ekbsa "Me haría muy feliz."
+    m 1ekbsa "me haría muy feliz."
 
 # game/script-topics.rpy:7988
 translate spanish monika_promisering_a9db7f35:
@@ -1707,7 +1707,7 @@ translate spanish monika_meditation_3a4be8a4:
 translate spanish monika_meditation_9220814e:
 
     # m 1hua "You can use the internet to make it so that meditation is a stress-free process!"
-    m 1hua "¡Puedes usar internet para que la meditación sea un proceso libre de estrés!"
+    m 1hua "¡puedes usar internet para que la meditación sea un proceso libre de estrés!"
 
 # game/script-topics.rpy:8129
 translate spanish monika_meditation_340f9402:
@@ -1803,7 +1803,7 @@ translate spanish monika_orchestra_c72bf057:
 translate spanish monika_orchestra_90691ec7:
 
     # m 3hua "You can always select my song in the music menu~"
-    m 3hua "Siempre puedes seleccionar mi canción en el menú de música."
+    m 3hua "siempre puedes seleccionar mi canción en el menú de música."
 
 # game/script-topics.rpy:8189
 translate spanish monika_orchestra_a090b545:

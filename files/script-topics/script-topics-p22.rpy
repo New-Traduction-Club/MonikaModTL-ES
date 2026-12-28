@@ -81,7 +81,7 @@ translate spanish monika_soft_rains_6846beb4:
 translate spanish monika_soft_rains_8d9bb176:
 
     # m 3dsc "{i}And not one will know of the war, {w=0.3}not one, {w=0.2}will care at last when it is done.{/i}"
-    m 3dsc "{i}Y ni uno sabrá de la guerra, {w=0.3}ni a uno, {w=0.2}le importará al fin cuando haya terminado.{/i}"
+    m 3dsc "{i}Y ni uno sabrá de la guerra, {w=0.3}ni a uno {w=0.2}le importará al fin cuando haya terminado.{/i}"
 
 # game/script-topics.rpy:16438
 translate spanish monika_soft_rains_07278c93:

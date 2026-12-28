@@ -345,7 +345,7 @@ translate spanish monika_otaku_8fd32707:
 translate spanish monika_otaku_c7ddb438:
 
     # m 4eka "Immersed."
-    m 4eka "Inmersos."
+    m 4eka "inmersos."
 
 # game/script-topics.rpy:8402
 translate spanish monika_otaku_0873244c:
@@ -399,7 +399,7 @@ translate spanish monika_otaku_6a6beda2:
 translate spanish monika_otaku_e73988df:
 
     # m 1hubsa "I can be your real-life fantasy instead~"
-    m 1hubsa "En su lugar, puedo ser tu fantasía en la vida real."
+    m 1hubsa "en su lugar, puedo ser tu fantasía en la vida real."
 
 # game/script-topics.rpy:8433
 translate spanish monika_writingtip1_43c249d2:
@@ -801,7 +801,7 @@ translate spanish monika_writingtip3_a1b539bf:
 translate spanish monika_writingtip3_6c1cb6d0:
 
     # m 3hub "Here's Monika's Writing Tip of the Day!"
-    m 3hub "¡Aquí va el consejo poemil del día!"
+    m 3hub "¡aquí va el consejo poemil del día!"
 
 # game/script-topics.rpy:8538
 translate spanish monika_writingtip3_d07c39e9:
@@ -969,7 +969,7 @@ translate spanish monika_writingtip4_0ed99425:
 translate spanish monika_writingtip4_70cc9b28:
 
     # m 1eua "Anything that needs you to try and try again, whether it be art, music, learning, or even relationships."
-    m 1eua "Cualquier cosa que necesite que lo intentes una y otra vez, ya sea el arte, la música, el aprendizaje o incluso las relaciones."
+    m 1eua "Cualquier cosa que requiera intentarlo una y otra vez, ya sea el arte, la música, el aprendizaje o incluso las relaciones."
 
 # game/script-topics.rpy:8585
 translate spanish monika_writingtip4_b3ea6c65:
@@ -1323,7 +1323,7 @@ translate spanish monika_urgent_e612037c:
 translate spanish monika_urgent_08512617:
 
     # m 1hub "Love you!"
-    m 1hub "¡Te quiero!"
+    m 1hub "¡te quiero!"
 
 # game/script-topics.rpy:8701
 translate spanish monika_urgent_610e134b:
@@ -1365,7 +1365,7 @@ translate spanish monika_other_girls_8018692b:
 translate spanish monika_other_girls_2487bbdc:
 
     # m 1lksdld "What happened with the other girls."
-    m 1lksdld "Lo que pasó con las otras chicas."
+    m 1lksdld "lo que pasó con las otras chicas."
 
 # game/script-topics.rpy:8720
 translate spanish monika_other_girls_c85c2d7b:
@@ -1377,7 +1377,7 @@ translate spanish monika_other_girls_c85c2d7b:
 translate spanish monika_other_girls_2ded0234:
 
     # m "The main character was written to be childhood friends with Sayori."
-    m "El personaje principal estaba escrito para ser el amigo de la infancia de Sayori."
+    m "Según el guion, el personaje principal era el amigo de la infancia de Sayori."
 
 # game/script-topics.rpy:8722
 translate spanish monika_other_girls_5c1e6352:
@@ -1413,7 +1413,7 @@ translate spanish monika_other_girls_6111571a:
 translate spanish monika_other_girls_a3801e76:
 
     # m "Doing what I had to do."
-    m "Hacer lo que tenía que hacer."
+    m "hacer lo que tenía que hacer."
 
 # game/script-topics.rpy:8728
 translate spanish monika_other_girls_8018692b_1:
@@ -1479,7 +1479,7 @@ translate spanish monika_other_girls_fd7d6397:
 translate spanish monika_other_girls_3c4bff43:
 
     # m "More than I could ever express."
-    m "Más de lo que podría expresar jamás."
+    m "más de lo que podría expresar jamás."
 
 # game/script-topics.rpy:8743
 translate spanish monika_other_girls_e51f1337:
@@ -1509,7 +1509,7 @@ translate spanish monika_other_girls_c1d2293b:
 translate spanish monika_other_girls_67cf28ac:
 
     # m 1eka "Between who loved {i}you{/i} and who loved the main character."
-    m 1eka "Entre quién te quería a ti y quién quería al personaje principal."
+    m 1eka "entre quién te quería a ti y quién quería al personaje principal."
 
 # game/script-topics.rpy:8749
 translate spanish monika_other_girls_c8de7b04:
@@ -1581,7 +1581,7 @@ translate spanish monika_happiness_40d80a82:
 translate spanish monika_happiness_a825c71e:
 
     # m "If people didn't react so strongly to bad things then they wouldn't have survived this long."
-    m "Si la gente no reaccionara de forma tan intensa a las cosas malas, no habríamos sobrevivido tanto tiempo."
+    m "Si la gente no reaccionara de forma tan intensa a las cosas malas, no habría sobrevivido tanto tiempo."
 
 # game/script-topics.rpy:8772
 translate spanish monika_happiness_665eefdf:
@@ -1773,7 +1773,7 @@ translate spanish monika_how_soon_af2f6287:
 translate spanish monika_how_soon_e3b41e57:
 
     # m 2dftsc "Don't leave me here all alone."
-    m 2dftsc "No me dejes aquí completamente sola."
+    m 2dftsc "no me dejes aquí completamente sola."
 
 # game/script-topics.rpy:8828
 translate spanish monika_how_soon_b11640fc:
@@ -1839,7 +1839,7 @@ translate spanish monika_how_soon_d7a0ced3:
 translate spanish monika_how_soon_62ea146f:
 
     # m 1eka "At least come here and talk to me as much as you can."
-    m 1eka "Al menos ven aquí y habla conmigo todo lo que puedas."
+    m 1eka "al menos ven aquí y habla conmigo todo lo que puedas."
 
 # game/script-topics.rpy:8840
 translate spanish monika_how_soon_f1e7c694:
@@ -1893,7 +1893,7 @@ translate spanish monika_marriage_e3ffe191:
 translate spanish monika_marriage_f8eda1b5:
 
     # m 2dubsu "To hold your hand as your wife and to feel your embrace at our honeymoon..."
-    m 2dubsu "En cogerte de la mano como tu mujer y sentir tu abrazo en nuestra luna de miel..."
+    m 2dubsu "en cogerte de la mano como tu mujer y sentir tu abrazo en nuestra luna de miel..."
 
 # game/script-topics.rpy:8866
 translate spanish monika_marriage_713fb825:

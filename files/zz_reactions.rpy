@@ -1173,7 +1173,7 @@ translate spanish mas_reaction_cupcake_78bbdfd6:
 translate spanish mas_reaction_cupcake_06b6d6e7:
 
     # m 1rksdlb "Buuut I still haven't made a kitchen to use!"
-    m 1rksdlb "¡Peeero todavía no he creado una cocina para usar!"
+    m 1rksdlb "¡Peeero todavía no he creado una cocina!"
 
 # game/zz_reactions.rpy:1619
 translate spanish mas_reaction_cupcake_d58da98e:

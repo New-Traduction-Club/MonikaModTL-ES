@@ -421,7 +421,7 @@ translate spanish strings:
 
     # game/screens.rpy:1985
     old "The dialogue history is empty."
-    new "El historial está vacío"
+    new "El historial está vacío."
 
     # game/screens.rpy:2219
     old "OK"
@@ -493,7 +493,7 @@ translate spanish strings:
 
     # game/screens.rpy:2443
     old "Finishing up."
-    new "Terminando"
+    new "Terminando."
 
     # game/screens.rpy:2447
     old "The updates have been installed."
@@ -505,7 +505,7 @@ translate spanish strings:
 
     # game/screens.rpy:2467
     old "Restart"
-    new "Reiniciar."
+    new "Reiniciar"
 
     # game/screens.rpy:2471
     old "Proceed"
@@ -521,7 +521,7 @@ translate spanish strings:
 
     # game/screens.rpy:2814
     old "Go Back"
-    new "Volver."
+    new "Volver"
 
     # game/screens.rpy:3148
     old "Please restart Monika After Story."
@@ -533,7 +533,7 @@ translate spanish strings:
 
     # game/screens.rpy:3253
     old "Update Certificate"
-    new "Actualizar Certificado."
+    new "Actualizar Certificado"
 
     # game/screens.rpy:3280
     old "Clear"

@@ -1851,7 +1851,7 @@ translate spanish monika_saved_51f0416a:
 translate spanish monika_saved_ff2c3c91:
 
     # m 3eua "Like, a lot of introverts sit at home and feel lonely and restless..."
-    m 3eua "Muchas personas introvertidas se sienten solas y se ponen nerviosas cuando se quedan en casa."
+    m 3eua "Muchas personas introvertidas se sienten solas y se ponen nerviosas cuando se quedan en casa..."
 
 # game/script-topics.rpy:1384
 translate spanish monika_saved_a420b2c4:

@@ -45,7 +45,7 @@ translate spanish monika_completionist_b2fb83a6:
 translate spanish monika_completionist_c17fca72:
 
     # m "What do you play video games for?"
-    m "¿Para qué juegas a videojuegos?"
+    m "¿para qué juegas a videojuegos?"
 
 # game/script-topics.rpy:6876
 translate spanish monika_completionist_c7481135:
@@ -213,7 +213,7 @@ translate spanish monika_icecream_8b567ed1:
 translate spanish monika_icecream_b9b877f1:
 
     # m 3eub "There's super weird stuff like fried ice cream which is a really crunchy and crisp kind of thing, but it tastes a million times better than it may sound!"
-    m 3eub "Hay cosas súper raras como el helado frito, que es algo muy crujiente, ¡pero sabe un millón de veces mejor de lo que suena!"
+    m 3eub "hay cosas súper raras como el helado frito, que es algo muy crujiente, ¡pero sabe un millón de veces mejor de lo que suena!"
 
 # game/script-topics.rpy:6925
 translate spanish monika_icecream_0f4d08a6:
@@ -663,7 +663,7 @@ translate spanish monika_home_memories_15a23493:
 translate spanish monika_home_memories_156d0d59:
 
     # m "Take walks like a couple..."
-    m "Dar paseos como una pareja..."
+    m "dar paseos como una pareja..."
 
 # game/script-topics.rpy:7170
 translate spanish monika_home_memories_5392c25d:
@@ -783,7 +783,7 @@ translate spanish monika_adventure_8dd7a410:
 translate spanish monika_adventure_9f1f50a7:
 
     # m 3eua "Like sightseeing whenever we want."
-    m 3eua "Como hacer turismo cuando queramos."
+    m 3eua "como hacer turismo cuando queramos."
 
 # game/script-topics.rpy:7200
 translate spanish monika_adventure_3c5cf7f1:
@@ -801,7 +801,7 @@ translate spanish monika_adventure_a69b4026:
 translate spanish monika_adventure_155cdc56:
 
     # m "Encountering obstacles and hardships along the way, but solving them with you."
-    m "Encontrarnos con obstáculos y dificultades en el camino, pero superarlos contigo."
+    m "encontrarnos con obstáculos y dificultades en el camino, pero superarlos contigo."
 
 # game/script-topics.rpy:7203
 translate spanish monika_adventure_38df7f4f:
@@ -1101,7 +1101,7 @@ translate spanish monika_panties_17862ff3:
 translate spanish monika_panties_f466a96b:
 
     # m 1hubfa "You could just ask for a hug!"
-    m 1hubfa "¡Podrías simplemente pedirme un abrazo!"
+    m 1hubfa "¡podrías simplemente pedirme un abrazo!"
 
 # game/script-topics.rpy:7281
 translate spanish monika_panties_99558c79:
@@ -1617,7 +1617,7 @@ translate spanish monika_music2_d4cccd74:
 translate spanish monika_music2_7a1f4f22:
 
     # m 3eka "...I certainly wouldn't be one to complain!"
-    m 3eka "¡Desde luego no sería yo la que se quejara!"
+    m 3eka "¡desde luego no sería yo la que se quejara!"
 
 # game/script-topics.rpy:7491
 translate spanish monika_music2_04e853c6:

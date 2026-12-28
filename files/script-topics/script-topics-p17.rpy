@@ -879,7 +879,7 @@ translate spanish monika_gotomonika_4f9e186f:
 translate spanish monika_gotomonika_1ecb5913:
 
     # m 5eua "So just be patient for your lovely girlfriend, and I promise I'll do the same for you, [mas_get_player_nickname()]."
-    m 5eua "Así que ten un poco de paciencia por tu preciosa novia; te prometo que yo haré lo mismo por ti, [mas_get_player_nickname()]."
+    m 5eua "Así que ten un poco de paciencia con tu preciosa novia; te prometo que yo haré lo mismo por ti, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:12662
 translate spanish monika_gotomonika_bd52b78b:

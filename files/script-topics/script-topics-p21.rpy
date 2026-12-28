@@ -1401,7 +1401,7 @@ translate spanish monika_working_out_5cae7a06:
 translate spanish monika_working_out_0e91f56e:
 
     # extend 1eub "even if you spend most of your time sitting at a desk."
-    extend 1eub " incluso si pasas la mayor parte del tiempo sentad[end_letter_gender] en un escritorio."
+    extend 1eub " incluso si pasas la mayor parte del tiempo sentad[end_letter_gender] frente a un escritorio."
 
 # game/script-topics.rpy:16207
 translate spanish monika_working_out_af1297a8:

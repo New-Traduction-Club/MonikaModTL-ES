@@ -903,7 +903,7 @@ translate spanish mas_mood_angry_1caea8a0:
 translate spanish mas_mood_angry_26d756d1:
 
     # m 1lksdld "And I'd hate for you to say something you really don't mean to me."
-    m 1lksdld "Y no me gustaría nada que me dijeses algo que en realidad no piensas."
+    m 1lksdld "Y no me gustaría nada que me dijeses algo que en realidad no sientes."
 
 # game/script-moods.rpy:416
 translate spanish mas_mood_angry_2114d5ca:

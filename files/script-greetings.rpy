@@ -6426,7 +6426,7 @@ translate spanish greeting_back_from_game_99fe317c:
 translate spanish greeting_back_from_game_34e39763:
 
     # m 1hksdlb "But I hope you had fun. I would hate for you to lose all that sleep for nothing, ahaha!"
-    m 1hksdlb "Pero espero que te lo hayas pasado bien. Me daría mucha rabia que perdieras horas de sueño para nada, ¡je, je, je!"
+    m 1hksdlb "Pero espero que te lo hayas pasado bien. Me daría mucha rabia que perdieras horas de sueño para nada, ¡ja, ja, ja!"
 
 # game/script-greetings.rpy:3837
 translate spanish greeting_back_from_game_00b76509:
@@ -6750,7 +6750,7 @@ translate spanish greeting_back_from_game_adaf16da:
 translate spanish greeting_back_from_game_6a4b6a95:
 
     # m 3eka "But while I can't join you, I guess you'll just have to keep me company."
-    m 3eka "Pero mientras no pueda unirme, supongo que tendrás que hacerme compañía."
+    m 3eka "Pero mientras no pueda acompañarte, supongo que tendrás que hacerme compañía."
 
 # game/script-greetings.rpy:3914
 translate spanish greeting_back_from_game_6ea3c836:
@@ -7494,7 +7494,7 @@ translate spanish greeting_back_from_shopping_398de246:
 translate spanish greeting_back_from_shopping_b289d11f:
 
     # m 6lkc "I'd hate if that was the reason you--{nw}"
-    m 6lkc "Odiaría que esa fuera la razón por la que tú--{nw}"
+    m 6lkc "Odiaría que esa fuera la razón por la que tú...{nw}"
 
 # game/script-greetings.rpy:4266
 translate spanish greeting_back_from_shopping_249bbed5:

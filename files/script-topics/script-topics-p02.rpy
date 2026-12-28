@@ -117,7 +117,7 @@ translate spanish monika_color_6d6e2128:
 translate spanish monika_color_836c1c6d:
 
     # m 1tku "It's just a guess..."
-    m 1tku "No es más que una suposición."
+    m 1tku "No es más que una suposición..."
 
 # game/script-topics.rpy:1440
 translate spanish monika_color_23b0f4c2:
@@ -1683,7 +1683,7 @@ translate spanish monika_wine_698c3048:
 translate spanish monika_wine_39bda4e9:
 
     # m 4tsb "Though I think Natsuki was secretly a bit curious to try it..."
-    m 4tsb "Aunque creo que, en el fondo, Natsuki tenía un poco de curiosidad por probarlo."
+    m 4tsb "Aunque creo que, en el fondo, Natsuki tenía un poco de curiosidad por probarlo..."
 
 # game/script-topics.rpy:2042
 translate spanish monika_wine_f7b1c29a:

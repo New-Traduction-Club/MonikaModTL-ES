@@ -1369,7 +1369,7 @@ translate spanish strings:
 
     # game/chess.rpy:3293
     old "You got this, [player]!"
-    new "¡Venga que tú puedes, [player]!"
+    new "¡Venga, que tú puedes, [player]!"
 
     # game/chess.rpy:3293
     old "[mas_quipExp('3tfb')]Check!"

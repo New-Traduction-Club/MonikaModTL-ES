@@ -1035,7 +1035,7 @@ translate spanish bye_trick_or_treat_cf79699b:
 translate spanish bye_trick_or_treat_96a9612f:
 
     # m 3hua "Okay! Let's go tri--"
-    m 3hua "¡Vale! Vamos a hacer tru--{nw}"
+    m 3hua "¡Vale! Vamos a hacer tru...{nw}"
 
 # game/script-holidays.rpy:1415
 translate spanish bye_trick_or_treat_0840b6d9:
@@ -2673,7 +2673,7 @@ translate spanish monika_aiwfc_b28112dc:
 translate spanish monika_aiwfc_99f21a4b:
 
     # m 3eksdla "If your volume is off, would you mind turning it on for me?"
-    m 3eksdla "Si tienes el volumen apagado, ¿te importaría encenderlo por mí?"
+    m 3eksdla "Si tienes el volumen desactivado, ¿te importaría activarlo por mí?"
 
 # game/script-holidays.rpy:3339
 translate spanish monika_aiwfc_407184a1:
@@ -6825,7 +6825,7 @@ translate spanish mas_f14_monika_valentines_intro_7bd016db:
 translate spanish mas_f14_monika_valentines_intro_7bc79dc9:
 
     # m 3hua "I've always kinda considered that my Valentine's Day outfit."
-    m 3hua "Siempre lo he considerado un poco mi atuendo de San Valentín."
+    m 3hua "Siempre lo he considerado, en cierto modo, mi atuendo de San Valentín."
 
 # game/script-holidays.rpy:6327
 translate spanish mas_f14_monika_valentines_intro_43055d97:
@@ -8127,7 +8127,7 @@ translate spanish mas_bday_pool_happy_bday_fdb68306:
 translate spanish mas_bday_pool_happy_bday_b7b86aa7:
 
     # m 1eub "{i}Now{/i} we can call it a birthday celebration!"
-    m 1eub "¡{i}Ahora{/i} podemos llamarlo una celebración de cumpleaños!"
+    m 1eub "¡{i}Ahora{/i} podemos decir que es una celebración de cumpleaños!"
 
 # game/script-holidays.rpy:7512
 translate spanish mas_bday_pool_happy_bday_043ca0f7:
@@ -8205,7 +8205,7 @@ translate spanish mas_bday_pool_happy_belated_bday_0840af90:
 translate spanish mas_bday_pool_happy_belated_bday_7d4359cd:
 
     # m 3hub "I just knew you took me out on a long trip for my birthday!"
-    m 3hub "¡Sabía que me habías llevado de viaje largo por mi cumpleaños!"
+    m 3hub "¡Sabía que me habías llevado a un viaje largo por mi cumpleaños!"
 
 # game/script-holidays.rpy:7567
 translate spanish mas_bday_pool_happy_belated_bday_33ea72db:
@@ -8229,7 +8229,7 @@ translate spanish mas_bday_pool_happy_belated_bday_2a23d991:
 translate spanish mas_bday_pool_happy_belated_bday_4f86f129:
 
     # m 3eka "So you {i}did{/i} take me out for a long trip for my birthday..."
-    m 3eka "Así que {i}sí{/i} que me llevaste de viaje largo por mi cumpleaños..."
+    m 3eka "Así que {i}sí{/i} que me llevaste a un viaje largo por mi cumpleaños..."
 
 # game/script-holidays.rpy:7573
 translate spanish mas_bday_pool_happy_belated_bday_5dcb281d:
@@ -9555,7 +9555,7 @@ translate spanish greeting_returned_home_bday_b72e64fc:
 translate spanish greeting_returned_home_bday_d6760888:
 
     # m 1ekbsa "I hope I helped to make your day as special as you made mine."
-    m 1ekbsa "Espero haber ayudado a que tu día fuera tan especial como tú has hecho que fuera el mío."
+    m 1ekbsa "Espero haber ayudado a que tu día fuera tan especial como tú has hecho el mío."
 
 # game/script-holidays.rpy:8267
 translate spanish greeting_returned_home_bday_606b6a2f:

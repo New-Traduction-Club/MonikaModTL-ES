@@ -574,7 +574,7 @@ translate spanish monika_gotomonika_override_4f9e186f_4:
 translate spanish monika_gotomonika_override_1ecb5913_4:
 
     # m 5eua "So just be patient for your lovely girlfriend, and I promise I'll do the same for you, [mas_get_player_nickname()]."
-    m 5eua "Solo ten paciencia por tu adorable novia, y te prometo que haré lo mismo por ti, [mas_get_player_nickname()]."
+    m 5eua "Solo ten paciencia con tu adorable novia, y te prometo que haré lo mismo por ti, [mas_get_player_nickname()]."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:558
 translate spanish monika_gotomonika_override_bd52b78b_4:
