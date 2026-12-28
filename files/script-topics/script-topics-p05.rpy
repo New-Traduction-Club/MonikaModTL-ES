@@ -585,7 +585,7 @@ translate spanish monika_functionalism_1d4c89f0:
 translate spanish monika_functionalism_21d6c6cb:
 
     # m 5lsc "Maybe you and I aren't so different after all."
-    m 5lsc "Quizá tú y yo no somos tan diferentes después de todo."
+    m 5lsc "Quizá tú y yo no somos tan diferentes, después de todo."
 
 # game/script-topics.rpy:4386
 translate spanish monika_technique_5116f4cd:
@@ -975,7 +975,7 @@ translate spanish monika_trolley_0a175ed6:
 translate spanish monika_trolley_fef477e2:
 
     # m 3eua "Regardless of whether they'd pull the lever or not, most people believe that their choice simply must be the correct one."
-    m 3eua "Independientemente de si tirarían de la palanca o no, la mayoría cree que su elección sencillamente debe ser la correcta."
+    m 3eua "Independientemente de si tirarían de la palanca o no, la mayoría cree que su elección sencillamente debe de ser la correcta."
 
 # game/script-topics.rpy:4531
 translate spanish monika_trolley_8c06f8a4:

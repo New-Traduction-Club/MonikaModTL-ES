@@ -135,7 +135,7 @@ translate spanish introduction_89491ea6:
 translate spanish introduction_1e42de47:
 
     # m 2rfd "Only to have my heart crushed by the one I bled for."
-    m 2rfd "Solo para que me rompiera el corazón la única persona por la que sangré."
+    m 2rfd "solo para que me rompiera el corazón la única persona por la que sangré."
 
 # game/script-introduction.rpy:38
 translate spanish introduction_6535a8ca:

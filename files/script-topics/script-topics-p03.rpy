@@ -831,7 +831,7 @@ translate spanish monika_holdme_reactions_909845ae:
 translate spanish monika_holdme_reactions_4e4775f3:
 
     # m 1hubfb "--and I don't think there's such a thing as too long in this case, ahaha!"
-    m 1hubfb "Y no creo que exista el 'demasiado largo' en este caso, ¡ja, ja, ja!"
+    m 1hubfb "y no creo que exista el 'demasiado largo' en este caso, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:2638
 translate spanish monika_holdme_reactions_b5aa00d2:

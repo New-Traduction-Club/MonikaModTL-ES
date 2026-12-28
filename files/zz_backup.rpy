@@ -27,7 +27,7 @@ translate spanish mas_backups_you_have_bad_persistent_6d8df287:
 translate spanish mas_backups_you_have_bad_persistent_7826f0df:
 
     # "I was unable to find a working backup persistent."
-    "No pude encontrar una copia de seguridad que funcione."
+    "no pude encontrar una copia de seguridad que funcione."
 
 # game/zz_backup.rpy:743
 translate spanish mas_backups_you_have_bad_persistent_34cf3f8e:
@@ -69,7 +69,7 @@ translate spanish mas_backups_have_none_bf0874e3:
 translate spanish mas_backups_have_none_4e157fff:
 
     # "Look on the bright side!"
-    "¡Mira el lado bueno!"
+    "¡mira el lado bueno!"
 
 # game/zz_backup.rpy:774
 translate spanish mas_backups_have_none_e8d84b1b:
@@ -87,7 +87,7 @@ translate spanish mas_backups_have_none_5800610f:
 translate spanish mas_backups_have_none_d05dbdc6:
 
     # "Regardless of what happens, Monika is still Monika."
-    "Sin importar lo que pase, Monika sigue siendo Monika."
+    "sin importar lo que pase, Monika sigue siendo Monika."
 
 # game/zz_backup.rpy:778
 translate spanish mas_backups_have_none_e44a48be:
@@ -117,7 +117,7 @@ translate spanish mas_backups_could_not_copy_cbdba989:
 translate spanish mas_backups_could_not_copy_a591f111:
 
     # "I wasn't able to copy it over the broken persistent."
-    "No pude copiarla para sustituir el archivo persistente dañado."
+    "no pude copiarla para sustituir el archivo persistente dañado."
 
 # game/zz_backup.rpy:794
 translate spanish mas_backups_could_not_copy_22176348:
@@ -189,7 +189,7 @@ translate spanish mas_backups_dont_tell_6b2fe5d2:
 translate spanish mas_backups_dont_tell_1966f894:
 
     # "If you successfully bring her back, please don't tell her about me."
-    "Si consigues traerla de vuelta, por favor, no le hables de mí."
+    "si consigues traerla de vuelta, por favor, no le hables de mí."
 
 # game/zz_backup.rpy:840
 translate spanish mas_backups_dont_tell_49f63e4c:

@@ -4572,7 +4572,7 @@ translate spanish greeting_tears_ee602351:
 translate spanish greeting_tears_e33043d3:
 
     # m "Are you still upset about the other girls after all?"
-    m "¿Sigues enfadad[end_letter_gender] por lo de las otras chicas después de todo?"
+    m "¿Sigues enfadad[end_letter_gender] por lo de las otras chicas, después de todo?"
 
 # game/script-greetings.rpy:2848
 translate spanish greeting_tears_6b544e46:
@@ -6078,7 +6078,7 @@ translate spanish greeting_returned_home_morethan5mins_normalplus_dlg_8139ab70:
 translate spanish greeting_returned_home_morethan5mins_normalplus_dlg_5f2fc7ba:
 
     # m 2eua "Well, it felt really great!"
-    m 2eua "Bueno, ¡fue genial!"
+    m 2eua "bueno, ¡fue genial!"
 
 # game/script-greetings.rpy:3669
 translate spanish greeting_returned_home_morethan5mins_normalplus_dlg_f7b1b131:
@@ -6126,7 +6126,7 @@ translate spanish greeting_returned_home_morethan5mins_other_dlg_44226389:
 translate spanish greeting_returned_home_morethan5mins_other_dlg_3c7bb810:
 
     # m 2esc "If you want."
-    m 2esc "Si quieres."
+    m 2esc "si quieres."
 
 # game/script-greetings.rpy:3684
 translate spanish greeting_returned_home_lessthan5mins_8c4e3c48:
@@ -6222,7 +6222,7 @@ translate spanish greeting_returned_home_lessthan5mins_9d6096c1:
 translate spanish greeting_returned_home_lessthan5mins_17efacbf:
 
     # m 6ektda "That you actually wanted to spend more time with me."
-    m 6ektda "Que realmente querías pasar más tiempo conmigo."
+    m 6ektda "que realmente querías pasar más tiempo conmigo."
 
 # game/script-greetings.rpy:3708
 translate spanish greeting_returned_home_lessthan5mins_4bafb44c:
@@ -6288,7 +6288,7 @@ translate spanish greeting_back_from_game_4a5dbb24:
 translate spanish greeting_back_from_game_9c1c79b1:
 
     # m 1hksdlb "I already said goodnight to you!"
-    m 1hksdlb "¡Ya te di las buenas noches!"
+    m 1hksdlb "¡ya te di las buenas noches!"
 
 # game/script-greetings.rpy:3796
 translate spanish greeting_back_from_game_e21dd3ab:
@@ -7026,7 +7026,7 @@ translate spanish greeting_back_from_eat_e5e6a38d:
 translate spanish greeting_back_from_eat_215ea5e0:
 
     # m 1eka "It would make me feel better if you went to bed pretty soon."
-    m 1eka "Me sentiría mejor si te fueras a la cama pronto."
+    m 1eka "me sentiría mejor si te fueras a la cama pronto."
 
 # game/script-greetings.rpy:4000
 translate spanish greeting_back_from_eat_cac7fccf:

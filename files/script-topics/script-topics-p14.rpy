@@ -357,7 +357,7 @@ translate spanish monika_natsuki_letter_9a4bc95a:
 translate spanish monika_timeconcern_graveyard_night_0729cdd8:
 
     # m 1ekc "It must be awfully hard on you to work late so often, [player]..."
-    m 1ekc "Debe ser muy duro para ti trabajar hasta tarde tan a menudo, [player]..."
+    m 1ekc "Debe de ser muy duro para ti trabajar hasta tarde tan a menudo, [player]..."
 
 # game/script-topics.rpy:10477
 translate spanish monika_timeconcern_graveyard_night_384e038d:
@@ -615,7 +615,7 @@ translate spanish monika_timeconcern_night_1_08dbe3a2:
 translate spanish monika_timeconcern_night_1_769f5c28:
 
     # m 1eua "Well, I suppose it must be really important for you to do it so late."
-    m 1eua "Bueno, supongo que debe ser muy importante para que lo hagas tan tarde."
+    m 1eua "Bueno, supongo que debe de ser muy importante para que lo hagas tan tarde."
 
 # game/script-topics.rpy:10544
 translate spanish monika_timeconcern_night_1_ba2dcaa2:

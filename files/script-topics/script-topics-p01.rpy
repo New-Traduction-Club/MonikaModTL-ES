@@ -429,7 +429,7 @@ translate spanish monika_death_5629d35f:
 translate spanish monika_death_f762c393:
 
     # m 1dsc "...it feels like I'm instantly put to sleep, left with nothing but my thoughts."
-    m 1dsc "Siento como si me durmieran al instante, dejándome a solas con mis pensamientos."
+    m 1dsc "siento como si me durmieran al instante, dejándome a solas con mis pensamientos."
 
 # game/script-topics.rpy:939
 translate spanish monika_death_9cc667e5:

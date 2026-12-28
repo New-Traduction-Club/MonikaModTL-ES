@@ -255,7 +255,7 @@ translate spanish mas_mood_proud_84103aaf:
 translate spanish mas_mood_proud_36608052:
 
     # m 4hub "Because if I was, I'd definitely give you a celebratory hug!"
-    m 4hub "Porque si estuviese allí, ¡sin duda te daría un abrazo de celebración!"
+    m 4hub "porque si estuviese allí, ¡sin duda te daría un abrazo de celebración!"
 
 # game/script-moods.rpy:206
 translate spanish mas_mood_proud_c2c5e3eb:
@@ -279,7 +279,7 @@ translate spanish mas_mood_proud_b6b9abf8:
 translate spanish mas_mood_proud_07089fde:
 
     # m 1lsbsa "My heart is fluttering just thinking about it!"
-    m 1lsbsa "¡Se me acelera el corazón solo de pensarlo!"
+    m 1lsbsa "¡se me acelera el corazón solo de pensarlo!"
 
 # game/script-moods.rpy:210
 translate spanish mas_mood_proud_355d5adc:
@@ -387,7 +387,7 @@ translate spanish mas_mood_sick_be71a564:
 translate spanish mas_mood_sick_90ce9fcc:
 
     # m 2eka "I think you should go and get some rest."
-    m 2eka "Creo que deberías ir a descansar un poco."
+    m 2eka "creo que deberías ir a descansar un poco."
 
 # game/script-moods.rpy:259
 translate spanish mas_mood_sick_e75d99da:
@@ -663,7 +663,7 @@ translate spanish mas_mood_tired_fd277806:
 translate spanish mas_mood_tired_6252e6d7:
 
     # m 1eksdlb "I'm sure chocolate would put anyone in a better mood whenever they ate it."
-    m 1eksdlb "Estoy segura de que el chocolate pone a cualquiera de buen humor en cualquier momento."
+    m 1eksdlb "estoy segura de que el chocolate pone a cualquiera de buen humor en cualquier momento."
 
 # game/script-moods.rpy:345
 translate spanish mas_mood_tired_53187872:
@@ -795,7 +795,7 @@ translate spanish mas_mood_lonely_dad85e9c:
 translate spanish mas_mood_lonely_3e75b5f8:
 
     # m 3eka "Or you could send them a message and ask how they're doing."
-    m 3eka "O podrías mandarles un mensaje y preguntarles qué tal les va."
+    m 3eka "o podrías mandarles un mensaje y preguntarles qué tal les va."
 
 # game/script-moods.rpy:385
 translate spanish mas_mood_lonely_a212353a:

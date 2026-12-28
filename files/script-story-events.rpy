@@ -3765,7 +3765,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:482
     old "Are you trying to embarrass me, [player]?"
-    new "¿Intentas avergonzarme, [player]?"
+    new "¿intentas avergonzarme, [player]?"
 
     # game/script-story-events.rpy:490
     old "[player]...{w=0.5}why would you even consider calling yourself that?"

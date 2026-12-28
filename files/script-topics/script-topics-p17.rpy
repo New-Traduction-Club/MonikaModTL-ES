@@ -93,7 +93,7 @@ translate spanish monika_justice_b8e77d1a:
 translate spanish monika_justice_22a5df9f:
 
     # m 2rktpc "It's obvious after all."
-    m 2rktpc "Es obvio después de todo."
+    m 2rktpc "Es obvio, después de todo."
 
 # game/script-topics.rpy:12407
 translate spanish monika_justice_d59214c9:
@@ -1053,7 +1053,7 @@ translate spanish monika_vehicle_ec1cc73c:
 translate spanish monika_vehicle_31a6ecc0:
 
     # m 3eka "Well, buying a vehicle can be quite expensive after all."
-    m 3eka "Bueno, comprar un vehículo puede ser bastante caro después de todo."
+    m 3eka "Bueno, comprar un vehículo puede ser bastante caro, después de todo."
 
 # game/script-topics.rpy:12752
 translate spanish monika_vehicle_2c4464e4:
@@ -1101,7 +1101,7 @@ translate spanish monika_vehicle_dbc008cf:
 translate spanish monika_vehicle_suv_pickup_5cf06640:
 
     # m 1lksdla "Oh my, your vehicle must be pretty big then."
-    m 1lksdla "Ah, vaya, tu vehículo debe ser bastante grande entonces."
+    m 1lksdla "Ah, vaya, tu vehículo debe de ser bastante grande entonces."
 
 # game/script-topics.rpy:12787
 translate spanish monika_vehicle_suv_pickup_9539506d:
@@ -1161,7 +1161,7 @@ translate spanish monika_vehicle_sportscar_5a175ed1:
 translate spanish monika_vehicle_sportscar_e12d46f1:
 
     # m 3eua "It must be really fast, huh?"
-    m 3eua "Debe ser muy rápido, ¿eh?"
+    m 3eua "Debe de ser muy rápido, ¿eh?"
 
 # game/script-topics.rpy:12802
 translate spanish monika_vehicle_sportscar_5150bc82:

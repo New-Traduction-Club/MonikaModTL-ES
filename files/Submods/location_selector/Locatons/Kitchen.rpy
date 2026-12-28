@@ -280,7 +280,7 @@ translate spanish monika_players_control_override_d7dc035a_5:
 translate spanish monika_players_control_override_47f44260_5:
 
     # extend 3hua "I'm sure you could do something like that!"
-    extend 3hua "¡Estoy segura de que podrías hacer algo así!"
+    extend 3hua "¡estoy segura de que podrías hacer algo así!"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:351
 translate spanish monika_players_control_override_e0666162_5:

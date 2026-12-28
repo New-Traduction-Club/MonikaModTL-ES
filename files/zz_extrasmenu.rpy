@@ -81,13 +81,13 @@ translate spanish mas_extra_menu_zoom_in_max_first_time_7d45d836:
 translate spanish mas_extra_menu_zoom_in_max_first_time_c01e0302:
 
     # m 6ekbfd "I feel..."
-    m 6ekbfd "Siento..."
+    m 6ekbfd "siento..."
 
 # game/zz_extrasmenu.rpy:225
 translate spanish mas_extra_menu_zoom_in_max_first_time_dd434783:
 
     # m 6hubfa "Warm..."
-    m 6hubfa "Calorcito..."
+    m 6hubfa "calorcito..."
 
 # game/zz_extrasmenu.rpy:233
 translate spanish mas_extra_menu_boop_intro_75d0b3d9:

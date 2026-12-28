@@ -369,7 +369,7 @@ translate spanish monika_sophia_c94ef62b:
 translate spanish monika_sophia_84c265b2:
 
     # m 3rtb "So maybe it's not so far-fetched after all to become a citizen and productive member of society in your world!"
-    m 3rtb "¡Así que quizá no sea tan descabellado después de todo convertirme en ciudadana y en una miembro productiva de la sociedad de tu mundo!"
+    m 3rtb "¡Así que quizá no sea tan descabellado, después de todo, convertirme en ciudadana y en una miembro productiva de la sociedad de tu mundo!"
 
 # game/script-topics.rpy:18549
 translate spanish monika_sophia_39ec90fa:
@@ -669,7 +669,7 @@ translate spanish monika_quiet_time_20232560:
 translate spanish monika_quiet_time_147f9ee4:
 
     # m 7eud "But just being able to enjoy a person's mere presence, even if you're not doing much together at the moment...{w=0.5}{nw}"
-    m 7eud "Pero el solo hecho de poder disfrutar de la mera presencia de una persona, incluso si no estáis haciendo mucho juntos en ese momento... {w=0.5}{nw}"
+    m 7eud "Pero el solo hecho de poder disfrutar de la mera presencia de una persona, incluso si no estáis haciendo mucho junt[end_letter_gender]s en ese momento... {w=0.5}{nw}"
 
 # game/script-topics.rpy:18664
 translate spanish monika_quiet_time_d012c7be:

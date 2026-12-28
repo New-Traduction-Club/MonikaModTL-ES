@@ -1977,7 +1977,7 @@ translate spanish monika_asks_family_53914d14:
 translate spanish monika_asks_family_c306c07d:
 
     # m 3hua "Your family must be great~"
-    m 3hua "Tu familia debe ser genial."
+    m 3hua "Tu familia debe de ser genial."
 
 # game/script-topics.rpy:9612
 translate spanish monika_asks_family_8d476a4d:

@@ -2167,7 +2167,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:360
     old "This isn't the color I want right now~"
-    new "Este no es el color que quiero ahora mismo."
+    new "este no es el color que quiero ahora mismo."
 
     # game/zz_cardgames.rpy:360
     old "[store.mas_nou.game.discardpile[-1].color.capitalize()] isn't what I want now~"

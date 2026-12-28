@@ -279,7 +279,7 @@ translate spanish monika_trick_natsuki_f9c6585c:
 translate spanish monika_trick_natsuki_1c0376c0:
 
     # m 2lud "Well I guess I'm dismissing her personality a little bit, assertiveness is an admirable trait after all."
-    m 2lud "Bueno, supongo que estoy menospreciando un poco su personalidad, después de todo tener asertividad es un rasgo admirable."
+    m 2lud "Bueno, supongo que estoy menospreciando un poco su personalidad, después de todo, tener asertividad es un rasgo admirable."
 
 # game/script-topics.rpy:14328
 translate spanish monika_trick_natsuki_bddcc67b:

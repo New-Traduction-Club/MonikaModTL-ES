@@ -543,7 +543,7 @@ translate spanish mas_island_day2_c9095fae:
 translate spanish mas_island_day2_0de1e06c:
 
     # m "Eating under the Cherry Blossom tree."
-    m "Comer bajo el cerezo."
+    m "Comiendo bajo el cerezo."
 
 # game/script-islands-event.rpy:2501
 translate spanish mas_island_day2_0e1ad1ec:
@@ -621,7 +621,7 @@ translate spanish mas_island_day3_20d3bbb0:
 translate spanish mas_island_day3_f3d7904e:
 
     # m "With your head resting on my lap..."
-    m "Con tu cabeza apoyada en mi regazo..."
+    m "con tu cabeza apoyada en mi regazo..."
 
 # game/script-islands-event.rpy:2525
 translate spanish mas_island_day3_45d9cd96:
@@ -705,7 +705,7 @@ translate spanish mas_island_night2_2472b865:
 translate spanish mas_island_night2_c4d6c148:
 
     # m "It's surprisingly relaxing, you know?"
-    m "Es sorprendentemente relajante, ¿sabes?"
+    m "es sorprendentemente relajante, ¿sabes?"
 
 # game/script-islands-event.rpy:2552
 translate spanish mas_island_night2_c8f52fa0:

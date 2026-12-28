@@ -2037,7 +2037,7 @@ translate spanish mas_story_tanabata_b7afe4b1:
 translate spanish mas_story_tanabata_cbae66b7:
 
     # m 1dksdlc "I can't imagine what it must be like to be only able to meet your loved one once a year."
-    m 1dksdlc "No me quiero ni imaginar lo duro que debe ser poder ver a la persona que amas solo una vez al año."
+    m 1dksdlc "No me quiero ni imaginar lo duro que debe de ser poder ver a la persona que amas solo una vez al año."
 
 # game/script-stories.rpy:1000
 translate spanish mas_story_tanabata_93661680:

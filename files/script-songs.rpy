@@ -3327,7 +3327,7 @@ translate spanish mas_song_we_have_all_the_time_in_the_world_long_8251b0e3:
 translate spanish mas_song_we_have_all_the_time_in_the_world_long_669b9431:
 
     # m 1duo "{i}{cps=18}~Far behind us~{/cps}{/i}"
-    m 1duo "{i}{cps=18}Muy atrás de nosotr[end_letter_gender]s{/cps}{/i}"
+    m 1duo "{i}{cps=18}Muy por detrás de nosotr[end_letter_gender]s{/cps}{/i}"
 
 # game/script-songs.rpy:1764
 translate spanish mas_song_we_have_all_the_time_in_the_world_long_986b6e07:
@@ -3375,7 +3375,7 @@ translate spanish mas_song_we_have_all_the_time_in_the_world_long_4c2592d6:
 translate spanish mas_song_we_have_all_the_time_in_the_world_long_669b9431_1:
 
     # m 1duo "{i}{cps=18}~Far behind us~{/cps}{/i}"
-    m 1duo "{i}{cps=18}Muy atrás de nosotr[end_letter_gender]s{/cps}{/i}"
+    m 1duo "{i}{cps=18}Muy por detrás de nosotr[end_letter_gender]s{/cps}{/i}"
 
 # game/script-songs.rpy:1774
 translate spanish mas_song_we_have_all_the_time_in_the_world_long_472cad8e:
