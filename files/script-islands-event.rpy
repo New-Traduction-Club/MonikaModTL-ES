@@ -861,7 +861,7 @@ translate spanish mas_island_daynight2_c241877f_1:
 translate spanish mas_island_daynight2_9d627280:
 
     # m "Ehehe, don't mind me, I just wanted to sing out of the blue~"
-    m "Je, je, je, no me hagas caso, solo quería cantar de la nada."
+    m "Je, je, je, no me hagas caso, solo me ha dado por cantar de repente."
 
 # game/script-islands-event.rpy:2612
 translate spanish mas_island_shimeji_ff344ac6:

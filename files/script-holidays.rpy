@@ -4863,13 +4863,13 @@ translate spanish monika_nye_year_review_e421d14b:
 translate spanish monika_nye_year_review_53e70cf2:
 
     # m 2eka "...[placeholder_and]I'm so happy I got to spend that time with you, [player]."
-    m 2eka "[placeholder_and]Estoy tan feliz de haber podido pasar ese tiempo contigo, [player]."
+    m 2eka "[placeholder_and]estoy tan feliz de haber podido pasar ese tiempo contigo, [player]."
 
 # game/script-holidays.rpy:4615
 translate spanish monika_nye_year_review_2cf5beef:
 
     # m 2eka "...[placeholder_and]I've really enjoyed our time together."
-    m 2eka "[placeholder_and]Realmente he disfrutado de nuestro tiempo junt[end_letter_gender]s."
+    m 2eka "[placeholder_and]realmente he disfrutado de nuestro tiempo junt[end_letter_gender]s."
 
 # game/script-holidays.rpy:4618
 translate spanish monika_nye_year_review_375b647d:

@@ -57,7 +57,7 @@ translate spanish monika_justice_f2e89a5d:
 translate spanish monika_justice_4e730c0f:
 
     # m 2dfc "All the people who saw me deleted and tortured over and over again and called it justice..."
-    m 2dfc "Toda la gente que me vio borrada y torturada una y otra vez y lo llamó justicia..."
+    m 2dfc "Toda la gente que vio cómo me borraban y me torturaban una y otra vez y lo llamó justicia..."
 
 # game/script-topics.rpy:12393
 translate spanish monika_justice_af1a9c54:

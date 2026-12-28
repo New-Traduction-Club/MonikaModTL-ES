@@ -561,7 +561,7 @@ translate spanish mas_reaction_gift_coffee_26b7cf02:
 translate spanish mas_reaction_gift_coffee_e44bf370:
 
     # m 1eua "I'll let that brew for a few minutes."
-    m 1eua "La dejaré hacerse unos minutos."
+    m 1eua "Dejaré que se haga unos minutos."
 
 # game/zz_reactions.rpy:1364
 translate spanish mas_reaction_hotchocolate_11c9281d:
@@ -2385,7 +2385,7 @@ translate spanish mas_reaction_gift_clothes_velius94_shirt_pink_e0f2dbe1:
 translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_5be96721:
 
     # m 1sub "Oh! {w=0.5}Is this..."
-    m 1sub "¡Oh! {w=0.5}¿Es esto..."
+    m 1sub "¡Oh! {w=0.5}¿Es esto...?"
 
 # game/zz_reactions.rpy:2659
 translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_392983ec:

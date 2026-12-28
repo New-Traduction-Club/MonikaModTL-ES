@@ -1617,7 +1617,7 @@ translate spanish mas_song_hero_long_aca294e6:
 translate spanish mas_song_memories_of_a_girl_2d3390d7:
 
     # m 1esd "{i}~In this lonely place bathed in silence and thoughts of you~{/i}"
-    m 1esd "{i}En este lugar solitario, envuelto en silencio y en pensamientos en ti{/i}"
+    m 1esd "{i}En este lugar solitario, envuelto en silencio, pensando en ti{/i}"
 
 # game/script-songs.rpy:1108
 translate spanish mas_song_memories_of_a_girl_538c4670:
@@ -3081,7 +3081,7 @@ translate spanish mas_song_wonderwall_analysis_27fd203b:
 translate spanish mas_song_wonderwall_analysis_3a2e7411:
 
     # m 2rksdld "At that point you're not even judging the song anymore...{w=0.2}you're just trying to make a name for yourself by being controversial."
-    m 2rksdld "Llegad[end_letter_gender]s a ese punto ni siquiera estás valorando la canción... {w=0.2}solo intentas llamar la atención creando polémica."
+    m 2rksdld "Llegad[end_letter_gender] a ese punto ni siquiera estás valorando la canción... {w=0.2}solo intentas llamar la atención creando polémica."
 
 # game/script-songs.rpy:1667
 translate spanish mas_song_wonderwall_analysis_3b3a5787:

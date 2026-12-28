@@ -189,7 +189,7 @@ translate spanish mas_mood_sad_51d44efa:
 translate spanish mas_mood_sad_a5bc93dc:
 
     # m "If you're ever having a bad day, you can always come to me, and I'll listen to whatever you need to vent out."
-    m "Si alguna vez tienes un mal día, siempre puedes recurrir a mí. Te escucharé desahogarte todo lo que necesites."
+    m "Si alguna vez tienes un mal día, siempre puedes recurrir a mí. Te escucharé mientras te desahogas todo lo que necesites."
 
 # game/script-moods.rpy:176
 translate spanish mas_mood_sad_d61125f6:

@@ -363,7 +363,7 @@ translate spanish monika_bullying_f9e6ac64:
 translate spanish monika_bullying_8f350c55:
 
     # m 2rksdlc "I {i}did{/i} mess with her mind until she just couldn't take it anymore..."
-    m 2rksdlc "Sí que me metí con su mente hasta que no pudo soportarlo más..."
+    m 2rksdlc "Sí que manipulé su mente hasta que no pudo soportarlo más..."
 
 # game/script-topics.rpy:11739
 translate spanish monika_bullying_c61f257d_2:
@@ -1905,7 +1905,7 @@ translate spanish monika_shipping_9a31b37c:
 translate spanish monika_shipping_d6c335c6:
 
     # m 3dsd "Still, I think that's just another example of how people who like these games like unrealistic things..."
-    m 3dsd "Aun así, creo que eso es solo otro ejemplo de cómo a los que les gustan estos juegos les atraen las cosas irreales..."
+    m 3dsd "Aun así, creo que eso es solo otro ejemplo de cómo a los que les gustan estos juegos les atraen las cosas poco realistas..."
 
 # game/script-topics.rpy:12332
 translate spanish monika_shipping_a7f820b0:
