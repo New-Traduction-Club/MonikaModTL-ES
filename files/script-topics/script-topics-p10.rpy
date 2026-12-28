@@ -1815,7 +1815,7 @@ translate spanish monika_orchestra_a090b545:
 translate spanish monika_orchestra_6dc91056:
 
     # m "What about you, [player]? Do you play an instrument?{fast}" nointeract
-    m "¿Qué hay de ti, [player]? ¿Tocas algún instrumento?{fast}" nointeract
+    m "¿Y tú, [player]? ¿Tocas algún instrumento?{fast}" nointeract
 
 # game/script-topics.rpy:8194
 translate spanish monika_orchestra_abdab8c7:

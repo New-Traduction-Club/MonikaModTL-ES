@@ -441,7 +441,7 @@ translate spanish mas_story_gray_hair_74cdccf1:
 translate spanish mas_story_gray_hair_fac51c13:
 
     # m 1lksdla "...Not that being bald is bad, [player]."
-    m 1lksdla "No es que ser calvo sea malo, [player]."
+    m 1lksdla "No es que ser calv[end_letter_gender] sea malo, [player]."
 
 # game/script-stories.rpy:532
 translate spanish mas_story_gray_hair_268e6c0a:

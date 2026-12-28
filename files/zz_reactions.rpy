@@ -2721,7 +2721,7 @@ translate spanish mas_reaction_gift_noudeck_4d2db6d2:
 translate spanish mas_reaction_gift_noudeck_d12534a0:
 
     # m "How about 'UNO' then, ehehe?{fast}" nointeract
-    m "¿Qué tal 'UNO' entonces, je, je?{fast}" nointeract
+    m "¿Y 'UNO', entonces? Je, je.{fast}" nointeract
 
 # game/zz_reactions.rpy:2841
 translate spanish mas_reaction_gift_noudeck_a0357b8d:

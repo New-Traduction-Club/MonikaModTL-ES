@@ -531,7 +531,7 @@ translate spanish mas_mood_tired_c40ff672:
 translate spanish mas_mood_tired_84d951d5:
 
     # m 2ekc "[player]!?"
-    m 2ekc "¿¡[player]!?"
+    m 2ekc "¡¿[player]?!"
 
 # game/script-moods.rpy:316
 translate spanish mas_mood_tired_9304fdea:

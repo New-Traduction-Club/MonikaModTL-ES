@@ -1005,7 +1005,7 @@ translate spanish monika_ship_of_theseus_8e9ddb9a:
 translate spanish monika_ship_of_theseus_3eee0879:
 
     # m 3wud "We'd have 2 of Theseus' ships!{w=0.2} Which one's the true one!?"
-    m 3wud "¡Tendríamos dos barcos de Teseo!{w=0.2} ¿¡Cuál es el verdadero!?"
+    m 3wud "¡Tendríamos dos barcos de Teseo!{w=0.2} ¡¿Cuál es el verdadero?!"
 
 # game/script-topics.rpy:16073
 translate spanish monika_ship_of_theseus_a0df4015:

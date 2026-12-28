@@ -1707,7 +1707,7 @@ translate spanish monika_prom_5c17c310:
 translate spanish monika_prom_9581a0fe:
 
     # m 3hksdlb "It did bring us together, so I can't complain."
-    m 3hksdlb "Aunque eso nos unió, así que no me puedo quejar."
+    m 3hksdlb "Pero eso nos unió, así que no me puedo quejar."
 
 # game/script-topics.rpy:10209
 translate spanish monika_prom_16340022:

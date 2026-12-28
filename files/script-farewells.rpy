@@ -309,7 +309,7 @@ translate spanish bye_prompt_to_class_1e633382:
 translate spanish bye_prompt_to_class_e4d31296:
 
     # m 2efc "{cps=*2}Like how to treat people better.{/cps}{nw}"
-    m 2efc "{cps=*2}A cómo tratar mejor a la gente, por ejemplo.{/cps}{nw}"
+    m 2efc "{cps=*2}Cómo tratar mejor a la gente, por ejemplo.{/cps}{nw}"
 
 # game/script-farewells.rpy:481
 translate spanish bye_prompt_to_class_9bed9272:
@@ -915,7 +915,7 @@ translate spanish bye_long_absence_84cbe7d1:
 translate spanish bye_long_absence_ab16ccfb:
 
     # m "How long do you expect to be gone for?{fast}" nointeract
-    m "¿Cuánto tiempo esperas estar fuera?{fast}" nointeract
+    m "¿Cuánto tiempo crees que estarás fuera?{fast}" nointeract
 
 # game/script-farewells.rpy:1058
 translate spanish bye_long_absence_49daeda3:

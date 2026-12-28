@@ -1353,7 +1353,7 @@ translate spanish monika_smoking_quit_08e70c3b:
 translate spanish monika_smoking_quit_ecf73e79:
 
     # m 1sub "Really?! Oh my gosh, I'm so proud of you [player]!"
-    m 1sub "¿¡En serio!? ¡Madre mía, estoy muy orgullosa de ti, [player]!"
+    m 1sub "¡¿En serio?! ¡Madre mía, estoy muy orgullosa de ti, [player]!"
 
 # game/script-topics.rpy:9387
 translate spanish monika_smoking_quit_fb07b0a2:

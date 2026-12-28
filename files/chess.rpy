@@ -669,7 +669,7 @@ translate spanish mas_chess_dlg_quickfile_lost_1c3a5d15:
 translate spanish mas_chess_dlg_quickfile_lost_f27f6469:
 
     # m "Did you mess with the saves, [player]?{fast}" nointeract
-    m "¿De casualidad no habrás tocado las partidas guardadas, [player]?{fast}" nointeract
+    m "¿Has tocado las partidas guardadas, [player]?{fast}" nointeract
 
 # game/chess.rpy:1525
 translate spanish mas_chess_dlg_quickfile_lost_deleted_e87f814d:

@@ -2229,7 +2229,7 @@ translate spanish mas_bday_player_bday_select_select_528cde61:
 translate spanish mas_bday_player_bday_select_select_beb28d18:
 
     # m "Your birthdate is [new_bday_str]?{fast}" nointeract
-    m "¿Tu cumpleaños es el [new_bday_str]?{fast}" nointeract
+    m "¿Tu fecha de nacimiento es el [new_bday_str]?{fast}" nointeract
 
 # game/script-story-events.rpy:1955
 translate spanish mas_bday_player_bday_select_select_e0d838f4:

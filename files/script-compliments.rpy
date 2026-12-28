@@ -129,7 +129,7 @@ translate spanish mas_compliment_eyes_3_56ed5f12:
 translate spanish mas_compliment_goodmood_2_7a22f637:
 
     # m 1subsb "Really?!"
-    m 1subsb "¿¡En serio?!"
+    m 1subsb "¡¿En serio!?"
 
 # game/script-compliments.rpy:255
 translate spanish mas_compliment_goodmood_2_2379e88a:
@@ -327,7 +327,7 @@ translate spanish mas_compliment_intelligent_2_f420221e:
 translate spanish mas_compliment_intelligent_2_a81f954e:
 
     # m 3hubsb "I want to learn as much as I can, if it makes you proud of me!"
-    m 3hubsb "¡Quiero aprender tanto como pueda, si eso hace que te sientas orgullos[end_letter_gender] de mí!"
+    m 3hubsb "¡Quiero aprender tanto como pueda, si eso hace que te sientas orgullosa de mí!"
 
 # game/script-compliments.rpy:368
 translate spanish mas_compliment_intelligent_2_5150a264:
@@ -1329,7 +1329,7 @@ translate spanish mas_compliment_humor_2_fbab5cba:
 translate spanish mas_compliment_humor_2_4af44170:
 
     # m 3rksdla "You meant that you laugh {w=0.2}{i}with{/i}{w=0.2} me...{w=0.5}{nw}"
-    m 3rksdla "Te referías a que te ríes {w=0.2}conmigo...{w=0.5}{nw}"
+    m 3rksdla "Te referías a que te ríes {w=0.2}conmigo{w=0.2}...{w=0.5}{nw}"
 
 # game/script-compliments.rpy:962
 translate spanish mas_compliment_humor_2_def9ec7b:
@@ -1839,7 +1839,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:127
     old "You're beautiful!"
-    new "¡Eres precios[end_letter_gender]!"
+    new "¡Eres preciosa!"
 
     # game/script-compliments.rpy:149
     old "You're the most beautiful person to me, too."
@@ -1959,11 +1959,11 @@ translate spanish strings:
 
     # game/script-compliments.rpy:422
     old "You're cute no matter how you wear it."
-    new "Estás mon[end_letter_gender] te lo pongas como te lo pongas."
+    new "Estás mona te lo pongas como te lo pongas."
 
     # game/script-compliments.rpy:422
     old "You'd be even cuter with short hair."
-    new "Estarías aún más mon[end_letter_gender] con el pelo corto."
+    new "Estarías aún más mona con el pelo corto."
 
     # game/script-compliments.rpy:443
     old "I'm really happy that you like this hairstyle!"
@@ -2051,7 +2051,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:635
     old "You're cute!"
-    new "¡Eres muy mon[end_letter_gender]!"
+    new "¡Eres muy mona!"
 
     # game/script-compliments.rpy:659
     old "Seeing you always warms my heart!"
@@ -2059,11 +2059,11 @@ translate spanish strings:
 
     # game/script-compliments.rpy:659
     old "You're even cuter when you're flustered."
-    new "Eres aún más mon[end_letter_gender] cuando te pones nervios[end_letter_gender]."
+    new "Eres aún más mona cuando te pones nerviosa."
 
     # game/script-compliments.rpy:659
     old "You're as cute as Natsuki."
-    new "Eres tan mon[end_letter_gender] como Natsuki."
+    new "Eres tan mona como Natsuki."
 
     # game/script-compliments.rpy:684
     old "You can be really cute a lot of the time too, you know~"
@@ -2139,7 +2139,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:945
     old "You have such a quick wit!"
-    new "¡Eres muy ingenios[end_letter_gender]!"
+    new "¡Eres muy ingeniosa!"
 
     # game/script-compliments.rpy:945
     old "I laugh at you all the time."
@@ -2387,11 +2387,11 @@ translate spanish strings:
 
     # game/script-compliments.rpy:1289
     old "You look beautiful in anything you wear!"
-    new "¡Estás precios[end_letter_gender] te pongas lo que te pongas!"
+    new "¡Estás preciosa te pongas lo que te pongas!"
 
     # game/script-compliments.rpy:1289
     old "You look really cute."
-    new "Estás muy mon[end_letter_gender]."
+    new "Estás muy mona."
 
     # game/script-compliments.rpy:1289
     old "Wearing different clothes really helps."

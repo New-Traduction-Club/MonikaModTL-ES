@@ -3915,7 +3915,7 @@ translate spanish mas_song_fly_me_to_the_moon_34f35126:
 translate spanish mas_song_fly_me_to_the_moon_6f92d70a:
 
     # extend 3fkbsb "{i}I {w=0.2}love {w=0.2}you~{/i}"
-    extend 3fkbsb "{i}te {w=0.2}quiero~{/i}"
+    extend 3fkbsb "{i}{w=0.2}te {w=0.2}quiero~{/i}"
 
 # game/script-songs.rpy:2010
 translate spanish mas_song_fly_me_to_the_moon_bb8b8e76:
@@ -4245,7 +4245,7 @@ translate spanish mas_monika_plays_or_d9afa987:
 translate spanish mas_monika_plays_or_d6336dd1:
 
     # m 1eka "{i}{cps=15}In this world,{w=0.5} {/cps}{cps=15}away from the one who'll always {/cps}{cps=17}be dear to me{/cps}{w=4.5}{/i}{nw}"
-    m 1eka "{i}{cps=15}En este mundo,{w=0.5} {/cps}{cps=15}lejos de aquel que siempre {/cps}{cps=17}será querido para mí{/cps}{w=4.5}{/i}{nw}"
+    m 1eka "{i}{cps=15}En este mundo,{w=0.5} {/cps}{cps=15}lejos de quien siempre {/cps}{cps=17}será querid[end_letter_gender] para mí{/cps}{w=4.5}{/i}{nw}"
 
 # game/script-songs.rpy:2280
 translate spanish mas_monika_plays_or_bff1a639:

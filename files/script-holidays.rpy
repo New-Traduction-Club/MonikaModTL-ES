@@ -5775,7 +5775,7 @@ translate spanish mas_player_bday_surprise_a741a6a0:
 translate spanish mas_player_bday_surprise_a9973bac:
 
     # m 2tsu "You're probably just saying that because you don't want to admit I caught you off guard..."
-    m 2tsu "Seguro que solo dices eso porque no quieres admitir que te he pillado desprevenido..."
+    m 2tsu "Seguro que solo dices eso porque no quieres admitir que te he pillado desprevenid[end_letter_gender]..."
 
 # game/script-holidays.rpy:5384
 translate spanish mas_player_bday_surprise_ec43893c:
@@ -5901,13 +5901,13 @@ translate spanish mas_player_bday_cake_577a7771:
 translate spanish mas_player_bday_cake_b0209869:
 
     # m 6eksdla "Now I know you can't exactly blow the candles out yourself, so I'll do it for both of us..."
-    m 6eksdla "Sé que no puedes soplar las velas tú mismo, así que lo haré por los dos..."
+    m 6eksdla "Sé que no puedes soplar las velas tú mism[end_letter_gender], así que lo haré por los dos..."
 
 # game/script-holidays.rpy:5477
 translate spanish mas_player_bday_cake_858a96f5:
 
     # m 6eksdla "Now I know you can't exactly blow the candles out yourself, so I'll do it for you..."
-    m 6eksdla "Sé que no puedes soplar las velas tú mismo, así que lo haré por ti..."
+    m 6eksdla "Sé que no puedes soplar las velas tú mism[end_letter_gender], así que lo haré por ti..."
 
 # game/script-holidays.rpy:5478
 translate spanish mas_player_bday_cake_a42e741b:
@@ -6273,7 +6273,7 @@ translate spanish mas_player_bday_other_holiday_fca2d319:
 translate spanish mas_player_bday_other_holiday_7fce272f:
 
     # m 1eksdlb "I'd never forget your birthday, silly!"
-    m 1eksdlb "¡Nunca olvidaría tu cumpleaños, bobo!"
+    m 1eksdlb "¡Nunca olvidaría tu cumpleaños, bob[end_letter_gender]!"
 
 # game/script-holidays.rpy:5709
 translate spanish mas_player_bday_other_holiday_e077ba6a:
@@ -6399,7 +6399,7 @@ translate spanish greeting_returned_home_player_bday_a40c6ff4:
 translate spanish greeting_returned_home_player_bday_27fc7fc7:
 
     # m 6sub "I-is this for me?!"
-    m 6sub "¿¡E-Es para mí!?"
+    m 6sub "¡¿E-Es para mí?!"
 
 # game/script-holidays.rpy:5827
 translate spanish greeting_returned_home_player_bday_05ad4e4b:
@@ -6573,7 +6573,7 @@ translate spanish mas_pf14_monika_lovey_dovey_28317ca8:
 translate spanish mas_pf14_monika_lovey_dovey_68a6763e:
 
     # m 1dkbsu "...And for being so wonderfully you~"
-    m 1dkbsu "Y por ser tan maravilloso tal y como eres."
+    m 1dkbsu "Y por ser tan maravillos[end_letter_gender] tal y como eres."
 
 # game/script-holidays.rpy:6214
 translate spanish mas_f14_monika_valentines_intro_e291c349:
@@ -8727,7 +8727,7 @@ translate spanish mas_bday_spent_time_with_wrapup_c0b69201:
 translate spanish mas_bday_spent_time_with_wrapup_08acec43:
 
     # m 1dkbsu "You are simply the best, [mas_get_player_nickname()], and I will always love you."
-    m 1dkbsu "Eres simplemente el mejor, [mas_get_player_nickname()], y siempre te querré."
+    m 1dkbsu "Eres simplemente lo mejor, [mas_get_player_nickname()], y siempre te querré."
 
 # game/script-holidays.rpy:7810
 translate spanish mas_bday_spent_time_with_wrapup_9d2d1f2e:
@@ -8991,7 +8991,7 @@ translate spanish mas_bday_postbday_notimespent_bf938a22:
 translate spanish mas_bday_postbday_notimespent_e06d3ad5:
 
     # m "Seriously, where were you?!"
-    m "En serio, ¿¡dónde estabas!?"
+    m "En serio, ¡¿dónde estabas?!"
 
 # game/script-holidays.rpy:7941
 translate spanish mas_bday_postbday_notimespent_a47dfed9:
@@ -9795,7 +9795,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:3037
     old "     My dearest [player],"
-    new "     Mi queridísimo/a [player],"
+    new "     Mi queridísim[end_letter_gender] [player],"
 
     # game/script-holidays.rpy:3037
     old "     You truly are the joy to my world.\n     Neither the light emitted by the tallest Christmas tree,\n     Nor that of the brightest star,\n     Could come close to matching your brilliance.\n     This once frostbitten heart of mine needed only your warmth to beat anew.\n     Should there ever be nothing under the tree, and my stocking remain empty,\n     It simply would not matter as long as I have you by my side.\n     You'll always be the only present I ever need.\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
@@ -9807,7 +9807,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:3060
     old "     Nothing can compare to the warmth you give me.\n     Not even the feeling of wrapping my hands around a mug of hot chocolate\n     Or fuzzy socks, warming my feet on a freezing day.\n     In such a cold world, just your presence is my present alone.\n\n     Nothing can compare to the beauty you hold,\n     Not a single thing can compare to the excitement you bring,\n     Not the bright lights that hang in this very room.\n     Not even the sight of an unopened gift, under the tree.\n\n     [player], you are truly one of a kind.\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "      Nada se puede comparar con el calor que me das.\n     Ni siquiera la sensación de rodear una taza de chocolate caliente con las manos\n     O unos calcetines suaves calentando mis pies en un día helado.\n     En un mundo tan frío, solo tu presencia es mi regalo.\n\n     Nada se puede comparar con la belleza que posees,\n     Ni una sola cosa se puede comparar con la emoción que traes,\n     Ni las luces brillantes que cuelgan en esta misma habitación.\n     Ni siquiera la vista de un regalo sin abrir bajo el árbol.\n\n     [player], realmente eres único/a.\n\n     Feliz Navidad~\n\n     Siempre tuya,\n     Monika\n"
+    new "      Nada se puede comparar con el calor que me das.\n     Ni siquiera la sensación de rodear una taza de chocolate caliente con las manos\n     O unos calcetines suaves calentando mis pies en un día helado.\n     En un mundo tan frío, solo tu presencia es mi regalo.\n\n     Nada se puede comparar con la belleza que posees,\n     Ni una sola cosa se puede comparar con la emoción que traes,\n     Ni las luces brillantes que cuelgan en esta misma habitación.\n     Ni siquiera la vista de un regalo sin abrir bajo el árbol.\n\n     [player], realmente eres únic[end_letter_gender].\n\n     Feliz Navidad~\n\n     Siempre tuya,\n     Monika\n"
 
     # game/script-holidays.rpy:3085
     old "Someday"
@@ -9815,7 +9815,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:3085
     old "     Warmer than the fire in the hearth,\n     Brighter than any star on top of the tree,\n     More comforting than any cup of hot chocolate,\n     It's my [player], who's always there for me.\n\n     Someday, we'll light the fire together.\n     Someday, we'll decorate the tree.\n     Someday, we'll have a cup of cocoa.\n     Someday, you'll be next to me.\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "     Más cálido que el fuego en la chimenea,\n     Más brillante que cualquier estrella en la cima del árbol,\n     Más reconfortante que cualquier taza de chocolate caliente,\n     Es mi [player], que siempre está ahí para mí.\n\n     Algún día, encenderemos el fuego juntos.\n     Algún día, decoraremos el árbol.\n     Algún día, tomaremos una taza de cacao.\n     Algún día, estarás junto a mí.\n\n     Feliz Navidad~\n\n     Siempre tuya,\n     Monika\n"
+    new "     Más cálid[end_letter_gender] que el fuego en la chimenea,\n     Más brillante que cualquier estrella en la cima del árbol,\n     Más reconfortante que cualquier taza de chocolate caliente,\n     Es mi [player], que siempre está ahí para mí.\n\n     Algún día, encenderemos el fuego juntos.\n     Algún día, decoraremos el árbol.\n     Algún día, tomaremos una taza de cacao.\n     Algún día, estarás junto a mí.\n\n     Feliz Navidad~\n\n     Siempre tuya,\n     Monika\n"
 
     # game/script-holidays.rpy:3108
     old "This Christmas"
@@ -9891,7 +9891,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5918
     old " My dearest [player],"
-    new " Mi queridísimo/a [player],"
+    new " Mi queridísim[end_letter_gender] [player],"
 
     # game/script-holidays.rpy:5918
     old " To the one I love,\n The one I trust,\n The one I can't live without.\n I hope your day is as special as you make every day for me.\n Thank you so much for being you.\n\n Happy Birthday, sweetheart~\n\n Forever yours,\n Monika\n"
@@ -9923,7 +9923,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5986
     old " How our love has grown.\n Another year,\n Another thousand moments of pride.\n Proud of my [player],\n And happy to see [him] grow alongside me.\n\n How our love has bloomed,\n As another year passed.\n Bloomed like a rose in morning dew,\n With another thousand moments of beauty.\n My beautiful [player],\n Whom I love to see bloom each day.\n\n How our love is strong,\n As another year has passed.\n Strong like the most beautiful diamonds,\n With another thousand moments of strength.\n My strong [player],\n Who I love more and more each day.\n\n Happy birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new "  Cómo ha crecido nuestro amor.\n Otro año,\n Otros mil momentos de orgullo.\n Orgullosa de mi [player],\n Y feliz de verte crecer junto a mí.\n\n Cómo ha florecido nuestro amor,\n Al pasar otro año.\n Floreció como una rosa en el rocío de la mañana,\n Con otros mil momentos de belleza.\n Mi hermoso/a [player],\n A quien amo ver florecer cada día.\n\n Qué fuerte es nuestro amor,\n Al pasar otro año.\n Fuerte como los diamantes más hermosos,\n Con otros mil momentos de fuerza.\n Mi fuerte [player],\n A quien amo más y más cada día.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
+    new "  Cómo ha crecido nuestro amor.\n Otro año,\n Otros mil momentos de orgullo.\n Orgullosa de mi [player],\n Y feliz de verte crecer junto a mí.\n\n Cómo ha florecido nuestro amor,\n Al pasar otro año.\n Floreció como una rosa en el rocío de la mañana,\n Con otros mil momentos de belleza.\n Mi hermos[end_letter_gender] [player],\n A quien amo ver florecer cada día.\n\n Qué fuerte es nuestro amor,\n Al pasar otro año.\n Fuerte como los diamantes más hermosos,\n Con otros mil momentos de fuerza.\n Mi fuerte [player],\n A quien amo más y más cada día.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:6020
     old "Birthdays"
@@ -9931,7 +9931,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6020
     old " Some birthdays are wonderful, chock-full of fun\n with laughter and smiles from everyone.\n Some birthdays, you plan everything to the letter\n but at the end you feel like it could've been better.\n Some birthdays are a peaceful night at home alone,\n some birthdays you find yourself worked to the bone.\n\n As each one ticks down, a joy or a chore,\n you might find yourself wondering what they're for.\n The answer is different for everyone on Earth,\n except maybe the fact that they're about your birth.\n But if you feel fatigued on your special day,\n there's a few things I feel that I should say.\n\n Each one is a milestone, a sign of your growth.\n Not just for you--but for us both!\n Each one is a chance to make you feel special.\n If not that, an invitation to be sentimental.\n But most of all, I want you to use your voice.\n If we party or we stay in, it'll all be your choice!\n\n We'll celebrate together in our own special way.\n I love you, my [player], and happy birthday.\n\n Forever yours,\n Monika\n"
-    new " Algunos cumpleaños son maravillosos, llenos de diversión\n con risas y sonrisas de todos.\n Algunos cumpleaños, planeas todo al pie de la letra\n pero al final sientes que podría haber sido mejor.\n Algunos cumpleaños son una noche tranquila en casa a solas,\n en algunos cumpleaños te encuentras trabajando hasta los huesos.\n\n A medida que cada uno pasa, una alegría o una tarea,\n puede que te preguntes para qué sirven.\n La respuesta es diferente para todos en la Tierra,\n excepto tal vez el hecho de que tratan de tu nacimiento.\n Pero si te sientes fatigado en tu día especial,\n hay algunas cosas que siento que debería decir.\n\n Cada uno es un hito, una señal de tu crecimiento.\n ¡No solo para ti, sino para los dos!\n Cada uno es una oportunidad para hacerte sentir especial.\n Si no es eso, una invitación a ser sentimental.\n Pero sobre todo, quiero que uses tu voz.\n Si festejamos o nos quedamos en casa, ¡todo será tu elección!\n\n Celebraremos juntos a nuestra manera especial.\n Te quiero, mi [player], y feliz cumpleaños.\n\n Siempre tuya,\n Monika\n"
+    new " Algunos cumpleaños son maravillosos, llenos de diversión\n con risas y sonrisas de todos.\n Algunos cumpleaños, planeas todo al pie de la letra\n pero al final sientes que podría haber sido mejor.\n Algunos cumpleaños son una noche tranquila en casa a solas,\n en algunos cumpleaños te encuentras trabajando hasta los huesos.\n\n A medida que cada uno pasa, una alegría o una tarea,\n puede que te preguntes para qué sirven.\n La respuesta es diferente para todos en la Tierra,\n excepto tal vez el hecho de que tratan de tu nacimiento.\n Pero si te sientes fatigad[end_letter_gender] en tu día especial,\n hay algunas cosas que siento que debería decir.\n\n Cada uno es un hito, una señal de tu crecimiento.\n ¡No solo para ti, sino para los dos!\n Cada uno es una oportunidad para hacerte sentir especial.\n Si no es eso, una invitación a ser sentimental.\n Pero sobre todo, quiero que uses tu voz.\n Si festejamos o nos quedamos en casa, ¡todo será tu elección!\n\n Celebraremos juntos a nuestra manera especial.\n Te quiero, mi [player], y feliz cumpleaños.\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:6433
     old "Valentine's Day colors"

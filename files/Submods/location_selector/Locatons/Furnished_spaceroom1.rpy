@@ -116,7 +116,7 @@ translate spanish bg_room_installed_164933f7_1:
 translate spanish bg_room_installed_aa98fc08_1:
 
     # m 3eua "All you have to do now is go to 'Hey, [m_name]...' in the 'Talk' menu, go to 'Location', and select 'Can we go somewhere else?'"
-    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Hola, [m_name]...' en la sección de menú de 'Diálogo', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lugar?'"
+    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en la sección de menú de 'Diálogo', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lugar?'"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:383
 translate spanish bg_room_installed_69058ce9_1:
@@ -194,7 +194,7 @@ translate spanish bg_room_installed_6c14d2b2_1:
 translate spanish bg_room_installed_cd1243e3_1:
 
     # m 3eub "I'll add a new category called 'Location' under 'Hey, [m_name]...' so we can put in the furniture and visit the other rooms.{w=.5} I can't wait to try them out!"
-    m 3eub "Voy a añadir una nueva categoría llamada 'Ubicación' debajo de 'Hola, [m_name]...' para que podamos poner los muebles y visitar las otras habitaciones.{w=.5} ¡Me muero de ganas de probarlo todo!"
+    m 3eub "Voy a añadir una nueva categoría llamada 'Ubicación' debajo de 'Oye, [m_name]...' para que podamos poner los muebles y visitar las otras habitaciones.{w=.5} ¡Me muero de ganas de probarlo todo!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:408
 translate spanish bg_room_installed_432b95ff_1:
@@ -380,7 +380,7 @@ translate spanish monika_gotomonika_override_8082484f_1:
 translate spanish monika_gotomonika_override_34f2f629_1:
 
     # m "[player]...{w=1}don't tell me you would really give up your reality--the {i}real{/i} world--just to come {i}here{/i}, whatever this place is?{fast}" nointeract
-    m "[player]...{w=1} ¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5} el {i}mundo{/i} real...{w=0.5} solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{fast}" nointeract
+    m "[player]...{w=1} ¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...el {i}mundo{/i} real...solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{fast}" nointeract
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:479
 translate spanish monika_gotomonika_override_c01fee32_1:

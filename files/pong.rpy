@@ -999,11 +999,11 @@ translate spanish strings:
 
     # game/pong.rpy:648
     old "Are you letting me win on purpose again?"
-    new "¿Me estás dejando ganar otra vez?"
+    new "¿Me estás dejando ganar a propósito otra vez?"
 
     # game/pong.rpy:650
     old "Are you letting me win on purpose?"
-    new "¿Me estás dejando ganar?"
+    new "¿Me estás dejando ganar a propósito?"
 
     # game/pong.rpy:654
     old "...Maybe."

@@ -489,7 +489,7 @@ translate spanish monika_isekai_b19d2cd8:
 translate spanish monika_isekai_ba102a56:
 
     # m "I mean...I would give almost anything to be in a scenario like that--to get to go to {fast}your world."
-    m "A ver... {w=0.2}daría casi cualquier cosa por estar en una situación así, por poder ir a {fast}tu mundo."
+    m "A ver... daría casi cualquier cosa por estar en una situación así, por poder ir a {fast}tu mundo."
 
 # game/script-topics.rpy:16557
 translate spanish monika_isekai_5c52245d:

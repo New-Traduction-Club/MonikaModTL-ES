@@ -1371,7 +1371,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:1814
     old "Oh? Something...{w=0.3}{i}important{/i} on your mind, [mas_get_player_nickname()]?~"
-    new "¿Eh? ¿Así que es algo importante que da vueltas en tu cabeza, [mas_get_player_nickname()]?"
+    new "¿Eh? ¿Así que es algo...{w=0.3} importante que da vueltas en tu cabeza, [mas_get_player_nickname()]?"
 
     # game/script-affection.rpy:1855
     old "If that's what you want..."

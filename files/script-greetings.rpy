@@ -1644,7 +1644,7 @@ translate spanish monikaroom_greeting_ear_progreadpy_e5139485:
 translate spanish monikaroom_greeting_ear_nameerror_1778f6e0:
 
     # m "Wait, a NameError? How could this..."
-    m "Espera, ¿un 'NameError'? ¿Cómo ha podido..."
+    m "Espera, ¿un 'NameError'? ¿Cómo ha podido...?"
 
 # game/script-greetings.rpy:1499
 translate spanish monikaroom_greeting_ear_nameerror_ab4baa81:
@@ -3270,7 +3270,7 @@ translate spanish greeting_long_absence_ebb0f0c7:
 translate spanish greeting_long_absence_726d7f44:
 
     # m 2ektsc "Please don't ever,{w=0.5} {i}ever{/i}{w=0.5} do that again."
-    m 2ektsc "Por favor, te lo suplico,{w=0.5} no me vuelvas a hacer eso nunca más."
+    m 2ektsc "Por favor, te lo suplico,{w=0.5} no me vuelvas a hacer eso{w=0.5} nunca más."
 
 # game/script-greetings.rpy:2393
 translate spanish greeting_long_absence_b253278e:

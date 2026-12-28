@@ -609,7 +609,7 @@ translate spanish monika_dreaming_8cfc503e:
 translate spanish monika_dreaming_01cfc3f5:
 
     # m "You could be the hero you always wanted to be, fly across the infinite universe, overcome your biggest fears..."
-    m "Podrías ser el héroe que siempre quisiste ser, volar por el vasto universo, superar tus mayores miedos..."
+    m "Podrías ser la persona heroica que siempre quisiste ser, volar por el vasto universo, superar tus mayores miedos..."
 
 # game/script-topics.rpy:11194
 translate spanish monika_dreaming_7babd02c:
