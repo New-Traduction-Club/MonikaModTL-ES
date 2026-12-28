@@ -711,7 +711,7 @@ translate spanish monika_ptod_tip006_a833ab6c:
 translate spanish monika_ptod_tip006_59fb3cfe:
 
     # m 3eub "We can retrieve the value that we stored."
-    m 3eub "Podemos recuperar el valor que almacenamos."
+    m 3eub "podemos recuperar el valor que almacenamos."
 
 # game/script-python.rpy:615
 translate spanish monika_ptod_tip006_9981b4ba:
@@ -1113,7 +1113,7 @@ translate spanish monika_ptod_tip009_78d077e3:
 translate spanish monika_ptod_tip009_05f24f8b:
 
     # m 3eub "A string with text, even if the text is only whitespace characters, has a truth value of {b}True{/b}."
-    m 3eub "Un {i}string{/i} con texto, incluso si el texto es solo espacios en blanco, tiene un valor de verdad {b}True{/b}."
+    m 3eub "Un {i}string{/i} con texto, incluso si el texto consiste solo en espacios en blanco, tiene un valor de verdad {b}True{/b}."
 
 # game/script-python.rpy:861
 translate spanish monika_ptod_tip009_22d4c2e2:

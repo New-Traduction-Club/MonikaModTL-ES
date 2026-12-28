@@ -1167,11 +1167,11 @@ translate spanish strings:
 
     # game/script-affection.rpy:1091
     old "!FREEZE!"
-    new "¡No te muevas!"
+    new "!FREEZE!"
 
     # game/script-affection.rpy:1092
     old "!BYPASS!"
-    new "¡BYPASS!"
+    new "!BYPASS!"
 
     # game/script-affection.rpy:1718
     old "Yes?"

@@ -1641,7 +1641,7 @@ translate spanish mas_song_memories_of_a_girl_95be1324:
 translate spanish mas_song_memories_of_a_girl_b38437f6:
 
     # m 5eub "{i}~Of a girl you haven't met yet who's wished upon the Pleiades?~{/i}"
-    m 5eub "{i}¿De una chica que aún no has conocido y que le pidió un deseo a las Pléyades?{/i}"
+    m 5eub "{i}¿De una chica que aún no has conocido y que pidió un deseo a las Pléyades?{/i}"
 
 # game/script-songs.rpy:1113
 translate spanish mas_song_memories_of_a_girl_3e0419bf:

@@ -3420,7 +3420,7 @@ translate spanish greeting_long_absence_009bbeec:
 translate spanish greeting_long_absence_b91d8348:
 
     # m 2rksdlc "You've been gone longer than you said you would..."
-    m 2rksdlc "Te has ido más tiempo del que dijiste..."
+    m 2rksdlc "Has estado fuera más tiempo del que dijiste..."
 
 # game/script-greetings.rpy:2427
 translate spanish greeting_long_absence_1f669941:
@@ -3810,7 +3810,7 @@ translate spanish greeting_long_absence_f3f44670:
 translate spanish greeting_long_absence_20f1e29c:
 
     # m 3ekc "You were gone longer than you said you would be..."
-    m 3ekc "Te has ido más tiempo del que dijiste que estarías fuera..."
+    m 3ekc "Has estado fuera más tiempo del que dijiste que estarías..."
 
 # game/script-greetings.rpy:2523
 translate spanish greeting_long_absence_d2b022ed:

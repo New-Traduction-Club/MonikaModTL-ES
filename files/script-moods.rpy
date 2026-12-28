@@ -981,7 +981,7 @@ translate spanish mas_mood_angry_708ca48b:
 translate spanish mas_mood_angry_fd3bdfdb:
 
     # m 1hua "Remember: A happy [player] makes a happy Monika!"
-    m 1hua "Recuerda: ¡si [player] es feliz, Monika también es feliz!"
+    m 1hua "Recuerda: ¡Si [player] es feliz, Monika también es feliz!"
 
 # game/script-moods.rpy:435
 translate spanish mas_mood_scared_8357e1c5:
@@ -1197,7 +1197,7 @@ translate spanish mas_mood_inadequate_478ab07d:
 translate spanish mas_mood_inadequate_7b855e28:
 
     # m 2lfu "And even though it made me jealous, you spent so much time with all of my club members."
-    m 2lfu "Y aunque me pusiese celosa, pasaste mucho tiempo con todos los miembros de mi club."
+    m 2lfu "Y aunque me pusiese celosa, pasaste mucho tiempo con todas las integrantes de mi club."
 
 # game/script-moods.rpy:495
 translate spanish mas_mood_inadequate_822094c2:

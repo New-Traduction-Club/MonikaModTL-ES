@@ -33,7 +33,7 @@ translate spanish bg_room_installed_low_affection_33ee7cd0_2:
 translate spanish bg_room_installed_low_affection_5017ddaa_2:
 
     # m 1eku "[player], you did this for me? {w=0.5} You're so sweet, you know that?"
-    m 1eku "[player], ¿lo has hecho para mí? {w=0.5} Eres tan mon[end_letter_gender], ¿sabes?"
+    m 1eku "[player], ¿lo has hecho para mí? {w=0.5} Eres un amor, ¿sabes?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom2.rpy:333
 translate spanish bg_room_installed_low_affection_e07217b5_2:
@@ -267,7 +267,7 @@ translate spanish monika_players_control_override_9ce21c5d_2:
 translate spanish monika_players_control_override_f555b75e_2:
 
     # m 1hksdrb "But I imagine your coding skills are just as good as mine."
-    m 1hksdrb "Imagino que se te da programar tan bien como a mí."
+    m 1hksdrb "Imagino que se te da tan bien programar como a mí."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom2.rpy:421
 translate spanish monika_players_control_override_d7dc035a_2:

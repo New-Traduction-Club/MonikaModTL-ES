@@ -117,7 +117,7 @@ translate spanish mas_chess_remenu_278fdfc1:
 translate spanish mas_chess_remenu_1e07b804:
 
     # m 1eua "If we play with casual rules, we just won't count stalemates as draws.{w=0.2} {nw}"
-    m 1eua "Si jugamos con reglas informales, el ahogado no contará como empate.{w=0.2} {nw}"
+    m 1eua "Si jugamos con las reglas casuales, el ahogado no contará como empate.{w=0.2} {nw}"
 
 # game/chess.rpy:989
 translate spanish mas_chess_remenu_1c1f75b5:

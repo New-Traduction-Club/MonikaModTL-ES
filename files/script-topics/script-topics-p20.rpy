@@ -897,7 +897,7 @@ translate spanish monika_brave_new_world_d72d0473:
 translate spanish monika_brave_new_world_41c3e725:
 
     # m 7ekd "These emotions are never experienced anymore. All of their desires are swiftly granted and they never want for something they cannot get."
-    m 7ekd "Ya no experimentan esas emociones. Todos sus deseos se conceden rápidamente y nunca quieren algo que no puedan conseguir."
+    m 7ekd "Ya no experimentan esas emociones. Todos sus deseos se conceden rápidamente y nunca carecen de nada que no puedan conseguir."
 
 # game/script-topics.rpy:15366
 translate spanish monika_brave_new_world_6111571a:

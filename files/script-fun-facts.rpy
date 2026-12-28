@@ -189,7 +189,7 @@ translate spanish mas_fun_fact_love_you_1368a01d:
 translate spanish mas_fun_fact_love_you_0e7f0faa:
 
     # m 1hksdlb "I'll have a real fact next time, don't you worry~"
-    m 1hksdlb "Tendré un dato real la próxima vez, no te preocupes."
+    m 1hksdlb "La próxima vez te contaré uno de verdad, no te preocupes."
 
 # game/script-fun-facts.rpy:164
 translate spanish mas_fun_fact_morpheus_cfcdcbbf:
@@ -201,13 +201,13 @@ translate spanish mas_fun_fact_morpheus_cfcdcbbf:
 translate spanish mas_fun_fact_morpheus_763d23c8:
 
     # m 1eua "The word 'morphine' is based on the Greek god Morpheus."
-    m 1eua "La palabra 'morfina' se basa en el dios griego Morfeo."
+    m 1eua "La palabra 'morfina' viene del nombre del dios griego Morfeo."
 
 # game/script-fun-facts.rpy:166
 translate spanish mas_fun_fact_morpheus_876f788c:
 
     # m 1euc "He was the Greek god of dreams so to have a word based on him makes sense."
-    m 1euc "Era el dios griego de los sueños, así que tiene sentido que una palabra se base en él."
+    m 1euc "Era el dios griego de los sueños, así que tiene sentido que una palabra derive de su nombre."
 
 # game/script-fun-facts.rpy:167
 translate spanish mas_fun_fact_morpheus_bf78424a:
@@ -429,7 +429,7 @@ translate spanish mas_fun_fact_honey_01d5c55c:
 translate spanish mas_fun_fact_honey_c677ee8d:
 
     # m "The reason why this happens is because honey is mostly made of sugar and only a bit of water, making it solid over time."
-    m "La razón por la que pasa esto es porque la miel está compuesta principalmente de azúcar y solo un poco de agua, lo que hace que se solidifique con el tiempo."
+    m "Esto pasa porque la miel está compuesta principalmente de azúcar y solo un poco de agua, lo que hace que se solidifique con el tiempo."
 
 # game/script-fun-facts.rpy:273
 translate spanish mas_fun_fact_honey_43ccc774:
@@ -831,7 +831,7 @@ translate spanish mas_fun_fact_binky_81372e6a:
 translate spanish mas_fun_fact_binky_e2dbbb2d:
 
     # m 3hua "Whenever a rabbit hops around excitedly, it's called a binky!"
-    m 3hua "Cuando un conejo salta emocionado de un lado a otro, ¡se le llama hacer un 'binky' en inglés!"
+    m 3hua "Cuando un conejo salta emocionado de un lado a otro, ¡a eso lo llaman 'binky' en inglés!"
 
 # game/script-fun-facts.rpy:452
 translate spanish mas_fun_fact_binky_030c3e1b:

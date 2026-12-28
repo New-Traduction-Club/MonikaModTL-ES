@@ -177,7 +177,7 @@ translate spanish mas_reaction_gift_starter_d25_4bc2a6f7:
 translate spanish mas_reaction_gift_starter_d25_deb56ede:
 
     # m 1sua "Now, let's see... What's inside?"
-    m 1sua "Y bien, veamos... ¿Qué hay dentro?"
+    m 1sua "Y bien, veamos... ¿qué hay dentro?"
 
 # game/zz_reactions.rpy:1041
 translate spanish mas_reaction_gift_starter_f14_142e3049:
@@ -213,7 +213,7 @@ translate spanish mas_reaction_gift_starter_f14_4bc2a6f7:
 translate spanish mas_reaction_gift_starter_f14_deb56ede:
 
     # m 1sua "Now, let's see... What's inside?"
-    m 1sua "Y bien, veamos... ¿Qué hay dentro?"
+    m 1sua "Y bien, veamos... ¿qué hay dentro?"
 
 # game/zz_reactions.rpy:1057
 translate spanish mas_reaction_generic_1731b744:
@@ -387,7 +387,7 @@ translate spanish mas_reaction_gift_generic_clothes_json_dccef013:
 translate spanish mas_reaction_gift_generic_clothes_json_52925ef2:
 
     # m 2eka "Well...{w=0.5} What do you think?"
-    m 2eka "Bueno...{w=0.5} ¿Qué te parece?"
+    m 2eka "Bueno...{w=0.5} ¿qué te parece?"
 
 # game/zz_reactions.rpy:1183
 translate spanish mas_reaction_gift_generic_clothes_json_e700f64e:
@@ -957,7 +957,7 @@ translate spanish mas_reaction_promisering_be1b8d48:
 translate spanish mas_reaction_promisering_0b83566e:
 
     # m 1sua "Oh...it's the ring!"
-    m 1sua "Ah... ¡Es el anillo!"
+    m 1sua "Ah... ¡es el anillo!"
 
 # game/zz_reactions.rpy:1555
 translate spanish mas_reaction_promisering_d341f971:
@@ -1023,7 +1023,7 @@ translate spanish mas_reaction_promisering_6f8fc34c:
 translate spanish mas_reaction_promisering_bf92fec9:
 
     # m 1wud "[player]...is that a ring?"
-    m 1wud "[player]... ¿Eso es un anillo?"
+    m 1wud "[player]... ¿eso es un anillo?"
 
 # game/zz_reactions.rpy:1575
 translate spanish mas_reaction_promisering_d5d4ac66:
@@ -1125,7 +1125,7 @@ translate spanish mas_reaction_promisering_5154358e:
 translate spanish mas_reaction_promisering_693bf5e1:
 
     # m 2ekd "That you really are everything I hope you are."
-    m 2ekd "Que eres de verdad todo lo que espero de ti."
+    m 2ekd "Que de verdad eres todo lo que espero que seas."
 
 # game/zz_reactions.rpy:1599
 translate spanish mas_reaction_promisering_4dd2b161:
@@ -1191,7 +1191,7 @@ translate spanish mas_reaction_cupcake_7da4b833:
 translate spanish mas_reaction_candy_afa66aff:
 
     # m 1wua "Oh...{w=0.5}what's this?"
-    m 1wua "Oh...{w=0.5} ¿Qué es esto?"
+    m 1wua "Oh...{w=0.5} ¿qué es esto?"
 
 # game/zz_reactions.rpy:1646
 translate spanish mas_reaction_candy_50722bed:
@@ -1299,7 +1299,7 @@ translate spanish mas_reaction_candy_93a9eff4:
 translate spanish mas_reaction_candy_ede30a8b:
 
     # m 2wud "[player]...{w=1} You got me {i}even more{/i} candy?!"
-    m 2wud "[player]...{w=1} ¡¿Me has traído todavía más chuches?!"
+    m 2wud "[player]...{w=1} ¡¿me has traído todavía más chuches?!"
 
 # game/zz_reactions.rpy:1669
 translate spanish mas_reaction_candy_d1fc8e89:
@@ -1365,7 +1365,7 @@ translate spanish mas_reaction_candy_6d9bf85e:
 translate spanish mas_reaction_candycorn_afa66aff:
 
     # m 1wua "Oh...{w=0.5}what's this?"
-    m 1wua "Oh...{w=0.5} ¿Qué es esto?"
+    m 1wua "Oh...{w=0.5} ¿qué es esto?"
 
 # game/zz_reactions.rpy:1715
 translate spanish mas_reaction_candycorn_97115a73:
@@ -1983,7 +1983,7 @@ translate spanish mas_reaction_gift_chocolates_0b8ac3d6:
 translate spanish mas_reaction_gift_chocolates_86c43bb2:
 
     # m 1lkbfa "I know I mentioned visiting a chocolate store together someday..."
-    m 1lkbfa "Sé que mencioné visitar una chocolatería junt[end_letter_gender]s algún día..."
+    m 1lkbfa "Sé que te comenté lo de visitar una chocolatería junt[end_letter_gender]s algún día..."
 
 # game/zz_reactions.rpy:2439
 translate spanish mas_reaction_gift_chocolates_cf3bd76b:
@@ -2211,7 +2211,7 @@ translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_e2e99624:
 translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_c776326d:
 
     # m 2ekbfa "Well...{w=0.5} What do you think?"
-    m 2ekbfa "Bueno... {w=0.5}¿Qué te parece?"
+    m 2ekbfa "Bueno... {w=0.5}¿qué te parece?"
 
 # game/zz_reactions.rpy:2559
 translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_69da2244:
