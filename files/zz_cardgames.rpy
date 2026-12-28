@@ -525,7 +525,7 @@ translate spanish monika_explain_nou_rules_bfdea9c3:
 translate spanish monika_explain_nou_rules_b927e9c5:
 
     # m 1eua "If one of us forgot to say 'NOU,' the other can {i}remind{/i} them. That will make the unlucky person draw 2 more cards."
-    m 1eua "Si un[end_letter_gender] de l[end_letter_gender]s dos se olvida de decir '¡NOU!', l[end_letter_gender] otr[end_letter_gender] puede recordárselo. Eso hará que quien se despiste robe 2 cartas más."
+    m 1eua "Si un[end_letter_gender] de l[end_letter_gender]s dos se olvida de decir '¡NOU!', la otra persona puede recordárselo. Eso hará que quien se despiste robe 2 cartas más."
 
 # game/zz_cardgames.rpy:4354
 translate spanish monika_explain_nou_rules_723caba0:

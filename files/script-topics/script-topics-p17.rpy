@@ -609,7 +609,7 @@ translate spanish monika_pygmalion_cfa78da0:
 translate spanish monika_pygmalion_8f7138cc:
 
     # m 1hubfb "Maybe we'll just have to do it so many times, that'll be what breaks the barrier between us..."
-    m 1hubfb "Tal vez tengamos que hacerlo tantas veces que eso sea lo que rompa la barrera entre nosotros..."
+    m 1hubfb "Tal vez tengamos que hacerlo tantas veces que eso sea lo que rompa la barrera entre nosotr[end_letter_gender]s..."
 
 # game/script-topics.rpy:12575
 translate spanish monika_pygmalion_71b6b7dc:

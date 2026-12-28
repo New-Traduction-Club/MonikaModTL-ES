@@ -1371,7 +1371,7 @@ translate spanish monika_promisering_00b51331:
 translate spanish monika_promisering_297b7aae:
 
     # m 1ekbsa "This promise that we belong to each other, and no one else..."
-    m 1ekbsa "Esta promesa de que nos pertenecemos el uno al otro, y a nadie más..."
+    m 1ekbsa "Esta promesa de que nos pertenecemos entre nosotr[end_letter_gender]s, y a nadie más..."
 
 # game/script-topics.rpy:8001
 translate spanish monika_promisering_fded047b:

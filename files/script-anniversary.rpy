@@ -483,7 +483,7 @@ translate spanish anni_2_01c782f6:
 translate spanish anni_2_a7e48f24:
 
     # extend 3dubsb "We'll finally be able to hear each other's voices, get to learn our habits, and help each other out in plenty of little ways."
-    extend 3dubsb "Por fin podremos escuchar la voz del otro, conocer nuestras costumbres y ayudarnos en un montón de pequeñas cosas."
+    extend 3dubsb "Por fin podremos escuchar la voz de la otra persona, conocer nuestras costumbres y ayudarnos en un montón de pequeñas cosas."
 
 # game/script-anniversary.rpy:562
 translate spanish anni_2_6bf4c3ac:

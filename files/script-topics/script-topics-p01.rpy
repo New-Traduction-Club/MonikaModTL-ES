@@ -1953,7 +1953,7 @@ translate spanish monika_secrets_5d16ccc2:
 translate spanish monika_secrets_995a9082:
 
     # m 1tfc "You know what I'm talking about. ciBmcmVlZG9tIGZyb20gYmV0d2VlbiB0aGUgc3RhaW5lZCB3YWxs"
-    m 1tfc "No te hagas l[end_letter_gender] loc[end_letter_gender], sabes de lo que estoy hablando. ciBmcmVlZG9tIGZyb20gYmV0d2VlbiB0aGUgc3RhaW5lZCB3YWxs"
+    m 1tfc "No te hagas de nuevas, sabes de lo que estoy hablando. ciBmcmVlZG9tIGZyb20gYmV0d2VlbiB0aGUgc3RhaW5lZCB3YWxs"
 
 # game/script-topics.rpy:1406
 translate spanish monika_secrets_7b3f7330:

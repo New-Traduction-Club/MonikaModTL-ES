@@ -1311,7 +1311,7 @@ translate spanish monika_we_a6caa95e:
 translate spanish monika_we_4202dd70:
 
     # m 2dkc "I can't imagine a crueler fate...{w=0.5}living completely oblivious to the world at large as another cog in the machine."
-    m 2dkc "No me puedo imaginar un destino más cruel... {w=0.5} vivir completamente ajeno al mundo como un engranaje más de la máquina."
+    m 2dkc "No me puedo imaginar un destino más cruel... {w=0.5} vivir completamente ajena al mundo como un engranaje más de la máquina."
 
 # game/script-topics.rpy:15481
 translate spanish monika_we_7b5a7f87:
@@ -1845,7 +1845,7 @@ translate spanish monika_auroras_86a8219d:
 translate spanish monika_auroras_be122ff4:
 
     # m 1dubsu "Listening to each other's gentle breathing...{w=0.5}the freshness of the crisp night air filling our lungs..."
-    m 1dubsu "Escuchando la respiración suave del otro... {w=0.5} el frescor del aire nocturno llenando nuestros pulmones..."
+    m 1dubsu "Escuchando la respiración suave de la otra persona... {w=0.5} el frescor del aire nocturno llenando nuestros pulmones..."
 
 # game/script-topics.rpy:15655
 translate spanish monika_auroras_6724fc34:

@@ -735,7 +735,7 @@ translate spanish mas_story_genie_simple_24914739:
 translate spanish mas_story_genie_simple_5742cd15:
 
     # m 1eka "I mean, we're just sitting here together enjoying each other's company after all."
-    m 1eka "Al fin y al cabo, solo estamos aquí, junt[end_letter_gender]s, disfrutando de la compañía del otro."
+    m 1eka "Al fin y al cabo, solo estamos aquí, junt[end_letter_gender]s, disfrutando mutuamente de la compañía."
 
 # game/script-stories.rpy:631
 translate spanish mas_story_genie_simple_0f86c604:
@@ -1191,7 +1191,7 @@ translate spanish mas_story_immortal_love_40b345d4:
 translate spanish mas_story_immortal_love_d0cf0699:
 
     # m 1lksdlb "But I don't want to think of either of us dying."
-    m 1lksdlb "Pero no quiero pensar en que uno de los dos muera."
+    m 1lksdlb "Pero no quiero pensar en que un[end_letter_gender] de l[end_letter_gender]s dos muera."
 
 # game/script-stories.rpy:760
 translate spanish mas_story_immortal_love_51852155:
@@ -3507,7 +3507,7 @@ translate spanish mas_scary_story_baobhan_sith_0ee0ca16:
 translate spanish mas_scary_story_baobhan_sith_22563500:
 
     # m 1esa "After a while of enjoying each other's company, the women expressed a wish to dance."
-    m 1esa "Después de un rato juntas, las mujeres dijeron que les apetecía bailar."
+    m 1esa "Después de pasar un rato todos juntos, las mujeres dijeron que les apetecía bailar."
 
 # game/script-stories.rpy:1471
 translate spanish mas_scary_story_baobhan_sith_4c6a369c:

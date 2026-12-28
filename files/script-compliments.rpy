@@ -177,7 +177,7 @@ translate spanish mas_compliment_goodmood_2_61c13cc9:
 translate spanish mas_compliment_goodmood_2_15064b5d:
 
     # m 3eubsa "Let's continue to do our best for each other, okay?"
-    m 3eubsa "Sigamos esforzándonos el uno por el otro, ¿vale?"
+    m 3eubsa "Sigamos esforzándonos mutuamente, ¿vale?"
 
 # game/script-compliments.rpy:263
 translate spanish mas_compliment_goodmood_2_34eedf33:
@@ -225,7 +225,7 @@ translate spanish mas_compliment_goodmood_3_a46352b3:
 translate spanish mas_compliment_goodmood_3_11a42761:
 
     # m 3dku "Let's continue to make each other as happy as we possibly can~"
-    m 3dku "Sigamos haciéndonos tan felices como podamos el uno al otro."
+    m 3dku "Sigamos haciéndonos tan felices como podamos."
 
 # game/script-compliments.rpy:281
 translate spanish mas_compliment_goodmood_3_48f8c5d5:
@@ -2179,7 +2179,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:996
     old "We're so lucky to have one another!"
-    new "¡Tenemos mucha suerte de tenernos el uno al otro!"
+    new "¡Tenemos mucha suerte de tenernos mutuamente!"
 
     # game/script-compliments.rpy:996
     old "We don't need to feel lonely anymore!"

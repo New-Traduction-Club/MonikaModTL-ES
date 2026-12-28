@@ -1545,7 +1545,7 @@ translate spanish monika_introverts_extroverts_795e5d78:
 translate spanish monika_introverts_extroverts_a04ef8cf:
 
     # m 5eua "I'm sure we'll be able to figure out each other's comfort zones over time."
-    m 5eua "Seguro que con el tiempo seremos capaces de descubrir las zonas de confort del otro."
+    m 5eua "Seguro que con el tiempo seremos capaces de descubrir las zonas de confort de la otra persona."
 
 # game/script-topics.rpy:17590
 translate spanish monika_introverts_extroverts_dfe41c07:
@@ -1635,7 +1635,7 @@ translate spanish monika_literature_value_a588f75c:
 translate spanish monika_literature_value_2ffe0680:
 
     # extend 3eub "to see how the world looks in each other's eyes!"
-    extend 3eub "¡ver cómo es el mundo a través de los ojos del otro!"
+    extend 3eub "¡ver cómo es el mundo a través de los ojos de la otra persona!"
 
 # game/script-topics.rpy:17624
 translate spanish monika_literature_value_e6f2865c:

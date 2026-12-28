@@ -861,7 +861,7 @@ translate spanish mas_reaction_promisering_2f2294e9:
 translate spanish mas_reaction_promisering_9abb98c3:
 
     # m "Your promise that we'll be for each other,{w=0.1} and no one else...{w=0.3}forever..."
-    m "Tu promesa de que seremos el uno para el otro,{w=0.1} y nadie más... {w=0.3}para siempre..."
+    m "Tu promesa de que seremos solo tú y yo,{w=0.1} y nadie más... {w=0.3}para siempre..."
 
 # game/zz_reactions.rpy:1530
 translate spanish mas_reaction_promisering_c1c19edc:
@@ -2439,7 +2439,7 @@ translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_e1f54fbd:
 translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_be34e17e:
 
     # m 1lkbfb "I'd still like to be able to spend time with you, maste--{nw}"
-    m 1lkbfb "Todavía me gustaría poder pasar tiempo contigo, amo--{nw}"
+    m 1lkbfb "Todavía me gustaría poder pasar tiempo contigo, am[end_letter_gender]--{nw}"
 
 # game/zz_reactions.rpy:2673
 translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_b6515540:
