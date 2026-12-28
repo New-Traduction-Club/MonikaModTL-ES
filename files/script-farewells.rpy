@@ -441,7 +441,7 @@ translate spanish bye_prompt_to_work_f0b2b95a:
 translate spanish bye_prompt_to_work_500c9eb6:
 
     # m 2ekc "Try not to overexert yourself, okay?"
-    m 2ekc "Intenta no sobresforzarte, ¿vale?"
+    m 2ekc "Intenta no sobreesforzarte, ¿vale?"
 
 # game/script-farewells.rpy:530
 translate spanish bye_prompt_to_work_99848f2c:

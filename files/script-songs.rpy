@@ -3237,7 +3237,7 @@ translate spanish mas_song_when_youre_gone_1da01d7e:
 translate spanish mas_song_when_youre_gone_bbad2401:
 
     # extend 6hua " I'll be okay as long as you're here to brighten up my day~"
-    extend 6hua "Estaré bien mientras estés aquí para alegrarme el día."
+    extend 6hua " Estaré bien mientras estés aquí para alegrarme el día."
 
 # game/script-songs.rpy:1712
 translate spanish mas_song_when_youre_gone_dcff0fe2:
@@ -4047,7 +4047,7 @@ translate spanish mas_song_on_the_front_porch_44c64d95:
 translate spanish mas_song_on_the_front_porch_fc3040af:
 
     # m 5dubsu "{i}~We'll watch the fireflies sparkin', do some sparkin' too~{/i}"
-    m 5dubsu "{i}Veremos brillar a las luciérnagas, y brillaremos también{/i}"
+    m 5dubsu "{i}Veremos brillar a las luciérnagas, y haremos saltar chispas también{/i}"
 
 # game/script-songs.rpy:2080
 translate spanish mas_song_on_the_front_porch_35851dc3:

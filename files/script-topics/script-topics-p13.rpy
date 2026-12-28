@@ -27,7 +27,7 @@ translate spanish monika_asks_family_19428ff1:
 translate spanish monika_asks_family_ef2082e7:
 
     # m 1eua "We'll be able to do a lot of fun things together."
-    m 1eua "Podremos hacer un montón de cosas divertidas juntos."
+    m 1eua "Podremos hacer un montón de cosas divertidas junt[end_letter_gender]s."
 
 # game/script-topics.rpy:9624
 translate spanish monika_asks_family_32beae17:

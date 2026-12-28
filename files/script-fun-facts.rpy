@@ -939,7 +939,7 @@ translate spanish mas_fun_fact_mental_word_processing_167695d3:
 translate spanish mas_fun_fact_mental_word_processing_06608acb:
 
     # m 1tku "Our brains process information very rapidly and love predictability in in our language."
-    m 1tku "Nuestros cerebros procesan la información muy rápidamente y les encanta la predictibilidad en en nuestro lenguaje."
+    m 1tku "Nuestros cerebros procesan la información muy rápidamente y les encanta la predecibilidad en en nuestro lenguaje."
 
 # game/script-fun-facts.rpy:498
 translate spanish mas_fun_fact_mental_word_processing_01503d71:

@@ -339,7 +339,7 @@ translate spanish monika_gotomonika_override_87f06c88:
 translate spanish monika_gotomonika_override_b302146e:
 
     # m 2lksdla "...Even though that wasn't exactly {i}you...{/i}"
-    m 2lksdla "Aunque eso no fueras exactamente {i}tú...{/i}"
+    m 2lksdla "Aunque no fueras exactamente {i}tú...{/i}"
 
 # game/Submods/location_selector/Locatons/Den.rpy:434
 translate spanish monika_gotomonika_override_bfec5915:

@@ -717,7 +717,7 @@ translate spanish monika_gtod_tip008_c75d9b1e:
 translate spanish monika_gtod_tip008_c5d8852a:
 
     # m 1esd "Another couple of words that can be just as confusing to use are '{b}and I{/b}' and '{b}and me{/b}.'"
-    m 1esd "Otro par de construcciones que pueden ser igual de confusas son '{b}y yo{/b}' e '{b}y a mí{/b}'."
+    m 1esd "Otro par de construcciones que pueden ser igual de confusas son '{b}y yo{/b}' y '{b}y a mí{/b}'."
 
 # game/script-grammar.rpy:359
 translate spanish monika_gtod_tip008_8f97b260:

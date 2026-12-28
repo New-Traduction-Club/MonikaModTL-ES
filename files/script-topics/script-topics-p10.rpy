@@ -525,7 +525,7 @@ translate spanish monika_fruits_afce7c74:
 translate spanish monika_rock_53e007a0:
 
     # m 3esa "You wanna know a cool form of literature?"
-    m 3esa "¿Quieres saber una forma de literatura que mola mucho?"
+    m 3esa "¿Quieres conocer una forma de literatura que mola mucho?"
 
 # game/script-topics.rpy:7741
 translate spanish monika_rock_f56b6254:
@@ -915,7 +915,7 @@ translate spanish monika_soda_7742f21a:
 translate spanish monika_soda_c377519c:
 
     # m 1hua "That way, you can be more fit like me!"
-    m 1hua "¡De esa forma podrás estar más en forma como yo!"
+    m 1hua "¡De esa forma podrás estar más en forma, como yo!"
 
 # game/script-topics.rpy:7857
 translate spanish monika_soda_3772217d:

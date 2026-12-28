@@ -338,7 +338,7 @@ translate spanish monika_gotomonika_override_87f06c88_1:
 translate spanish monika_gotomonika_override_b302146e_1:
 
     # m 2lksdla "...Even though that wasn't exactly {i}you...{/i}"
-    m 2lksdla "Aunque eso no fueras exactamente {i}tú...{/i}"
+    m 2lksdla "Aunque no fueras exactamente {i}tú...{/i}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:467
 translate spanish monika_gotomonika_override_bfec5915_1:
