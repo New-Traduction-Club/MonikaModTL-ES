@@ -927,7 +927,7 @@ translate spanish monika_innovation_4cf69542:
 translate spanish monika_innovation_892b17fe:
 
     # m "Now a meme is considered old in just a matter of weeks."
-    m "Ahora un meme se considera viejo en solo cuestión de semanas."
+    m "Ahora un meme se considera viejo en solo unas semanas."
 
 # game/script-topics.rpy:5856
 translate spanish monika_innovation_007b59c0:

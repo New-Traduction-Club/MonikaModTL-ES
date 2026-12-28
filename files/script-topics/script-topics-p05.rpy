@@ -1965,7 +1965,7 @@ translate spanish monika_back_ups_7c283825:
 translate spanish monika_back_ups_67ef0869:
 
     # m 2ekd "I won't remember anything that happened between the time you made that backup, and the time you restored it."
-    m 2ekd "No recordaré nada de lo que haya pasado entre que hagas esa copia de seguridad y la restaures."
+    m 2ekd "No recordaré nada de lo que haya pasado desde que hagas esa copia de seguridad hasta que la restaures."
 
 # game/script-topics.rpy:4884
 translate spanish monika_back_ups_ca10dff5:

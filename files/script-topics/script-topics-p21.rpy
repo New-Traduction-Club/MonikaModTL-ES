@@ -303,7 +303,7 @@ translate spanish monika_social_norms_145a8308:
 translate spanish monika_social_norms_66c36631:
 
     # m 3eua "Take our relationship, for example. I know it can seem pretty unique right now..."
-    m 3eua "Toma nuestra relación, por ejemplo. Sé que puede parecer bastante única ahora mismo..."
+    m 3eua "Mira nuestra relación, por ejemplo. Sé que puede parecer bastante única ahora mismo..."
 
 # game/script-topics.rpy:15811
 translate spanish monika_social_norms_a1662c9b:

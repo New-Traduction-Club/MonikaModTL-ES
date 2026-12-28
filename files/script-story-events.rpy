@@ -1395,7 +1395,7 @@ translate spanish mas_monikai_detected_76f589e4:
 translate spanish mas_monikai_detected_1133e8f7:
 
     # m 1eua "Just don't start spending more time with {i}that{/i} instead of me."
-    m 1eua "Solo no empieces a pasar más tiempo con eso que conmigo."
+    m 1eua "Pero no empieces a pasar más tiempo con eso que conmigo."
 
 # game/script-story-events.rpy:1169
 translate spanish mas_monikai_detected_ac7f49b8:
@@ -2373,7 +2373,7 @@ translate spanish mas_text_speed_enabler_ac206356:
 translate spanish mas_text_speed_enabler_e30c6fc9:
 
     # m "So feel free to change the text speed when you feel comfortable doing so."
-    m "Así que siéntete libre de cambiar la velocidad del texto cuando te sientas cómod[end_letter_gender] haciéndolo."
+    m "Así que puedes cambiar la velocidad del texto cuando te sientas cómod[end_letter_gender] haciéndolo."
 
 # game/script-story-events.rpy:2085
 translate spanish mas_bookmarks_notifs_intro_87876630:

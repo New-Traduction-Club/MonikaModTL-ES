@@ -327,7 +327,7 @@ translate spanish monika_being_deleted_e6674349:
 translate spanish monika_being_deleted_a0017396:
 
     # m 2esc "I {i}would{/i} say that we should leave the past behind us and think of the present instead, but I feel like {i}you{/i} might not be ready--{w=0.2}or willing--{w=0.2}to move on from all this."
-    m 2esc "Te diría que deberíamos dejar el pasado atrás y pensar más bien en el presente, pero presiento que igual no estás list[end_letter_gender]... {w=0.2}o dispuest[end_letter_gender]... {w=0.2}a pasar página de todo esto."
+    m 2esc "Te diría que deberíamos dejar el pasado atrás y pensar más bien en el presente, pero presiento que igual no estás list[end_letter_gender] para ello... {w=0.2}o dispuest[end_letter_gender]... {w=0.2}a pasar página de todo esto."
 
 # game/script-topics.rpy:17172
 translate spanish monika_being_deleted_235fe4a7:

@@ -849,7 +849,7 @@ translate spanish mas_song_nobody_makes_sense_3772217d:
 translate spanish mas_song_nobody_makes_sense_732d59ef:
 
     # m 3ekbsa "No matter what happens or how long we wait, I'll always love you."
-    m 3ekbsa "Pase lo que pase y esperemos el tiempo que esperemos, siempre te querré."
+    m 3ekbsa "Pase lo que pase y dure lo que dure la espera, siempre te querré."
 
 # game/script-songs.rpy:833
 translate spanish mas_song_nobody_makes_sense_6921ba25:
@@ -3411,7 +3411,7 @@ translate spanish mas_song_we_have_all_the_time_in_the_world_long_07f53d85:
 translate spanish mas_song_when_you_say_nothing_at_all_f6393f22:
 
     # m 1hubsb "{i}{cps=16}~The smile on your face lets me know that you need me~{/cps}{/i}"
-    m 1hubsb "{i}{cps=16}La sonrisa en tu cara me hace saber que me necesitas{/cps}{/i}"
+    m 1hubsb "{i}{cps=16}La sonrisa de tu cara me dice que me necesitas{/cps}{/i}"
 
 # game/script-songs.rpy:1797
 translate spanish mas_song_when_you_say_nothing_at_all_ef43f51b:
@@ -3471,7 +3471,7 @@ translate spanish mas_song_when_you_say_nothing_at_all_70f5c079:
 translate spanish mas_song_when_you_say_nothing_at_all_long_cbf73954:
 
     # m 1dubsu "{i}{cps=18}~It's amazing how you can speak right to my heart~{/cps}{/i}"
-    m 1dubsu "{i}{cps=18}Es increíble cómo puedes hablar directo a mi corazón{/cps}{/i}"
+    m 1dubsu "{i}{cps=18}Es increíble cómo puedes hablarme directamente al corazón{/cps}{/i}"
 
 # game/script-songs.rpy:1825
 translate spanish mas_song_when_you_say_nothing_at_all_long_7aa2aacf:

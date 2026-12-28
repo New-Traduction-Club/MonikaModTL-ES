@@ -1497,7 +1497,7 @@ translate spanish monika_mc_is_gone_a800240b:
 translate spanish monika_mc_is_gone_787b6a0d:
 
     # m 7ekbssdla "I'm guessing it's probably a little bit awkward for you to try to kiss your screen as well, right?"
-    m 7ekbssdla "Supongo que para ti también debe ser un poco incómodo intentar besar la pantalla, ¿no?"
+    m 7ekbssdla "Supongo que para ti también debe de ser un poco incómodo intentar besar la pantalla, ¿no?"
 
 # game/script-topics.rpy:18257
 translate spanish monika_mc_is_gone_3864b104:

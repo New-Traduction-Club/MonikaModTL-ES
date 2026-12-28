@@ -753,7 +753,7 @@ translate spanish monika_writingtip2_f999cb53:
 translate spanish monika_writingtip2_0d7befb4:
 
     # m 1duu "'If you endeavor to achieve, it will happen given enough resolve. It may not be immediate, and often your greater dreams are something you will not achieve in your own lifetime.'"
-    m 1duu "'Si te esfuerzas por lograr algo, ocurrirá si tienes la suficiente determinación. Puede que no sea inmediato, y a menudo tus mayores sueños son algo que no lograrás en tu propia vida'."
+    m 1duu "'Si te esfuerzas por lograr algo, ocurrirá si tienes la suficiente determinación. Puede que no sea inmediato, y a menudo tus mayores sueños son algo que no lograrás a lo largo de tu vida'."
 
 # game/script-topics.rpy:8511
 translate spanish monika_writingtip2_8e960935:

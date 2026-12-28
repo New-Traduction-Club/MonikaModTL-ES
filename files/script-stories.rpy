@@ -735,7 +735,7 @@ translate spanish mas_story_genie_simple_24914739:
 translate spanish mas_story_genie_simple_5742cd15:
 
     # m 1eka "I mean, we're just sitting here together enjoying each other's company after all."
-    m 1eka "Al fin y al cabo, solo estamos aquí, junt[end_letter_gender]s, disfrutando mutuamente de la compañía."
+    m 1eka "Al fin y al cabo, solo estamos aquí, junt[end_letter_gender]s, disfrutando de nuestra compañía."
 
 # game/script-stories.rpy:631
 translate spanish mas_story_genie_simple_0f86c604:
@@ -3399,7 +3399,7 @@ translate spanish mas_scary_story_jack_o_lantern_f09fd606:
 translate spanish mas_scary_story_jack_o_lantern_84c72f53:
 
     # m 3esa "Jack eventually freed the Devil, under the condition that he would not bother Jack for 1 year and that, should Jack die, he would not claim his soul."
-    m 3esa "Jack acabó liberando al Diablo con la condición de que no lo molestara durante un año y de que, si moría, no reclamara su alma."
+    m 3esa "Jack acabó liberando al Diablo con la condición de que no lo molestara durante un año y de que, si Jack moría, no reclamara su alma."
 
 # game/script-stories.rpy:1436
 translate spanish mas_scary_story_jack_o_lantern_1bcad4e8:

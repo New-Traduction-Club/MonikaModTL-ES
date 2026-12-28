@@ -327,7 +327,7 @@ translate spanish monika_vr_64de4237:
 translate spanish monika_vr_804d1266:
 
     # m 3eua "It also has practical uses like training people in simulated environments as well as rehabilitation."
-    m 3eua "También tiene usos prácticos, como formar a personas en entornos simulados o incluso en rehabilitación."
+    m 3eua "También tiene usos prácticos, como la formación en entornos simulados o incluso la rehabilitación."
 
 # game/script-topics.rpy:15203
 translate spanish monika_vr_070fde35:
@@ -351,7 +351,7 @@ translate spanish monika_vr_5b303bf4:
 translate spanish monika_vr_6afd145b:
 
     # m 1dkc "It's too bad we can't use VR to meet each other..."
-    m 1dkc "Es una pena que no podamos usar la realidad virtual para conocernos..."
+    m 1dkc "Es una pena que no podamos usar la realidad virtual para encontrarnos..."
 
 # game/script-topics.rpy:15207
 translate spanish monika_vr_38eccc19:

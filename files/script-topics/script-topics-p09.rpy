@@ -39,7 +39,7 @@ translate spanish monika_surprise_ee0c510d:
 translate spanish monika_completionist_b2fb83a6:
 
     # m 1euc "Hey [player], this is a random question, but..."
-    m 1euc "Oye, [player], es una pregunta un poco aleatoria, pero..."
+    m 1euc "Oye, [player], es una pregunta que se me acaba de ocurrir, pero..."
 
 # game/script-topics.rpy:6875
 translate spanish monika_completionist_c17fca72:
@@ -1803,7 +1803,7 @@ translate spanish monika_music2_f50a65c1:
 translate spanish monika_music2_334dd849:
 
     # m 3eua "You know, if I knew how, I could probably program a piano into this room."
-    m 3eua "Sabes, si supiera cómo, probablemente podría programar un piano en esta habitación."
+    m 3eua "Sabes, si supiera cómo hacerlo, probablemente podría programar un piano en esta habitación."
 
 # game/script-topics.rpy:7530
 translate spanish monika_music2_dc884451:

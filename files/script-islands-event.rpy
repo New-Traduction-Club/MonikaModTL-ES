@@ -831,13 +831,13 @@ translate spanish mas_island_daynight2_b8417c9c:
 translate spanish mas_island_daynight2_a63c2e09:
 
     # m "{i}~Take it all in on your stride~{/i}"
-    m "{i}Afronta todo a tu paso{/i}"
+    m "{i}Afronta todo con calma{/i}"
 
 # game/script-islands-event.rpy:2597
 translate spanish mas_island_daynight2_390f9abc:
 
     # m "{i}~It is ticking, falling down~{/i}"
-    m "{i}~Va haciendo tic-tac, cayendo~{/i}"
+    m "{i}Va haciendo tic-tac, cayendo{/i}"
 
 # game/script-islands-event.rpy:2600
 translate spanish mas_island_daynight2_0cb3208a:

@@ -4335,7 +4335,7 @@ translate spanish mas_nye_monika_nyd_818a012a:
 translate spanish mas_nye_monika_nyd_351390bd:
 
     # m 2rktpc "I really,{w=0.5} really hope you can fix this, [player]..."
-    m 2rktpc "Espero de verdad,{w=0.5} de verdad que puedas arreglar esto, [player]..."
+    m 2rktpc "De verdad,{w=0.5} de verdad espero que puedas arreglar esto, [player]..."
 
 # game/script-holidays.rpy:4350
 translate spanish mas_nye_monika_nyd_77eb4989:

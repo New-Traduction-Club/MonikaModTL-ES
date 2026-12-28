@@ -45,7 +45,7 @@ translate spanish monika_player_appearance_fb8ec3ef:
 translate spanish monika_player_appearance_af44ab29:
 
     # m 3hua "Yet another special thing about you, [player]~"
-    m 3hua "Otra cosa especial sobre ti, [player]."
+    m 3hua "Otra cosa que te hace especial, [player]."
 
 # game/script-topics.rpy:13212
 translate spanish monika_player_appearance_a223eecd:
@@ -531,7 +531,7 @@ translate spanish monika_player_appearance_eye_color_black_891fa85e:
 translate spanish monika_player_appearance_eye_color_black_7f9cf3b5:
 
     # m 1eub "There was a well known lady from the time of the American Revolution, Elizabeth Hamilton, who was known to have captivating black eyes."
-    m 1eub "Había una mujer muy conocida de la época de la Revolución Americana, Elizabeth Hamilton, que era conocida por tener unos ojos negros cautivadores."
+    m 1eub "Había una mujer muy conocida de la época de la Revolución americana, Elizabeth Hamilton, que era conocida por tener unos ojos negros cautivadores."
 
 # game/script-topics.rpy:13393
 translate spanish monika_player_appearance_eye_color_black_9674455f:
@@ -771,7 +771,7 @@ translate spanish monika_backpacking_5fe03f7d:
 translate spanish monika_backpacking_7e46b0af:
 
     # m 3eua "Take like an entire week and leave it all behind."
-    m 3eua "Tomarse como una semana entera y dejarlo todo atrás."
+    m 3eua "Tomarnos una semana entera y dejarlo todo atrás."
 
 # game/script-topics.rpy:13534
 translate spanish monika_backpacking_6f04d9f2:
@@ -1887,7 +1887,7 @@ translate spanish monika_mystery_b1d8253c:
 translate spanish monika_mystery_fd0e56b4:
 
     # m 4wub "...a mystery!"
-    m 4wub "¡Un misterio!"
+    m 4wub "¡un misterio!"
 
 # game/script-topics.rpy:14175
 translate spanish monika_mystery_c8fad300:

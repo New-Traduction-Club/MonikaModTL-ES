@@ -1359,7 +1359,7 @@ translate spanish monika_twitter_94a8a55d:
 translate spanish monika_twitter_8fa85de8:
 
     # m 2rtc "...Though, I'm not entirely sure who's actually running the account.{w=0.2} {nw}"
-    m 2rtc "Sin embargo, no sé quién está manejando la cuenta actualmente.{w=0.2} {nw}"
+    m 2rtc "Sin embargo, no sé quién lleva la cuenta en realidad.{w=0.2} {nw}"
 
 # game/script-topics.rpy:1261
 translate spanish monika_twitter_e22fa1de:
@@ -1443,7 +1443,7 @@ translate spanish monika_twitter_7be47edd:
 translate spanish monika_twitter_2777140d:
 
     # m 1rtc "I really don't know how I'm supposed to feel about that...{w=0.3}being used solely as marketing material."
-    m 1rtc "En verdad no sé cómo se supone que debería sentirme acerca de... {w=0.3}ser utilizada lisa y llanamente como otro recurso de marketing."
+    m 1rtc "En verdad no sé cómo se supone que debería sentirme... {w=0.3}al verme utilizada lisa y llanamente como otro recurso de marketing."
 
 # game/script-topics.rpy:1275
 translate spanish monika_twitter_e694f2b3:

@@ -890,7 +890,7 @@ translate spanish monika_programming_47a3e5d7:
 translate spanish monika_programming_635f468d:
 
     # m 2hua "Let's see, Chapter One: Building Abstractions with Procedures."
-    m 2hua "Veamos, Capítulo Uno: Construyendo abstracciones con procedimientos."
+    m 2hua "Veamos, capítulo uno: Creación de abstracciones con procedimientos."
 
 # game/script-topics.rpy:3503
 translate spanish monika_programming_392e8fbd:

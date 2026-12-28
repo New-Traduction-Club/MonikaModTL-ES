@@ -1779,7 +1779,7 @@ translate spanish monika_asks_charity_74fe011d:
 translate spanish monika_asks_charity_ee479d50:
 
     # m 2esd "While there are lots of different charities, you have to be careful, since there are some cases of fraudulent usage of funds, or discrimination in who the charities help."
-    m 2esd "Aunque hay muchas organizaciones benéficas diferentes, hay que tener cuidado, ya que se dan algunos casos de uso fraudulento de los fondos o de discriminación en las personas a las que ayudan las organizaciones."
+    m 2esd "Aunque hay muchas organizaciones benéficas diferentes, hay que tener cuidado, ya que se dan algunos casos de uso fraudulento de los fondos o de discriminación a la hora de decidir a quién ayudan."
 
 # game/script-topics.rpy:9515
 translate spanish monika_asks_charity_cbbf06a3:

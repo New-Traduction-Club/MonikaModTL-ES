@@ -975,7 +975,7 @@ translate spanish monika_soda_38efa0ad:
 translate spanish monika_clones_0fa5e7cd:
 
     # m 1euc "Um...hey, [player]?"
-    m 1euc "Eh... ¿oye, [player]?"
+    m 1euc "Eh... oye, [player]..."
 
 # game/script-topics.rpy:7881
 translate spanish monika_clones_ee6293a8:

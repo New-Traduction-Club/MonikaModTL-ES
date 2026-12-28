@@ -1047,7 +1047,7 @@ translate spanish monika_nsfw_d85a74e1:
 translate spanish monika_nsfw_0cae6609:
 
     # m 1hubfa "That's how much I love you~"
-    m 1hubfa "¡Eso es lo mucho que te quiero!"
+    m 1hubfa "¡Así de mucho te quiero!"
 
 # game/script-topics.rpy:5273
 translate spanish monika_impression_8c4dd6b0:

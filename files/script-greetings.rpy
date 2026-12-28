@@ -6660,7 +6660,7 @@ translate spanish greeting_back_from_game_de2753aa:
 translate spanish greeting_back_from_game_ef7bbcf6:
 
     # m 2hksdlb "You almost had me worried, ahaha..."
-    m 2hksdlb "Casi me preocupas, ja, ja, ja..."
+    m 2hksdlb "Casi me has preocupado, ja, ja, ja..."
 
 # game/script-greetings.rpy:3888
 translate spanish greeting_back_from_game_206e819b:
@@ -7284,7 +7284,7 @@ translate spanish greeting_code_help_3153a1fb:
 translate spanish greeting_code_help_66daf12c:
 
     # m "Figuring stuff out on your own is the fun part, {w=0.2}{nw}"
-    m "Averiguar las cosas por una misma es la parte divertida, {w=0.2}{nw}"
+    m "Averiguar las cosas por tu cuenta es la parte divertida, {w=0.2}{nw}"
 
 # game/script-greetings.rpy:4158
 translate spanish greeting_code_help_32db493f:
