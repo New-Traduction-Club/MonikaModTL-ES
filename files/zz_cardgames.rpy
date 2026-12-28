@@ -1867,7 +1867,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:209
     old "NOU [player], ehehe~"
-    new "NOU [player], je, je, je."
+    new "NOU, [player], je, je, je."
 
     # game/zz_cardgames.rpy:209
     old "NOU, [player]~"
@@ -1891,7 +1891,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:221
     old "But [player], I've said 'NOU'!"
-    new "¡Pero [player], ya he dicho '¡NOU!'!"
+    new "¡Pero, [player], ya he dicho '¡NOU!'!"
 
     # game/zz_cardgames.rpy:221
     old "I've already said 'NOU,' [player]!"

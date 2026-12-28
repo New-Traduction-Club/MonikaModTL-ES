@@ -381,7 +381,7 @@ translate spanish mas_chess_savegame_save_start_3cffd949:
 translate spanish mas_chess_savegame_pgn_explain_27b254e6:
 
     # m 1esa "It's in a format called 'Portable Game Notation.'{w=0.2} {nw}"
-    m 1esa "Está guardada en un formato llamado 'Notación de Partida Portátil' o PGN.{w=0.2} {nw}"
+    m 1esa "Está guardada en un formato llamado 'notación algebraica portátil' o PGN.{w=0.2} {nw}"
 
 # game/chess.rpy:1322
 translate spanish mas_chess_savegame_pgn_explain_ebc860c3:

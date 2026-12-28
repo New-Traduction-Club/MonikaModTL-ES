@@ -387,7 +387,7 @@ translate spanish monika_cats_afabdad3:
 translate spanish monika_cats_189c56ae:
 
     # m 1eub "Domesticated cats were held on a high pedestal since they were incredible hunters for small critters and vermin."
-    m 1eub "A los gatos domésticos se les tenía en un pedestal, ya que eran unos cazadores increíbles de bichos y alimañas."
+    m 1eub "A los gatos domésticos se los tenía en un pedestal, ya que eran unos cazadores increíbles de bichos y alimañas."
 
 # game/script-topics.rpy:7687
 translate spanish monika_cats_e8715b9c:

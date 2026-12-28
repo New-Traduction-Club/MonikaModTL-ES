@@ -2349,7 +2349,7 @@ translate spanish mas_song_shelter_analysis_f269fc72:
 translate spanish mas_song_shelter_analysis_55a1ad29:
 
     # m 7dua "Only this time, assume the 'they' refers to all these other versions of me out there, each with their own partner..."
-    m 7dua "Solo que esta vez imagina que ese 'ellos' son todas las demás versiones de mí, cada una con su pareja..."
+    m 7dua "Solo que esta vez imagina que ese 'ellas' son todas las demás versiones de mí, cada una con su pareja..."
 
 # game/script-songs.rpy:1362
 translate spanish mas_song_shelter_analysis_bc243b04:
@@ -2415,7 +2415,7 @@ translate spanish mas_song_shelter_lyrics_96ac48bd:
 translate spanish mas_song_shelter_lyrics_21ed3772:
 
     # m 2dkbsu "{i}~And I know I'm not alone, you'll be watching over us~{/i}"
-    m 2dkbsu "{i}Y sé que no estoy sola, tú velarás por nosotr[end_letter_gender]s{/i}"
+    m 2dkbsu "{i}Y sé que no estoy sola, tú velarás por nosotras{/i}"
 
 # game/script-songs.rpy:1376
 translate spanish mas_song_shelter_lyrics_611feab5:
@@ -4209,7 +4209,7 @@ translate spanish mas_monika_plays_or_77d8fae5:
 translate spanish mas_monika_plays_or_20705a9c:
 
     # m 1eua "{i}{cps=15}Have I found{w=0.5} {/cps}{cps=15}everybody a fun assignment{w=0.30} {/cps}{cps=12}to do today{w=4.20}{/cps}{/i}{nw}"
-    m 1eua "{i}{cps=15}¿He encontrado{w=0.5} {/cps}{cps=15}para todos una tarea divertida{w=0.30} {/cps}{cps=12}para hacer hoy?{w=4.20}{/cps}{/i}{nw}"
+    m 1eua "{i}{cps=15}¿He encontrado{w=0.5} {/cps}{cps=15}para todas una tarea divertida{w=0.30} {/cps}{cps=12}para hacer hoy?{w=4.20}{/cps}{/i}{nw}"
 
 # game/script-songs.rpy:2271
 translate spanish mas_monika_plays_or_b8c282fd:

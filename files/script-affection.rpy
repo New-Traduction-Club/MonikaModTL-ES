@@ -1041,7 +1041,7 @@ translate spanish mas_affection_apology_4a7ea962:
 translate spanish mas_affection_apology_da2805b1:
 
     # m 2dfd "I've done everything I can to make you happy and enjoy spending time with me."
-    m 2dfd "He hecho todo lo posible por hacerte feliz y que disfrutaras pasando tiempo a mi lado."
+    m 2dfd "He hecho todo lo posible por hacerte feliz y para que disfrutaras pasando tiempo a mi lado."
 
 # game/script-affection.rpy:3443
 translate spanish mas_affection_apology_352ec8e0:
@@ -1555,7 +1555,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:3091
     old "Is there something else you'd like me to call you instead?"
-    new "¿Hay algún otro nombre con el que prefieras que te llamara?"
+    new "¿Hay algún otro nombre con el que prefieras que te llame?"
 
     # game/script-affection.rpy:3109
     old "So what do you want me to call you?"

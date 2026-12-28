@@ -897,7 +897,7 @@ translate spanish monika_gmos_2cb52cd8:
 translate spanish monika_gmos_21946a77:
 
     # m 3esc "For now, let's cover the main issue...{w=0.2}are GMOs safe?"
-    m 3esc "Por ahora, vamos a tratar el problema principal... {w=0.2}¿Son seguros los OMG?"
+    m 3esc "Por ahora, vamos a tratar el problema principal... {w=0.2}¿son seguros los OMG?"
 
 # game/script-topics.rpy:18043
 translate spanish monika_gmos_aa3e4c9d:
@@ -1227,7 +1227,7 @@ translate spanish monika_aliens_43a15835:
 translate spanish monika_aliens_1bc0ab3a:
 
     # m 4wud "Now, consider the fact that our Milky Way galaxy alone contains hundreds of billions of stars...{w=0.3}that's a lot of potential!"
-    m 4wud "Ahora, piensa en el hecho de que solo nuestra Vía Láctea ya contiene cientos de miles de millones de estrellas... {w=0.3}¡Eso es un montón de potencial!"
+    m 4wud "Ahora, piensa en el hecho de que solo nuestra Vía Láctea ya contiene cientos de miles de millones de estrellas... {w=0.3}¡eso es un montón de potencial!"
 
 # game/script-topics.rpy:18165
 translate spanish monika_aliens_080e5dfe:

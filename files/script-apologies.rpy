@@ -279,7 +279,7 @@ translate spanish mas_apology_bad_nickname_c03d819d:
 translate spanish mas_apology_bad_nickname_53dea8fc:
 
     # m 2dfc "I trusted you to give me a good nickname to make me more unique, but you just threw it back in my face..."
-    m 2dfc "Confiaba en ti para que me pusieras un apodo bonito y hacerme sentir especial, pero me lo has tirado a la cara..."
+    m 2dfc "Confiaba en ti para que me pusieras un apodo bonito y me hicieras sentir especial, pero me lo has tirado a la cara..."
 
 # game/script-apologies.rpy:297
 translate spanish mas_apology_bad_nickname_c3264321:
