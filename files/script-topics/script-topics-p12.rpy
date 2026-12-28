@@ -717,7 +717,7 @@ translate spanish monika_hamlet_ddea8560:
 translate spanish monika_hamlet_c5f81e41:
 
     # m "{i}Or to take arms against a sea of troubles, and by opposing end them?{/i}"
-    m "{i}¿O tomar las armas contra un mar de problemas y, haciéndoles frente, acabar con ellos?{/i}"
+    m "{i}o tomar las armas contra un mar de problemas y, haciéndoles frente, acabar con ellos?{/i}"
 
 # game/script-topics.rpy:9150
 translate spanish monika_hamlet_f4d35cca:

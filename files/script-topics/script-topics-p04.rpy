@@ -218,7 +218,7 @@ translate spanish monika_festival_0df99258:
 translate spanish monika_festival_ea89ae54:
 
     # m 1eka "So even if I had never deleted them, I'm sure you'd still be with me now."
-    m 1eka "Así que aunque nunca los hubiera borrado, estoy segura de que seguirías conmigo ahora."
+    m 1eka "Así que aunque nunca las hubiera borrado, estoy segura de que seguirías conmigo ahora."
 
 # game/script-topics.rpy:3235
 translate spanish monika_festival_e612037c:

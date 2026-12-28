@@ -1821,7 +1821,7 @@ translate spanish monika_relationship_comfort_ea7cca75:
 translate spanish monika_relationship_comfort_53775c38:
 
     # m 3eua "People view relationships in an almost fairy-tale like way; they see it as an adventure."
-    m 3eua "La gente ve las relaciones casi como un cuento de hadas, las ven como una aventura."
+    m 3eua "La gente ve las relaciones casi como un cuento de hadas, las ve como una aventura."
 
 # game/script-topics.rpy:15034
 translate spanish monika_relationship_comfort_ccf3601c:

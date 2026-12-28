@@ -33,7 +33,7 @@ translate spanish monika_ptod_tip001_98b3a7cc:
 translate spanish monika_ptod_tip001_f484a722:
 
     # m "It is super versatile, so you can find it in web apps, embedded systems, Linux, and of course..."
-    m "Es superversátil, así que puedes encontrarlo en aplicaciones web, sistemas integrados, Linux y, por supuesto..."
+    m "Es superversátil, así que puedes encontrarlo en aplicaciones web, sistemas embebidos, Linux y, por supuesto..."
 
 # game/script-python.rpy:167
 translate spanish monika_ptod_tip001_381fd84b:
@@ -1113,7 +1113,7 @@ translate spanish monika_ptod_tip009_78d077e3:
 translate spanish monika_ptod_tip009_05f24f8b:
 
     # m 3eub "A string with text, even if the text is only whitespace characters, has a truth value of {b}True{/b}."
-    m 3eub "Un {i}string{/i} con texto, incluso si el texto consiste solo en espacios en blanco, tiene un valor de verdad {b}True{/b}."
+    m 3eub "Un {i}string{/i} con texto, incluso si el texto consiste solo en caracteres de espacio en blanco, tiene un valor de verdad {b}True{/b}."
 
 # game/script-python.rpy:861
 translate spanish monika_ptod_tip009_22d4c2e2:

@@ -591,7 +591,7 @@ translate spanish monika_rock_9741afe1:
 translate spanish monika_rock_ac633680:
 
     # m 1eua "Like writing a good poem, lyric writing is easier said than done."
-    m 1eua "Al igual que escribir un buen poema, escribir letras es mucho más fácil de decir que de hacer."
+    m 1eua "Al igual que escribir un buen poema, escribir letras es mucho más fácil decirlo que hacerlo."
 
 # game/script-topics.rpy:7752
 translate spanish monika_rock_66177d09:
@@ -753,7 +753,7 @@ translate spanish monika_standup_5b77699a:
 translate spanish monika_standup_679f8d96:
 
     # m 3esa "In some ways, it's kind of like writing a short story, except you cut out the falling action."
-    m 3esa "En cierto modo, es un poco como escribir un cuento, solo que le quitas el desenlace."
+    m 3esa "En cierto modo, es un poco como escribir un cuento, solo que le quitas la acción descendente."
 
 # game/script-topics.rpy:7804
 translate spanish monika_standup_f9b8ddc1:

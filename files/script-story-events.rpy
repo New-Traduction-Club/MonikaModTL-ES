@@ -2145,7 +2145,7 @@ translate spanish mas_bday_player_bday_select_select_d2ea348f_1:
 translate spanish mas_bday_player_bday_select_select_c4bf3866:
 
     # m "You can't have been born in the future!"
-    m "¡No puedes haber nacido en el futuro!"
+    m "¡No puedes haber nacid[end_letter_gender] en el futuro!"
 
 # game/script-story-events.rpy:1922
 translate spanish mas_bday_player_bday_select_select_43832bdf_1:
@@ -2163,7 +2163,7 @@ translate spanish mas_bday_player_bday_select_select_d2ea348f_2:
 translate spanish mas_bday_player_bday_select_select_5cc7f3db:
 
     # m "You can't have been born today!"
-    m "¡No puedes haber nacido hoy!"
+    m "¡No puedes haber nacid[end_letter_gender] hoy!"
 
 # game/script-story-events.rpy:1928
 translate spanish mas_bday_player_bday_select_select_43832bdf_2:

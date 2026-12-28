@@ -1071,7 +1071,7 @@ translate spanish monika_writingtip5_60c0d0ac:
 translate spanish monika_writingtip5_a1a42f17:
 
     # m 1hua "That's my advice for today!"
-    m 1hua "¡Ese es mi consejo por hoy!"
+    m 1hua "¡Ese es mi consejo de hoy!"
 
 # game/script-topics.rpy:8621
 translate spanish monika_writingtip5_253e37c1:
@@ -1155,7 +1155,7 @@ translate spanish monika_writingtip6_b986c58f:
 translate spanish monika_writingtip6_a1a42f17:
 
     # m 1hua "That's my advice for today!"
-    m 1hua "¡Ese es mi consejo por hoy!"
+    m 1hua "¡Ese es mi consejo de hoy!"
 
 # game/script-topics.rpy:8654
 translate spanish monika_writingtip6_253e37c1:

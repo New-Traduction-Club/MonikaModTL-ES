@@ -963,7 +963,7 @@ translate spanish monika_trolley_aee3d749:
 translate spanish monika_trolley_f77f09ec:
 
     # m 3eud "The classic trolley problem has us choose between letting the trolley run over five people, or pulling a lever which switches to a track where only one person will be killed."
-    m 3eud "El clásico dilema del tranvía nos hace elegir entre dejar que el tranvía atropelle a cinco personas o tirar de una palanca que cambia a una vía donde solo morirá una persona."
+    m 3eud "El clásico dilema del tranvía nos hace elegir entre dejar que el tranvía atropelle a cinco personas o tirar de una palanca que lo desvía a una vía donde solo morirá una persona."
 
 # game/script-topics.rpy:4529
 translate spanish monika_trolley_0a175ed6:

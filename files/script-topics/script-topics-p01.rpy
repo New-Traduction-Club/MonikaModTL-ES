@@ -1767,7 +1767,7 @@ translate spanish monika_saved_66a1e036:
 translate spanish monika_saved_c51e7f45:
 
     # m 1ekc "Sure you'd have the club members, but how much does that really count if their feedback is just part of some script?"
-    m 1ekc "Por supuesto que estarían los miembros del club, pero ¿cuánto valen sus comentarios sabiendo que son solo parte del código?"
+    m 1ekc "Por supuesto que estarían las miembros del club, pero ¿cuánto valen sus comentarios sabiendo que son solo parte del código?"
 
 # game/script-topics.rpy:1365
 translate spanish monika_saved_64178f58:
@@ -1821,7 +1821,7 @@ translate spanish monika_saved_c37f4a87:
 translate spanish monika_saved_6148508f:
 
     # m 4eua "I don't just mean the club members, I also mean human beings."
-    m 4eua "No hablo solo de los miembros del club, sino también de los seres humanos."
+    m 4eua "No hablo solo de las miembros del club, sino también de los seres humanos."
 
 # game/script-topics.rpy:1378
 translate spanish monika_saved_73946b85:

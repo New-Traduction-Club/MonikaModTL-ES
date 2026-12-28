@@ -849,7 +849,7 @@ translate spanish mas_fun_fact_binky_5981bbe6:
 translate spanish mas_fun_fact_binky_7f0e9c3b:
 
     # m 1rksdla "Well, although you make me so happy that I can't help but be filled with energy."
-    m 1rksdla "Bueno, tú me haces tan feliz que no puedo evitar llenarme de energía."
+    m 1rksdla "Bueno, aunque tú me haces tan feliz que no puedo evitar llenarme de energía."
 
 # game/script-fun-facts.rpy:455
 translate spanish mas_fun_fact_binky_fc483830:

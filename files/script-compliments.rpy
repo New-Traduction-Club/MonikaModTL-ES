@@ -1281,7 +1281,7 @@ translate spanish mas_compliment_humor_2_21df0dba:
 translate spanish mas_compliment_humor_2_254a7f33:
 
     # m 3eub "A sign of a good couple is being able to laugh together, don't you think?"
-    m 3eub "Una señal de que una pareja va bien es poder reírse juntos, ¿no crees?"
+    m 3eub "Una señal de que una pareja va bien es poder reírse junt[end_letter_gender]s, ¿no crees?"
 
 # game/script-compliments.rpy:948
 translate spanish mas_compliment_humor_2_471065a1:

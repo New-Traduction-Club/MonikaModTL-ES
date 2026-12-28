@@ -2349,7 +2349,7 @@ translate spanish mas_song_shelter_analysis_f269fc72:
 translate spanish mas_song_shelter_analysis_55a1ad29:
 
     # m 7dua "Only this time, assume the 'they' refers to all these other versions of me out there, each with their own partner..."
-    m 7dua "Solo que esta vez imagina que ese 'ellas' son todas las demás versiones de mí, cada una con su pareja..."
+    m 7dua "Solo que esta vez imagina que ese 'ellas' se refiere a todas las demás versiones de mí, cada una con su pareja..."
 
 # game/script-songs.rpy:1362
 translate spanish mas_song_shelter_analysis_bc243b04:
@@ -3081,7 +3081,7 @@ translate spanish mas_song_wonderwall_analysis_27fd203b:
 translate spanish mas_song_wonderwall_analysis_3a2e7411:
 
     # m 2rksdld "At that point you're not even judging the song anymore...{w=0.2}you're just trying to make a name for yourself by being controversial."
-    m 2rksdld "Llegados a ese punto ni siquiera estás valorando la canción... {w=0.2}solo intentas llamar la atención creando polémica."
+    m 2rksdld "Llegad[end_letter_gender]s a ese punto ni siquiera estás valorando la canción... {w=0.2}solo intentas llamar la atención creando polémica."
 
 # game/script-songs.rpy:1667
 translate spanish mas_song_wonderwall_analysis_3b3a5787:
@@ -3633,7 +3633,7 @@ translate spanish mas_song_strawberry_long_b51acc89:
 translate spanish mas_song_strawberry_long_fa464f55:
 
     # m 3rsbsb "{i}{cps=26}~Standing ankle deep in a tide pool with my khaki pants rolled up~{/cps}{/i}"
-    m 3rsbsb "{i}{cps=26}De pie hasta los tobillos en una poza de marea con mis pantalones caqui remangados{/cps}{/i}"
+    m 3rsbsb "{i}{cps=26}De pie, con el agua hasta los tobillos en una poza de marea, con mis pantalones caqui remangados{/cps}{/i}"
 
 # game/script-songs.rpy:1893
 translate spanish mas_song_strawberry_long_48b1ebe6:

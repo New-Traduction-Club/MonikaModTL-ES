@@ -4221,7 +4221,7 @@ translate spanish mas_scary_story_flowered_lantern_8104b415:
 translate spanish mas_scary_story_flowered_lantern_203cdac1:
 
     # m 2dsd "The doctor, however, had perceived his sudden affection for Tsuyu."
-    m 2dsd "Sin embargo, el médico se había dado cuenta de que se había enamorado de Tsuyu."
+    m 2dsd "Sin embargo, el médico se había dado cuenta de que Hagiwara se había enamorado de Tsuyu."
 
 # game/script-stories.rpy:1733
 translate spanish mas_scary_story_flowered_lantern_42684d52:

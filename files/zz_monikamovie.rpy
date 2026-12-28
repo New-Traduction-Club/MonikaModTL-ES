@@ -21,7 +21,7 @@ translate spanish mm_found_movie_904eb62f:
 translate spanish mm_found_movie_1224f3c7:
 
     # m 1hub "Get ready to start the film, I'll do the countdown!"
-    m 1hub "¡Prepárate para empezar la película, haré la cuenta atrás!"
+    m 1hub "Prepárate para empezar la película, ¡que haré la cuenta atrás!"
 
 # game/zz_monikamovie.rpy:244
 translate spanish mm_movie_resume_1045306a:

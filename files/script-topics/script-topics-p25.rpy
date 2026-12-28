@@ -483,7 +483,7 @@ translate spanish monika_materialism_b60a84f6:
 translate spanish monika_materialism_d6f162ce:
 
     # m 2eksdlc "When I really think about it, it would be a bit hypocritical of me to deny those accounts out of hand."
-    m 2eksdlc "Pensándolo bien, sería un poco hipócrita por mi parte negar esas historias de buenas a primeras."
+    m 2eksdlc "Pensándolo bien, sería un poco hipócrita por mi parte negar esas historias sin más."
 
 # game/script-topics.rpy:18585
 translate spanish monika_materialism_122a9741:
@@ -567,7 +567,7 @@ translate spanish monika_fireworks_c3d42b63:
 translate spanish monika_fireworks_9d9144e5:
 
     # m 3wub "I think it'd be really fun to watch them together, don't you?"
-    m 3wub "Creo que sería muy divertido verlos juntos, ¿no te parece?"
+    m 3wub "Creo que sería muy divertido verlos junt[end_letter_gender]s, ¿no te parece?"
 
 # game/script-topics.rpy:18621
 translate spanish monika_fireworks_9a2b93ef:
@@ -645,7 +645,7 @@ translate spanish monika_quiet_time_27a79cdf:
 translate spanish monika_quiet_time_fd068290:
 
     # m 4eua "I think being able to silently hang out with each other is an important sign of a healthy relationship."
-    m 4eua "Creo que poder pasar el rato en silencio juntos es una señal importante de una relación sana."
+    m 4eua "Creo que poder pasar el rato en silencio junt[end_letter_gender]s es una señal importante de una relación sana."
 
 # game/script-topics.rpy:18660
 translate spanish monika_quiet_time_056c1230:

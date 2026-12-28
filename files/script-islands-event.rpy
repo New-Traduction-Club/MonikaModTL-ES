@@ -723,7 +723,7 @@ translate spanish mas_island_night2_901d5eed:
 translate spanish mas_island_night2_64d26fcd:
 
     # m "Of course, it really makes you realize just how small we are in the universe."
-    m "Por supuesto, realmente te hace darte cuenta de lo pequeños que somos en el universo."
+    m "Por supuesto, realmente te hace darte cuenta de lo pequeñ[end_letter_gender]s que somos en el universo."
 
 # game/script-islands-event.rpy:2555
 translate spanish mas_island_night2_f6daf90a:
@@ -879,7 +879,7 @@ translate spanish mas_island_shimeji_d7d68d70:
 translate spanish mas_island_shimeji_8fbdc8c9:
 
     # m "Give me a second, [player].{w=0.2}.{w=0.2}.{w=0.2}{nw}"
-    m "Dame un segundo, [player]. {w=0.2}.{w=0.2}.{w=0.2}{nw}"
+    m "Dame un segundo, [player].{w=0.2}.{w=0.2}.{w=0.2}{nw}"
 
 # game/script-islands-event.rpy:2616
 translate spanish mas_island_shimeji_25d32cd3:

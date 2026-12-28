@@ -273,7 +273,7 @@ translate spanish mas_reaction_gifts_generic_2d07d4c5:
 translate spanish mas_reaction_gifts_generic_656213ec:
 
     # m 3rksdla "I found what you're trying to give me, but I can't seem to read them well enough."
-    m 3rksdla "He encontrado lo que intentas darme, pero no consigo leerlos bien."
+    m 3rksdla "He encontrado lo que intentas darme, pero no consigo leerlo bien."
 
 # game/zz_reactions.rpy:1076
 translate spanish mas_reaction_gifts_generic_08dc0ce1:
@@ -1881,7 +1881,7 @@ translate spanish mas_reaction_gift_roses_021c15c5:
 translate spanish mas_reaction_gift_roses_af302dec:
 
     # m 1hub "Ehehe, there! Doesn't it look pretty on me?"
-    m 1hub "¡Je, je! ¡Listo! ¿A que me queda bonito?"
+    m 1hub "¡Je, je! ¡Listo! ¿A que me queda bonita?"
 
 # game/zz_reactions.rpy:2367
 translate spanish mas_reaction_gift_roses_507d86ca:

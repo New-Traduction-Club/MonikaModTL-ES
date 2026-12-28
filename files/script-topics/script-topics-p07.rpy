@@ -1299,7 +1299,7 @@ translate spanish monika_hypnosis_c5b41c88:
 translate spanish monika_hypnosis_e2ef41d1:
 
     # m 5eua "It makes me wonder, what exactly someone can be persuaded to do under that kind of influence..."
-    m 5eua "Me pregunto qué se puede llegar a convencer a alguien de hacer bajo ese tipo de influencia..."
+    m 5eua "Me pregunto de qué se puede llegar a convencer a alguien bajo ese tipo de influencia..."
 
 # game/script-topics.rpy:5966
 translate spanish monika_hypnosis_d35394f6:

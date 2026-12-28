@@ -1443,7 +1443,7 @@ translate spanish monika_dystopias_038c2f6c:
 translate spanish monika_dystopias_8ae91d29:
 
     # m 3eud "That is what prompts them to act in the first place...{w=0.3}and why they run into trouble."
-    m 3eud "Eso es lo que les impulsa a actuar en primer lugar... {w=0.3} y por lo que se meten en problemas."
+    m 3eud "Eso es lo que los impulsa a actuar en primer lugar... {w=0.3} y por lo que se meten en problemas."
 
 # game/script-topics.rpy:15528
 translate spanish monika_dystopias_702f29cd:

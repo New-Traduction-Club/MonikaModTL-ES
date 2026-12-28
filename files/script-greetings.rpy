@@ -2946,7 +2946,7 @@ translate spanish greeting_amnesia_fe2b532e:
 translate spanish greeting_amnesia_61956138:
 
     # m 1eka "After we talked about {i}Flowers for Algernon{/i}, I couldn't resist seeing how you would react if I forgot everything."
-    m 1eka "Después de que habláramos de {i}Flores para Algernon{/i}, no pude resistirme a ver cómo reaccionarías si lo olvidara todo."
+    m 1eka "Después de que hablamos de {i}Flores para Algernon{/i}, no pude resistirme a ver cómo reaccionarías si lo olvidara todo."
 
 # game/script-greetings.rpy:2245
 translate spanish greeting_amnesia_c45da975:
@@ -7782,7 +7782,7 @@ translate spanish greeting_after_bath_eddcb071:
 translate spanish greeting_after_bath_57c7a9b4:
 
     # m 3hubsa "I'll get ready soon, let me wait for my hair to dry off a little more first."
-    m 3hubsa "Me prepararé pronto; antes espera a que se me seque un poco más el pelo."
+    m 3hubsa "Me prepararé pronto; deja que se me seque un poco más el pelo antes."
 
 # game/script-greetings.rpy:4568
 translate spanish greeting_after_bath_98430dea:

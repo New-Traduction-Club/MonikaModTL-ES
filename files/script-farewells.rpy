@@ -1815,7 +1815,7 @@ translate spanish bye_prompt_eat_0bd97190:
 translate spanish bye_dinner_noon_to_mn_c272910b:
 
     # m 1eua "Is it dinner time for you, [player]?"
-    m 1eua "¿Es hora de cenar para ti, [player]?"
+    m 1eua "¿Ya es tu hora de cenar, [player]?"
 
 # game/script-farewells.rpy:1673
 translate spanish bye_dinner_noon_to_mn_f162f7cc:
@@ -1839,7 +1839,7 @@ translate spanish bye_dinner_noon_to_mn_471d2092:
 translate spanish bye_dinner_noon_to_mn_96b41a97:
 
     # m 2euc "I guess it's dinner time for you."
-    m 2euc "Supongo que es hora de cenar para ti."
+    m 2euc "Supongo que ya es tu hora de cenar."
 
 # game/script-farewells.rpy:1678
 translate spanish bye_dinner_noon_to_mn_e0d10fac:

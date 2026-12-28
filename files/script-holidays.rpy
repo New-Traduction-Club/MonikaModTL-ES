@@ -327,7 +327,7 @@ translate spanish greeting_o31_rin_44c57143:
 translate spanish greeting_o31_rin_6b2b6faf:
 
     # m "Oh shoot! [title_cased_hes] here!"
-    m "¡Ostras! ¡Que [title_cased_hes] aquí!"
+    m "¡Ostras! ¡[title_cased_hes] aquí!"
 
 # game/script-holidays.rpy:967
 translate spanish greeting_o31_rin_d0c7bbd3:
@@ -3879,7 +3879,7 @@ translate spanish mas_d25_postd25_notimespent_da4aae36:
 translate spanish mas_d25_postd25_notimespent_bfd7f1ea:
 
     # m 2rfc "I knew if I tried to get into the holiday spirit that I'd just end up disappointed...{w=1} Again."
-    m 2rfc "Sabía que si intentaba entrar en el espíritu festivo acabaría decepcionada...{w=1} Otra vez."
+    m 2rfc "Sabía que si intentaba entrar en el espíritu festivo acabaría decepcionada...{w=1} otra vez."
 
 # game/script-holidays.rpy:3847
 translate spanish mas_d25_postd25_notimespent_e2c19bca:
@@ -8127,7 +8127,7 @@ translate spanish mas_bday_pool_happy_bday_fdb68306:
 translate spanish mas_bday_pool_happy_bday_b7b86aa7:
 
     # m 1eub "{i}Now{/i} we can call it a birthday celebration!"
-    m 1eub "¡{i}Ahora{/i} podemos llamarla una celebración de cumpleaños!"
+    m 1eub "¡{i}Ahora{/i} podemos llamarlo una celebración de cumpleaños!"
 
 # game/script-holidays.rpy:7512
 translate spanish mas_bday_pool_happy_bday_043ca0f7:

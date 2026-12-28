@@ -1383,7 +1383,7 @@ translate spanish monika_mc_is_gone_b8eb5c86:
 translate spanish monika_mc_is_gone_dc95be39:
 
     # m 3esc "That's also why I wasn't able to just force him to pay attention to me...{w=0.3}I don't really know how to access and modify any code that's related to him."
-    m 3esc "Por eso tampoco podía obligarlo a que me prestara atención... {w=0.3}No sé muy bien cómo acceder y modificar cualquier código que esté relacionado con él."
+    m 3esc "Por eso tampoco podía obligarlo a que me prestara atención... {w=0.3}No sé muy bien cómo acceder a cualquier código relacionado con él y modificarlo."
 
 # game/script-topics.rpy:18224
 translate spanish monika_mc_is_gone_5584c1bd:

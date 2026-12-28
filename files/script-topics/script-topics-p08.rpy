@@ -849,7 +849,7 @@ translate spanish monika_good_tod_013caf78:
 translate spanish monika_good_tod_640b1c44:
 
     # m 1hubsa "No matter what, I'll always enjoy the time you spend with me, [mas_get_player_nickname()]!"
-    m 1hubsa "Pase lo que pase, siempre disfrutaré del tiempo que pasas conmigo, [mas_get_player_nickname()]."
+    m 1hubsa "Pase lo que pase, ¡siempre disfrutaré del tiempo que pasas conmigo, [mas_get_player_nickname()]!"
 
 # game/script-topics.rpy:6431
 translate spanish monika_good_tod_1c9486cd:
@@ -1563,7 +1563,7 @@ translate spanish monika_zombie_0b2e9853:
 translate spanish monika_zombie_a41bfec0:
 
     # m 1ekd "But zombies? They'll tear through {i}anything{/i} just to get you."
-    m 1ekd "¿Pero los zombis? Son capaces de destrozar lo que sea con tal de atraparte."
+    m 1ekd "Pero ¿los zombis? Son capaces de destrozar lo que sea con tal de atraparte."
 
 # game/script-topics.rpy:6741
 translate spanish monika_zombie_7d0bc098:
