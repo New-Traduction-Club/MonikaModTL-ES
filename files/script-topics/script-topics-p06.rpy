@@ -525,7 +525,7 @@ translate spanish monika_outdoors_fec961b0:
 translate spanish monika_outdoors_1f9e87aa:
 
     # m 1eka "So, please promise me that the next time you go outdoors, be it camping or backpacking, you won't forget them."
-    m 1eka "Así que, por favor, prométeme que la próxima vez que salgas al aire libre, ya sea de acampada o de mochilero, no los olvidarás."
+    m 1eka "Así que, por favor, prométeme que la próxima vez que salgas al aire libre, ya sea de acampada o de mochiler[end_letter_gender], no los olvidarás."
 
 # game/script-topics.rpy:5063
 translate spanish monika_outdoors_56526a8a:

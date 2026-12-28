@@ -4284,7 +4284,7 @@ translate spanish greeting_long_absence_8b9a0e29:
 translate spanish greeting_long_absence_9a14dcc1:
 
     # m 1hub "{i}~In my hand,~\n~is a pen tha-{/i}"
-    m 1hub "{i}In my hand,\nis a pen tha...{/i}"
+    m 1hub "{i}En mi mano,\nhay un bolígrafo que...{/i}"
 
 # game/script-greetings.rpy:2643
 translate spanish greeting_long_absence_dd5f9cd0:

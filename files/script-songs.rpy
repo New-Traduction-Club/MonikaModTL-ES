@@ -4313,7 +4313,7 @@ translate spanish strings:
 
     # game/script-songs.rpy:328
     old "[which] song would you like to talk about?"
-    new "¿[which] es la canción de la que te gustaría hablar?"
+    new "¿De [which] canción te gustaría hablar?"
 
     # game/script-songs.rpy:349
     old "Can you sing a song on your own again?"

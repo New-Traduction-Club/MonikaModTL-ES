@@ -15,7 +15,7 @@ translate spanish import_ddlc_persistent_52e7b5e2:
 translate spanish import_ddlc_persistent_save_merge_or_replace_42e7bb29:
 
     # "DDLC data can be imported later in the Settings menu."
-    "Los datos de DDLC se pueden importar más tarde desde el menú de ajustes."
+    "Los datos de DDLC se pueden importar más tarde desde el menú 'Opciones'."
 
 translate spanish strings:
 

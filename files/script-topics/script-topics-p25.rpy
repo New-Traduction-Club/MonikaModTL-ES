@@ -975,7 +975,7 @@ translate spanish monika_tragic_hero_b837ff22:
 translate spanish monika_tragic_hero_107db58c:
 
     # m 3rtc "If you think about it...{w=0.3}could I be considered a tragic hero?"
-    m 3rtc "Si lo piensas... {w=0.3}¿se me podría considerar un héroe trágico?"
+    m 3rtc "Si lo piensas... {w=0.3}¿se me podría considerar una heroína trágica?"
 
 # game/script-topics.rpy:18806
 translate spanish monika_tragic_hero_e4c3874f:
@@ -1011,7 +1011,7 @@ translate spanish monika_tragic_hero_aca5c323:
 translate spanish monika_tragic_hero_32879b2c:
 
     # m 7ekc "So in that sense, in the game, I guess I could be considered a tragic hero."
-    m 7ekc "Así que en ese sentido, en el juego, supongo que se me podría considerar un héroe trágico."
+    m 7ekc "Así que en ese sentido, en el juego, supongo que se me podría considerar una heroína trágica."
 
 # game/script-topics.rpy:18813
 translate spanish monika_tragic_hero_9f5901ac:
@@ -1569,7 +1569,7 @@ translate spanish monika_esports_f677652e:
 translate spanish monika_esports_f83859eb:
 
     # m 1huu "Don't be afraid to go against the trend, {w=0.1}whatever you're passionate about may just be looking for that one pioneer to help bring it to the forefront~"
-    m 1huu "No tengas miedo de ir a contracorriente, {w=0.1}quizá eso que te apasiona solo está esperando a ese pionero que lo lleve a lo más alto."
+    m 1huu "No tengas miedo de ir a contracorriente, {w=0.1}quizá eso que te apasiona solo está esperando a esa persona pionera que lo lleve a lo más alto."
 
 # game/script-topics.rpy:19078
 translate spanish monika_overton_094a0d56:

@@ -837,7 +837,7 @@ translate spanish monika_writingtip3_dfccaf36:
 translate spanish monika_writingtip3_604307b0:
 
     # m 3eub "Maybe you may look back on it after some time and act on it."
-    m 3eub "A lo mejor puedes volver a leerlo pasado un tiempo y ponerlo en práctica."
+    m 3eub "A lo mejor puedes volver a leerla pasado un tiempo y ponerla en práctica."
 
 # game/script-topics.rpy:8544
 translate spanish monika_writingtip3_096f9fc1:

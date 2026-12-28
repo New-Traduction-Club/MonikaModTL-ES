@@ -1761,7 +1761,7 @@ translate spanish monika_nature_fb00bdb4:
 translate spanish monika_nature_b961dedc:
 
     # m 2eub "Engaging in your local community can go a long way as well!{w=0.2} {nw}"
-    m 2eub "¡Involucrarse en tu comunidad local también puede servir de mucho!{w=0.2} {nw}"
+    m 2eub "¡Involucrarte en tu comunidad local también puede servir de mucho!{w=0.2} {nw}"
 
 # game/script-topics.rpy:17671
 translate spanish monika_nature_7aaaf33a:
@@ -1839,7 +1839,7 @@ translate spanish monika_nature_6cbfe566:
 translate spanish monika_nature_eea062aa:
 
     # m 1esd "There are also a lot of people who simply don't care much for nature for one reason or another, and that's fine."
-    m 1esd "También hay mucha gente a la que simplemente no le importa mucho la naturaleza por una razón u otra, y no pasa nada."
+    m 1esd "También hay mucha gente a la que simplemente no le gusta mucho la naturaleza por una razón u otra, y no pasa nada."
 
 # game/script-topics.rpy:17687
 translate spanish monika_nature_11617173:

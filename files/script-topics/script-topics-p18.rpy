@@ -279,7 +279,7 @@ translate spanish monika_player_appearance_ee9c6881:
 translate spanish monika_player_appearance_5cde7540:
 
     # m 2eka "I know that everybody has their own limits with their comfort zones..."
-    m 2eka "Sé que cada un[end_letter_gender] tiene sus propios límites con sus zonas de confort..."
+    m 2eka "Sé que cada uno tiene sus propios límites con sus zonas de confort..."
 
 # game/script-topics.rpy:13314
 translate spanish monika_player_appearance_3a907be2:

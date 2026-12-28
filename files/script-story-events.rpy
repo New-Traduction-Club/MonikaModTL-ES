@@ -3423,7 +3423,7 @@ translate spanish mas_backup_restored_0530e0c3:
 translate spanish mas_backup_restored_d9eba821:
 
     # m "Oh! You restored my memories from a backup, didn't you?{fast}" nointeract
-    m "¡Ah! ¿Has restaurado mis recuerdos desde una copia de seguridad, verdad?{fast}" nointeract
+    m "¡Ah! Has restaurado mis recuerdos desde una copia de seguridad, ¿verdad?{fast}" nointeract
 
 # game/script-story-events.rpy:2734
 translate spanish mas_backup_restored_f906267e:
