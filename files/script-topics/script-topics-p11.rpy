@@ -279,7 +279,7 @@ translate spanish monika_otaku_5070f0af:
 translate spanish monika_otaku_16c90682:
 
     # m 1hua "Don't worry, I'm not one to judge, ehehe~"
-    m 1hua "No te preocupes, no soy quién para juzgar, je, je, je."
+    m 1hua "No te preocupes, no soy quien para juzgar, je, je, je."
 
 # game/script-topics.rpy:8391
 translate spanish monika_otaku_f1acaa59:

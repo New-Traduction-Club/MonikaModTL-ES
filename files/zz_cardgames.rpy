@@ -2047,11 +2047,11 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:284
     old "Sounds like a certain someone forgot to yell 'NOU'~"
-    new "Parece que cierta personita se olvidó de gritar '¡NOU!'"
+    new "Parece que cierta personita se olvidó de gritar '¡NOU!'."
 
     # game/zz_cardgames.rpy:284
     old "Looks like you'll be taking 2 cards for not saying 'NOU'~"
-    new "Parece que te vas a llevar 2 cartas por no decir '¡NOU!'"
+    new "Parece que te vas a llevar 2 cartas por no decir '¡NOU!'."
 
     # game/zz_cardgames.rpy:284
     old "I caught you! You didn't say 'NOU'!"

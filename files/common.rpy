@@ -338,47 +338,47 @@
 
     # renpy/common/00gui.rpy:448
     old "Are you sure?"
-    new "¿Estás seguro?"
+    new "¿Lo confirmas?"
 
     # renpy/common/00gui.rpy:449
     old "Are you sure you want to delete this save?"
-    new "¿Estás seguro de borrar esta partida?"
+    new "¿De verdad quieres borrar esta partida?"
 
     # renpy/common/00gui.rpy:450
     old "Are you sure you want to overwrite your save?"
-    new "¿Estás seguro de sobrescribir tu partida?"
+    new "¿De verdad quieres sobrescribir tu partida?"
 
     # renpy/common/00gui.rpy:451
     old "Loading will lose unsaved progress.\nAre you sure you want to do this?"
-    new "¿Estás seguro de cargar? Se perderá el progreso no guardado."
+    new "¿De verdad quieres cargar? Se perderá el progreso no guardado."
 
     # renpy/common/00gui.rpy:452
     old "Are you sure you want to quit?"
-    new "¿Estás seguro de salir?"
+    new "¿De verdad quieres salir?"
 
     # renpy/common/00gui.rpy:453
     old "Are you sure you want to return to the main menu?\nThis will lose unsaved progress."
-    new "¿Estás seguro de volver al menú principal? Se perderá el progreso no guardado."
+    new "¿De verdad quieres volver al menú principal? Se perderá el progreso no guardado."
 
     # renpy/common/00gui.rpy:454
     old "Are you sure you want to continue where you left off?"
-    new "¿Estás seguro de continuar donde lo dejaste?"
+    new "¿De verdad quieres continuar donde lo dejaste?"
 
     # renpy/common/00gui.rpy:455
     old "Are you sure you want to end the replay?"
-    new "¿Estás seguro de terminar la repetición?"
+    new "¿De verdad quieres terminar la repetición?"
 
     # renpy/common/00gui.rpy:456
     old "Are you sure you want to begin skipping?"
-    new "¿Estás seguro de comenzar a saltar?"
+    new "¿De verdad quieres comenzar a saltar?"
 
     # renpy/common/00gui.rpy:457
     old "Are you sure you want to skip to the next choice?"
-    new "¿Estás seguro de saltar hasta la siguiente elección?"
+    new "¿De verdad quieres saltar hasta la siguiente elección?"
 
     # renpy/common/00gui.rpy:458
     old "Are you sure you want to skip unseen dialogue to the next choice?"
-    new "¿Estás seguro de saltar el diálogo no visto hasta la siguiente elección?"
+    new "¿De verdad quieres saltar el diálogo no visto hasta la siguiente elección?"
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
