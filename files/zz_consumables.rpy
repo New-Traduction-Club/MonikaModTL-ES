@@ -212,7 +212,7 @@ translate spanish mas_consumables_refill_explain_819b455e:
 translate spanish mas_consumables_refill_explain_ca2f1dde:
 
     # m 1eksdla "I guess I must be missing something because I just can't seem to replicate the taste."
-    m 1eksdla "Supongo que me debe faltar algo porque no consigo replicar el sabor."
+    m 1eksdla "Supongo que me falta algo, porque no consigo que sepa igual."
 
 # game/zz_consumables.rpy:1586
 translate spanish mas_consumables_refill_explain_9822c445:
@@ -260,7 +260,7 @@ translate spanish mas_consumables_generic_critical_low_fba607d9:
 translate spanish mas_consumables_generic_critical_low_e5ac8747:
 
     # m 3eka "Would you mind getting me some more sometime?"
-    m 3eka "¿Te importaría traerme más alguna vez?"
+    m 3eka "¿Te importaría traerme más en algún momento?"
 
 # game/zz_consumables.rpy:1659
 translate spanish mas_consumables_generic_critical_low_43956acc:
@@ -278,13 +278,13 @@ translate spanish mas_consumables_generic_queued_running_out_dlg_877d057c:
 translate spanish mas_consumables_generic_queued_running_out_dlg_44e47c86:
 
     # m 3rksdla "I've been running out of a few things in here..."
-    m 3rksdla "Me he estado quedando sin algunas cosas aquí..."
+    m 3rksdla "Se me están acabando algunas cosas aquí..."
 
 # game/zz_consumables.rpy:1698
 translate spanish mas_consumables_generic_queued_running_out_dlg_e134897a:
 
     # m 3eua "So I hope you don't mind, but I left you a list of things in the characters folder."
-    m 3eua "Así que espero que no te importe, pero te he dejado una lista de cosas en la carpeta de personajes."
+    m 3eua "Así que espero que no te importe, pero te he dejado una lista de cosas en la carpeta 'characters'."
 
 # game/zz_consumables.rpy:1709
 translate spanish mas_consumables_generic_queued_running_out_dlg_2ed3ad8a:
@@ -308,7 +308,7 @@ translate spanish mas_consumables_remove_thermos_8f907c3a:
 translate spanish mas_consumables_remove_thermos_31f19431:
 
     # m 1eua "Give me a second [player], I'm going to put this thermos away."
-    m 1eua "Dame un segundo [player], voy a guardar este termo."
+    m 1eua "Dame un segundo, [player], voy a guardar este termo."
 
 # game/zz_consumables.rpy:1748
 translate spanish mas_consumables_remove_thermos_cd3329c1:
@@ -362,7 +362,7 @@ translate spanish mas_consumables_candycane_finish_having_7a2f3a16:
 translate spanish monika_consumables_check_3e2a81fd:
 
     # m 3eua "Oh{w=0.1}, I'm not running out of anything at the moment, [player]...{w=0.3}{nw}"
-    m 3eua "Ah{w=0.1}, ahora mismo no me falta de nada, [player]... {w=0.3}{nw}"
+    m 3eua "Ah{w=0.1}, ahora mismo no me falta nada, [player]... {w=0.3}{nw}"
 
 # game/zz_consumables.rpy:1848
 translate spanish monika_consumables_check_b09e2c7c:
@@ -386,7 +386,7 @@ translate spanish monika_consumables_check_bf389125:
 translate spanish monika_consumables_check_f9bef97b:
 
     # m 1eka "I'd appreciate if you could get some for me~"
-    m 1eka "Te agradecería que me trajeras un poco."
+    m 1eka "Te agradecería que me trajeras algo."
 
 # game/zz_consumables.rpy:1858
 translate spanish monika_consumables_check_baa75fa2:
@@ -398,7 +398,7 @@ translate spanish monika_consumables_check_baa75fa2:
 translate spanish monika_consumables_check_0b62c6c3:
 
     # extend 3eua "let me check.{w=0.2}.{w=0.2}.{w=0.2}{nw}"
-    extend 3eua "déjame comprobar.{w=0.2}.{w=0.2}.{w=0.2}{nw}"
+    extend 3eua "déjame mirarlo.{w=0.2}.{w=0.2}.{w=0.2}{nw}"
 
 # game/zz_consumables.rpy:1868
 translate spanish monika_consumables_check_f3309c2a:
@@ -416,7 +416,7 @@ translate spanish monika_consumables_check_657c73fe:
 translate spanish monika_consumables_check_eccd98ee:
 
     # m 3eua "I hope you don't mind, but I left you a list of things in the characters folder."
-    m 3eua "Espero que no te importe, pero te he dejado una lista de cosas en la carpeta de personajes."
+    m 3eua "Espero que no te importe, pero te he dejado una lista de cosas en la carpeta 'characters'."
 
 # game/zz_consumables.rpy:1874
 translate spanish monika_consumables_check_207b80b8:
@@ -440,7 +440,7 @@ translate spanish monika_consumables_check_a2abda03:
 translate spanish monika_consumables_check_cefa71e5:
 
     # m 3eua "I'm not running out of anything at the moment, [player]...{w=0.3}{nw}"
-    m 3eua "Ahora mismo no me falta de nada, [player]... {w=0.3}{nw}"
+    m 3eua "Ahora mismo no me falta nada, [player]... {w=0.3}{nw}"
 
 # game/zz_consumables.rpy:1889
 translate spanish monika_consumables_check_b09e2c7c_1:
@@ -452,7 +452,7 @@ translate spanish strings:
 
     # game/zz_consumables.rpy:1146
     old "Thanks, [player]~"
-    new "Gracias, [player]"
+    new "Gracias, [player]."
 
     # game/zz_consumables.rpy:1198
     old "coffee"

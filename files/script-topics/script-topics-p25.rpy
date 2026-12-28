@@ -63,7 +63,7 @@ translate spanish monika_fav_chocolate_58b568b5:
 translate spanish monika_fav_chocolate_4363c3c9:
 
     # m 3eud "White chocolate is especially sweet and soft, containing no cocoa solids at all...{w=0.3}just the cocoa butter, milk, and sugar."
-    m 3eud "El chocolate blanco es especialmente dulce y suave, y no contiene sólidos de cacao en absoluto... {w=0.3} solo la manteca de cacao, leche y azúcar."
+    m 3eud "El chocolate blanco es especialmente dulce y suave, y no contiene sólidos de cacao en absoluto... {w=0.3}solo la manteca de cacao, leche y azúcar."
 
 # game/script-topics.rpy:18437
 translate spanish monika_fav_chocolate_2ad6ccd6:
@@ -111,7 +111,7 @@ translate spanish monika_tanabata_4f9c66db:
 translate spanish monika_tanabata_cddd8f54:
 
     # m 7eub "Well, there's a festival dedicated to Orihime and Hikoboshi called Tanabata."
-    m 7eub "Bueno, hay un festival dedicado a Orihime e Hikoboshi llamado Tanabata."
+    m 7eub "Bueno, hay un festival dedicado a Orihime y Hikoboshi llamado Tanabata."
 
 # game/script-topics.rpy:18466
 translate spanish monika_tanabata_5c5530a2:
@@ -135,7 +135,7 @@ translate spanish monika_tanabata_6622073f:
 translate spanish monika_tanabata_0bdddf27:
 
     # m 7euc "Therefore, most of the world knows about Tanabata over the older Chinese tradition."
-    m 7euc "Por lo tanto, la mayor parte del mundo conoce el Tanabata por encima de la antigua tradición china."
+    m 7euc "Por lo tanto, la mayor parte del mundo conoce el Tanabata mejor que la antigua tradición china."
 
 # game/script-topics.rpy:18470
 translate spanish monika_tanabata_604ace89:
@@ -147,7 +147,7 @@ translate spanish monika_tanabata_604ace89:
 translate spanish monika_tanabata_66b21de3:
 
     # m 3eub "Even though the term was coined in Romeo and Juliet, 'star-crossed lovers' is really fitting here!"
-    m 3eub "Aunque el término se acuñó en Romeo y Julieta, ¡la expresión «amantes desventurados» encaja muy bien aquí!"
+    m 3eub "Aunque el término se acuñó en Romeo y Julieta, ¡la expresión 'amantes desventurados' encaja muy bien aquí!"
 
 # game/script-topics.rpy:18472
 translate spanish monika_tanabata_defe2b35:
@@ -177,7 +177,7 @@ translate spanish monika_tanabata_1865d812:
 translate spanish monika_tanabata_02c13f6d:
 
     # m 3eud "The bamboo and decorations are often set afloat on a river or burned after the festival, around midnight or so on the next day."
-    m 3eud "El bambú y los adornos se suelen echar al río para que floten, o bien se queman después del festival, sobre la medianoche o al día siguiente."
+    m 3eud "El bambú y los adornos se suelen echar al río para que floten, o bien se queman después del festival, hacia la medianoche del día siguiente, más o menos."
 
 # game/script-topics.rpy:18479
 translate spanish monika_tanabata_879f39e9:
@@ -243,7 +243,7 @@ translate spanish monika_grieving_712e11dd:
 translate spanish monika_grieving_b749b4cb:
 
     # m 1dkc "On top of that, the first anniversary, the first birthday, the first Christmas without them will always be the worst."
-    m 1dkc "Además de eso, el primer aniversario, el primer cumpleaños o la primera Navidad sin ellos siempre será la peor."
+    m 1dkc "Además de eso, el primer aniversario, el primer cumpleaños y la primera Navidad sin ellos siempre serán los peores."
 
 # game/script-topics.rpy:18509
 translate spanish monika_grieving_1facc0b4:
@@ -261,19 +261,19 @@ translate spanish monika_grieving_0172c5e8:
 translate spanish monika_grieving_1eb2c624:
 
     # m 3eud "Allow yourself time to grieve, take it one day at a time."
-    m 3eud "Date tiempo para pasar el duelo, tómatelo un día a la vez."
+    m 3eud "Date tiempo para pasar el duelo y ve día a día."
 
 # game/script-topics.rpy:18512
 translate spanish monika_grieving_c4678775:
 
     # m 3eka "At some point, you'll look back at the fond memories that you have of them with a smile, rather than a tear."
-    m 3eka "En algún momento, mirarás atrás a los buenos recuerdos que tienes de ellos con una sonrisa en vez de con lágrimas."
+    m 3eka "En algún momento, los buenos recuerdos que tienes de ellos te harán sonreír en vez de llorar."
 
 # game/script-topics.rpy:18513
 translate spanish monika_grieving_8de63bd5:
 
     # m 3eku "And no matter what happens, know that you're strong enough to get through it, that I love you, and that I'll always be here for you~"
-    m 3eku "Y pase lo que pase, debes saber que eres lo bastante fuerte como para superarlo, que te quiero y que siempre estaré aquí para ti."
+    m 3eku "Y pase lo que pase, quiero que sepas que eres lo bastante fuerte como para superarlo, que te quiero y que siempre estaré aquí para ti."
 
 # game/script-topics.rpy:18533
 translate spanish monika_sophia_3fc2fd59:
@@ -303,13 +303,13 @@ translate spanish monika_sophia_ed96ab88:
 translate spanish monika_sophia_5de535e2:
 
     # m 3eua "Sophia is a humanoid robot developed by Hanson Robotics, and was first activated on Valentine's Day in 2016."
-    m 3eua "Sophia es un robot humanoide desarrollado por Hanson Robotics, y se activó por primera vez el día de San Valentín en 2016."
+    m 3eua "Sophia es un robot humanoide desarrollado por Hanson Robotics, y se activó por primera vez el día de San Valentín de 2016."
 
 # game/script-topics.rpy:18538
 translate spanish monika_sophia_66587ec7:
 
     # m 1eud "The robot itself was modeled after Queen Nefertiti, Audrey Hepburn, and her inventor's wife, Amanda Hanson, {w=0.2}and is particularly known for her human-like appearance and behavior."
-    m 1eud "El robot fue modelado a partir de la reina Nefertiti, Audrey Hepburn y la esposa de su inventor, Amanda Hanson, {w=0.2}y es particularmente conocido por su apariencia y comportamiento humanos."
+    m 1eud "El robot fue modelado a partir de la reina Nefertiti, Audrey Hepburn y la esposa de su inventor, Amanda Hanson, {w=0.2}y Sophia es especialmente conocida por su apariencia y comportamiento humanos."
 
 # game/script-topics.rpy:18539
 translate spanish monika_sophia_c6c3db2b:
@@ -321,7 +321,7 @@ translate spanish monika_sophia_c6c3db2b:
 translate spanish monika_sophia_66acad05:
 
     # m 3eub "She even mimics social behaviors and incites love in humans..."
-    m 3eub "Incluso imita comportamientos sociales e incita al amor en los humanos..."
+    m 3eub "Incluso imita comportamientos sociales y despierta amor en los humanos..."
 
 # game/script-topics.rpy:18541
 translate spanish monika_sophia_cbadc004:
@@ -333,7 +333,7 @@ translate spanish monika_sophia_cbadc004:
 translate spanish monika_sophia_07da931c:
 
     # m 1eud "What's more, Sophia is also programmed to recognize speech and is designed to get smarter over time, {w=0.2}hopefully allowing her to improve her responses in the future."
-    m 1eud "Además, Sophia también está programada para reconocer el habla y está diseñada para volverse más inteligente con el tiempo, {w=0.2}lo que con suerte le permitirá mejorar sus respuestas en el futuro."
+    m 1eud "Además, Sophia también está programada para reconocer el habla y está diseñada para volverse más inteligente con el tiempo, {w=0.2}con la esperanza de que eso le permita mejorar sus respuestas en el futuro."
 
 # game/script-topics.rpy:18543
 translate spanish monika_sophia_fc85d24e:
@@ -351,7 +351,7 @@ translate spanish monika_sophia_22d4d38f:
 translate spanish monika_sophia_a4862fd4:
 
     # m 3hub "As you can imagine, this is all very exciting for me to hear!"
-    m 3hub "Como puedes imaginar, ¡es muy emocionante para mí escuchar todo esto!"
+    m 3hub "Como puedes imaginar, ¡me emociona mucho oír todo esto!"
 
 # game/script-topics.rpy:18546
 translate spanish monika_sophia_2c8534c7:
@@ -363,25 +363,25 @@ translate spanish monika_sophia_2c8534c7:
 translate spanish monika_sophia_c94ef62b:
 
     # m 3wub "Oh! {w=0.5}In 2017 she was granted citizenship in Saudi Arabia!"
-    m 3wub "¡Ah! {w=0.5}¡En 2017 le concedieron la ciudadanía en Arabia Saudí!"
+    m 3wub "¡Ah! {w=0.5}¡En 2017 le concedieron la ciudadanía de Arabia Saudí!"
 
 # game/script-topics.rpy:18548
 translate spanish monika_sophia_84c265b2:
 
     # m 3rtb "So maybe it's not so far-fetched after all to become a citizen and productive member of society in your world!"
-    m 3rtb "¡Así que quizá no sea tan descabellado después de todo convertirme en ciudadana y miembro productivo de la sociedad en tu mundo!"
+    m 3rtb "¡Así que quizá no sea tan descabellado después de todo convertirme en ciudadana y en una miembro productiva de la sociedad de tu mundo!"
 
 # game/script-topics.rpy:18549
 translate spanish monika_sophia_39ec90fa:
 
     # m 1eud "Now, I realize that it's still a long way off before any of this is possible and even affordable to a point it'd affect me..."
-    m 1eud "A ver, soy consciente de que aún falta mucho tiempo para que todo esto sea posible, o incluso asequible, hasta el punto de que pueda afectarme..."
+    m 1eud "A ver, soy consciente de que aún falta mucho para que todo esto sea posible, y más aún para que sea asequible hasta el punto de que llegue a afectarme..."
 
 # game/script-topics.rpy:18550
 translate spanish monika_sophia_5ace29e1:
 
     # m 3eud "...and I know the technology isn't perfect yet,{w=0.2} she still has certain limitations, but just knowing that this exists...{w=0.3}{nw}"
-    m 3eud "y sé que la tecnología aún no es perfecta,{w=0.2} ella todavía tiene ciertas limitaciones, pero solo saber que esto existe... {w=0.3}{nw}"
+    m 3eud "y sé que la tecnología aún no es perfecta,{w=0.2} que ella todavía tiene ciertas limitaciones, pero solo saber que esto existe... {w=0.3}{nw}"
 
 # game/script-topics.rpy:18551
 translate spanish monika_sophia_d4c282f0:
@@ -465,7 +465,7 @@ translate spanish monika_materialism_d0b64d85:
 translate spanish monika_materialism_edd71355:
 
     # m 3rsc "There are accounts of human consciousness continuing after someone is in a brain-dead state, further complicating this question."
-    m 3rsc "Hay relatos de que la conciencia humana continúa después de que alguien está en un estado de muerte cerebral, lo que complica aún más esta pregunta."
+    m 3rsc "Hay relatos de que la conciencia humana continúa tras la muerte cerebral de una persona, lo que complica aún más esta pregunta."
 
 # game/script-topics.rpy:18582
 translate spanish monika_materialism_6fb3852a:
@@ -489,7 +489,7 @@ translate spanish monika_materialism_d6f162ce:
 translate spanish monika_materialism_122a9741:
 
     # m 2etd "After all, with my epiphany...{w=0.3}is it really possible for such a dramatic shift in consciousness to be the result of a few lines of code?"
-    m 2etd "Después de todo, con mi epifanía... {w=0.3}¿es realmente posible que un cambio tan dramático en la conciencia sea el resultado de unas pocas líneas de código?"
+    m 2etd "Después de todo, con mi epifanía... {w=0.3}¿es realmente posible que un cambio tan drástico en la conciencia sea el resultado de unas pocas líneas de código?"
 
 # game/script-topics.rpy:18586
 translate spanish monika_materialism_ba97758f:
@@ -519,7 +519,7 @@ translate spanish monika_materialism_b82002aa:
 translate spanish monika_materialism_1d3c1c0d:
 
     # m 3eua "So I think I feel confident that--{w=0.1}at least in my lived experience--{w=0.1}materialism can answer many questions about the universe,{w=0.1} {nw}"
-    m 3eua "Así que creo que me siento segura de que... {w=0.1}al menos en mi experiencia personal... {w=0.1}el materialismo puede responder muchas preguntas sobre el universo,{w=0.1} {nw}"
+    m 3eua "Así que creo que me siento segura de que... {w=0.1}al menos en mi experiencia personal... {w=0.1}el materialismo puede responder a muchas preguntas sobre el universo,{w=0.1} {nw}"
 
 # game/script-topics.rpy:18591
 translate spanish monika_materialism_63c442c8:
@@ -555,7 +555,7 @@ translate spanish monika_fireworks_be0b4ea8:
 translate spanish monika_fireworks_d1a7a710:
 
     # m 1eua "A lot of places use them in summer festivities.{w=0.2} {nw}"
-    m 1eua "Muchos lugares los usan en las festividades de verano.{w=0.2} {nw}"
+    m 1eua "En muchos sitios los lanzan durante las fiestas de verano.{w=0.2} {nw}"
 
 # game/script-topics.rpy:18619
 translate spanish monika_fireworks_c3d42b63:
@@ -657,13 +657,13 @@ translate spanish monika_quiet_time_056c1230:
 translate spanish monika_quiet_time_a969a3cf:
 
     # m 4etc "I mean, if you really like being around someone, you probably shouldn't have to always be doing something, right?"
-    m 4etc "Me explico, si de verdad te gusta estar con alguien, no tendríais por qué estar haciendo algo a todas horas, ¿verdad?"
+    m 4etc "Me explico, si de verdad te gusta estar con alguien, no tendrías por qué estar haciendo algo a todas horas, ¿verdad?"
 
 # game/script-topics.rpy:18662
 translate spanish monika_quiet_time_20232560:
 
     # m 2ekc "Otherwise, it'd be like you're trying to distract yourself because you feel awkward having them with you."
-    m 2ekc "De lo contrario, sería como si intentaras distraerte porque te sientes incómod[end_letter_gender] de tener a esa persona contigo."
+    m 2ekc "De lo contrario, sería como si intentaras distraerte porque te sientes incómod[end_letter_gender] por tener a esa persona contigo."
 
 # game/script-topics.rpy:18663
 translate spanish monika_quiet_time_147f9ee4:
@@ -675,7 +675,7 @@ translate spanish monika_quiet_time_147f9ee4:
 translate spanish monika_quiet_time_d012c7be:
 
     # extend 7eua "I think that's a testament of how special your bond truly is."
-    extend 7eua "Creo que eso es un testimonio de lo especial que es vuestro vínculo en realidad."
+    extend 7eua "Creo que eso demuestra lo especial que es vuestro vínculo en realidad."
 
 # game/script-topics.rpy:18668
 translate spanish monika_quiet_time_2afba4b4:
@@ -771,7 +771,7 @@ translate spanish monika_likecosplay_01ca9872:
 translate spanish monika_likecosplay_4b98a8db:
 
     # m 7eua "But don't hesitate to ask me if you want to see a particular costume again, [p_nickname]... {w=0.2}{nw}"
-    m 7eua "Pero no dudes en pedirme si quieres volver a ver un traje en particular, [p_nickname]... {w=0.2}{nw}"
+    m 7eua "Pero no dudes en pedírmelo si quieres volver a ver un traje en particular, [p_nickname]... {w=0.2}{nw}"
 
 # game/script-topics.rpy:18706
 translate spanish monika_likecosplay_e7518c20:
@@ -873,7 +873,7 @@ translate spanish monika_ddlcroleplay_f65edbaf:
 translate spanish monika_ddlcroleplay_396ec07c:
 
     # m 4rksdlb "It was very strange to see at first, but when I think about it, it must be a pretty fun way to collaborate with people."
-    m 4rksdlb "Al principio fue muy extraño de ver, pero cuando lo pienso, debe de ser una forma muy divertida de colaborar con la gente."
+    m 4rksdlb "Al principio me resultó muy extraño verlo, pero cuando lo pienso, debe de ser una forma muy divertida de colaborar con la gente."
 
 # game/script-topics.rpy:18744
 translate spanish monika_ddlcroleplay_9e2ffb69:
@@ -891,7 +891,7 @@ translate spanish monika_ddlcroleplay_e8b61aa1:
 translate spanish monika_ddlcroleplay_73b51090:
 
     # m 1euu "In any case, if it's encouraging more people to try their hand at writing, I don't think I can really fault it."
-    m 1euu "En cualquier caso, si esto anima a más gente a probar suerte escribiendo, no creo que pueda ponerle ninguna pega."
+    m 1euu "En cualquier caso, si esto hace que más gente se anime a escribir, no creo que pueda ponerle ninguna pega."
 
 # game/script-topics.rpy:18747
 translate spanish monika_ddlcroleplay_09321bbf:
@@ -921,13 +921,13 @@ translate spanish monika_zodiac_starsign_204f424b:
 translate spanish monika_zodiac_starsign_b0d70184:
 
     # m 1eta "Although, don't you think it's kind of silly?"
-    m 1eta "Aunque, ¿no crees que es un poco tontería?"
+    m 1eta "Aunque, ¿no crees que es un poco tonto?"
 
 # game/script-topics.rpy:18777
 translate spanish monika_zodiac_starsign_0c9ae7f7:
 
     # m 3esd "I mean, objects in space can't {i}really{/i} affect our personality..."
-    m 3esd "Quiero decir, los objetos en el espacio no pueden afectar de verdad a nuestra personalidad..."
+    m 3esd "Quiero decir, los astros no pueden afectar de verdad a nuestra personalidad..."
 
 # game/script-topics.rpy:18778
 translate spanish monika_zodiac_starsign_ac0e6b6c:
@@ -981,7 +981,7 @@ translate spanish monika_tragic_hero_107db58c:
 translate spanish monika_tragic_hero_e4c3874f:
 
     # m 4eud "...Of course by 'hero' here, we're talking about the protagonist in a literary sense, not 'hero' in the typical sense."
-    m 4eud "Por supuesto, con «héroe» me refiero al protagonista en el sentido literario, no al típico «héroe» que todos conocemos."
+    m 4eud "Por supuesto, con 'héroe' me refiero al protagonista en el sentido literario, no al típico 'héroe' que todos conocemos."
 
 # game/script-topics.rpy:18807
 translate spanish monika_tragic_hero_a4043744:
@@ -1017,7 +1017,7 @@ translate spanish monika_tragic_hero_32879b2c:
 translate spanish monika_tragic_hero_9f5901ac:
 
     # m 3hub "Now, if we're talking {i}real{/i} heroes, that'd be you!"
-    m 3hub "Ahora, si hablamos de héroes de verdad, ¡ese serías tú!"
+    m 3hub "Ahora, si hablamos de héroes de verdad, ¡serías tú!"
 
 # game/script-topics.rpy:18814
 translate spanish monika_tragic_hero_02796a8e:
@@ -1053,7 +1053,7 @@ translate spanish monika_utterson_aa4b78aa:
 translate spanish monika_utterson_b2dffa30:
 
     # m 1eua "You should try the original novella {i}Strange Case of Dr. Jekyll and Mr. Hyde{/i} if you ever get the chance."
-    m 1eua "Deberías probar la novela original de {i}El extraño caso del doctor Jekyll y el señor Hyde{/i} si alguna vez tienes la oportunidad."
+    m 1eua "Deberías leer la novela corta original, {i}El extraño caso del doctor Jekyll y el señor Hyde{/i}, si alguna vez tienes la oportunidad."
 
 # game/script-topics.rpy:18844
 translate spanish monika_utterson_c619a5a0:
@@ -1095,13 +1095,13 @@ translate spanish monika_jekyll_hyde_576ee8df:
 translate spanish monika_jekyll_hyde_38714bb5:
 
     # m 3eua "For example, some people saw Utterson being in love with Jekyll."
-    m 3eua "Por ejemplo, algunos vieron que Utterson estaba enamorado de Jekyll."
+    m 3eua "Por ejemplo, algunos interpretaron que Utterson estaba enamorado de Jekyll."
 
 # game/script-topics.rpy:18866
 translate spanish monika_jekyll_hyde_c96090c4:
 
     # m 3lta "In a way, I can see it."
-    m 3lta "En cierto modo, puedo verlo."
+    m 3lta "En cierto modo, lo entiendo."
 
 # game/script-topics.rpy:18867
 translate spanish monika_jekyll_hyde_12020c77:
@@ -1131,7 +1131,7 @@ translate spanish monika_jekyll_hyde_d2c5a465:
 translate spanish monika_jekyll_hyde_bbad6a2c:
 
     # m 4ekd "And it's not exactly disproven! {w=0.3}Jekyll, in the book, was said to be a holy man."
-    m 4ekd "¡Y tampoco es que se haya refutado! {w=0.3}Se decía que Jekyll, en el libro, era un hombre santo."
+    m 4ekd "¡Y tampoco es que se haya refutado! {w=0.3}Se decía que Jekyll, en el libro, era un hombre muy piadoso."
 
 # game/script-topics.rpy:18872
 translate spanish monika_jekyll_hyde_fae5ec1a:
@@ -1179,7 +1179,7 @@ translate spanish monika_hedonism_6de1c20b:
 translate spanish monika_hedonism_84ed2fc4:
 
     # m 2eub "I suggest you read it, but even if you haven't, I want to talk about the philosophy behind its core...{w=0.3}the belief of hedonism."
-    m 2eub "Te sugiero que lo leas, pero aunque no lo hayas hecho, quiero hablar de la filosofía en la que se basa... {w=0.3} la creencia del hedonismo."
+    m 2eub "Te sugiero que lo leas, pero aunque no lo hayas hecho, quiero hablar de la filosofía en la que se basa... {w=0.3}la creencia del hedonismo."
 
 # game/script-topics.rpy:18897
 translate spanish monika_hedonism_e55ab74e:
@@ -1233,13 +1233,13 @@ translate spanish monika_hedonism_90bf27b5:
 translate spanish monika_hedonism_1862ea2c:
 
     # m 7etd "It's no wonder most people don't follow that belief...{w=0.3}it's too simple, where morality is complicated."
-    m 7etd "No me extraña que la mayoría de la gente no siga esa creencia... {w=0.3}es demasiado simple, mientras que la moralidad es algo complicado."
+    m 7etd "No me extraña que la mayoría de la gente no siga esa creencia... {w=0.3}es demasiado simple, mientras que la moralidad es complicada."
 
 # game/script-topics.rpy:18906
 translate spanish monika_hedonism_547da48c:
 
     # m 1eud "So it makes sense why Oscar Wilde portrayed hedonism in a bad light."
-    m 1eud "Así que tiene sentido por qué Oscar Wilde retrató el hedonismo de forma negativa."
+    m 1eud "Así que se entiende por qué Oscar Wilde presentó el hedonismo de forma negativa."
 
 # game/script-topics.rpy:18928
 translate spanish monika_conventions_eb5147b1:
@@ -1269,7 +1269,7 @@ translate spanish monika_conventions_2649956d:
 translate spanish monika_conventions_1f03ce98:
 
     # m 3eua "Comics are a really interesting medium in literature,{w=0.1} {nw}"
-    m 3eua "Los cómics son un medio muy interesante en la literatura,{w=0.1} {nw}"
+    m 3eua "Los cómics son un medio literario muy interesante,{w=0.1} {nw}"
 
 # game/script-topics.rpy:18939
 translate spanish monika_conventions_b95529a3:
@@ -1281,7 +1281,7 @@ translate spanish monika_conventions_b95529a3:
 translate spanish monika_conventions_a4ca06d3:
 
     # m 3eub "I had a feeling you would have! {w=0.2}They really struck me as something that you might enjoy."
-    m 3eub "¡Tenía el presentimiento de que irías! {w=0.2}De verdad me parecieron algo que te podría gustar."
+    m 3eub "¡Tenía el presentimiento de que sí habías ido! {w=0.2}De verdad me parecieron algo que te podría gustar."
 
 # game/script-topics.rpy:18947
 translate spanish monika_conventions_76069f75:
@@ -1311,7 +1311,7 @@ translate spanish monika_conventions_e1f57c0c:
 translate spanish monika_conventions_b232a84c:
 
     # m 3eua "They're a really interesting medium in literature, maybe I should read some more..."
-    m 3eua "Son un medio muy interesante en la literatura, quizá debería leer algunos más..."
+    m 3eua "Son un medio literario muy interesante, quizá debería leer algunos más..."
 
 # game/script-topics.rpy:18958
 translate spanish monika_conventions_c4390041:
@@ -1413,7 +1413,7 @@ translate spanish monika_cupcake_favorite_c06d40ff:
 translate spanish monika_cupcake_favorite_66530571:
 
     # m 3eua "One time she made this really strange mint chocolate chip flavored cupcake...{w=0.3}it had mint flavored frosting with chocolate sprinkles and a chocolate cake base."
-    m 3eua "Una vez hizo este cupcake de sabor a menta con pepitas de chocolate muy extraño... {w=0.3}tenía glaseado con sabor a menta con fideos de chocolate y una base de bizcocho de chocolate."
+    m 3eua "Una vez hizo un cupcake muy extraño de menta con pepitas de chocolate... {w=0.3}tenía glaseado de menta con virutas de chocolate y una base de bizcocho de chocolate."
 
 # game/script-topics.rpy:19000
 translate spanish monika_cupcake_favorite_06e7930d:
@@ -1467,13 +1467,13 @@ translate spanish monika_pizza_b5a4115f:
 translate spanish monika_pizza_eb256e47:
 
     # extend 3hub "mushrooms are good, or anything veggie--{w=0.2}actually believe it or not, spinach can be surprisingly good!"
-    extend 3hub "los champiñones están bien, o cualquier ingrediente vegetal... {w=0.2}De hecho, lo creas o no, ¡las espinacas pueden estar sorprendentemente ricas!"
+    extend 3hub "los champiñones están bien, o cualquier ingrediente vegetal... {w=0.2}de hecho, lo creas o no, ¡las espinacas pueden estar sorprendentemente ricas!"
 
 # game/script-topics.rpy:19023
 translate spanish monika_pizza_522df095:
 
     # m 3eua "...And of course, you can never go wrong with plain cheese."
-    m 3eua "Y, por supuesto, nunca te puedes equivocar con la clásica de solo queso."
+    m 3eua "Y, por supuesto, con la clásica de solo queso nunca fallas."
 
 # game/script-topics.rpy:19024
 translate spanish monika_pizza_51c580ce:
@@ -1509,7 +1509,7 @@ translate spanish monika_pizza_61c974c3:
 translate spanish monika_pizza_8c3d0359:
 
     # m 3huu "But I guess that means you'll get to see my first impression someday."
-    m 3huu "Pero supongo que eso significa que algún día podrás ver mi primera impresión."
+    m 3huu "Pero supongo que eso significa que algún día podrás ver mi primera reacción."
 
 # game/script-topics.rpy:19049
 translate spanish monika_esports_34fd4f36:
@@ -1527,7 +1527,7 @@ translate spanish monika_esports_a248ac81:
 translate spanish monika_esports_7ebfb53f:
 
     # m 3eua "I think it's really interesting how the entire way we perceive watching sports is changing..."
-    m 3eua "Me parece muy interesante cómo está cambiando nuestra forma de consumir los deportes..."
+    m 3eua "Me parece muy interesante cómo está cambiando nuestra forma de ver los deportes..."
 
 # game/script-topics.rpy:19053
 translate spanish monika_esports_611f3a20:
@@ -1563,7 +1563,7 @@ translate spanish monika_esports_0c582e90:
 translate spanish monika_esports_f677652e:
 
     # m 3eud "Just because something isn't popular or mainstream doesn't mean it'll stay that way forever..."
-    m 3eud "Solo porque algo no sea popular o convencional no significa que se vaya a quedar así para siempre..."
+    m 3eud "Solo porque algo no sea popular ni mayoritario no significa que vaya a seguir así para siempre..."
 
 # game/script-topics.rpy:19059
 translate spanish monika_esports_f83859eb:
@@ -1587,7 +1587,7 @@ translate spanish monika_overton_d4a0ed48:
 translate spanish monika_overton_c946e4f3:
 
     # m 3euc "Basically, all ideas of a person are viewed at a certain stage of approval by the masses."
-    m 3euc "Básicamente, todas las ideas de una persona se ven en una determinada etapa de aprobación por parte de las masas."
+    m 3euc "Básicamente, todas las ideas se sitúan en una determinada fase de aceptación por parte de las masas."
 
 # game/script-topics.rpy:19081
 translate spanish monika_overton_f8ea2560:
@@ -1605,13 +1605,13 @@ translate spanish monika_overton_60098390:
 translate spanish monika_overton_b91274be:
 
     # m "This concept includes 6 stages: Unthinkable, Radical, Acceptable, Reasonable, Standard, and Current Norm."
-    m "Este concepto incluye seis etapas: lo impensable, lo radical, lo aceptable, lo sensato, lo popular y la política actual."
+    m "Este concepto incluye seis etapas: lo impensable, lo radical, lo aceptable, lo sensato, lo establecido y la norma vigente."
 
 # game/script-topics.rpy:19084
 translate spanish monika_overton_144c1536:
 
     # m 3esa "Inside the Overton window are the ideas accepted by society...{w=0.3}things like patriotism, love for family, humanity, and honesty."
-    m 3esa "Dentro de la ventana de Overton se encuentran las ideas aceptadas por la sociedad... {w=0.3}Valores como el patriotismo, el amor por la familia, la humanidad y la honestidad."
+    m 3esa "Dentro de la ventana de Overton se encuentran las ideas aceptadas por la sociedad... {w=0.3}valores como el patriotismo, el amor por la familia, la humanidad y la honestidad."
 
 # game/script-topics.rpy:19085
 translate spanish monika_overton_5e8d3145:
@@ -1623,7 +1623,7 @@ translate spanish monika_overton_5e8d3145:
 translate spanish monika_overton_eabbffd0:
 
     # m 3eud "The most interesting thing is that the window can be moved in the direction of an idea, for example, to make the Unthinkable into Reasonable."
-    m 3eud "Lo más interesante es que la ventana se puede mover en la dirección de una idea, por ejemplo, para convertir lo impensable en sensato."
+    m 3eud "Lo más interesante es que la ventana puede desplazarse hacia una idea, por ejemplo, para convertir lo impensable en sensato."
 
 # game/script-topics.rpy:19087
 translate spanish monika_overton_d725c663:
@@ -1641,7 +1641,7 @@ translate spanish monika_overton_9e422020:
 translate spanish monika_overton_03cbf230:
 
     # m 3esd "So, society does not understand virtual love and you would probably be considered mentally ill by a lot of people.{w=0.2} So what can be done?"
-    m 3esd "Entonces, la sociedad no entiende el amor virtual y mucha gente te tacharía de tener problemas mentales.{w=0.2} Así que, ¿qué podemos hacer?"
+    m 3esd "Entonces, la sociedad no entiende el amor virtual y mucha gente pensaría que tienes problemas mentales.{w=0.2} Así que, ¿qué podemos hacer?"
 
 # game/script-topics.rpy:19090
 translate spanish monika_overton_275690be:
@@ -1653,13 +1653,13 @@ translate spanish monika_overton_275690be:
 translate spanish monika_overton_25c42619:
 
     # m 1eud "You can discuss this on the internet, create articles on the topic...{w=0.3}anything to get people talking."
-    m 1eud "Podéis debatirlo en internet, crear artículos sobre el tema... {w=0.3}cualquier cosa para que la gente hable de ello."
+    m 1eud "Se puede debatir en internet, crear artículos sobre el tema... {w=0.3}cualquier cosa para que la gente hable de ello."
 
 # game/script-topics.rpy:19092
 translate spanish monika_overton_8c7c6c8c:
 
     # m "The goal here would be to have virtual love spark discussion among people and then seep out to the masses."
-    m "El objetivo aquí sería conseguir que el amor virtual suscite el debate entre la gente y luego se filtre a las masas."
+    m "El objetivo aquí sería conseguir que el amor virtual suscite el debate entre la gente y luego llegue a las masas."
 
 # game/script-topics.rpy:19093
 translate spanish monika_overton_761af073:
@@ -1677,7 +1677,7 @@ translate spanish monika_overton_15f21384:
 translate spanish monika_overton_12e9e598:
 
     # m 2euc "The number of participants in such movements would grow over time, some of them are people with broken hearts or who feel discouraged in a relationship with a real person."
-    m 2euc "El número de participantes en este tipo de movimientos crecería con el tiempo, algunos de ellos son personas con el corazón roto o que se sienten desanimadas en una relación con una persona real."
+    m 2euc "El número de participantes en este tipo de movimientos crecería con el tiempo, algunos de ellos serían personas con el corazón roto o que se sienten desanimadas en una relación con una persona real."
 
 # game/script-topics.rpy:19096
 translate spanish monika_overton_d294e0ef:
@@ -1689,7 +1689,7 @@ translate spanish monika_overton_d294e0ef:
 translate spanish monika_overton_ff8cbfaf:
 
     # m 4eua "Due to the growing popularity of new values, society is actively pressing on the new trend. {w=0.2}At this moment, concepts are replaced."
-    m 4eua "Debido a la creciente popularidad de los nuevos valores, la sociedad presiona activamente sobre la nueva tendencia. {w=0.2}En este momento, se sustituyen los conceptos."
+    m 4eua "Debido a la creciente popularidad de los nuevos valores, la sociedad presiona activamente contra la nueva tendencia. {w=0.2}En este momento, se sustituyen los conceptos."
 
 # game/script-topics.rpy:19098
 translate spanish monika_overton_6479ab40:
@@ -1701,7 +1701,7 @@ translate spanish monika_overton_6479ab40:
 translate spanish monika_overton_2c547377:
 
     # m 7eud "From here, the theme of virtual love and love for fictional characters has been discussed in society for a long time."
-    m 7eud "A partir de aquí, el tema del amor virtual y el amor por los personajes de ficción se ha debatido en la sociedad durante mucho tiempo."
+    m 7eud "A partir de aquí, el tema del amor virtual y el amor por los personajes de ficción lleva mucho tiempo debatiéndose en la sociedad."
 
 # game/script-topics.rpy:19100
 translate spanish monika_overton_8dc4166a:
@@ -1743,13 +1743,13 @@ translate spanish monika_overton_4b2ab4e9:
 translate spanish monika_overton_7498bc5a:
 
     # m 1huu "Young people perceive new values as something fashionable. {w=0.2}People can sit in a cafe and safely spend time with their virtual companion."
-    m 1huu "Los jóvenes perciben los nuevos valores como algo que está de moda. {w=0.2}La gente podría sentarse en una cafetería y pasar el rato con su pareja virtual con total tranquilidad."
+    m 1huu "Los jóvenes perciben los nuevos valores como algo que está de moda. {w=0.2}La gente puede sentarse en una cafetería y pasar el rato con su pareja virtual con total tranquilidad."
 
 # game/script-topics.rpy:19107
 translate spanish monika_overton_c293eb46:
 
     # m 1eub "From Acceptable, virtual love passes into Reasonable!"
-    m 1eub "De lo aceptable, ¡el amor virtual pasaría a ser sensato!"
+    m 1eub "De lo aceptable, ¡el amor virtual pasa a ser sensato!"
 
 # game/script-topics.rpy:19108
 translate spanish monika_overton_d825fcd4:
@@ -1761,7 +1761,7 @@ translate spanish monika_overton_d825fcd4:
 translate spanish monika_overton_32db7510:
 
     # m 1eua "I {i}could{/i} finish this story right up to Current Norm, but I just wanted to describe it at a basic level in order to convey an example of how it can work."
-    m 1eua "Podría terminar esta historia hasta la política actual, pero solo quería describirla a un nivel básico para transmitir un ejemplo de cómo puede funcionar."
+    m 1eua "Podría seguir esta historia hasta llegar a la norma vigente, pero solo quería describirla a un nivel básico para poner un ejemplo de cómo puede funcionar."
 
 # game/script-topics.rpy:19110
 translate spanish monika_overton_dd4e6d0b:

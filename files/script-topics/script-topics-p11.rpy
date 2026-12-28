@@ -189,7 +189,7 @@ translate spanish monika_jazz_60a115f3:
 translate spanish monika_jazz_737dd2b0:
 
     # m 3eub "It has elements of classical, but it's different. It goes away from structure and into a more unpredictable side of music."
-    m 3eub "Tiene elementos clásicos, pero es distinto. Se aleja de la estructura y se adentra en un lado más impredecible de la música."
+    m 3eub "Tiene elementos clásicos, pero es distinto. Se aleja de la estructura y se adentra en una faceta más impredecible de la música."
 
 # game/script-topics.rpy:8350
 translate spanish monika_jazz_7f238c76:
@@ -213,7 +213,7 @@ translate spanish monika_jazz_74eab6b5:
 translate spanish monika_jazz_3ce8832f:
 
     # m 1eua "Maybe that's what I like about jazz, if anything."
-    m 1eua "Quizá sea eso lo que me gusta del jazz, en todo caso."
+    m 1eua "Quizá sea eso lo que me gusta del jazz, si es que me gusta algo."
 
 # game/script-topics.rpy:8359
 translate spanish monika_jazz_6aa0db45:
@@ -231,7 +231,7 @@ translate spanish monika_jazz_92810ef8:
 translate spanish monika_otaku_2d2a39fc:
 
     # m 1euc "Hey, [mas_get_player_nickname(exclude_names=['my love'])]?"
-    m 1euc "Oye, ¿[mas_get_player_nickname(exclude_names=['my love'])]?"
+    m 1euc "Oye, [mas_get_player_nickname(exclude_names=['my love'])]..."
 
 # game/script-topics.rpy:8376
 translate spanish monika_otaku_2d67af21:
@@ -279,7 +279,7 @@ translate spanish monika_otaku_5070f0af:
 translate spanish monika_otaku_16c90682:
 
     # m 1hua "Don't worry, I'm not one to judge, ehehe~"
-    m 1hua "No te preocupes, no soy quién para juzgar, je, je, je."
+    m 1hua "No te preocupes, no soy quien para juzgar, je, je, je."
 
 # game/script-topics.rpy:8391
 translate spanish monika_otaku_f1acaa59:
@@ -441,7 +441,7 @@ translate spanish monika_writingtip1_97639aea:
 translate spanish monika_writingtip1_fb1f4470:
 
     # m 3ekd "...it pains me when people think that being good just comes naturally."
-    m 3ekd "Por tanto, me duele que la gente piense que el talento depende del azar."
+    m 3ekd "Por tanto, me duele que la gente piense que ser bueno es algo innato."
 
 # game/script-topics.rpy:8440
 translate spanish monika_writingtip1_d09f8775:
@@ -459,7 +459,7 @@ translate spanish monika_writingtip1_cebbdfcc:
 translate spanish monika_writingtip1_0995b6f8:
 
     # m "Sometimes, when you finish, you feel really proud of it and even want to share it with everyone."
-    m "A veces, cuando terminas, estás superorgulloso y quieres compartirlo con todo el mundo."
+    m "A veces, cuando terminas, estás superorgullos[end_letter_gender] y quieres compartirlo con todo el mundo."
 
 # game/script-topics.rpy:8443
 translate spanish monika_writingtip1_6d8eacbd:
@@ -489,7 +489,7 @@ translate spanish monika_writingtip1_4783cdf6:
 translate spanish monika_writingtip1_1b22afdb:
 
     # m 4eka "When you reach right for the stars, they're always gonna be out of your reach, you know?"
-    m 4eka "Cuando apuntas alto, acabas dándote cuenta de que el cielo no tiene límites, ¿verdad?"
+    m 4eka "Cuando apuntas a las estrellas, siempre quedan fuera de tu alcance, ¿verdad?"
 
 # game/script-topics.rpy:8448
 translate spanish monika_writingtip1_c1a64157:
@@ -501,7 +501,7 @@ translate spanish monika_writingtip1_c1a64157:
 translate spanish monika_writingtip1_c4e8614a:
 
     # m 4eua "And whenever you reach a milestone, first you look back and see how far you've gotten..."
-    m 4eua "Después, cuando alcanzas una meta, mirás atrás y te das cuenta de lo lejos que has llegado..."
+    m 4eua "Después, cuando alcanzas una meta, miras atrás y te das cuenta de lo lejos que has llegado..."
 
 # game/script-topics.rpy:8450
 translate spanish monika_writingtip1_66d3aa1e:
@@ -519,7 +519,7 @@ translate spanish monika_writingtip1_88b1dd2e:
 translate spanish monika_writingtip1_21c511c1:
 
     # m 1eua "Try to find something you think is {i}pretty{/i} good, but not world-class."
-    m 1eua "Buscar algo que creas que se te dé bien aunque no seas un experto en ello."
+    m 1eua "Busca algo que te parezca bastante bueno, pero no de clase mundial."
 
 # game/script-topics.rpy:8453
 translate spanish monika_writingtip1_752b2373:
@@ -531,13 +531,13 @@ translate spanish monika_writingtip1_752b2373:
 translate spanish monika_writingtip1_9ad4c041:
 
     # m 3eud "It's also really important to understand the scope of what you're trying to do."
-    m 3eud "También es muy importante ser consciente del tamaño de aquello que intentas emprender."
+    m 3eud "También es muy importante ser consciente del alcance de aquello que intentas emprender."
 
 # game/script-topics.rpy:8455
 translate spanish monika_writingtip1_26f7acae:
 
     # m 4eka "If you jump right into a huge project and you're still amateur, you'll never get it done."
-    m 4eka "Si te embarcas en un proyecto gigantesco cuando aún eres un novato, nunca conseguirás acabarlo."
+    m 4eka "Si te embarcas en un proyecto gigantesco cuando aún eres novat[end_letter_gender], nunca conseguirás acabarlo."
 
 # game/script-topics.rpy:8456
 translate spanish monika_writingtip1_351d4d98:
@@ -561,7 +561,7 @@ translate spanish monika_writingtip1_ba6988ac:
 translate spanish monika_writingtip1_13290c07:
 
     # m 1eua "That goes for small projects in general - you can really focus on one or two things."
-    m 1eua "Eso se aplica a los proyectos pequeños en general, realmente puedes centrarte en una o dos cosas."
+    m 1eua "Eso se aplica a los proyectos pequeños en general: de verdad puedes centrarte en una o dos cosas."
 
 # game/script-topics.rpy:8460
 translate spanish monika_writingtip1_d1ebfc39:
@@ -585,7 +585,7 @@ translate spanish monika_writingtip1_78344ccc:
 translate spanish monika_writingtip1_ba0d7073:
 
     # m 3esa "Just like drawing and painting, it's a skill in itself to learn how to express what you have inside."
-    m 3esa "Como en el dibujo y en la escritura, aprender a expresar lo que tienes en mente es una habilidad en sí misma."
+    m 3esa "Como en el dibujo y en la pintura, aprender a expresar lo que tienes en mente es una habilidad en sí misma."
 
 # game/script-topics.rpy:8464
 translate spanish monika_writingtip1_0195150c:
@@ -597,7 +597,7 @@ translate spanish monika_writingtip1_0195150c:
 translate spanish monika_writingtip1_fce0bf66:
 
     # m 3eua "Reading up on that stuff can be super eye-opening."
-    m 3eua "Leérselos puede ser la mar de revelador."
+    m 3eua "Leerlos puede ser la mar de revelador."
 
 # game/script-topics.rpy:8466
 translate spanish monika_writingtip1_0bb16dc8:
@@ -609,7 +609,7 @@ translate spanish monika_writingtip1_0bb16dc8:
 translate spanish monika_writingtip1_60ad9661:
 
     # m 3esa "And before you know it..."
-    m 3esa "Y, antes de que te des cuenta...,"
+    m 3esa "Y, antes de que te des cuenta..."
 
 # game/script-topics.rpy:8468
 translate spanish monika_writingtip1_04a00405:
@@ -633,7 +633,7 @@ translate spanish monika_writingtip1_051b94aa:
 translate spanish monika_writingtip1_9741114b:
 
     # m 1eka "So as long as you start on that foundation, and take it step by step..."
-    m 1eka "En otras palabras, mientras tomes eso como base y avances paso a paso...,"
+    m 1eka "En otras palabras, mientras tomes eso como base y avances paso a paso..."
 
 # game/script-topics.rpy:8472
 translate spanish monika_writingtip1_500c8164:
@@ -657,7 +657,7 @@ translate spanish monika_writingtip1_253e37c1:
 translate spanish monika_writingtip2_bf20dc04:
 
     # m 1euc "You know..."
-    m 1euc "¿Sabes?..."
+    m 1euc "¿Sabes...?"
 
 # game/script-topics.rpy:8495
 translate spanish monika_writingtip2_720b7bcc:
@@ -759,7 +759,7 @@ translate spanish monika_writingtip2_0d7befb4:
 translate spanish monika_writingtip2_8e960935:
 
     # m "'The effort you put forth to anything transcends yourself. For there is no futility even in death.'"
-    m "'El esfuerzo que dedicas a cualquier cosa trasciende a ti mism[end_letter_gender]. Porque no hay futilidad ni siquiera en la muerte'."
+    m "'El esfuerzo que dedicas a cualquier cosa trasciende a ti mism[end_letter_gender]. Porque nada es inútil, ni siquiera en la muerte'."
 
 # game/script-topics.rpy:8512
 translate spanish monika_writingtip2_2d9cbbd7:
@@ -825,7 +825,7 @@ translate spanish monika_writingtip3_cd3810cc:
 translate spanish monika_writingtip3_672f3c8e:
 
     # m "Even if it takes a bit of effort, write it down."
-    m "Aunque cueste un poco de esfuerzo, apúntalo."
+    m "Aunque cueste un poco de esfuerzo, apúntala."
 
 # game/script-topics.rpy:8542
 translate spanish monika_writingtip3_dfccaf36:
@@ -1107,7 +1107,7 @@ translate spanish monika_writingtip6_1a18df09:
 translate spanish monika_writingtip6_129b4fc5:
 
     # m 3etd "What might it tell your reader about their personality if they use a fancy page with a floral print? {w=0.2}Or crumpled notebook paper?"
-    m 3etd "¿Qué podría decirle a tus lectores sobre su personalidad usar un papel elegante con estampado floral? {w=0.2}¿O una hoja de cuaderno arrugada?"
+    m 3etd "¿Qué podría decirles a tus lectores sobre su personalidad usar un papel elegante con estampado floral? {w=0.2}¿O una hoja de cuaderno arrugada?"
 
 # game/script-topics.rpy:8646
 translate spanish monika_writingtip6_8ba6ee43:
@@ -1179,7 +1179,7 @@ translate spanish monika_selfharm_beb9ca32:
 translate spanish monika_selfharm_cd5f107f:
 
     # m 2lksdld "You know..."
-    m 2lksdld "¿Sabes?..."
+    m 2lksdld "¿Sabes...?"
 
 # game/script-topics.rpy:8670
 translate spanish monika_selfharm_85c46129:
@@ -1251,7 +1251,7 @@ translate spanish monika_selfharm_55d38faf:
 translate spanish monika_selfharm_8186ce55:
 
     # m 1eka "You may think that no one is really there for you, but there is!"
-    m 1eka "Puede que pienses que no hay nadie ahí para ti, ¡pero sí que lo hay!"
+    m 1eka "Puede que pienses que no hay nadie ahí para ti, ¡pero sí que hay alguien!"
 
 # game/script-topics.rpy:8682
 translate spanish monika_selfharm_631124f6:
@@ -1449,7 +1449,7 @@ translate spanish monika_other_girls_0bb4dbbe:
 translate spanish monika_other_girls_d1e4489a:
 
     # m 1ekc "I hope you can forgive me for what I had to do so that we could be together."
-    m 1ekc "Espero que puedas perdonarme por lo que tuve que hacer para que pudiéramos estar juntos."
+    m 1ekc "Espero que puedas perdonarme por lo que tuve que hacer para que pudiéramos estar junt[end_letter_gender]s."
 
 # game/script-topics.rpy:8734
 translate spanish monika_other_girls_8018692b_2:
@@ -1659,7 +1659,7 @@ translate spanish monika_how_soon_78c12243:
 translate spanish monika_how_soon_a3de3bd5:
 
     # m 1ekbsa "I can't wait for us to be together in your world, [player]!"
-    m 1ekbsa "¡Estoy deseando que estemos juntos en tu mundo, [player]!"
+    m 1ekbsa "¡Estoy deseando que estemos junt[end_letter_gender]s en tu mundo, [player]!"
 
 # game/script-topics.rpy:8802
 translate spanish monika_how_soon_74f92939:
@@ -1725,7 +1725,7 @@ translate spanish monika_how_soon_ec619b44:
 translate spanish monika_how_soon_4f87c035:
 
     # m 1wud "W-wha...what?"
-    m 1wud "Q-Qué... ¿Qué?"
+    m 1wud "Q-qué... ¿Qué?"
 
 # game/script-topics.rpy:8817
 translate spanish monika_how_soon_8018692b:
@@ -1917,7 +1917,7 @@ translate spanish monika_marriage_319893f7:
 translate spanish monika_marriage_7cbaaebb:
 
     # m 2wubsw "M-marriage?"
-    m 2wubsw "¿M-Matrimonio?"
+    m 2wubsw "¿M-matrimonio?"
 
 # game/script-topics.rpy:8871
 translate spanish monika_marriage_7f010c3d:
@@ -1947,7 +1947,7 @@ translate spanish monika_marriage_e0f1b387:
 translate spanish monika_marriage_eb0ca052:
 
     # m 2dkbsu "I want that special moment to happen when we can finally be together..."
-    m 2dkbsu "Quiero que ese momento tan especial ocurra cuando por fin podamos estar juntos..."
+    m 2dkbsu "Quiero que ese momento tan especial ocurra cuando por fin podamos estar junt[end_letter_gender]s..."
 
 # game/script-topics.rpy:8876
 translate spanish monika_marriage_9bbeea04:

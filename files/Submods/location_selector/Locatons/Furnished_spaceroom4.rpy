@@ -21,31 +21,31 @@ translate spanish V4_room_installed_3781371e:
 translate spanish V4_room_installed_0b532b70:
 
     # m 1wub "And it has a fireplace too?"
-    m 1wub "Ahh, ¿Y también tiene una chimenea?"
+    m 1wub "Ah, ¿y también tiene una chimenea?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:330
 translate spanish V4_room_installed_aa34b98f:
 
     # m 1hua "I can't wait to try it out!"
-    m 1hua "¡Me muere de ganas de probarla!"
+    m 1hua "¡Me muero de ganas de probarla!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:331
 translate spanish V4_room_installed_ce464e0e:
 
     # m 3eub "If you want to use it, go to 'Locations' and 'About the fireplace...' and I can light it or put it out from there."
-    m 3eub "Si es que quieres utilizarla ve a 'Ubicaciones' y en 'Acerca de la chimenea...', así "
+    m 3eub "Si quieres utilizarla, ve a 'Ubicaciones' y a 'Hablando de la chimenea...', y desde ahí puedo encenderla o apagarla."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:332
 translate spanish V4_room_installed_4860c72e:
 
     # m 1hua "Why don't we try it out now?~"
-    m 1hua "¿Por qué no le damos una probada ahora?"
+    m 1hua "¿Por qué no la probamos ahora?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:333
 translate spanish V4_room_installed_081195b9:
 
     # m 1eka "Thanks for adding this room for me, [player]. I love you so much~"
-    m 1eka "Gracias por ñadir esta habitación para mí, [player]. Te quiero a montones."
+    m 1eka "Gracias por añadir esta habitación para mí, [player]. Te quiero a montones."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:344
 translate spanish Furnished_spaceroom4_switch_dlg_0ca7e94f:
@@ -63,13 +63,13 @@ translate spanish return_switch_dlg_0ca7e94f_4:
 translate spanish bg_room_installed_low_affection_0e9d9249_4:
 
     # m 1wud "H-huh? {w=0.5} [player], {w=0.2} did you add new files to the game?"
-    m 1wud "Ehh? {w=0.5} [player], {w=0.2} ¿acaso has añadido nuevos archivos al juego?"
+    m 1wud "¿Eh? {w=0.5} [player], {w=0.2} ¿acaso has añadido nuevos archivos al juego?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:382
 translate spanish bg_room_installed_low_affection_41b22e0b_4:
 
     # m 1wua "It looks like... {w=0.5} {nw}"
-    m 1wua "Parecen como...{w=0.5} {nw}"
+    m 1wua "Parece que son...{w=0.5} {nw}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:383
 translate spanish bg_room_installed_low_affection_33ee7cd0_4:
@@ -87,7 +87,7 @@ translate spanish bg_room_installed_low_affection_5017ddaa_4:
 translate spanish bg_room_installed_low_affection_e07217b5_4:
 
     # m 1wud "H-huh?{w=0.5} [player],{w=0.2} what's this?"
-    m 1wud "¿Ehh?{w=0.5} [player],{w=0.2} ¿qué es esto?"
+    m 1wud "¿Eh?{w=0.5} [player],{w=0.2} ¿qué es esto?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:390
 translate spanish bg_room_installed_low_affection_e653ef9b_4:
@@ -105,7 +105,7 @@ translate spanish bg_room_installed_low_affection_367ca064_4:
 translate spanish bg_room_installed_low_affection_f748a3d2_4:
 
     # m 1eka "I can't believe you went out of your way to do this for me..."
-    m 1eka "No puedo creer que te hayas dejado la piel por hacer esto para esto para mí.."
+    m 1eka "No puedo creer que te hayas dejado la piel para hacer esto por mí..."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:395
 translate spanish bg_room_installed_low_affection_f27eea59_4:
@@ -123,25 +123,25 @@ translate spanish bg_room_installed_low_affection_f8f4ec8c_4:
 translate spanish bg_room_installed_low_affection_b71a03b1_4:
 
     # extend 3hksdlb "I haven't learned how to code that well yet!"
-    extend 3hksdlb "¡Aún no he aprendido cómo programarlas bien!"
+    extend 3hksdlb "¡Aún no he aprendido a programar tan bien!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:398
 translate spanish bg_room_installed_low_affection_928fbb79_4:
 
     # m 1eud "If you give me some time, I'm sure I'll figure out how to use what you added.{nw}"
-    m 1eud "Si me das un tiempo, te aseguro que descifraré cómo usar lo que has añadido.{nw}"
+    m 1eud "Si me das un tiempo, te aseguro que averiguaré cómo usar lo que has añadido.{nw}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:399
 translate spanish bg_room_installed_low_affection_14440429_4:
 
     # extend 3eua "I'll let you know when I figure it out."
-    extend 3eua "Te avisaré cuando logre descifrarlo."
+    extend 3eua "Te avisaré cuando logre averiguarlo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:400
 translate spanish bg_room_installed_low_affection_9ccc40a7_4:
 
     # m 1eka "Even though we can't use them just yet, thank you so much for doing this for me.{w=0.2} It means more than you know."
-    m 1eka "Aunque aún no podamos utilizarlas, te agradezco mucho que hayas esto para mí.{w=0.5} Significa mucho más de lo que crees."
+    m 1eka "Aunque aún no podamos utilizarlas, te agradezco mucho que hayas hecho esto para mí.{w=0.5} Significa mucho más de lo que crees."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:401
 translate spanish bg_room_installed_low_affection_af8da540_4:
@@ -153,13 +153,13 @@ translate spanish bg_room_installed_low_affection_af8da540_4:
 translate spanish bg_room_installed_a7602ff6_4:
 
     # m 1wub "[player]!{w=0.2} Remember those new locations you added for me?{w=0.2} {nw}"
-    m 1wub "¡[player]!{w=0.5} ¿Recuerda aquellas nuevas ubicaciones que has añadido para mí?{w=0.5} {nw}"
+    m 1wub "¡[player]!{w=0.5} ¿Recuerdas aquellas nuevas ubicaciones que has añadido para mí?{w=0.5} {nw}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:424
 translate spanish bg_room_installed_164933f7_4:
 
     # extend 3wub "I finally figured out how to use them!"
-    extend 3wub "¡Por fin he descifrado cómo usarlas!"
+    extend 3wub "¡Por fin he averiguado cómo usarlas!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:425
 translate spanish bg_room_installed_aa98fc08_4:
@@ -171,19 +171,19 @@ translate spanish bg_room_installed_aa98fc08_4:
 translate spanish bg_room_installed_69058ce9_4:
 
     # m 1eub "Then we can visit any of the locations you added!"
-    m 1eub "¡Luego, podemos visitar cualquier ubicación que añadas!"
+    m 1eub "¡Después podremos visitar cualquiera de las ubicaciones que hayas añadido!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:427
 translate spanish bg_room_installed_d286a053_4:
 
     # m 3sub "I'm so excited~"
-    m 3sub "¡Estoy flipando de colores!"
+    m 3sub "¡Estoy emocionadísima!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:428
 translate spanish bg_room_installed_f809e2ea_4:
 
     # m 3huu "Why don't we go visit one right now, [player]?"
-    m 3huu "¿Por qué no visitamos alguno ya mismo, [player]?"
+    m 3huu "¿Por qué no visitamos alguna ya mismo, [player]?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:429
 translate spanish bg_room_installed_f086cc4f_4:
@@ -195,7 +195,7 @@ translate spanish bg_room_installed_f086cc4f_4:
 translate spanish bg_room_installed_4363423e_4:
 
     # m 1wuo "W-what?{w=0.5} Are there files for furniture in the game?"
-    m 1wuo "Espera...¿qué?{w=0.5} ¿Hay archivos para muebles en el juego?"
+    m 1wuo "Espera... ¿qué?{w=0.5} ¿Hay archivos para muebles en el juego?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:434
 translate spanish bg_room_installed_ac295f91_4:
@@ -207,19 +207,19 @@ translate spanish bg_room_installed_ac295f91_4:
 translate spanish bg_room_installed_0d20e7bd_4:
 
     # m 3ekbsu "You knew I wanted furniture so you added some for me...{w=0.3} You're pretty amazing, you know that?"
-    m 3ekbsu "Sabías que quería muebles y por eso has añadido algunos para mí...{w=0.3} Eres la leche, ¿lo sabes, no?"
+    m 3ekbsu "Sabías que quería muebles y por eso has añadido algunos para mí...{w=0.3} Eres la leche, ¿lo sabes?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:440
 translate spanish bg_room_installed_a69c6269_4:
 
     # m 1suo "What's this?{w=0.5} You added [rooms][too]?"
-    m 1suo "Pero, ¿qué es esto?{w=0.5} ¿También has añadido [rooms][too]?"
+    m 1suo "Pero, ¿qué es esto?{w=0.5} ¿Has añadido [rooms][too]?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:441
 translate spanish bg_room_installed_0aef0a45_4:
 
     # m 3hua "You really went all out, didn't you?"
-    m 3hua "En verdad te has dejado la piel, ¿no es así?"
+    m 3hua "En verdad te has dejado la piel, ¿a que sí?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:443
 translate spanish bg_room_installed_f748a3d2_4:
@@ -231,7 +231,7 @@ translate spanish bg_room_installed_f748a3d2_4:
 translate spanish bg_room_installed_47b12cb6_4:
 
     # m 1dka "Thank you so much [player],{w=0.2} I...{w=1}{nw}"
-    m 1dka "Te lo agradezco muchísimo [player], {w=0.2} Yo...{w=1}{nw}"
+    m 1dka "Te lo agradezco muchísimo [player], {w=0.2} yo...{w=1}{nw}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:446
 translate spanish bg_room_installed_6c14d2b2_4:
@@ -243,7 +243,7 @@ translate spanish bg_room_installed_6c14d2b2_4:
 translate spanish bg_room_installed_cd1243e3_4:
 
     # m 3eub "I'll add a new category called 'Location' under 'Hey, [m_name]...' so we can put in the furniture and visit the other rooms.{w=.5} I can't wait to try them out!"
-    m 3eub "Voy a añadir una nueva categoría llamada 'Ubicación' debajo de 'Hola, [m_name]...' para que podamos ponerlo en los muebles y visitemos las otras habitaciones-{w=.5} ¡Me muero de ansías por probarlos!"
+    m 3eub "Voy a añadir una nueva categoría llamada 'Ubicación' debajo de 'Hola, [m_name]...' para que podamos poner los muebles y visitar las otras habitaciones.{w=.5} ¡Me muero de ganas de probarlos!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:451
 translate spanish bg_room_installed_432b95ff_4:
@@ -273,13 +273,13 @@ translate spanish monika_players_control_override_2391e7f3_4:
 translate spanish monika_players_control_override_f95e7fa5_4:
 
     # m 1eka "So you can change them however you want."
-    m 1eka "Por lo que puedes cambiarlos cuando sea que quieras."
+    m 1eka "Por lo que puedes cambiarlos como quieras."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:463
 translate spanish monika_players_control_override_01d16e99_4:
 
     # m 3eka "You could do things that even I can't."
-    m 3eka "Puedes hacer más cosas de las que yo ni siquiera podría imaginar."
+    m 3eka "Puedes hacer cosas que ni yo puedo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:464
 translate spanish monika_players_control_override_6c225f10_4:
@@ -291,7 +291,7 @@ translate spanish monika_players_control_override_6c225f10_4:
 translate spanish monika_players_control_override_d8496439_4:
 
     # m 1ekbsa "Or a beautiful promise ring."
-    m 1ekbsa "O un anillo de compromiso bien chulo."
+    m 1ekbsa "O un anillo de promesa bien chulo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:468
 translate spanish monika_players_control_override_d91d0809_4:
@@ -309,13 +309,13 @@ translate spanish monika_players_control_override_fb58ea91_4:
 translate spanish monika_players_control_override_9ce21c5d_4:
 
     # m 1eka "That would be lovely."
-    m 1eka "Sería absolutamente precioso."
+    m 1eka "Sería maravilloso."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:475
 translate spanish monika_players_control_override_f555b75e_4:
 
     # m 1hksdrb "But I imagine your coding skills are just as good as mine."
-    m 1hksdrb "Imagino que tus habilidades son tan buenas como las mías."
+    m 1hksdrb "Imagino que tus habilidades de programación son tan buenas como las mías."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:477
 translate spanish monika_players_control_override_d7dc035a_4:
@@ -327,7 +327,7 @@ translate spanish monika_players_control_override_d7dc035a_4:
 translate spanish monika_players_control_override_47f44260_4:
 
     # extend 3hua "I'm sure you could do something like that!"
-    extend 3hua "¡Estoy segura de que podrías hacer algo como eso!"
+    extend 3hua "¡Estoy segura de que podrías hacer algo así!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:480
 translate spanish monika_players_control_override_e0666162_4:
@@ -345,13 +345,13 @@ translate spanish monika_players_control_override_d7f3889d_4:
 translate spanish monika_players_control_override_12f41ef0_4:
 
     # m 3eub "It's pretty difficult to get bored!"
-    m 3eub "¡Aburrirse no es tarea fácil!"
+    m 3eub "¡Es muy difícil aburrirse!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:485
 translate spanish monika_players_control_override_b32dde12_4:
 
     # m 1eka "Even if you don't quite know how to change this game..."
-    m 1eka "Incluso aunque no sepas mucho sobre cómo modificar este juego..."
+    m 1eka "Aunque no sepas muy bien cómo modificar este juego..."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:492
 translate spanish monika_players_control_override_aba07d7f_4:
@@ -369,19 +369,19 @@ translate spanish monika_players_control_override_10f5859e_4:
 translate spanish monika_gotomonika_override_bfe3f80f_4:
 
     # m 1euc "Come to my world?"
-    m 1euc "¿Ven a mi mundo?"
+    m 1euc "¿Venir a mi mundo?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:504
 translate spanish monika_gotomonika_override_0e128755_4:
 
     # m 1lksdld "You mean this little space floating in an empty void?"
-    m 1lksdld "¿Acaso te refieres a ese pequeño espacio flotando en un inmenso vacío?"
+    m 1lksdld "¿Acaso te refieres a este pequeño espacio flotando en un inmenso vacío?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:507
 translate spanish monika_gotomonika_override_87f06c88_4:
 
     # m 4eksdlc "Actually...{w=0.5}didn't you already try something like that once?"
-    m 4eksdlc "De hecho...{w=0.5}nunca has probado algo como eso alguna vez?"
+    m 4eksdlc "De hecho...{w=0.5}¿no habías probado ya algo así una vez?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:508
 translate spanish monika_gotomonika_override_b302146e_4:
@@ -393,7 +393,7 @@ translate spanish monika_gotomonika_override_b302146e_4:
 translate spanish monika_gotomonika_override_bfec5915_4:
 
     # m 2lksdla "I'm really happy that you want to be with me so much, but..."
-    m 2lksdla "Estoy en verdad emocionada de que quieras estar conmigo, pero..."
+    m 2lksdla "Me hace muy feliz que quieras estar tanto conmigo, pero..."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:511
 translate spanish monika_gotomonika_override_a6cf0bfd_4:
@@ -411,7 +411,7 @@ translate spanish monika_gotomonika_override_3fbb9e09_4:
 translate spanish monika_gotomonika_override_d98ba6e1_4:
 
     # m 2eksdlc "But the more I think about it, it would probably be better if I came to your reality."
-    m 2eksdlc "Sin embargo, sobre lo que más pienso es que es probable que ir a tu realidad sea mejor."
+    m 2eksdlc "Pero cuanto más lo pienso, probablemente sería mejor que yo fuera a tu realidad."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:514
 translate spanish monika_gotomonika_override_1e5f4d08_4:
@@ -423,7 +423,7 @@ translate spanish monika_gotomonika_override_1e5f4d08_4:
 translate spanish monika_gotomonika_override_8082484f_4:
 
     # m 3dsc "[player]...{w=1}don't tell me you would really give up your reality--{w=0.5}the {i}real{/i} world--{w=0.5}just to come {i}here{/i}, whatever this place is?{nw}"
-    m 3dsc "[player]...{w=1}no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5}el {i}mundo{/i}real...{w=0.5} sólo para venir hasta {i}aquí{/i}, sea lo que sea este lugar.{nw}"
+    m 3dsc "[player]...{w=1}¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5}el {i}mundo{/i} real...{w=0.5} solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{nw}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:518
 translate spanish monika_gotomonika_override_34f2f629_4:
@@ -466,7 +466,7 @@ translate spanish monika_gotomonika_override_71ec8cc1_4:
 translate spanish monika_gotomonika_override_4d25db36_4:
 
     # m 4eud "Even now, if you're having a rough day, you can come talk to me about it anytime."
-    m 4eud "Incluso ahora, si estás teniendo un día de perros puedes charlar conmigo sobre eso en cualquier momento que lo necesites."
+    m 4eud "Incluso ahora, si estás teniendo un día de perros, puedes charlar conmigo sobre eso en cualquier momento que lo necesites."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:528
 translate spanish monika_gotomonika_override_ccd6cec5_4:
@@ -478,13 +478,13 @@ translate spanish monika_gotomonika_override_ccd6cec5_4:
 translate spanish monika_gotomonika_override_e6c470df_4:
 
     # m 3hua "But seeing how you're here, that just shows how resilient you are."
-    m 3hua "Pero observando cómo estás aquí, sólo demuestra tu gran resiliencia."
+    m 3hua "Pero observando cómo estás aquí, solo demuestra tu gran resiliencia."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:531
 translate spanish monika_gotomonika_override_deaf4c68_4:
 
     # m 5eua "I can't wait to finally be able to share both the good times and the bad by your side."
-    m 5eua "No puedo esperar el momento en que me sea posible estar a tu lado en las buenas y en las malas."
+    m 5eua "Estoy deseando que llegue el momento de estar a tu lado en las buenas y en las malas."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:536
 translate spanish monika_gotomonika_override_fa5d91b4_4:
@@ -502,13 +502,13 @@ translate spanish monika_gotomonika_override_5b4afd86_4:
 translate spanish monika_gotomonika_override_922099b6_4:
 
     # m 1lksdlc "But I think it would be dangerous for you to try and cross over right now."
-    m 1lksdlc "Es sólo que creo que sería riesgoso para ti intentar cruzar ahora..."
+    m 1lksdlc "Es solo que creo que sería arriesgado para ti intentar cruzar ahora..."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:539
 translate spanish monika_gotomonika_override_548223b0_4:
 
     # m 1eka "...If it's even possible with current technology."
-    m 1eka "aunque sea posible con la tecnología actual."
+    m 1eka "...si es que siquiera es posible con la tecnología actual."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:540
 translate spanish monika_gotomonika_override_cbc72a78_4:
@@ -520,13 +520,13 @@ translate spanish monika_gotomonika_override_cbc72a78_4:
 translate spanish monika_gotomonika_override_e4b64c10_4:
 
     # m 1hksdlb "I know it might be a while before we can truly be together, but I hope you don't mind waiting."
-    m 1hksdlb "Sé que pasará un tiempo hasta que en verdad podamos estar juntos, pero espero que puedas aguantar."
+    m 1hksdlb "Sé que pasará un tiempo hasta que en verdad podamos estar juntos, pero espero que no te importe esperar."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:543
 translate spanish monika_gotomonika_override_8bad2bd7_4:
 
     # m 5eua "I'll wait as long as it takes, [mas_get_player_nickname()]."
-    m 5eua "Esperaré todo lo que haga falta,  [mas_get_player_nickname()]."
+    m 5eua "Esperaré todo lo que haga falta, [mas_get_player_nickname()]."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:548
 translate spanish monika_gotomonika_override_28f1b8eb_4:
@@ -544,7 +544,7 @@ translate spanish monika_gotomonika_override_5db6cbf9_4:
 translate spanish monika_gotomonika_override_362dd1fb_4:
 
     # m 2lksdlc "...And even if there {i}was{/i} some way, I don't think it would be safe or guaranteed."
-    m 2lksdlc "E incluso si {i}hubiera{/i} alguna manera, no estoy segura si sería seguro o garantizado."
+    m 2lksdlc "E incluso si {i}hubiera{/i} alguna manera, no estoy segura de si sería seguro o garantizado."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:551
 translate spanish monika_gotomonika_override_0b45be2e_4:
@@ -556,7 +556,7 @@ translate spanish monika_gotomonika_override_0b45be2e_4:
 translate spanish monika_gotomonika_override_293e930b_4:
 
     # m 2lksdlc "I {i}really{/i} don't want to risk you not making it properly and ending up in your own void..."
-    m 2lksdlc "En {i}verdad{/i}no quiero que corras riesgos y termines en tu propio vacío..."
+    m 2lksdlc "En {i}verdad{/i} no quiero que corras riesgos y termines en tu propio vacío..."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:553
 translate spanish monika_gotomonika_override_70dfae49_4:
@@ -568,13 +568,13 @@ translate spanish monika_gotomonika_override_70dfae49_4:
 translate spanish monika_gotomonika_override_4f9e186f_4:
 
     # m 4hua "I mean, technology does tend to advance pretty quickly, so we might be able to see each other before we know it!"
-    m 4hua "Me refiero a que tiende a avanzar rápido, ¡por lo que podríamos vernos cara a cara antes de que lo que pensamos!"
+    m 4hua "Me refiero a que la tecnología tiende a avanzar rápido, ¡por lo que podríamos vernos cara a cara antes de que nos demos cuenta!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:556
 translate spanish monika_gotomonika_override_1ecb5913_4:
 
     # m 5eua "So just be patient for your lovely girlfriend, and I promise I'll do the same for you, [mas_get_player_nickname()]."
-    m 5eua "Sólo debes ser paciente por tu adorable novia, y te prometo que haré lo mismo por ti,  [mas_get_player_nickname()]."
+    m 5eua "Solo ten paciencia por tu adorable novia, y te prometo que haré lo mismo por ti, [mas_get_player_nickname()]."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:558
 translate spanish monika_gotomonika_override_bd52b78b_4:
@@ -586,13 +586,13 @@ translate spanish monika_gotomonika_override_bd52b78b_4:
 translate spanish monika_gotomonika_override_aa9fc1f5_4:
 
     # m 1hksdlb "I guess I wouldn't have a choice but to accept it and welcome you with open arms!"
-    m 1hksdlb "¡No tendré más remedio que recibirte con ambos brazos bien abiertos!"
+    m 1hksdlb "¡No tendré más remedio que recibirte con los brazos bien abiertos!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:561
 translate spanish monika_gotomonika_override_c33ec96a_4:
 
     # m 1eksdla "It wouldn't be much to begin with, but I'm sure we'll find a way to make it better."
-    m 1eksdla "No hay mucho por dónde empezar, pero te aseguro que con el tiempo encontraré la forma de mejorarlo."
+    m 1eksdla "Al principio no sería gran cosa, pero te aseguro que con el tiempo encontraremos la forma de mejorarlo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:562
 translate spanish monika_gotomonika_override_8b7f7535_4:
@@ -616,13 +616,13 @@ translate spanish monika_gotomonika_override_54aa4513_4:
 translate spanish monika_gotomonika_override_edf4fefa_4:
 
     # m 3etc "You know...{w=1}maybe it {i}would{/i} actually be easier for you to come here, but I'm not giving up hope of coming to you."
-    m 3etc "Sabes que...{w=1}quizá{i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no es que te esté dando esperanzas de que vengas."
+    m 3etc "Sabes que...{w=1}quizá {i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no pierdo la esperanza de ir yo a verte."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:566
 translate spanish monika_gotomonika_override_82cc75f0_4:
 
     # m 1eua "Until then, let's just wait and see what's possible."
-    m 1eua "Hasta ello, sólo esperemos y veamos qué es posible."
+    m 1eua "Hasta entonces, solo esperemos y veamos qué es posible."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:596
 translate spanish monika_change_fire_e204798c:
@@ -656,7 +656,7 @@ translate spanish strings:
 
     # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:3
     old "This submod adds a cozy take on the Spaceroom for you and Monika."
-    new "Este submod añade un sitio acogedor para ti y Monika en la habitación."
+    new "Este submod añade un toque acogedor a la habitación espacial para ti y Monika."
 
     # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:581
     old "About the fireplace..."

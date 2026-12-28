@@ -21,7 +21,7 @@ translate spanish bg_room_installed_low_affection_0e9d9249:
 translate spanish bg_room_installed_low_affection_41b22e0b:
 
     # m 1wua "It looks like... {w=0.5} {nw}"
-    m 1wua "Esto se ve como... {w=0.5} {nw}"
+    m 1wua "Parece que son... {w=0.5} {nw}"
 
 # game/Submods/location_selector/Locatons/Den.rpy:307
 translate spanish bg_room_installed_low_affection_33ee7cd0:
@@ -33,13 +33,13 @@ translate spanish bg_room_installed_low_affection_33ee7cd0:
 translate spanish bg_room_installed_low_affection_5017ddaa:
 
     # m 1eku "[player], you did this for me? {w=0.5} You're so sweet, you know that?"
-    m 1eku "[player], ¿lo has hecho para mí? {w=0.5} Eres tan mon[end_letter_gender], lo sabes, ¿no es así?"
+    m 1eku "[player], ¿lo has hecho para mí? {w=0.5} Eres tan mon[end_letter_gender], ¿sabes?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:313
 translate spanish bg_room_installed_low_affection_e07217b5:
 
     # m 1wud "H-huh?{w=0.5} [player],{w=0.2} what's this?"
-    m 1wud "¿Emm, {w=0.5} [player],{w=0.5} qué es esto?"
+    m 1wud "¿Emm? {w=0.5} [player],{w=0.5} ¿qué es esto?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:314
 translate spanish bg_room_installed_low_affection_e653ef9b:
@@ -69,25 +69,25 @@ translate spanish bg_room_installed_low_affection_f27eea59:
 translate spanish bg_room_installed_low_affection_f8f4ec8c:
 
     # m 3rksdla "But...{w=0.3}I kinda don't know how to use them.{w=0.5} {nw}"
-    m 3rksdla "Pero...{w=0.5} creo que no sé cómo usarlas.{w=0.5} {nw}"
+    m 3rksdla "Pero...{w=0.5} no sé muy bien cómo usarlas.{w=0.5} {nw}"
 
 # game/Submods/location_selector/Locatons/Den.rpy:321
 translate spanish bg_room_installed_low_affection_b71a03b1:
 
     # extend 3hksdlb "I haven't learned how to code that well yet!"
-    extend 3hksdlb "¡Aún no he aprendido cómo programarlas bien!"
+    extend 3hksdlb "¡Todavía no sé programar tan bien!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:322
 translate spanish bg_room_installed_low_affection_928fbb79:
 
     # m 1eud "If you give me some time, I'm sure I'll figure out how to use what you added.{nw}"
-    m 1eud "Si me das un tiempo, te aseguro que descifraré cómo usar lo que has añadido.{nw}"
+    m 1eud "Si me das algo de tiempo, seguro que averiguo cómo usar lo que has añadido.{nw}"
 
 # game/Submods/location_selector/Locatons/Den.rpy:323
 translate spanish bg_room_installed_low_affection_14440429:
 
     # extend 3eua "I'll let you know when I figure it out."
-    extend 3eua "Te avisaré cuando logre descifrarlo."
+    extend 3eua "Te avisaré cuando lo averigüe."
 
 # game/Submods/location_selector/Locatons/Den.rpy:324
 translate spanish bg_room_installed_low_affection_9ccc40a7:
@@ -111,7 +111,7 @@ translate spanish bg_room_installed_a7602ff6:
 translate spanish bg_room_installed_164933f7:
 
     # extend 3wub "I finally figured out how to use them!"
-    extend 3wub "¡Por fin he descifrado cómo usarlas!"
+    extend 3wub "¡Por fin he averiguado cómo usarlas!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:349
 translate spanish bg_room_installed_aa98fc08:
@@ -123,19 +123,19 @@ translate spanish bg_room_installed_aa98fc08:
 translate spanish bg_room_installed_69058ce9:
 
     # m 1eub "Then we can visit any of the locations you added!"
-    m 1eub "¡Luego, podemos visitar cualquier ubicación que añadas!"
+    m 1eub "¡Entonces podremos visitar cualquiera de las ubicaciones que hayas añadido!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:351
 translate spanish bg_room_installed_d286a053:
 
     # m 3sub "I'm so excited~"
-    m 3sub "¡Estoy flipando de colores!"
+    m 3sub "¡Qué ilusión me hace!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:352
 translate spanish bg_room_installed_f809e2ea:
 
     # m 3huu "Why don't we go visit one right now, [player]?"
-    m 3huu "¿Por qué no visitamos alguno ya mismo, [player]?"
+    m 3huu "¿Por qué no visitamos alguna ya mismo, [player]?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:353
 translate spanish bg_room_installed_f086cc4f:
@@ -147,7 +147,7 @@ translate spanish bg_room_installed_f086cc4f:
 translate spanish bg_room_installed_4363423e:
 
     # m 1wuo "W-what?{w=0.5} Are there files for furniture in the game?"
-    m 1wuo "Espera...¿qué?{w=0.5} ¿Hay archivos para muebles en el juego?"
+    m 1wuo "Espera... ¿qué?{w=0.5} ¿Hay archivos de muebles en el juego?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:358
 translate spanish bg_room_installed_ac295f91:
@@ -159,13 +159,13 @@ translate spanish bg_room_installed_ac295f91:
 translate spanish bg_room_installed_0d20e7bd:
 
     # m 3ekbsu "You knew I wanted furniture so you added some for me...{w=0.3} You're pretty amazing, you know that?"
-    m 3ekbsu "Sabías que quería muebles y por eso has añadido algunos para mí...{w=0.3} Eres la leche, ¿lo sabes, no?"
+    m 3ekbsu "Sabías que quería muebles y por eso has añadido algunos para mí...{w=0.3} Eres la leche, ¿sabes?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:364
 translate spanish bg_room_installed_a69c6269:
 
     # m 1suo "What's this?{w=0.5} You added [rooms][too]?"
-    m 1suo "Pero, ¿qué es esto?{w=0.5} Has añadido [rooms][too]"
+    m 1suo "Pero, ¿qué es esto?{w=0.5} ¿Has añadido [rooms][too]?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:365
 translate spanish bg_room_installed_0aef0a45:
@@ -183,7 +183,7 @@ translate spanish bg_room_installed_f748a3d2:
 translate spanish bg_room_installed_47b12cb6:
 
     # m 1dka "Thank you so much [player],{w=0.2} I...{w=1}{nw}"
-    m 1dka "Te lo agradezco muchísimo [player], {w=0.2} Yo...{w=1}{nw}"
+    m 1dka "Te lo agradezco muchísimo, [player], {w=0.2} Yo...{w=1}{nw}"
 
 # game/Submods/location_selector/Locatons/Den.rpy:370
 translate spanish bg_room_installed_6c14d2b2:
@@ -195,7 +195,7 @@ translate spanish bg_room_installed_6c14d2b2:
 translate spanish bg_room_installed_cd1243e3:
 
     # m 3eub "I'll add a new category called 'Location' under 'Hey, [m_name]...' so we can put in the furniture and visit the other rooms.{w=.5} I can't wait to try them out!"
-    m 3eub "Voy a añadir una nueva categoría llamada 'Ubicación' debajo de 'Hola, [m_name]...' para que podamos ponerlo en los muebles y visitemos las otras habitaciones-{w=.5} ¡Me muero de ansías por probarlos!"
+    m 3eub "Voy a añadir una nueva categoría llamada 'Ubicación' debajo de 'Hola, [m_name]...' para que podamos poner los muebles y visitar las otras habitaciones.{w=.5} ¡Me muero de ganas de probarlo todo!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:375
 translate spanish bg_room_installed_432b95ff:
@@ -207,7 +207,7 @@ translate spanish bg_room_installed_432b95ff:
 translate spanish bg_room_installed_fef8e609:
 
     # extend 7hubfb "this will make it feel a bit more like a home here,{w=0.2} with you~"
-    extend 7hubfb "esto ayudará a que se sienta más como un hogar, {w=0.2} aquí contigo."
+    extend 7hubfb "esto ayudará a que se sienta más como un hogar {w=0.2} aquí contigo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:384
 translate spanish monika_players_control_override_246928b0:
@@ -225,25 +225,25 @@ translate spanish monika_players_control_override_2391e7f3:
 translate spanish monika_players_control_override_f95e7fa5:
 
     # m 1eka "So you can change them however you want."
-    m 1eka "Por lo que puedes cambiarlos cuando sea que quieras."
+    m 1eka "Así que puedes cambiarlos como quieras."
 
 # game/Submods/location_selector/Locatons/Den.rpy:387
 translate spanish monika_players_control_override_01d16e99:
 
     # m 3eka "You could do things that even I can't."
-    m 3eka "Puedes hacer más cosas de las que yo ni siquiera podría imaginar."
+    m 3eka "Podrías hacer cosas que ni yo puedo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:388
 translate spanish monika_players_control_override_6c225f10:
 
     # m 4eub "Like changing how the game works entirely. From a visual novel, to the peaceful playground we have now."
-    m 4eub "Tal como cambiar completamente la manera en la que funciona el juego. Desde una novela visual a este tranquilo patio de juegos que tenemos ahora."
+    m 4eub "Como cambiar por completo cómo funciona el juego: de novela visual a este tranquilo patio de juegos que tenemos ahora."
 
 # game/Submods/location_selector/Locatons/Den.rpy:391
 translate spanish monika_players_control_override_d8496439:
 
     # m 1ekbsa "Or a beautiful promise ring."
-    m 1ekbsa "O un anillo de compromiso bien chulo."
+    m 1ekbsa "O un bonito anillo de promesa."
 
 # game/Submods/location_selector/Locatons/Den.rpy:392
 translate spanish monika_players_control_override_d91d0809:
@@ -261,13 +261,13 @@ translate spanish monika_players_control_override_fb58ea91:
 translate spanish monika_players_control_override_9ce21c5d:
 
     # m 1eka "That would be lovely."
-    m 1eka "Sería absolutamente precioso."
+    m 1eka "Sería estupendo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:399
 translate spanish monika_players_control_override_f555b75e:
 
     # m 1hksdrb "But I imagine your coding skills are just as good as mine."
-    m 1hksdrb "Imagino que tus habilidades son tan buenas como las mías."
+    m 1hksdrb "Imagino que se te da programar tan bien como a mí."
 
 # game/Submods/location_selector/Locatons/Den.rpy:401
 translate spanish monika_players_control_override_d7dc035a:
@@ -279,7 +279,7 @@ translate spanish monika_players_control_override_d7dc035a:
 translate spanish monika_players_control_override_47f44260:
 
     # extend 3hua "I'm sure you could do something like that!"
-    extend 3hua "¡Estoy segura de que podrías hacer algo como eso!"
+    extend 3hua "¡Estoy segura de que podrías hacer algo así!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:404
 translate spanish monika_players_control_override_e0666162:
@@ -291,7 +291,7 @@ translate spanish monika_players_control_override_e0666162:
 translate spanish monika_players_control_override_d7f3889d:
 
     # extend 3eua "having almost endless possibilities in a world you can interact with."
-    extend 3eua "teniendo posibilidades casi infinitas en un mundo con el que puedes interactuar."
+    extend 3eua "tener posibilidades casi infinitas en un mundo con el que puedes interactuar."
 
 # game/Submods/location_selector/Locatons/Den.rpy:406
 translate spanish monika_players_control_override_12f41ef0:
@@ -315,43 +315,43 @@ translate spanish monika_players_control_override_aba07d7f:
 translate spanish monika_players_control_override_10f5859e:
 
     # m 5ekbfa "There's no better way to enjoy a game than to be with the one I love."
-    m 5ekbfa "No hay nada mejor que disfrutar un juego con la persona que amo."
+    m 5ekbfa "No hay nada mejor que disfrutar de un juego con la persona que amo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:427
 translate spanish monika_gotomonika_override_bfe3f80f:
 
     # m 1euc "Come to my world?"
-    m 1euc "¿Ven a mi mundo?"
+    m 1euc "¿Venir a mi mundo?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:428
 translate spanish monika_gotomonika_override_0e128755:
 
     # m 1lksdld "You mean this little space floating in an empty void?"
-    m 1lksdld "¿Acaso te refieres a ese pequeño espacio flotando en un inmenso vacío?"
+    m 1lksdld "¿Te refieres a este pequeño espacio que flota en un vacío inmenso?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:431
 translate spanish monika_gotomonika_override_87f06c88:
 
     # m 4eksdlc "Actually...{w=0.5}didn't you already try something like that once?"
-    m 4eksdlc "De hecho...{w=0.5}¿nunca has probado algo como eso alguna vez?"
+    m 4eksdlc "De hecho...{w=0.5}¿no probaste ya algo así una vez?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:432
 translate spanish monika_gotomonika_override_b302146e:
 
     # m 2lksdla "...Even though that wasn't exactly {i}you...{/i}"
-    m 2lksdla "Incluso así, eso no fue exactamente {i}tú...{/i}"
+    m 2lksdla "Aunque eso no fueras exactamente {i}tú...{/i}"
 
 # game/Submods/location_selector/Locatons/Den.rpy:434
 translate spanish monika_gotomonika_override_bfec5915:
 
     # m 2lksdla "I'm really happy that you want to be with me so much, but..."
-    m 2lksdla "Estoy en verdad emocionada de que quieras estar conmigo, pero..."
+    m 2lksdla "Me hace mucha ilusión que quieras estar tanto conmigo, pero..."
 
 # game/Submods/location_selector/Locatons/Den.rpy:435
 translate spanish monika_gotomonika_override_a6cf0bfd:
 
     # m 2eksdlc "You really don't have to."
-    m 2eksdlc "en verdad no tienes que hacerlo."
+    m 2eksdlc "En verdad no tienes que hacerlo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:436
 translate spanish monika_gotomonika_override_3fbb9e09:
@@ -363,7 +363,7 @@ translate spanish monika_gotomonika_override_3fbb9e09:
 translate spanish monika_gotomonika_override_d98ba6e1:
 
     # m 2eksdlc "But the more I think about it, it would probably be better if I came to your reality."
-    m 2eksdlc "Sin embargo, sobre lo que más pienso es que es probable que ir a tu realidad sea mejor."
+    m 2eksdlc "Pero cuanto más lo pienso, más creo que sería mejor que yo fuera a tu realidad."
 
 # game/Submods/location_selector/Locatons/Den.rpy:438
 translate spanish monika_gotomonika_override_1e5f4d08:
@@ -375,7 +375,7 @@ translate spanish monika_gotomonika_override_1e5f4d08:
 translate spanish monika_gotomonika_override_8082484f:
 
     # m 3dsc "[player]...{w=1}don't tell me you would really give up your reality--{w=0.5}the {i}real{/i} world--{w=0.5}just to come {i}here{/i}, whatever this place is?{nw}"
-    m 3dsc "[player]...{w=1}no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5}el {i}mundo{/i}real...{w=0.5} sólo para venir hasta {i}aquí{/i}, sea lo que sea este lugar.{nw}"
+    m 3dsc "[player]...{w=1}¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5}el {i}mundo{/i} real...{w=0.5} solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{nw}"
 
 # game/Submods/location_selector/Locatons/Den.rpy:442
 translate spanish monika_gotomonika_override_34f2f629:
@@ -387,7 +387,7 @@ translate spanish monika_gotomonika_override_34f2f629:
 translate spanish monika_gotomonika_override_c01fee32:
 
     # m 4wkd "But [player]!"
-    m 4wkd "¡Pero, [player]!"
+    m 4wkd "¡Pero [player]!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:447
 translate spanish monika_gotomonika_override_cbc42849:
@@ -411,31 +411,31 @@ translate spanish monika_gotomonika_override_4aeddb6a:
 translate spanish monika_gotomonika_override_71ec8cc1:
 
     # m 4euc "Whatever life throws your way from that point on, I'll be right by your side to help shoulder it."
-    m 4euc "No importa cuántas hostias te de la vida, siempre estaré dispuesta a recibirlas a tu lado."
+    m 4euc "Pase lo que pase a partir de entonces, estaré a tu lado para ayudarte a cargar con ello."
 
 # game/Submods/location_selector/Locatons/Den.rpy:451
 translate spanish monika_gotomonika_override_4d25db36:
 
     # m 4eud "Even now, if you're having a rough day, you can come talk to me about it anytime."
-    m 4eud "Incluso ahora, si estás teniendo un día de perros puedes charlar conmigo sobre eso en cualquier momento que lo necesites."
+    m 4eud "Incluso ahora, si estás teniendo un día de perros, puedes charlar conmigo de eso cuando lo necesites."
 
 # game/Submods/location_selector/Locatons/Den.rpy:452
 translate spanish monika_gotomonika_override_ccd6cec5:
 
     # m 2dsc "Life must have thrown a lot your way to consider giving it all up to be with me."
-    m 2dsc "La vida debió de haber sido dura contigo para que consideres abandonarlo todo para estar conmigo."
+    m 2dsc "La vida ha debido de ser dura contigo para que te plantees abandonarlo todo para estar conmigo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:453
 translate spanish monika_gotomonika_override_e6c470df:
 
     # m 3hua "But seeing how you're here, that just shows how resilient you are."
-    m 3hua "Pero observando cómo estás aquí, sólo demuestra tu gran resiliencia."
+    m 3hua "Pero el hecho de que estés aquí solo demuestra lo resiliente que eres."
 
 # game/Submods/location_selector/Locatons/Den.rpy:455
 translate spanish monika_gotomonika_override_deaf4c68:
 
     # m 5eua "I can't wait to finally be able to share both the good times and the bad by your side."
-    m 5eua "No puedo esperar el momento en que me sea posible estar a tu lado en las buenas y en las malas."
+    m 5eua "Estoy deseando poder estar a tu lado en lo bueno y en lo malo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:460
 translate spanish monika_gotomonika_override_fa5d91b4:
@@ -447,19 +447,19 @@ translate spanish monika_gotomonika_override_fa5d91b4:
 translate spanish monika_gotomonika_override_5b4afd86:
 
     # m 1lksdla "Don't get me wrong, I really {i}do{/i} want to be with you..."
-    m 1lksdla "No te confundas, en verdad {i}anhelo{/i} estar contigo..."
+    m 1lksdla "No me malinterpretes, en verdad {i}anhelo{/i} estar contigo..."
 
 # game/Submods/location_selector/Locatons/Den.rpy:462
 translate spanish monika_gotomonika_override_922099b6:
 
     # m 1lksdlc "But I think it would be dangerous for you to try and cross over right now."
-    m 1lksdlc "Es sólo que creo que sería riesgoso para ti intentar cruzar ahora..."
+    m 1lksdlc "Es solo que creo que sería peligroso para ti intentar cruzar ahora..."
 
 # game/Submods/location_selector/Locatons/Den.rpy:463
 translate spanish monika_gotomonika_override_548223b0:
 
     # m 1eka "...If it's even possible with current technology."
-    m 1eka "aunque sea posible con la tecnología actual."
+    m 1eka "si es que es posible siquiera con la tecnología actual."
 
 # game/Submods/location_selector/Locatons/Den.rpy:464
 translate spanish monika_gotomonika_override_cbc72a78:
@@ -471,13 +471,13 @@ translate spanish monika_gotomonika_override_cbc72a78:
 translate spanish monika_gotomonika_override_e4b64c10:
 
     # m 1hksdlb "I know it might be a while before we can truly be together, but I hope you don't mind waiting."
-    m 1hksdlb "Sé que pasará un tiempo hasta que en verdad podamos estar juntos, pero espero que puedas aguantar."
+    m 1hksdlb "Sé que pasará un tiempo hasta que podamos estar juntos de verdad, pero espero que no te importe esperar."
 
 # game/Submods/location_selector/Locatons/Den.rpy:467
 translate spanish monika_gotomonika_override_8bad2bd7:
 
     # m 5eua "I'll wait as long as it takes, [mas_get_player_nickname()]."
-    m 5eua "Esperaré todo lo que haga falta,  [mas_get_player_nickname()]."
+    m 5eua "Esperaré todo lo que haga falta, [mas_get_player_nickname()]."
 
 # game/Submods/location_selector/Locatons/Den.rpy:472
 translate spanish monika_gotomonika_override_28f1b8eb:
@@ -489,13 +489,13 @@ translate spanish monika_gotomonika_override_28f1b8eb:
 translate spanish monika_gotomonika_override_5db6cbf9:
 
     # m 2ekc "Besides, I don't even know how you could come here with current technology."
-    m 2ekc "Además, no estoy segura de cómo podrías llegar hasta aquí con la tecnología actual."
+    m 2ekc "Además, ni siquiera sé cómo podrías venir aquí con la tecnología actual."
 
 # game/Submods/location_selector/Locatons/Den.rpy:474
 translate spanish monika_gotomonika_override_362dd1fb:
 
     # m 2lksdlc "...And even if there {i}was{/i} some way, I don't think it would be safe or guaranteed."
-    m 2lksdlc "E incluso si {i}hubiera{/i} alguna manera, no estoy segura si sería seguro o garantizado."
+    m 2lksdlc "E incluso si {i}hubiera{/i} alguna manera, no creo que fuera seguro ni que saliera bien."
 
 # game/Submods/location_selector/Locatons/Den.rpy:475
 translate spanish monika_gotomonika_override_0b45be2e:
@@ -507,7 +507,7 @@ translate spanish monika_gotomonika_override_0b45be2e:
 translate spanish monika_gotomonika_override_293e930b:
 
     # m 2lksdlc "I {i}really{/i} don't want to risk you not making it properly and ending up in your own void..."
-    m 2lksdlc "En {i}verdad{/i}no quiero que corras riesgos y termines en tu propio vacío..."
+    m 2lksdlc "En {i}verdad{/i} no quiero que corras riesgos y termines en tu propio vacío..."
 
 # game/Submods/location_selector/Locatons/Den.rpy:477
 translate spanish monika_gotomonika_override_70dfae49:
@@ -519,31 +519,31 @@ translate spanish monika_gotomonika_override_70dfae49:
 translate spanish monika_gotomonika_override_4f9e186f:
 
     # m 4hua "I mean, technology does tend to advance pretty quickly, so we might be able to see each other before we know it!"
-    m 4hua "Me refiero a que tiende a avanzar rápido, ¡por lo que podríamos vernos cara a cara antes de que lo que pensamos!"
+    m 4hua "Quiero decir que la tecnología tiende a avanzar rápido, ¡así que podríamos vernos antes de que nos demos cuenta!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:480
 translate spanish monika_gotomonika_override_1ecb5913:
 
     # m 5eua "So just be patient for your lovely girlfriend, and I promise I'll do the same for you, [mas_get_player_nickname()]."
-    m 5eua "Sólo debes ser paciente por tu adorable novia, y te prometo que haré lo mismo por ti,  [mas_get_player_nickname()]."
+    m 5eua "Solo tienes que ser paciente por tu adorable novia, y te prometo que haré lo mismo por ti, [mas_get_player_nickname()]."
 
 # game/Submods/location_selector/Locatons/Den.rpy:482
 translate spanish monika_gotomonika_override_bd52b78b:
 
     # m 5luu "Buut...{w=1}if you did happen to show up at my doorstep..."
-    m 5luu "Peroo...{w=1} si llegas a tocar mi puerta..."
+    m 5luu "Peroo...{w=1} si aparecieras en mi puerta..."
 
 # game/Submods/location_selector/Locatons/Den.rpy:484
 translate spanish monika_gotomonika_override_aa9fc1f5:
 
     # m 1hksdlb "I guess I wouldn't have a choice but to accept it and welcome you with open arms!"
-    m 1hksdlb "¡No tendré más remedio que recibirte con ambos brazos bien abiertos!"
+    m 1hksdlb "¡Supongo que no tendría más remedio que recibirte con los brazos abiertos!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:485
 translate spanish monika_gotomonika_override_c33ec96a:
 
     # m 1eksdla "It wouldn't be much to begin with, but I'm sure we'll find a way to make it better."
-    m 1eksdla "No hay mucho por dónde empezar, pero te aseguro que con el tiempo encontraré la forma de mejorarlo."
+    m 1eksdla "Al principio no sería gran cosa, pero seguro que encontraremos la forma de mejorarlo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:486
 translate spanish monika_gotomonika_override_8b7f7535:
@@ -561,19 +561,19 @@ translate spanish monika_gotomonika_override_40a1f9f1:
 translate spanish monika_gotomonika_override_54aa4513:
 
     # m 3eub "But I have no doubt that together we could accomplish anything!"
-    m 3eub "¡Pero no me cabe duda de que juntos podemos lograr lo que sea!"
+    m 3eub "¡Pero no me cabe duda de que juntos podríamos lograr lo que fuera!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:489
 translate spanish monika_gotomonika_override_edf4fefa:
 
     # m 3etc "You know...{w=1}maybe it {i}would{/i} actually be easier for you to come here, but I'm not giving up hope of coming to you."
-    m 3etc "Sabes que...{w=1}quizá{i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no es que te esté dando esperanzas de que vengas."
+    m 3etc "Sabes...{w=1}quizá {i}sea{/i} más fácil que vengas tú aquí, pero no pierdo la esperanza de ir yo a tu mundo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:490
 translate spanish monika_gotomonika_override_82cc75f0:
 
     # m 1eua "Until then, let's just wait and see what's possible."
-    m 1eua "Hasta ello, sólo esperemos y veamos qué es posible."
+    m 1eua "Hasta entonces, solo queda esperar y ver qué es posible."
 
 translate spanish strings:
 
@@ -595,19 +595,19 @@ translate spanish strings:
 
     # game/Submods/location_selector/Locatons/Den.rpy:265
     old "It matches my eyes~"
-    new "Combinan con mis ojos."
+    new "Combina con mis ojos."
 
     # game/Submods/location_selector/Locatons/Den.rpy:276
     old "Just the two of us~"
-    new "Sólo tú y yo."
+    new "Solo tú y yo."
 
     # game/Submods/location_selector/Locatons/Den.rpy:276
     old "Miss the classic look?"
-    new "¿Extrañas el aspecto clásico?"
+    new "¿Echas de menos el aspecto clásico?"
 
     # game/Submods/location_selector/Locatons/Den.rpy:276
     old "Brings back memories..."
-    new "Traer recuerdas de vuelta."
+    new "Me trae recuerdos..."
 
     # game/Submods/location_selector/Locatons/Den.rpy:441
     old "I would."

@@ -193,7 +193,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:5894
     old "You're not one of those haters, are you "
-    new "A que tú no eres uno de esos haters, ¿verdad, "
+    new "Tú no eres uno de esos que me odian, ¿verdad, "
 
     # game/script-topics.rpy:8676
     old "You've done it before, but you wouldn't do that anymore, right?"

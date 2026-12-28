@@ -3,7 +3,7 @@
 translate spanish mas_extra_menu_firsttime_9e6aa5dc:
 
     # m 1hua "Welcome to the Extras menu, [player]!"
-    m 1hua "¡Bienvenido al menú de Extras, [player]!"
+    m 1hua "¡Bienvenid[end_letter_gender] al menú de Extras, [player]!"
 
 # game/zz_extrasmenu.rpy:141
 translate spanish mas_extra_menu_firsttime_e050d088:
@@ -21,7 +21,7 @@ translate spanish mas_extra_menu_firsttime_5f2b2c7d:
 translate spanish mas_extra_menu_firsttime_cdc4a4da:
 
     # m 1hua "Look forward to some neat things in this menu!"
-    m 1hua "¡Atent[end_letter_gender] a las cosas chulas que habrá en este menú!"
+    m 1hua "¡Estate atent[end_letter_gender] a las cosas chulas que habrá en este menú!"
 
 # game/zz_extrasmenu.rpy:162
 translate spanish mas_extra_menu_zoom_intro_bae8d6be:
@@ -39,7 +39,7 @@ translate spanish mas_extra_menu_zoom_intro_08492bea:
 translate spanish mas_extra_menu_zoom_out_first_time_d3589dd2:
 
     # m 1ttu "Can't sit up straight for long?"
-    m 1ttu "¿No puedes sentarte derech[end_letter_gender] mucho rato?"
+    m 1ttu "¿No puedes estar sentad[end_letter_gender] derech[end_letter_gender] mucho rato?"
 
 # game/zz_extrasmenu.rpy:210
 translate spanish mas_extra_menu_zoom_out_first_time_e75cb38e:

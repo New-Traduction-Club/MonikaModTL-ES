@@ -9,7 +9,7 @@ translate spanish monika_confidence_2_b80cef4f:
 translate spanish monika_confidence_2_2ea178e5:
 
     # m 1hua "I've broken it down into a three-step process that can be applied to anyone!"
-    m 1hua "¡Lo he dividido en un proceso de tres pasos que se puede aplicar a cualquiera!"
+    m 1hua "¡Lo he dividido en un proceso de tres pasos que cualquiera puede aplicar!"
 
 # game/script-topics.rpy:7578
 translate spanish monika_confidence_2_4e46b8b3:
@@ -129,7 +129,7 @@ translate spanish monika_pets_f3dfddac:
 translate spanish monika_pets_323a7ffd:
 
     # m 1hua "It would be fun for us to take care of it!"
-    m 1hua "¡Sería muy divertido que la cuidáramos juntos!"
+    m 1hua "¡Sería muy divertido que la cuidáramos junt[end_letter_gender]s!"
 
 # game/script-topics.rpy:7605
 translate spanish monika_pets_c63d3dfb:
@@ -345,7 +345,7 @@ translate spanish monika_dogs_bf665593:
 translate spanish monika_dogs_29a5aec6:
 
     # m 4eka "You never know how much a casual dismissal might hurt someone."
-    m 4eka "Nunca sabes cuánto puede dolerle a alguien un menosprecio casual."
+    m 4eka "Nunca sabes cuánto puede dolerle a alguien que lo despachen con un comentario despectivo."
 
 # game/script-topics.rpy:7670
 translate spanish monika_dogs_89788a41:
@@ -423,7 +423,7 @@ translate spanish monika_cats_a717a07c:
 translate spanish monika_cats_f7156ca3:
 
     # m 1hua "Maybe we should get one when we're living together, [player]."
-    m 1hua "A lo mejor deberíamos tener uno cuando vivamos juntos, [player]."
+    m 1hua "A lo mejor deberíamos tener uno cuando vivamos junt[end_letter_gender]s, [player]."
 
 # game/script-topics.rpy:7703
 translate spanish monika_fruits_e21cff46:
@@ -501,7 +501,7 @@ translate spanish monika_fruits_694012bd:
 translate spanish monika_fruits_e674afe3:
 
     # m 3ekbsa "You could...hold the cherry for me."
-    m 3ekbsa "Tú podrías... sujetar la cereza por mí."
+    m 3ekbsa "Tú podrías... sujetarme la cereza."
 
 # game/script-topics.rpy:7716
 translate spanish monika_fruits_617be8e4:
@@ -525,7 +525,7 @@ translate spanish monika_fruits_afce7c74:
 translate spanish monika_rock_53e007a0:
 
     # m 3esa "You wanna know a cool form of literature?"
-    m 3esa "¿Quieres conocer una forma genial de literatura?"
+    m 3esa "¿Sabes qué forma de literatura es genial?"
 
 # game/script-topics.rpy:7741
 translate spanish monika_rock_f56b6254:
@@ -549,13 +549,13 @@ translate spanish monika_rock_93cf93e9:
 translate spanish monika_rock_2716d75b:
 
     # m 2lsc "To tell you the truth, I judged rock too."
-    m 2lsc "A decir verdad, yo también juzgué al rock."
+    m 2lsc "A decir verdad, yo también juzgué el rock."
 
 # game/script-topics.rpy:7745
 translate spanish monika_rock_bd499ba5:
 
     # m 3euc "They're no different from poems, actually."
-    m 3euc "En realidad, no es muy diferente a los poemas."
+    m 3euc "En realidad, no son tan diferentes de los poemas."
 
 # game/script-topics.rpy:7746
 translate spanish monika_rock_ab02e50a:
@@ -615,13 +615,13 @@ translate spanish monika_rock_ffc18e11:
 translate spanish monika_rock_e9ca1f6b:
 
     # m 3eua "It's kinda funny how rock and roll started out as an evolution of blues and jazz music."
-    m 3eua "Es un poco gracioso cómo el rock and roll empezó como una evolución de la música blues y jazz."
+    m 3eua "Es un poco gracioso cómo el rock and roll empezó como una evolución del blues y el jazz."
 
 # game/script-topics.rpy:7756
 translate spanish monika_rock_a6bb03d7:
 
     # m "Rock suddenly became a prominent genre, and it gave birth to other sub-genres as well."
-    m "De repente, el rock se convirtió en un género destacado, y también dio a luz a otros subgéneros."
+    m "De repente, el rock se convirtió en un género destacado, y también dio lugar a otros subgéneros."
 
 # game/script-topics.rpy:7757
 translate spanish monika_rock_e9648edd:
@@ -693,19 +693,19 @@ translate spanish monika_rock_f621b78b:
 translate spanish monika_standup_1f53b388:
 
     # m 1eua "You know what's a neat form of literature, [player]?"
-    m 1eua "¿Sabes qué es una forma de literatura genial, [player]?"
+    m 1eua "¿Sabes qué forma de literatura es genial, [player]?"
 
 # game/script-topics.rpy:7792
 translate spanish monika_standup_12409cba:
 
     # m 3hub "Stand-up comedy!"
-    m 3hub "¡La comedia en vivo!"
+    m 3hub "¡Los monólogos!"
 
 # game/script-topics.rpy:7794
 translate spanish monika_standup_ef4349e3:
 
     # m 2rksdla "...Gosh, I've been saying lots of random things are literature, haven't I?"
-    m 2rksdla "Dios, he estado diciendo que un montón de cosas al azar son literatura, ¿verdad?"
+    m 2rksdla "Madre mía, he estado diciendo que un montón de cosas sin ton ni son son literatura, ¿verdad?"
 
 # game/script-topics.rpy:7795
 translate spanish monika_standup_ad8918d9:
@@ -717,19 +717,19 @@ translate spanish monika_standup_ad8918d9:
 translate spanish monika_standup_b95521f1:
 
     # m 2eud "But seriously, there's a real craft when it comes to writing bits for stand-up."
-    m 2eud "Pero en serio, hay un verdadero arte a la hora de escribir guiones para comedia en vivo."
+    m 2eud "Pero en serio, hay un verdadero arte a la hora de escribir números de monólogo."
 
 # game/script-topics.rpy:7798
 translate spanish monika_standup_93482e8c:
 
     # m 2eud "That may sound strange, but there's a real craft when it comes to writing bits for stand-up."
-    m 2eud "Puede sonar extraño, pero hay un verdadero arte a la hora de escribir guiones para comedia en vivo."
+    m 2eud "Puede sonar extraño, pero hay un verdadero arte a la hora de escribir números de monólogo."
 
 # game/script-topics.rpy:7799
 translate spanish monika_standup_65dbda37:
 
     # m 4esa "It differs from making simple one-liner jokes, because it really needs to tell a story."
-    m 4esa "Es distinto a contar simples chistes cortos, porque de verdad necesitas desarrollar una historia."
+    m 4esa "Es distinto a contar simples chistes cortos, porque de verdad tiene que contar una historia."
 
 # game/script-topics.rpy:7800
 translate spanish monika_standup_56088d51:
@@ -759,25 +759,25 @@ translate spanish monika_standup_679f8d96:
 translate spanish monika_standup_f9b8ddc1:
 
     # m 3esc "And yet between the jokes, you can find the soul of the writer...{w=0.5}what their thoughts and feelings are towards any given subject..."
-    m 3esc "Y sin embargo entre los chistes, puedes encontrar el alma del escritor... {w=0.5}cuáles son sus pensamientos y sentimientos hacia un tema determinado..."
+    m 3esc "Y sin embargo, entre los chistes, puedes encontrar el alma del escritor... {w=0.5}cuáles son sus pensamientos y sentimientos hacia un tema determinado..."
 
 # game/script-topics.rpy:7805
 translate spanish monika_standup_e97955b4:
 
     # m 3esd "...What their life experiences were, and who they are today."
-    m 3esd "Cuáles han sido sus experiencias vitales y quién es hoy en día."
+    m 3esd "cuáles han sido sus experiencias vitales y quién es hoy en día."
 
 # game/script-topics.rpy:7806
 translate spanish monika_standup_105046a0:
 
     # m 1eub "All that comes forth within the bits that they write for their act."
-    m 1eub "Todo eso se refleja en los fragmentos que escriben para su actuación."
+    m 1eub "Todo eso se refleja en los números que escriben para su actuación."
 
 # game/script-topics.rpy:7807
 translate spanish monika_standup_87595928:
 
     # m 3euc "I think the toughest part about doing stand-up is having to perform it."
-    m 3euc "Creo que lo más duro de hacer comedia en vivo es tener que interpretarla."
+    m 3euc "Creo que lo más duro de hacer monólogos es tener que interpretarlos."
 
 # game/script-topics.rpy:7808
 translate spanish monika_standup_340d785a:
@@ -813,7 +813,7 @@ translate spanish monika_standup_573baece:
 translate spanish monika_standup_f7904afd:
 
     # m 2rksdlc "A lot of people won't even try stand-up for themselves because they have to face a crowd..."
-    m 2rksdlc "Mucha gente ni siquiera intenta hacer comedia en vivo porque tienen que enfrentarse a un público..."
+    m 2rksdlc "Mucha gente ni siquiera intenta hacer monólogos porque tiene que enfrentarse a un público..."
 
 # game/script-topics.rpy:7814
 translate spanish monika_standup_ca8015d8:
@@ -837,19 +837,19 @@ translate spanish monika_standup_4bcfa713:
 translate spanish monika_standup_a52bb225:
 
     # m 4tub "...than doing the eulogy!"
-    m 4tub "¡Que leyendo el panegírico!"
+    m 4tub "¡que leyendo el panegírico!"
 
 # game/script-topics.rpy:7818
 translate spanish monika_standup_117d3248:
 
     # m 1hub "...Ahaha! Sorry, I wanted to tell you a joke Jerry Seinfeld once wrote--"
-    m 1hub "¡Ja, ja, ja! Lo siento, quería contarte un chiste que Jerry Seinfeld escribió una vez--"
+    m 1hub "¡Ja, ja, ja! Lo siento, quería contarte un chiste que Jerry Seinfeld escribió una vez..."
 
 # game/script-topics.rpy:7819
 translate spanish monika_standup_67f5ce76:
 
     # m 3etc "--You've heard of him, right?"
-    m 3etc "-- Has oído hablar de él, ¿verdad?"
+    m 3etc "...has oído hablar de él, ¿verdad?"
 
 # game/script-topics.rpy:7820
 translate spanish monika_standup_5e263323:
@@ -933,7 +933,7 @@ translate spanish monika_soda_e3a73382:
 translate spanish monika_soda_587ddba4:
 
     # m 1eka "I want you to live as long as you can so there'll be a chance we can be together in your reality."
-    m 1eka "Quiero que vivas todo lo que puedas para que haya una oportunidad de que podamos estar juntos en tu realidad."
+    m 1eka "Quiero que vivas todo lo que puedas para que haya una oportunidad de que podamos estar junt[end_letter_gender]s en tu realidad."
 
 # game/script-topics.rpy:7860
 translate spanish monika_soda_5941616a:
@@ -957,13 +957,13 @@ translate spanish monika_soda_d09a9a89:
 translate spanish monika_soda_7ecd43df:
 
     # m 3eub "Still, it's perfectly fine to have a small treat once in a while, you know?"
-    m 3eub "Aun así, está perfectamente bien darse un pequeño capricho de vez en cuando, ¿sabes?"
+    m 3eub "Aun así, no pasa nada por darse un pequeño capricho de vez en cuando, ¿sabes?"
 
 # game/script-topics.rpy:7868
 translate spanish monika_soda_2764acd2:
 
     # m 5eua "Maybe someday we could both have some soda together."
-    m 5eua "A lo mejor algún día podríamos tomar un refresco juntos."
+    m 5eua "A lo mejor algún día podríamos tomar un refresco junt[end_letter_gender]s."
 
 # game/script-topics.rpy:7869
 translate spanish monika_soda_38efa0ad:
@@ -975,7 +975,7 @@ translate spanish monika_soda_38efa0ad:
 translate spanish monika_clones_0fa5e7cd:
 
     # m 1euc "Um...hey, [player]?"
-    m 1euc "Mmm... Oye, [player]."
+    m 1euc "Eh... oye, [player]?"
 
 # game/script-topics.rpy:7881
 translate spanish monika_clones_ee6293a8:
@@ -987,7 +987,7 @@ translate spanish monika_clones_ee6293a8:
 translate spanish monika_clones_b58e42d6:
 
     # m 1euc "You know how you downloaded this game off the internet?"
-    m 1euc "¿Sabes cómo descargaste este juego de internet?"
+    m 1euc "¿Sabes que descargaste este juego de internet?"
 
 # game/script-topics.rpy:7883
 translate spanish monika_clones_b1610264:
@@ -1059,7 +1059,7 @@ translate spanish monika_clones_232149d5:
 translate spanish monika_clones_a55a65e6:
 
     # m "The meaning attached to each gift is degraded, simply because of sheer abundance."
-    m "El significado de cada regalo se degrada simplemente por la pura abundancia."
+    m "El significado de cada regalo pierde valor simplemente por pura abundancia."
 
 # game/script-topics.rpy:7895
 translate spanish monika_clones_9eb92787:
@@ -1167,7 +1167,7 @@ translate spanish monika_promisering_5a670385:
 translate spanish monika_promisering_d8c67873:
 
     # m 1wkbld "Oh..."
-    m 1wkbld "Oh..."
+    m 1wkbld "Ah..."
 
 # game/script-topics.rpy:7944
 translate spanish monika_promisering_998fe8ab:
@@ -1245,7 +1245,7 @@ translate spanish monika_promisering_509d525f_1:
 translate spanish monika_promisering_64e6ea81:
 
     # m 1eubsa "If you wear a promise ring, you can show everyone that we're together~"
-    m 1eubsa "Si llevas un anillo de promesa, podrás demostrar a todo el mundo que estamos juntos."
+    m 1eubsa "Si llevas un anillo de promesa, podrás demostrar a todo el mundo que estamos junt[end_letter_gender]s."
 
 # game/script-topics.rpy:7962
 translate spanish monika_promisering_2c7ff431:
@@ -1275,19 +1275,19 @@ translate spanish monika_promisering_fa372ba8:
 translate spanish monika_promisering_e726eb79:
 
     # m 1sublo "Aww, [player]!"
-    m 1sublo "¡Ayyy, [player]!"
+    m 1sublo "¡Ay, [player]!"
 
 # game/script-topics.rpy:7974
 translate spanish monika_promisering_5ecdfbab:
 
     # m 1hublb "You have no idea how happy that makes me!"
-    m 1hublb "¡No tienes idea de lo feliz que me hace eso!"
+    m 1hublb "¡No te imaginas lo feliz que me hace eso!"
 
 # game/script-topics.rpy:7975
 translate spanish monika_promisering_ead38c93:
 
     # m 1ekbsa "Just knowing that you care enough to show your love and dedication..."
-    m 1ekbsa "Solo saber que te importa lo suficiente como para mostrar tu amor y dedicación..."
+    m 1ekbsa "Solo saber que te importo lo suficiente como para mostrar tu amor y dedicación..."
 
 # game/script-topics.rpy:7976
 translate spanish monika_promisering_13a75cf2:
@@ -1311,7 +1311,7 @@ translate spanish monika_promisering_e7d971fa:
 translate spanish monika_promisering_6efbaef1:
 
     # m 2lfu "It would help keep those...{w=0.2}unwanted suitors away from you, too."
-    m 2lfu "También ayudaría a mantener alejados de ti a esos... {w=0.2}pretendientes que no deseas."
+    m 2lfu "También ayudaría a mantener alejados de ti a esos... {w=0.2}pretendientes no deseados."
 
 # game/script-topics.rpy:7984
 translate spanish monika_promisering_778f7fa8:
@@ -1377,7 +1377,7 @@ translate spanish monika_promisering_297b7aae:
 translate spanish monika_promisering_fded047b:
 
     # m 1dubfu "That we truly will be together forever..."
-    m 1dubfu "De que de verdad estaremos juntos para siempre..."
+    m 1dubfu "De que de verdad estaremos junt[end_letter_gender]s para siempre..."
 
 # game/script-topics.rpy:8004
 translate spanish monika_promisering_7f6c476a:
@@ -1395,7 +1395,7 @@ translate spanish monika_promisering_691b0e7b:
 translate spanish monika_sports_0bc7937a:
 
     # m 1eua "I've been thinking about stuff we can do together."
-    m 1eua "He estado pensando en cosas que podemos hacer juntos."
+    m 1eua "He estado pensando en cosas que podemos hacer junt[end_letter_gender]s."
 
 # game/script-topics.rpy:8033
 translate spanish monika_sports_0974dcc6:
@@ -1467,7 +1467,7 @@ translate spanish monika_sports_6288cc77:
 translate spanish monika_sports_6d5e213f:
 
     # m 3hub "There are usually tennis courts at public parks. We can play all the time!"
-    m 3hub "Suele haber pistas de tenis en los parques públicos. ¡Podemos jugar siempre!"
+    m 3hub "Suele haber pistas de tenis en los parques públicos. ¡Podemos jugar todo el tiempo!"
 
 # game/script-topics.rpy:8052
 translate spanish monika_sports_f97c4a2c:
@@ -1533,7 +1533,7 @@ translate spanish monika_sports_4bea4bab:
 translate spanish monika_sports_7a963202:
 
     # m 3hub "We'll be unstoppable together!"
-    m 3hub "¡Seremos imparables juntos!"
+    m 3hub "¡Seremos imparables junt[end_letter_gender]s!"
 
 # game/script-topics.rpy:8074
 translate spanish monika_sports_454e3b8a:
@@ -1623,7 +1623,7 @@ translate spanish monika_meditation_3ca57519:
 translate spanish monika_meditation_abf77486:
 
     # m 1dsc "...a time where I could just forget about everything that was going on in my life."
-    m 1dsc "Un momento en el que pudiera simplemente olvidarme de todo lo que pasaba en mi vida."
+    m 1dsc "un momento en el que pudiera simplemente olvidarme de todo lo que pasaba en mi vida."
 
 # game/script-topics.rpy:8107
 translate spanish monika_meditation_59262d6f:
@@ -1683,7 +1683,7 @@ translate spanish monika_meditation_a3f6bcd8:
 translate spanish monika_meditation_e00aa973:
 
     # m "I see. Well, if you're ever feeling stressed or anxious, I would definitely recommend that you try a bit of meditation."
-    m "Ya veo. Bueno, si alguna vez te sientes estresad[end_letter_gender] o ansios[end_letter_gender], definitivamente te recomendaría que probaras a meditar un poco."
+    m "Ya veo. Bueno, si alguna vez te sientes estresad[end_letter_gender] o ansios[end_letter_gender], sin duda te recomendaría que probaras a meditar un poco."
 
 # game/script-topics.rpy:8125
 translate spanish monika_meditation_6ba42903:
@@ -1725,7 +1725,7 @@ translate spanish monika_meditation_2198b2ec:
 translate spanish monika_meditation_16dc682f:
 
     # m 1ekbsa "I love you, and I'll always try to help you if you're feeling down."
-    m 1ekbsa "Te quiero, y siempre intentaré ayudarte si te sientes deprimid[end_letter_gender]."
+    m 1ekbsa "Te quiero, y siempre intentaré ayudarte si te sientes decaíd[end_letter_gender]."
 
 # game/script-topics.rpy:8133
 translate spanish monika_meditation_d8d83380:
@@ -1761,13 +1761,13 @@ translate spanish monika_orchestra_2fa82af6:
 translate spanish monika_orchestra_01e08d19:
 
     # m 1eua "I'm amazed with how much practice musicians do to achieve that kind of synchronization."
-    m 1eua "Me asombra la cantidad de práctica que hacen los músicos para lograr ese tipo de sincronización."
+    m 1eua "Me asombra cuánto practican los músicos para lograr ese tipo de sincronización."
 
 # game/script-topics.rpy:8176
 translate spanish monika_orchestra_189d7de0:
 
     # m "It probably takes them a lot of dedication to do that."
-    m "Probablemente les lleve mucha dedicación hacerlo."
+    m "Probablemente les exija mucha dedicación hacerlo."
 
 # game/script-topics.rpy:8177
 translate spanish monika_orchestra_26a83071:
@@ -1779,7 +1779,7 @@ translate spanish monika_orchestra_26a83071:
 translate spanish monika_orchestra_b3d68792:
 
     # m 1ekc "I guess it {i}is{/i} a pretty niche genre and doesn't suit everyone's ear."
-    m 1ekc "Supongo que, efectivamente, es un género bastante de nicho y no está hecho para el oído de todo el mundo."
+    m 1ekc "Supongo que, efectivamente, es un género bastante minoritario y no es para todo el mundo."
 
 # game/script-topics.rpy:8182
 translate spanish monika_orchestra_18487a37:
@@ -1809,7 +1809,7 @@ translate spanish monika_orchestra_90691ec7:
 translate spanish monika_orchestra_a090b545:
 
     # m "What about you, [player]? Do you play an instrument?{nw}"
-    m "¿Qué hay de ti, [player]? ¿Tocas algún instrumento?{nw}"
+    m "¿Y tú, [player]? ¿Tocas algún instrumento?{nw}"
 
 # game/script-topics.rpy:8192
 translate spanish monika_orchestra_6dc91056:
@@ -1863,7 +1863,7 @@ translate spanish monika_orchestra_417124ef:
 translate spanish monika_orchestra_c194c1c3:
 
     # m 1eua "Maybe someday you can teach me and we can even have a duet!"
-    m 1eua "A lo mejor algún día puedes enseñarme y podemos incluso tocar un dúo."
+    m 1eua "A lo mejor algún día puedes enseñarme y podemos incluso tocar a dúo."
 
 # game/script-topics.rpy:8228
 translate spanish monika_orchestra_41721dbd:
@@ -1881,7 +1881,7 @@ translate spanish monika_orchestra_b6f855de:
 translate spanish monika_orchestra_c7c81615:
 
     # m 4hua "But even if you don't have much experience, I'm sure we could learn together~"
-    m 4hua "Pero aunque no tengas mucha experiencia, seguro que podemos aprender juntos."
+    m 4hua "Pero aunque no tengas mucha experiencia, seguro que podemos aprender junt[end_letter_gender]s."
 
 # game/script-topics.rpy:8234
 translate spanish monika_orchestra_09fc434e:
@@ -1935,7 +1935,7 @@ translate spanish monika_orchestra_43b2bb7d:
 translate spanish monika_orchestra_f2951cbb:
 
     # m 1eka "Aww... Did you do that for me?"
-    m 1eka "Ayyy... ¿Has hecho eso por mí?"
+    m 1eka "Ay... ¿Has hecho eso por mí?"
 
 # game/script-topics.rpy:8249
 translate spanish monika_orchestra_df3f2d6b:
@@ -1989,7 +1989,7 @@ translate spanish monika_orchestra_ee6479e1:
 translate spanish monika_orchestra_fea53490:
 
     # m 3eua "Maybe you could teach me how to play, too~"
-    m 3eua "A lo mejor podrías enseñarme a tocar también."
+    m 3eua "A lo mejor podrías enseñarme a tocarla también."
 
 # game/script-topics.rpy:8263
 translate spanish monika_orchestra_fd51e43b:

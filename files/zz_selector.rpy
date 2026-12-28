@@ -91,7 +91,7 @@ translate spanish strings:
 
     # game/zz_selector.rpy:693
     old "How do I look, [player]?"
-    new "¿Qué tal me veo, [player]?"
+    new "¿Qué tal estoy, [player]?"
 
     # game/zz_selector.rpy:693
     old "I really like this look, [player]!"
@@ -139,7 +139,7 @@ translate spanish strings:
 
     # game/zz_selector.rpy:3187
     old "Filter"
-    new "Filtrar"
+    new "Filtro"
 
     # game/zz_selector.rpy:3355
     old "Show All"
@@ -148,7 +148,7 @@ translate spanish strings:
     # game/zz_selector.rpy:3439
     ### esto lo modifique de esta manera
     old "Outfit Mode"
-    new "Modo Conjunto Completo"
+    new "Modo de conjunto completo"
 
     # game/zz_selector.rpy:3453
     old "Confirm"
@@ -176,7 +176,7 @@ translate spanish strings:
 
     # game/zz_selector.rpy:4261
     old "Which hairclip would you like me to wear?"
-    new "¿Qué horquilla te gustaría que me pusiera?"
+    new "¿Qué pasador te gustaría que me pusiera?"
 
     # game/zz_selector.rpy:4299
     old "Which flower would you like me to put in my hair?"
@@ -221,11 +221,11 @@ translate spanish strings:
 
     # game/zz_selector.rpy:41
     old "Can you change your hairclip?"
-    new "¿Puedes cambiar de horquilla?"
+    new "¿Puedes cambiar de pasador?"
 
     # game/zz_selector.rpy:41
     old "Can you wear a hairclip?"
-    new "¿Puedes ponerte una horquilla?"
+    new "¿Puedes ponerte un pasador?"
 
     # game/zz_selector.rpy:41
     old "Can you change the flower in your hair?"

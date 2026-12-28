@@ -111,7 +111,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:1885
     old "That's a really unique color, [player]."
-    new "Es un color realmente único, [player]."
+    new "Es un color de lo más peculiar, [player]."
 
     # game/zz_spriteobjects.rpy:1918
     old "That's a lovely color!"
@@ -123,11 +123,11 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:1951
     old "This purple looks pretty nice, right [player]?"
-    new "Este morado queda bastante bien, ¿verdad, [player]?"
+    new "Este morado me queda bastante bien, ¿verdad, [player]?"
 
     # game/zz_spriteobjects.rpy:1951
     old "Really has a spring feel to it."
-    new "La verdad es que da un aire primaveral."
+    new "Tiene un aire muy primaveral."
 
     # game/zz_spriteobjects.rpy:1984
     old "That's beautiful!"
@@ -211,7 +211,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:2354
     old "Pretty in pink!"
-    new "¡Guapa de rosa!"
+    new "¡De rosa estoy guapísima!"
 
     # game/zz_spriteobjects.rpy:2354
     old "I'm shining like a diamond~"
@@ -219,7 +219,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:2430
     old "Ready for school!"
-    new "¡Lista para el insti!"
+    new "¡Lista para ir a clase!"
 
     # game/zz_spriteobjects.rpy:2536
     old "Ah, feels nice without the blazer!"
@@ -235,7 +235,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:2627
     old "n-nya..."
-    new "M-Miau..."
+    new "M-miau..."
 
     # game/zz_spriteobjects.rpy:2627
     old "Nya!"
@@ -259,7 +259,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:2716
     old "What kind of {i}presents{/i} do you want?"
-    new "¿Qué clase de regalos te apetecen?"
+    new "¿Qué regalos quieres?"
 
     # game/zz_spriteobjects.rpy:2716
     old "Happy holidays!"
@@ -316,11 +316,11 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:2926
     old "Colorful!"
-    new "¡Colorido!"
+    new "¡Qué colorido!"
 
     # game/zz_spriteobjects.rpy:2926
     old "Plus 10 to luck~"
-    new "Más 10 de suerte."
+    new "+10 de suerte."
 
     # game/zz_spriteobjects.rpy:2926
     old "Up for a game, [player]?"

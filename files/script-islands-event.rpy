@@ -51,7 +51,7 @@ translate spanish mas_monika_islands_progress_03f838b4:
 translate spanish mas_monika_islands_progress_4c528d79:
 
     # m 2hub "Yay!"
-    m 2hub "¡Vaaale!"
+    m 2hub "¡Yuju!"
 
 # game/script-islands-event.rpy:2047
 translate spanish mas_monika_islands_progress_bac21004:
@@ -87,7 +87,7 @@ translate spanish mas_monika_islands_progress_3873e363:
 translate spanish mas_monika_islands_progress_e93005d0:
 
     # m 2ekc "Oh..."
-    m 2ekc "Oh..."
+    m 2ekc "Ah..."
 
 # game/script-islands-event.rpy:2059
 translate spanish mas_monika_islands_progress_905a45e1:
@@ -207,7 +207,7 @@ translate spanish mas_island_cherry_blossom1_f83b7256:
 translate spanish mas_island_cherry_blossom1_c7da97b2:
 
     # m "It's called a Cherry Blossom tree; they're native to Japan."
-    m "Es un cerezo japonés; como su propio nombre indica, son originarios de allí."
+    m "Es un cerezo japonés; como su propio nombre indica, es originario de allí."
 
 # game/script-islands-event.rpy:2368
 translate spanish mas_island_cherry_blossom1_7f84dac6:
@@ -729,7 +729,7 @@ translate spanish mas_island_night2_64d26fcd:
 translate spanish mas_island_night2_f6daf90a:
 
     # m "Ahaha..."
-    m "Ja, ja, ja."
+    m "Ja, ja, ja..."
 
 # game/script-islands-event.rpy:2561
 translate spanish mas_island_night3_475e9edd:

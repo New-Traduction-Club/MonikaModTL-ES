@@ -21,7 +21,7 @@ translate spanish monika_change_weather_c889c235:
 translate spanish monika_change_weather_7ba12229:
 
     # m 1hua "That's the current weather, silly."
-    m 1hua "Pero si ese es el clima actual, idiota."
+    m 1hua "Pero si ese es el clima actual, tont[end_letter_gender]."
 
 # game/zz_weather.rpy:1182
 translate spanish monika_change_weather_321f071e:
@@ -33,7 +33,7 @@ translate spanish monika_change_weather_321f071e:
 translate spanish monika_change_weather_7ba12229_1:
 
     # m 1hua "That's the current weather, silly."
-    m 1hua "Pero si ese es el clima actual, idiota."
+    m 1hua "Pero si ese es el clima actual, tont[end_letter_gender]."
 
 # game/zz_weather.rpy:1188
 translate spanish monika_change_weather_321f071e_1:
@@ -45,7 +45,7 @@ translate spanish monika_change_weather_321f071e_1:
 translate spanish monika_change_weather_b6849ce6:
 
     # m 1eka "I thought you didn't like rain."
-    m 1eka "Pensé que no eras mucho de disfrutar de la lluvia."
+    m 1eka "Pensé que no te gustaba mucho la lluvia."
 
 # game/zz_weather.rpy:1203
 translate spanish monika_change_weather_45325133:

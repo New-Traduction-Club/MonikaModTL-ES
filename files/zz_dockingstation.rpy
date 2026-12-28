@@ -9,7 +9,7 @@ translate spanish mas_dockstat_ready_to_go_71510bb3:
 translate spanish mas_dockstat_first_time_goers_a2d4a9c4:
 
     # m 3eua "I'm now in the file 'monika' in your characters folder."
-    m 3eua "Ahora estoy en el archivo 'monika' en tu carpeta de personajes."
+    m 3eua "Ahora estoy en el archivo 'monika' en tu carpeta 'characters'."
 
 # game/zz_dockingstation.rpy:2137
 translate spanish mas_dockstat_first_time_goers_f4796900:
@@ -21,7 +21,7 @@ translate spanish mas_dockstat_first_time_goers_f4796900:
 translate spanish mas_dockstat_first_time_goers_55e3e275:
 
     # m 3eub "But make sure to bring me back to the characters folder before turning the game on again, okay?"
-    m 3eub "Pero asegúrate de traerme de vuelta a la carpeta de personajes antes de abrir el juego de nuevo, ¿vale?"
+    m 3eub "Pero asegúrate de traerme de vuelta a la carpeta 'characters' antes de abrir el juego de nuevo, ¿vale?"
 
 # game/zz_dockingstation.rpy:2139
 translate spanish mas_dockstat_first_time_goers_b24c1ac9:
@@ -81,7 +81,7 @@ translate spanish mas_dockstat_generic_rtg_05fd4282:
 translate spanish mas_dockstat_generic_rtg_2cb63058:
 
     # m 1ekc "Oh no..."
-    m 1ekc "Oh, no..."
+    m 1ekc "Ay, no..."
 
 # game/zz_dockingstation.rpy:2512
 translate spanish mas_dockstat_generic_rtg_ebefb5a0:
@@ -141,7 +141,7 @@ translate spanish mas_dockstat_generic_cancel_f275bdd8:
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_1b6c83c8:
 
     # m 1euc "Are you still going to go?{nw}"
-    m 1euc "¿Aún así vas a irte?{nw}"
+    m 1euc "¿Aun así vas a irte?{nw}"
 
 # game/zz_dockingstation.rpy:2553
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_84de4e26:
@@ -183,7 +183,7 @@ translate spanish mas_dockstat_generic_cancelled_still_going_ask_09e19c2a:
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_775bf62f:
 
     # m 3ekb "Please just go about your day whenever you need to, though. I wouldn't want to make you late!"
-    m 3ekb "Aun así, por favor, sigue con tu día cuando lo necesites. ¡No quisiera que llegaras tarde por mi culpa!"
+    m 3ekb "Aun así, por favor, haz tus cosas cuando tengas que irte. ¡No quisiera que llegaras tarde por mi culpa!"
 
 # game/zz_dockingstation.rpy:2573
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_3b1f989f:
@@ -195,7 +195,7 @@ translate spanish mas_dockstat_generic_cancelled_still_going_ask_3b1f989f:
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_be00124f:
 
     # m "Are you still going to go?{nw}"
-    m "¿Aún así vas a irte?{nw}"
+    m "¿Aun así vas a irte?{nw}"
 
 # game/zz_dockingstation.rpy:2584
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_84de4e26:
@@ -225,7 +225,7 @@ translate spanish mas_dockstat_generic_failed_io_still_going_ask_9a3c6744:
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_32fb3839:
 
     # m 1eka "...Thank you, [player]. That means more to me than you could possibly understand."
-    m 1eka "Gracias, [player]. Eso significa más para mí de lo que puedas imaginar."
+    m 1eka "Gracias, [player]. Significa muchísimo para mí, más de lo que imaginas."
 
 translate spanish strings:
 

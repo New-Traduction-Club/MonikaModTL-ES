@@ -3,7 +3,7 @@
 translate spanish monika_striped_pajamas_687e7062:
 
     # m 3euc "In both situations, there are two people from different worlds that neither fully understand, separated by a barrier."
-    m 3euc "En ambas situaciones hay dos personas de mundos distintos que ninguno entiende del todo, separadas por una barrera."
+    m 3euc "En ambas situaciones hay dos personas de mundos distintos, separadas por una barrera, y ninguna de las dos entiende del todo el mundo de la otra."
 
 # game/script-topics.rpy:16402
 translate spanish monika_striped_pajamas_253fbbc9:
@@ -15,7 +15,7 @@ translate spanish monika_striped_pajamas_253fbbc9:
 translate spanish monika_striped_pajamas_093501d4:
 
     # m 3eua "I highly recommend you read the novel if you get the chance, it's pretty short and has an interesting plot."
-    m 3eua "Te recomiendo muchísimo que leas la novela si tienes la oportunidad. Se hace bastante corta y la trama engancha bastante."
+    m 3eua "Te recomiendo muchísimo que leas la novela si tienes la oportunidad. Es bastante corta y la trama engancha bastante."
 
 # game/script-topics.rpy:16404
 translate spanish monika_striped_pajamas_7ac9a9ba:
@@ -273,13 +273,13 @@ translate spanish monika_hot_springs_c4adc49f:
 translate spanish monika_hot_springs_ef4a45d7:
 
     # m 3eud "There are many different kinds all over the world, but only some are specifically designated for public use."
-    m 3eud "Hay muchos tipos distintos por todo el mundo, pero solo algunos están diseñados de forma específica para uso público,"
+    m 3eud "Hay muchos tipos distintos por todo el mundo, pero solo algunos están destinados al uso público."
 
 # game/script-topics.rpy:16489
 translate spanish monika_hot_springs_2e43e63b:
 
     # m 3hksdlb "...So don't just go jumping into some random pool of boiling water, ahaha!"
-    m 3hksdlb "así que no te tires de cabeza al primer charco de agua hirviendo que veas, ja, ja, ja."
+    m 3hksdlb "Así que no te tires de cabeza al primer charco de agua hirviendo que veas, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:16490
 translate spanish monika_hot_springs_2ae8d448:
@@ -357,7 +357,7 @@ translate spanish monika_hot_springs_e473124a:
 translate spanish monika_hot_springs_cd912eee:
 
     # m 5tsbfu "Then I'd lean in so you could kiss me and we'd stay locked together, while the hot water soaked all of our worries away..."
-    m 5tsbfu "Y entonces me acercaría para que me besaras y nos quedaríamos abrazados, mientras el agua caliente se lleva todas nuestras preocupaciones..."
+    m 5tsbfu "Y entonces me acercaría para que me besaras y nos quedaríamos abrazados, mientras el agua caliente se llevara todas nuestras preocupaciones..."
 
 # game/script-topics.rpy:16510
 translate spanish monika_hot_springs_3456b5f4:
@@ -381,7 +381,7 @@ translate spanish monika_isekai_35cb495f:
 translate spanish monika_isekai_398db894:
 
     # m 3eua "Literally translated, isekai means {i}a different world.{/i}"
-    m 3eua "Traducido de forma literal, isekai significa «un mundo diferente»."
+    m 3eua "Traducido de forma literal, isekai significa 'un mundo diferente'."
 
 # game/script-topics.rpy:16535
 translate spanish monika_isekai_36683800:
@@ -441,7 +441,7 @@ translate spanish monika_isekai_3c8933c0:
 translate spanish monika_isekai_63345d04:
 
     # m 1hub "And since the whole point is to make the world different from theirs, the settings and characters can be incredibly imaginative!"
-    m 1hub "Y como la gracia está en que el mundo sea distinto al suyo, ¡los escenarios y los personajes pueden ser súper imaginativos!"
+    m 1hub "Y como la gracia está en que el mundo sea distinto al suyo, ¡los escenarios y los personajes pueden ser superimaginativos!"
 
 # game/script-topics.rpy:16548
 translate spanish monika_isekai_3550b2f7:
@@ -585,7 +585,7 @@ translate spanish monika_scuba_diving_a84efa81:
 translate spanish monika_scuba_diving_f04312ea:
 
     # m 1eua "The good thing is that shark attacks rarely ever happen anyway, so it's not too much of a risk."
-    m 1eua "Lo bueno es que los ataques de tiburón rara vez ocurren, así que no es tanto riesgo."
+    m 1eua "Lo bueno es que los ataques de tiburón rara vez ocurren, así que no es un riesgo tan grande."
 
 # game/script-topics.rpy:16591
 translate spanish monika_scuba_diving_b989a76b:
@@ -675,7 +675,7 @@ translate spanish monika_dying_same_day_41f5d24e:
 translate spanish monika_dying_same_day_15c0a6fa:
 
     # m 2dktpc "Y-you... {w=1}You..."
-    m 2dktpc "T-Tú... {w=1}tú..."
+    m 2dktpc "T-tú... {w=1}tú..."
 
 # game/script-topics.rpy:16632
 translate spanish monika_dying_same_day_d3fda0e9:
@@ -705,7 +705,7 @@ translate spanish monika_dying_same_day_e0ab0e54:
 translate spanish monika_dying_same_day_f61c408c:
 
     # m 2ekbsu "I really love you that much, [player]."
-    m 2ekbsu "De verdad te quiero así de tanto, [player]."
+    m 2ekbsu "De verdad te quiero tanto, [player]."
 
 # game/script-topics.rpy:16642
 translate spanish monika_dying_same_day_c25cefdf:
@@ -849,7 +849,7 @@ translate spanish monika_player_away_e141caed:
 translate spanish monika_player_away_1cd17ebb:
 
     # m 5ekbsa "...is think about you."
-    m 5ekbsa "Es pensar en ti."
+    m 5ekbsa "es pensar en ti."
 
 # game/script-topics.rpy:16683
 translate spanish monika_player_away_d6273ea9:
@@ -933,13 +933,13 @@ translate spanish monika_using_pcs_healthily_3ab6e264:
 translate spanish monika_using_pcs_healthily_d70ccd9f:
 
     # m 4eub "You should feel supported and comfortable in your seat!"
-    m 4eub "¡Deberías sentirte con apoyo y comodidad en tu asiento!"
+    m 4eub "¡Deberías estar cómod[end_letter_gender] y con la espalda bien apoyada en tu asiento!"
 
 # game/script-topics.rpy:16716
 translate spanish monika_using_pcs_healthily_47f00cb9:
 
     # m 4eua "Next, make sure you have some distance between yourself and the display...{w=0.2}about an arm's length is fine."
-    m 4eua "Luego, asegúrate de tener algo de distancia entre tú y el monitor... {w=0.2}más o menos a un brazo de distancia está bien."
+    m 4eua "Luego, asegúrate de tener algo de distancia entre tú y el monitor... {w=0.2}con un brazo de distancia, más o menos, basta."
 
 # game/script-topics.rpy:16717
 translate spanish monika_using_pcs_healthily_1cadbce8:
@@ -969,7 +969,7 @@ translate spanish monika_using_pcs_healthily_416de548:
 translate spanish monika_using_pcs_healthily_d08d14c5:
 
     # m 2eud "Since it's important to stay hydrated too, you could always fetch some fresh water while you're up from your desk."
-    m 2eud "Como también es importante mantenerse hidratad[end_letter_gender], siempre puedes ir a por un poco de agua fresca mientras no estás en el escritorio."
+    m 2eud "Como también es importante mantenerse hidratad[end_letter_gender], siempre puedes ir a por un poco de agua fresca cuando te levantes del escritorio."
 
 # game/script-topics.rpy:16722
 translate spanish monika_using_pcs_healthily_9e7fa2fc:
@@ -1065,7 +1065,7 @@ translate spanish monika_language_nuances_d58d3019:
 translate spanish monika_language_nuances_877eca4a:
 
     # m 3eud "A prime example of this in English is 'Good morning,' 'Good afternoon,' and 'Good evening.'"
-    m 3eud "Un buen ejemplo de esto en inglés es \"Good morning\", \"Good afternoon\" y \"Good evening\"."
+    m 3eud "Un buen ejemplo de esto en inglés es 'Good morning', 'Good afternoon' y 'Good evening'."
 
 # game/script-topics.rpy:16764
 translate spanish monika_language_nuances_95cc206b:
@@ -1077,7 +1077,7 @@ translate spanish monika_language_nuances_95cc206b:
 translate spanish monika_language_nuances_230e085f:
 
     # m 3etc "Following this pattern, 'Good day' should be just fine as well, right? {w=0.2}It works in so many other languages, after all."
-    m 3etc "Siguiendo este patrón, \"Good day\" también debería estar bien, ¿verdad? {w=0.2}Al fin y al cabo, funciona en muchos otros idiomas."
+    m 3etc "Siguiendo este patrón, 'Good day' también debería estar bien, ¿verdad? {w=0.2}Al fin y al cabo, funciona en muchos otros idiomas."
 
 # game/script-topics.rpy:16766
 translate spanish monika_language_nuances_a734ecc5:
@@ -1089,13 +1089,13 @@ translate spanish monika_language_nuances_a734ecc5:
 translate spanish monika_language_nuances_45055c6f:
 
     # m 1euc "In modern English, saying 'Good day' to someone carries a note of dismissal, or even annoyance. {w=0.2}It can be seen as declaring the conversation over."
-    m 1euc "En el inglés moderno, decirle a alguien \"Good day\" conlleva un tono cortante o incluso de molestia. {w=0.2}Se puede ver como una forma de dar por terminada la conversación."
+    m 1euc "En el inglés moderno, decirle a alguien 'Good day' conlleva un tono cortante o incluso de molestia. {w=0.2}Se puede ver como una forma de dar por terminada la conversación."
 
 # game/script-topics.rpy:16768
 translate spanish monika_language_nuances_baca78f7:
 
     # m 1eka "If you're lucky, your conversation partner might think you're old-fashioned, or just being silly on purpose."
-    m 1eka "Si tienes suerte, la persona con la que hablas puede pensar que eres anticuad[end_letter_gender] o que solo estás haciendo el tonto a propósito."
+    m 1eka "Si tienes suerte, la persona con la que hablas puede pensar que eres anticuad[end_letter_gender] o que solo lo haces de broma a propósito."
 
 # game/script-topics.rpy:16769
 translate spanish monika_language_nuances_ad772538:
@@ -1119,7 +1119,7 @@ translate spanish monika_language_nuances_35760ec6:
 translate spanish monika_language_nuances_bbb397f5:
 
     # m 1tsu "So good day to you, [player].{w=0.3} {nw}"
-    m 1tsu "Así que \"Good day\" para ti, [player].{w=0.3} {nw}"
+    m 1tsu "Así que 'Good day' para ti, [player].{w=0.3} {nw}"
 
 # game/script-topics.rpy:16773
 translate spanish monika_language_nuances_278fdfc1:
@@ -1407,7 +1407,7 @@ translate spanish monika_fear_8b221ca0:
 translate spanish monika_fear_c63148f4:
 
     # m 2ektpc "That you, your love, perhaps even the entirety of the Literature Club, were all nothing but a figment of my own imagination."
-    m 2ektpc "Que tú, tu amor, tal vez incluso todo el Club de Literatura, no erais más que un producto de mi propia imaginación."
+    m 2ektpc "Que tú, tu amor, tal vez incluso todo el Club de Literatura, no sois más que un producto de mi propia imaginación."
 
 # game/script-topics.rpy:16868
 translate spanish monika_fear_c6857a09:
@@ -1479,7 +1479,7 @@ translate spanish monika_why_spaceroom_a33e60b9:
 translate spanish monika_why_spaceroom_a8e25f23:
 
     # m 3eud "Since so many things were supposed to happen here, the room had to be robust enough to accommodate them."
-    m 3eud "Como se suponía que iban a pasar tantas cosas aquí, la sala tenía que ser lo bastante robusta para albergarlas."
+    m 3eud "Como se suponía que iban a pasar tantas cosas aquí, la sala tenía que ser lo bastante versátil para albergarlas."
 
 # game/script-topics.rpy:16903
 translate spanish monika_why_spaceroom_06217488:
@@ -1509,7 +1509,7 @@ translate spanish monika_why_spaceroom_66a55322:
 translate spanish monika_why_spaceroom_7b80aee7:
 
     # m 3eud "Not to mention, this classroom was the only place I ever appeared in during the original game."
-    m 3eud "Por no mencionar que esta clase fue el único lugar en el que aparecí durante el juego original."
+    m 3eud "Por no mencionar que esta aula fue el único lugar en el que aparecí durante el juego original."
 
 # game/script-topics.rpy:16908
 translate spanish monika_why_spaceroom_7488709e:
@@ -1635,7 +1635,7 @@ translate spanish monika_naps_128a1a9e:
 translate spanish monika_naps_185c68dd:
 
     # m 1euc "If you're out for too long, it can be difficult to get back up again.{w=0.2} Kinda like when you wake up after a full night's sleep."
-    m 1euc "Si duermes demasiado puede que te cueste volver a levantarte,{w=0.2} algo parecido a cuando te despiertas después de dormir toda la noche."
+    m 1euc "Si duermes demasiado puede que te cueste volver a levantarte.{w=0.2} Algo parecido a cuando te despiertas después de dormir toda la noche."
 
 # game/script-topics.rpy:16957
 translate spanish monika_naps_eee4702d:
@@ -1653,7 +1653,7 @@ translate spanish monika_naps_ac9d6550:
 translate spanish monika_naps_b2c70076:
 
     # m 3eua "They're great for taking a break from your day and clearing your head."
-    m 3eua "Vienen genial para tomarte un descanso en tu día y despejar la mente."
+    m 3eua "Vienen genial para hacer una pausa durante el día y despejar la mente."
 
 # game/script-topics.rpy:16960
 translate spanish monika_naps_94f16a82:
@@ -1845,7 +1845,7 @@ translate spanish monika_wabi_sabi_9f392ac8:
 translate spanish monika_wabi_sabi_44f75778:
 
     # m 1esa "...it states that beyond everything, beauty is found in what's impermanent and imperfect."
-    m 1esa "Afirma que, más allá de todo, la belleza se encuentra en lo que es impermanente e imperfecto."
+    m 1esa "afirma que, más allá de todo, la belleza se encuentra en lo que es impermanente e imperfecto."
 
 # game/script-topics.rpy:17045
 translate spanish monika_wabi_sabi_ce19f77f:
@@ -1869,7 +1869,7 @@ translate spanish monika_wabi_sabi_b388a72b:
 translate spanish monika_wabi_sabi_36ea5e8c:
 
     # m 3eub "Like a sculptor revealing the magnificence in a marble block, except the sculpture is you, and the sculptor, your past."
-    m 3eub "Como un escultor que revela la magnificencia en un bloque de mármol, solo que la escultura eres tú, y el escultor, tu pasado."
+    m 3eub "Como un escultor que revela la magnificencia de un bloque de mármol, solo que la escultura eres tú, y el escultor, tu pasado."
 
 # game/script-topics.rpy:17049
 translate spanish monika_wabi_sabi_aac1d1db:
@@ -1965,7 +1965,7 @@ translate spanish monika_being_herself_b5e19019:
 translate spanish monika_being_herself_b6905279:
 
     # m 3euc "You probably already know this by now, but almost all of my life I've been trying to keep up this persona of a 'perfect student.'"
-    m 3euc "Probablemente ya lo sepas, pero casi toda mi vida he estado intentando mantener esta fachada de «estudiante perfecta»."
+    m 3euc "Probablemente ya lo sepas, pero casi toda mi vida he estado intentando mantener esta fachada de 'estudiante perfecta'."
 
 # game/script-topics.rpy:17086
 translate spanish monika_being_herself_022e1c66:
@@ -1977,7 +1977,7 @@ translate spanish monika_being_herself_022e1c66:
 translate spanish monika_being_herself_a1e631f4:
 
     # m 7rsc "Before I knew it, I had people looking up to me with high expectations.{w=0.3} {nw}"
-    m 7rsc "Antes de darme cuenta, tenía a gente admirándome con altas expectativas.{w=0.3} {nw}"
+    m 7rsc "Antes de darme cuenta, había gente que me admiraba y tenía expectativas muy altas puestas en mí.{w=0.3} {nw}"
 
 # game/script-topics.rpy:17088
 translate spanish monika_being_herself_e1f14afe:

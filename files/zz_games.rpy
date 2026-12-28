@@ -73,7 +73,7 @@ translate spanish strings:
 
     # game/zz_games.rpy:236
     old "Throwing down the gauntlet, are we?"
-    new "¿Así que me estás retando, eh?"
+    new "Así que me estás retando, ¿eh?"
 
     # game/zz_games.rpy:236
     old "It's time to duel!"

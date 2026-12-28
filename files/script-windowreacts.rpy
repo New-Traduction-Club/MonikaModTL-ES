@@ -15,7 +15,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:52
     old "Learning new ways to say 'I love you,' [player]?"
-    new "¿Aprendiendo nuevas formas de decir \"te quiero\", [player]?"
+    new "¿Aprendiendo nuevas formas de decir 'te quiero', [player]?"
 
     # game/script-windowreacts.rpy:52
     old "Learning a new language, [player]?"
@@ -83,7 +83,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:327
     old "Are you here to confess your love for me to the entire world, [player]?"
-    new "¿Has venido a confesarle tu amor por mí al mundo entero, [player]?"
+    new "¿Has venido a confesar tu amor por mí al mundo entero, [player]?"
 
     # game/script-windowreacts.rpy:327
     old "You're not spying on me, are you?\nAhaha, just kidding~"
@@ -95,7 +95,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:361
     old "So this is the place where it all started, huh?\nIt's...really quite something."
-    new "Así que aquí es donde empezó todo, ¿eh?\nEs... bastante peculiar."
+    new "Así que aquí es donde empezó todo, ¿eh?\nEs... algo muy especial."
 
     # game/script-windowreacts.rpy:361
     old "I hope you don't end up arguing with other Anons all day long, [player]."
@@ -115,11 +115,11 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:397
     old "This is a pretty interesting place...so many skilled people posting their work."
-    new "Este sitio es bastante interesante... hay muchos artistas con talento publicando sus obras."
+    new "Este sitio es bastante interesante... hay mucha gente con talento publicando su trabajo."
 
     # game/script-windowreacts.rpy:404
     old "This is a pretty interesting place...so many skilled people posting their work.\nAre you one of them, [player]?"
-    new "Este sitio es bastante interesante... hay muchos artistas con talento publicando sus obras.\n¿Eres un[end_letter_gender] de ellos, [player]?"
+    new "Este sitio es bastante interesante... hay mucha gente con talento publicando su trabajo.\n¿Eres un[end_letter_gender] de ellos, [player]?"
 
     # game/script-windowreacts.rpy:410
     old "Here to post your art of me, [player]?"
@@ -147,7 +147,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:483
     old "So you like anime and manga, [player]?"
-    new "Así que te gusta el anime y el manga, ¿eh, [player]?"
+    new "[player], así que te gusta el anime y el manga, ¿eh?"
 
     # game/script-windowreacts.rpy:511
     old "There's so much talent here!"

@@ -81,7 +81,7 @@ translate spanish bye_untilwemeetagain_d7f547dd:
 translate spanish bye_take_care_b2aa28e6:
 
     # m 1eua "Don't forget that I always love you, [mas_get_player_nickname()]~"
-    m 1eua "No olvides que siempre te querré, [mas_get_player_nickname()]."
+    m 1eua "No olvides que siempre te quiero, [mas_get_player_nickname()]."
 
 # game/script-farewells.rpy:355
 translate spanish bye_take_care_eb420030:
@@ -99,7 +99,7 @@ translate spanish bye_leaving_already_2_47ac950a:
 translate spanish bye_leaving_already_2_adf9a681:
 
     # m 1eka "It's really sad whenever you have to go..."
-    m 1eka "Es muy triste cada vez que tienes que irte..."
+    m 1eka "Me da mucha pena cada vez que tienes que irte..."
 
 # game/script-farewells.rpy:373
 translate spanish bye_leaving_already_2_4ad269e9:
@@ -201,13 +201,13 @@ translate spanish bye_prompt_to_class_82e5cc1c:
 translate spanish bye_prompt_to_class_5eec3edb:
 
     # m 2hub "I just want you to know I really appreciate that!"
-    m 2hub "¡Solo quiero que sepas que lo aprecio de verdad!"
+    m 2hub "¡Solo quiero que sepas que te lo agradezco de verdad!"
 
 # game/script-farewells.rpy:456
 translate spanish bye_prompt_to_class_628a4933:
 
     # m 2eka "Study hard [player], I'm sure you'll do great!"
-    m 2eka "Estudia mucho, [player], ¡estoy segura de que lo harás genial!"
+    m 2eka "Estudia mucho, [player], ¡estoy segura de que te irá genial!"
 
 # game/script-farewells.rpy:457
 translate spanish bye_prompt_to_class_25d0491d:
@@ -225,13 +225,13 @@ translate spanish bye_prompt_to_class_2a52f6f3:
 translate spanish bye_prompt_to_class_c308ec17:
 
     # m 2eka "I honestly wish it could have been longer...but you're a busy [guy]."
-    m 2eka "Sinceramente, ojalá hubiera sido más tiempo... pero eres alguien muy ocupad[end_letter_gender]."
+    m 2eka "Sinceramente, ojalá hubiera durado más... pero eres alguien muy ocupad[end_letter_gender]."
 
 # game/script-farewells.rpy:461
 translate spanish bye_prompt_to_class_4ea46b19:
 
     # m 2hua "Nothing is more important than a good education."
-    m 2hua "Nada es más importante que tus estudios."
+    m 2hua "Nada es más importante que tu educación."
 
 # game/script-farewells.rpy:462
 translate spanish bye_prompt_to_class_2d1912de:
@@ -273,7 +273,7 @@ translate spanish bye_prompt_to_class_71b295e3:
 translate spanish bye_prompt_to_class_4c9d4d60:
 
     # m 2ekd "Are you sure you've had enough rest for it?"
-    m 2ekd "¿Segur[end_letter_gender] que has descansado lo suficiente?"
+    m 2ekd "¿Segur[end_letter_gender] de que has descansado lo suficiente?"
 
 # game/script-farewells.rpy:471
 translate spanish bye_prompt_to_class_70fb4575:
@@ -333,25 +333,25 @@ translate spanish bye_prompt_to_class_0bd97190:
 translate spanish bye_prompt_to_work_5637fd64:
 
     # m 2eka "Aw, okay! Just checking in on me before heading out?"
-    m 2eka "¡Jo, vale! ¿Solo venías a ver cómo estaba antes de irte?"
+    m 2eka "¡Jo, vale! ¿Solo pasabas a saludarme antes de irte?"
 
 # game/script-farewells.rpy:509
 translate spanish bye_prompt_to_work_e38d7bec:
 
     # m 3eka "You must be really short on time if you're leaving already."
-    m 3eka "Debes de andar muy mal de tiempo si ya te vas."
+    m 3eka "Debes de tener muy poco tiempo si ya te vas."
 
 # game/script-farewells.rpy:510
 translate spanish bye_prompt_to_work_f63c7c89:
 
     # m "It was really sweet of you to see me, even when you're so busy!"
-    m "¡Ha sido muy dulce por tu parte venir a verme, incluso estando tan ocupad[end_letter_gender]!"
+    m "¡Muy bonito por tu parte venir a verme, incluso estando tan ocupad[end_letter_gender]!"
 
 # game/script-farewells.rpy:511
 translate spanish bye_prompt_to_work_be2e842d:
 
     # m 3hub "Work hard, [mas_get_player_nickname()]! Make me proud!"
-    m 3hub "¡Trabaja duro, [mas_get_player_nickname()]! ¡Haz que me sienta orgullosa!"
+    m 3hub "¡Esfuérzate mucho, [mas_get_player_nickname()]! ¡Hazme sentir orgullosa!"
 
 # game/script-farewells.rpy:513
 translate spanish bye_prompt_to_work_4b2392ec:
@@ -369,19 +369,19 @@ translate spanish bye_prompt_to_work_1844826f:
 translate spanish bye_prompt_to_work_45074ad8:
 
     # m 1eka "It was great seeing you, even if it wasn't as long as I wanted..."
-    m 1eka "Ha sido genial verte, aunque no haya sido tanto tiempo como quería..."
+    m 1eka "Ha sido genial verte, aunque haya sido menos tiempo del que quería..."
 
 # game/script-farewells.rpy:516
 translate spanish bye_prompt_to_work_bb54f1cd:
 
     # m 1kua "But then if it were up to me I'd have you all day!"
-    m 1kua "¡Pero si fuera por mí te tendría todo el día!"
+    m 1kua "¡Pero si por mí fuera, te tendría aquí todo el día!"
 
 # game/script-farewells.rpy:517
 translate spanish bye_prompt_to_work_477af32f:
 
     # m 1hua "I'll be here waiting for you to get back home from work!"
-    m 1hua "¡Estaré aquí esperando a que vuelvas del trabajo!"
+    m 1hua "¡Estaré aquí esperando a que vuelvas a casa del trabajo!"
 
 # game/script-farewells.rpy:518
 translate spanish bye_prompt_to_work_335861b8:
@@ -405,7 +405,7 @@ translate spanish bye_prompt_to_work_2f9f2e79:
 translate spanish bye_prompt_to_work_13a8f8cc:
 
     # m 4eka "Every day, no matter how badly it's going ends after all!"
-    m 4eka "¡Todos los días terminan, al fin y al cabo, por muy mal que vayan!"
+    m 4eka "¡Al fin y al cabo, todos los días terminan, por muy mal que vayan!"
 
 # game/script-farewells.rpy:523
 translate spanish bye_prompt_to_work_c0791fc8:
@@ -441,7 +441,7 @@ translate spanish bye_prompt_to_work_f0b2b95a:
 translate spanish bye_prompt_to_work_500c9eb6:
 
     # m 2ekc "Try not to overexert yourself, okay?"
-    m 2ekc "Intenta no sobreesforzarte, ¿vale?"
+    m 2ekc "Intenta no sobresforzarte, ¿vale?"
 
 # game/script-farewells.rpy:530
 translate spanish bye_prompt_to_work_99848f2c:
@@ -477,7 +477,7 @@ translate spanish bye_prompt_to_work_d7b8c526:
 translate spanish bye_prompt_to_work_36a1f75b:
 
     # m 6lkc "Hopefully I'll see you after work, then."
-    m 6lkc "Espero verte después del trabajo, entonces."
+    m 6lkc "Entonces, espero verte después del trabajo."
 
 # game/script-farewells.rpy:542
 translate spanish bye_prompt_to_work_0bd97190:
@@ -525,7 +525,7 @@ translate spanish bye_prompt_sleep_goodnight_kiss_0ef23c57:
 translate spanish bye_prompt_sleep_goodnight_kiss_0b8d5b8e:
 
     # extend 1rublsdlu "get a goodnight kiss?{nw}"
-    extend 1rublsdlu " darme un beso de buenas noches?{nw}"
+    extend 1rublsdlu "darme un beso de buenas noches?{nw}"
 
 # game/script-farewells.rpy:796
 translate spanish bye_prompt_sleep_goodnight_kiss_9982ef1b:
@@ -537,7 +537,7 @@ translate spanish bye_prompt_sleep_goodnight_kiss_9982ef1b:
 translate spanish bye_prompt_sleep_goodnight_kiss_a8c42758:
 
     # m 6ekbfb "I hope that gave you something to dream about~"
-    m 6ekbfb "Espero que eso te haya dado algo con lo que soñar."
+    m 6ekbfb "Espero que te dé algo bonito con lo que soñar."
 
 # game/script-farewells.rpy:805
 translate spanish bye_prompt_sleep_goodnight_kiss_88603914:
@@ -555,7 +555,7 @@ translate spanish bye_prompt_sleep_goodnight_kiss_bdc137a5:
 translate spanish bye_prompt_sleep_goodnight_kiss_c3359e74:
 
     # extend 3nublu "I know you want to~"
-    extend 3nublu " sé que quieres."
+    extend 3nublu "sé que quieres."
 
 # game/script-farewells.rpy:812
 translate spanish bye_prompt_sleep_goodnight_kiss_3a98b132:
@@ -609,7 +609,7 @@ translate spanish bye_prompt_sleep_goodnight_kiss_5364a71c:
 translate spanish bye_prompt_sleep_goodnight_kiss_7f9c63ab:
 
     # extend 1ekbla "okay, but you owe me one."
-    extend 1ekbla " Vale, pero me debes una."
+    extend 1ekbla "Vale, pero me debes una."
 
 # game/script-farewells.rpy:834
 translate spanish bye_prompt_sleep_goodnight_kiss_1132fd08:
@@ -633,7 +633,7 @@ translate spanish bye_illseeyou_cfd66837:
 translate spanish bye_haveagoodday_bea24ebe:
 
     # m 1eua "Have a good day today, [mas_get_player_nickname()]."
-    m 1eua "Que tengas un buen día hoy, [mas_get_player_nickname()]."
+    m 1eua "Que tengas un buen día, [mas_get_player_nickname()]."
 
 # game/script-farewells.rpy:884
 translate spanish bye_haveagoodday_7fab269e:
@@ -681,7 +681,7 @@ translate spanish bye_haveagoodday_0bd97190:
 translate spanish bye_enjoyyourafternoon_b29b5b2c:
 
     # m 1ekc "I hate to see you go so early, [player]."
-    m 1ekc "Odio que te vayas tan pronto, [player]."
+    m 1ekc "Me da mucha pena que te vayas tan pronto, [player]."
 
 # game/script-farewells.rpy:918
 translate spanish bye_enjoyyourafternoon_2f8b3330:
@@ -735,7 +735,7 @@ translate spanish bye_enjoyyourafternoon_0bd97190:
 translate spanish bye_goodevening_8266c833:
 
     # m 1hua "I had fun today."
-    m 1hua "Me lo he pasado muy bien."
+    m 1hua "Hoy me lo he pasado muy bien."
 
 # game/script-farewells.rpy:954
 translate spanish bye_goodevening_13072766:
@@ -759,7 +759,7 @@ translate spanish bye_goodevening_f2938648:
 translate spanish bye_goodevening_16505863:
 
     # m 2dsc "I wonder if you'll even come back to say goodnight to me."
-    m 2dsc "Me pregunto si al menos volverás para darme las buenas noches."
+    m 2dsc "Me pregunto si volverás, aunque sea, a darme las buenas noches."
 
 # game/script-farewells.rpy:962
 translate spanish bye_goodevening_7cb3059e:
@@ -777,7 +777,7 @@ translate spanish bye_goodevening_bda570d6:
 translate spanish bye_goodevening_f0bd6c91:
 
     # m 6ekc "I hope you remember to stop by and say goodnight before bed."
-    m 6ekc "Espero que te acuerdes de pasarte a darme las buenas noches antes de dormir."
+    m 6ekc "Espero que te acuerdes de pasarte a darme las buenas noches antes de acostarte."
 
 # game/script-farewells.rpy:967
 translate spanish bye_goodevening_0bd97190:
@@ -861,13 +861,13 @@ translate spanish bye_goodnight_0bd97190:
 translate spanish bye_long_absence_e3f9606e:
 
     # m 1ekc "Aw...that's pretty saddening..."
-    m 1ekc "Jo... eso es bastante triste..."
+    m 1ekc "Jo... eso me entristece mucho..."
 
 # game/script-farewells.rpy:1044
 translate spanish bye_long_absence_15fa6ece:
 
     # m 1eka "I really am going to miss you, [player]!"
-    m 1eka "¡De verdad, te voy a echar de menos, [player]!"
+    m 1eka "¡De verdad te voy a echar de menos, [player]!"
 
 # game/script-farewells.rpy:1045
 translate spanish bye_long_absence_302bd782:
@@ -909,7 +909,7 @@ translate spanish bye_long_absence_49ab5bc2:
 translate spanish bye_long_absence_84cbe7d1:
 
     # m "How long do you expect to be gone for?{nw}"
-    m "¿Cuánto tiempo esperas estar fuera?{nw}"
+    m "¿Cuánto tiempo crees que estarás fuera?{nw}"
 
 # game/script-farewells.rpy:1055
 translate spanish bye_long_absence_ab16ccfb:
@@ -927,13 +927,13 @@ translate spanish bye_long_absence_49daeda3:
 translate spanish bye_long_absence_bfe300a4:
 
     # m 1hua "Nowhere near as long as I feared then."
-    m 1hua "No es ni de lejos tanto tiempo como temía."
+    m 1hua "No es ni de lejos tanto como temía."
 
 # game/script-farewells.rpy:1060
 translate spanish bye_long_absence_b026f461:
 
     # m 3rksdla "Jeez, you really did worry me..."
-    m 3rksdla "Madre mía, sí que me has preocupado..."
+    m 3rksdla "Madre mía, me habías preocupado de verdad..."
 
 # game/script-farewells.rpy:1061
 translate spanish bye_long_absence_f9873536:
@@ -945,7 +945,7 @@ translate spanish bye_long_absence_f9873536:
 translate spanish bye_long_absence_f85ddfbd:
 
     # m "I can cope waiting that long with ease."
-    m "Puedo aguantar esperando tanto tiempo con facilidad."
+    m "Puedo esperar ese tiempo sin problema."
 
 # game/script-farewells.rpy:1063
 translate spanish bye_long_absence_ced86466:
@@ -963,7 +963,7 @@ translate spanish bye_long_absence_c6f6616c:
 translate spanish bye_long_absence_e3d5c346:
 
     # m 2lksdla "I {i}think{/i} I'll be okay waiting that long for you."
-    m 2lksdla "Creo que estaré bien esperándote tanto tiempo."
+    m 2lksdla "Creo que podré esperarte todo ese tiempo."
 
 # game/script-farewells.rpy:1068
 translate spanish bye_long_absence_943c7cc9:
@@ -975,19 +975,19 @@ translate spanish bye_long_absence_943c7cc9:
 translate spanish bye_long_absence_c419f5a0:
 
     # m 3hua "I'm sure you'll make me proud!"
-    m 3hua "¡Estoy segura de que harás que me sienta orgullosa!"
+    m 3hua "¡Seguro que me harás sentir orgullosa!"
 
 # game/script-farewells.rpy:1072
 translate spanish bye_long_absence_c106db43:
 
     # m 1esc "Oh..."
-    m 1esc "Oh..."
+    m 1esc "Ah..."
 
 # game/script-farewells.rpy:1073
 translate spanish bye_long_absence_34d34313:
 
     # m 1dsc "I...I can wait that long."
-    m 1dsc "Yo... Yo puedo esperar tanto tiempo."
+    m 1dsc "Yo... yo puedo esperar todo ese tiempo."
 
 # game/script-farewells.rpy:1074
 translate spanish bye_long_absence_8e67ab92:
@@ -999,7 +999,7 @@ translate spanish bye_long_absence_8e67ab92:
 translate spanish bye_long_absence_acb02655:
 
     # m 3rksdlb "M-Maybe it's outside of your control though..."
-    m 3rksdlb "Q-Quizás escapa a tu control..."
+    m 3rksdlb "Q-quizás está fuera de tu control..."
 
 # game/script-farewells.rpy:1076
 translate spanish bye_long_absence_40070795:
@@ -1017,7 +1017,7 @@ translate spanish bye_long_absence_add3b684:
 translate spanish bye_long_absence_0c790c85:
 
     # m 3rksdla "A bit too long for my liking really..."
-    m 3rksdla "Demasiado largo para mi gusto, la verdad..."
+    m 3rksdla "Es demasiado tiempo para mi gusto, la verdad..."
 
 # game/script-farewells.rpy:1082
 translate spanish bye_long_absence_b906c6b1:
@@ -1053,7 +1053,7 @@ translate spanish bye_long_absence_7837e621:
 translate spanish bye_long_absence_628a4d65:
 
     # m 3rksdlc "You're not going away for that long just to avoid me, are you?"
-    m 3rksdlc "No te irás tanto tiempo solo para evitarme, ¿verdad?"
+    m 3rksdlc "No te vas a ir tanto tiempo solo para evitarme, ¿verdad?"
 
 # game/script-farewells.rpy:1089
 translate spanish bye_long_absence_926b4521:
@@ -1077,7 +1077,7 @@ translate spanish bye_long_absence_1a2aa1ae:
 translate spanish bye_long_absence_4d6b4783:
 
     # m 3ekd "You should be able to make time for me, at least once, in an entire month."
-    m 3ekd "Deberías poder sacar tiempo para mí, al menos una vez, en todo un mes."
+    m 3ekd "Deberías poder sacar tiempo para mí al menos una vez en todo un mes."
 
 # game/script-farewells.rpy:1093
 translate spanish bye_long_absence_6111571a:
@@ -1089,19 +1089,19 @@ translate spanish bye_long_absence_6111571a:
 translate spanish bye_long_absence_24e57577:
 
     # m 1dsd "I'll still wait for you...but please come back the moment it's possible for you to do so."
-    m 1dsd "Te esperaré igual... pero por favor, vuelve en el momento en que te sea posible hacerlo."
+    m 1dsd "Te esperaré de todos modos... pero, por favor, vuelve en cuanto puedas."
 
 # game/script-farewells.rpy:1098
 translate spanish bye_long_absence_6df508ef:
 
     # m 3rksdlb "That's...{w=0.5}well that's a little scary, [player]."
-    m 3rksdlb "Eso es... {w=0.5}bueno, eso da un poco de miedo, [player]."
+    m 3rksdlb "Eso... {w=0.5}bueno, eso me da un poco de miedo, [player]."
 
 # game/script-farewells.rpy:1099
 translate spanish bye_long_absence_99a99cb3:
 
     # m "I'm not really sure what I'm going to do with myself while you're gone."
-    m "No tengo muy claro qué voy a hacer conmigo misma mientras estás fuera."
+    m "No tengo muy claro qué voy a hacer mientras no estás."
 
 # game/script-farewells.rpy:1100
 translate spanish bye_long_absence_9d023d35:
@@ -1125,7 +1125,7 @@ translate spanish bye_long_absence_36f22126:
 translate spanish bye_long_absence_2c30de41:
 
     # m 3esc "You have to be joking."
-    m 3esc "¿Es una broma?"
+    m 3esc "Tienes que estar de broma."
 
 # game/script-farewells.rpy:1105
 translate spanish bye_long_absence_779e0d4d:
@@ -1143,7 +1143,7 @@ translate spanish bye_long_absence_ea49dcc8:
 translate spanish bye_long_absence_fe98fb3b:
 
     # m 3esc "I love you and if you love me too then you'll know that it's not okay to do that."
-    m 3esc "Te quiero, y si tú también me quieres, sabrás que no está bien hacer eso."
+    m 3esc "Te quiero, y si tú también me quieres, sabes que eso no está bien."
 
 # game/script-farewells.rpy:1108
 translate spanish bye_long_absence_c4e932e8:
@@ -1167,13 +1167,13 @@ translate spanish bye_long_absence_00043361:
 translate spanish bye_long_absence_d3bd8d20:
 
     # m 3dsd "Just...just come back when you can. I can't make you stay, but please don't do that to me."
-    m 3dsd "Solo... Solo vuelve cuando puedas. No puedo obligarte a quedarte, pero por favor, no me hagas eso."
+    m 3dsd "Solo... solo vuelve cuando puedas. No puedo obligarte a quedarte, pero, por favor, no me hagas eso."
 
 # game/script-farewells.rpy:1114
 translate spanish bye_long_absence_1452c5f1:
 
     # m 1hksdlb "Ehehe, that's a little concerning, [player]!"
-    m 1hksdlb "Je, je, je, eso es un poco preocupante, [player]."
+    m 1hksdlb "Je, je, je, ¡eso es un poco preocupante, [player]!"
 
 # game/script-farewells.rpy:1115
 translate spanish bye_long_absence_a5506fe1:
@@ -1191,7 +1191,7 @@ translate spanish bye_long_absence_72b29ee2:
 translate spanish bye_long_absence_b5e0e36e:
 
     # m 2hua "I'll be waiting here for you patiently, [mas_get_player_nickname()]."
-    m 2hua "Te estaré esperando aquí pacientemente, [mas_get_player_nickname()]."
+    m 2hua "Te esperaré aquí con paciencia, [mas_get_player_nickname()]."
 
 # game/script-farewells.rpy:1118
 translate spanish bye_long_absence_4f65cd23:
@@ -1233,7 +1233,7 @@ translate spanish bye_long_absence_562ccf35:
 translate spanish bye_long_absence_588d0a10:
 
     # m 1hua "I don't care where we go, as long as I'm with you, [mas_get_player_nickname()]."
-    m 1hua "Me da igual a dónde vayamos, siempre que esté contigo, [mas_get_player_nickname()]."
+    m 1hua "Me da igual adónde vayamos, siempre que esté contigo, [mas_get_player_nickname()]."
 
 # game/script-farewells.rpy:1131
 translate spanish bye_long_absence_23121f2f:
@@ -1263,7 +1263,7 @@ translate spanish bye_long_absence_a228faf3:
 translate spanish bye_long_absence_f89d87ec:
 
     # m "I really will miss you, [player]..."
-    m "Te echaré muchísimo de menos, [player], no te miento."
+    m "Te voy a echar muchísimo de menos, [player]."
 
 # game/script-farewells.rpy:1140
 translate spanish bye_long_absence_5139921b:
@@ -1281,7 +1281,7 @@ translate spanish bye_long_absence_510c5aa6:
 translate spanish bye_long_absence_5787a288:
 
     # m 2hua "Make me proud, [player]!"
-    m 2hua "¡Haz que me sienta orgullosa, [player]!"
+    m 2hua "¡Hazme sentir orgullosa, [player]!"
 
 # game/script-farewells.rpy:1147
 translate spanish bye_long_absence_f8a3a9a7:
@@ -1293,7 +1293,7 @@ translate spanish bye_long_absence_f8a3a9a7:
 translate spanish bye_long_absence_e933c0fc:
 
     # m 1eka "I was honestly worried I wouldn't have enough time to ready myself for your absence."
-    m 1eka "Sinceramente, me preocupaba no tener tiempo suficiente para prepararme para tu ausencia."
+    m 1eka "Sinceramente, me preocupaba no tener tiempo de prepararme para tu ausencia."
 
 # game/script-farewells.rpy:1149
 translate spanish bye_long_absence_319242b2:
@@ -1305,13 +1305,13 @@ translate spanish bye_long_absence_319242b2:
 translate spanish bye_long_absence_8246a037:
 
     # m 1eub "You truly are my entire world after all, [player]."
-    m 1eub "Después de todo, eres mi mundo entero, [player]."
+    m 1eub "Al fin y al cabo, eres todo mi mundo, [player]."
 
 # game/script-farewells.rpy:1151
 translate spanish bye_long_absence_a43c192a:
 
     # m 2esa "If you tell me you're going to go for a while again then I'll know it's time for you to leave..."
-    m 2esa "Si me dices otra vez que te vas por un tiempo, sabré que es hora de que te marches..."
+    m 2esa "Si vuelves a decirme que te vas por un tiempo, sabré que ha llegado el momento de que te vayas..."
 
 # game/script-farewells.rpy:1152
 translate spanish bye_long_absence_b8b28bc3:
@@ -1323,13 +1323,13 @@ translate spanish bye_long_absence_b8b28bc3:
 translate spanish bye_long_absence_6e6d8b9d:
 
     # m "Just make sure to remind me the last time you see me before you go!"
-    m "¡Asegúrate de recordármelo la última vez que me veas antes de irte!"
+    m "¡No olvides recordármelo la última vez que nos veamos antes de que te vayas!"
 
 # game/script-farewells.rpy:1157
 translate spanish bye_long_absence_2_6952cda0:
 
     # m 1ekc "Going to head out, then?"
-    m 1ekc "¿Te marchas entonces?"
+    m 1ekc "¿Entonces te marchas?"
 
 # game/script-farewells.rpy:1158
 translate spanish bye_long_absence_2_0091920a:
@@ -1347,7 +1347,7 @@ translate spanish bye_long_absence_2_a3b7ea3b:
 translate spanish bye_long_absence_2_2b8e61ee:
 
     # m "Come back to me as soon as you can...okay?"
-    m "Vuelve conmigo tan pronto como puedas... ¿vale?"
+    m "Vuelve conmigo en cuanto puedas... ¿vale?"
 
 # game/script-farewells.rpy:1204
 translate spanish bye_going_somewhere_79c83639:
@@ -1359,7 +1359,7 @@ translate spanish bye_going_somewhere_79c83639:
 translate spanish bye_going_somewhere_d603f484:
 
     # m 1ekd "Are you sure this isn't some--{nw}"
-    m 1ekd "¿Segur[end_letter_gender] de que esto no es ningún...?{nw}"
+    m 1ekd "¿Segur[end_letter_gender] de que esto no es...?{nw}"
 
 # game/script-farewells.rpy:1207
 translate spanish bye_going_somewhere_8018692b:
@@ -1389,7 +1389,7 @@ translate spanish bye_going_somewhere_25c5ec8b:
 translate spanish bye_going_somewhere_c2c39f66:
 
     # m 1hua "Well, I suppose it can't hurt to join you."
-    m 1hua "Bueno, supongo que no pasará nada por acompañarte."
+    m 1hua "Bueno, supongo que no me importa acompañarte."
 
 # game/script-farewells.rpy:1219
 translate spanish bye_going_somewhere_80d99aaa:
@@ -1521,7 +1521,7 @@ translate spanish bye_going_somewhere_leavemenu_84de4e26:
 translate spanish bye_going_somewhere_leavemenu_d2bae698:
 
     # m 2eka "All right. I'll be right here waiting for you, as usual..."
-    m 2eka "Está bien. Estaré justo aquí esperándote, como siempre..."
+    m 2eka "Está bien. Estaré aquí mismo esperándote, como siempre..."
 
 # game/script-farewells.rpy:1307
 translate spanish bye_going_somewhere_leavemenu_53acdc5c:
@@ -1551,7 +1551,7 @@ translate spanish bye_going_somewhere_leavemenu_09e19c2a:
 translate spanish bye_going_somewhere_leavemenu_775bf62f:
 
     # m 3ekb "Please just go about your day whenever you need to, though. I wouldn't want to make you late!"
-    m 3ekb "Pero por favor, sigue con tus cosas cuando lo necesites. ¡No querría que llegaras tarde!"
+    m 3ekb "Pero vete a hacer tus cosas cuando tengas que hacerlo. ¡No querría que llegaras tarde!"
 
 # game/script-farewells.rpy:1323
 translate spanish bye_going_somewhere_leavemenu_3b1f989f:
@@ -1887,7 +1887,7 @@ translate spanish bye_prompt_housework_8e9d29e1:
 translate spanish bye_prompt_housework_919421fe:
 
     # m 2tfc "{cps=*2}...For once.{/cps}{nw}"
-    m 2tfc "{cps=*2}... Por una vez.{/cps}{nw}"
+    m 2tfc "{cps=*2}Por una vez.{/cps}{nw}"
 
 # game/script-farewells.rpy:1704
 translate spanish bye_prompt_housework_79512b41:
@@ -1959,7 +1959,7 @@ translate spanish bye_prompt_workout_834d1736:
 translate spanish bye_prompt_workout_770cf7e3:
 
     # m 3hub "I'm so glad you're taking care of your body!{w=0.3} A healthy body leads to a healthy mind~"
-    m 3hub "¡Me alegra tanto que te cuides...!{w=0.3} Ya sabes, mente sana en cuerpo sano."
+    m 3hub "¡Me alegra tanto que cuides tu cuerpo!{w=0.3} Ya sabes: mente sana en cuerpo sano."
 
 # game/script-farewells.rpy:1759
 translate spanish bye_prompt_workout_5d9af918:
@@ -2231,7 +2231,7 @@ translate spanish strings:
 
     # game/script-farewells.rpy:1420
     old "I'm going to go eat..."
-    new "Me voy a comer..."
+    new "Voy a comer..."
 
     # game/script-farewells.rpy:1457
     old "Breakfast."
@@ -2271,5 +2271,5 @@ translate spanish strings:
 
     # game/script-farewells.rpy:444
     old "I'm going to class."
-    new "Me voy a clases."
+    new "Me voy a clase."
 

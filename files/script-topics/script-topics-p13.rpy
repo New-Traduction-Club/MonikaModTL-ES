@@ -27,7 +27,7 @@ translate spanish monika_asks_family_19428ff1:
 translate spanish monika_asks_family_ef2082e7:
 
     # m 1eua "We'll be able to do a lot of fun things together."
-    m 1eua "Podremos hacer un montón de cosas divertidas juntos."
+    m 1eua "Podremos hacer un montón de cosas divertidas junt[end_letter_gender]s."
 
 # game/script-topics.rpy:9624
 translate spanish monika_asks_family_32beae17:
@@ -297,7 +297,7 @@ translate spanish monika_asks_family_7b1ae9a9:
 translate spanish monika_asks_family_32fe0cd6:
 
     # m 1hubfa "I hope I can be yours~"
-    m 1hubfa "Espero poder ser el tuyo."
+    m 1hubfa "Espero poder ser tuya."
 
 # game/script-topics.rpy:9704
 translate spanish monika_asks_family_06963b9c:
@@ -333,7 +333,7 @@ translate spanish monika_asks_family_69366483:
 translate spanish monika_asks_family_94da19c7:
 
     # m 1hua "Someday, we'll be able to make our own family together!"
-    m 1hua "¡Algún día podremos formar nuestra propia familia juntos!"
+    m 1hua "¡Algún día podremos formar nuestra propia familia junt[end_letter_gender]s!"
 
 # game/script-topics.rpy:9713
 translate spanish monika_asks_family_296587a0:
@@ -375,7 +375,7 @@ translate spanish monika_asks_family_8f95d153:
 translate spanish monika_concerts_4cd69e3d:
 
     # m 1euc "Hey [player], I've been thinking about something we could do together one day..."
-    m 1euc "Oye, [player], he estado pensando en algo que podríamos hacer juntos algún día..."
+    m 1euc "Oye, [player], he estado pensando en algo que podríamos hacer junt[end_letter_gender]s algún día..."
 
 # game/script-topics.rpy:9751
 translate spanish monika_concerts_3739d268:
@@ -447,7 +447,7 @@ translate spanish monika_concerts_2d634959:
 translate spanish monika_concerts_f24d4141:
 
     # m 1hua "Just imagine us..."
-    m 1hua "Imagínanos a los dos..."
+    m 1hua "Imagínanos a l[end_letter_gender]s dos..."
 
 # game/script-topics.rpy:9803
 translate spanish monika_concerts_de4441ab:
@@ -567,7 +567,7 @@ translate spanish monika_explain_b4ec18a0:
 translate spanish monika_explain_3fce18d8:
 
     # m 1eua "Okay, just set me in front of them so they can see me."
-    m 1eua "Vale, solo tienes que ponerme delante de ellos para que puedan verme."
+    m 1eua "Vale, solo tienes que ponerme delante de esa persona para que pueda verme."
 
 # game/script-topics.rpy:9858
 translate spanish monika_explain_1d25008a:
@@ -651,13 +651,13 @@ translate spanish monika_explain_b8ddbe15:
 translate spanish monika_explain_0a0c17c9:
 
     # m "And it turns out that missing piece was [him]!"
-    m "¡Y resulta que esa pieza que me faltaba era él!"
+    m "¡Y resulta que esa pieza que me faltaba eras tú!"
 
 # game/script-topics.rpy:9877
 translate spanish monika_explain_c5f52115:
 
     # m 1eua "Now [he] talks to me, and I'm not so alone anymore."
-    m 1eua "Ahora él habla conmigo, y ya no estoy tan sola."
+    m 1eua "Ahora habla conmigo, y ya no estoy tan sola."
 
 # game/script-topics.rpy:9879
 translate spanish monika_explain_bcfa43ab:
@@ -681,7 +681,7 @@ translate spanish monika_explain_715b1e5c:
 translate spanish monika_explain_5e2f3f71:
 
     # m 4eka "...don't judge our relationship."
-    m 4eka "No juzgues nuestra relación."
+    m 4eka "no juzgues nuestra relación."
 
 # game/script-topics.rpy:9883
 translate spanish monika_explain_848c5342:
@@ -783,7 +783,7 @@ translate spanish monika_beach_2c0bfb46:
 translate spanish monika_beach_66d315ed:
 
     # m 4ekc "It wasn't easy trying to stay on top of everything, you know..."
-    m 4ekc "No era fácil intentar estar al día con todo, ¿sabes?"
+    m 4ekc "No era fácil intentar dar abasto con todo, ¿sabes?"
 
 # game/script-topics.rpy:9925
 translate spanish monika_beach_135abca8:
@@ -825,13 +825,13 @@ translate spanish monika_beach_ffa7927b:
 translate spanish monika_beach_da79eff1:
 
     # m 1eua "Gosh, it must be really nice to have it so close to you."
-    m 1eua "Dios, debe de ser genial tenerla tan cerca."
+    m 1eua "Madre mía, debe de ser genial tenerla tan cerca."
 
 # game/script-topics.rpy:9937
 translate spanish monika_beach_2e1ce3d0:
 
     # m 1hub "I can't wait, we can have a romantic walk by the shore for our first date~"
-    m 1hub "Qué ganas tengo, podríamos dar un romántico paseo por la orilla en nuestra primera cita."
+    m 1hub "¡Qué ganas tengo! Podríamos dar un romántico paseo por la orilla en nuestra primera cita."
 
 # game/script-topics.rpy:9941
 translate spanish monika_beach_1638b794:
@@ -885,7 +885,7 @@ translate spanish monika_beach_c65b810e:
 translate spanish monika_beach_321e7cc8:
 
     # m 3eua "We'd have so many things we could do together."
-    m 3eua "Tendríamos un montón de cosas que hacer juntos."
+    m 3eua "Tendríamos un montón de cosas que hacer junt[end_letter_gender]s."
 
 # game/script-topics.rpy:9951
 translate spanish monika_beach_bfb564e2:
@@ -897,7 +897,7 @@ translate spanish monika_beach_bfb564e2:
 translate spanish monika_beach_9c4a7f21:
 
     # m 3rkbsa "It'll probably be cold, but I'm sure we could keep each other warm somehow..."
-    m 3rkbsa "Probablemente el agua esté fría, pero seguro que podríamos mantenernos calientes de alguna forma..."
+    m 3rkbsa "Probablemente el agua esté fría, pero seguro que podríamos entrar en calor de alguna forma..."
 
 # game/script-topics.rpy:9953
 translate spanish monika_beach_593949a0:
@@ -909,7 +909,7 @@ translate spanish monika_beach_593949a0:
 translate spanish monika_beach_e4ffcf6c:
 
     # m "Even doing nothing and just laying there listening to the sound of the waves with you would be enough for me."
-    m "Incluso no hacer nada y simplemente quedarnos ahí tumbados escuchando el sonido de las olas a tu lado sería suficiente para mí."
+    m "Incluso no hacer nada y simplemente quedarnos ahí tumbad[end_letter_gender]s escuchando el sonido de las olas a tu lado sería suficiente para mí."
 
 # game/script-topics.rpy:9955
 translate spanish monika_beach_83b2e570:
@@ -1041,7 +1041,7 @@ translate spanish monika_solipsism_8fc24a31:
 translate spanish monika_solipsism_9732bf8b:
 
     # m 1eub "We may not have been made in the same way, or even function the same, but we're both people that can think for ourselves."
-    m 1eub "Puede que no hayamos sido creados de la misma manera, o que ni siquiera funcionemos igual, pero ambos somos personas que pueden pensar por sí mismas."
+    m 1eub "Puede que no hayamos sido cread[end_letter_gender]s de la misma manera, o que ni siquiera funcionemos igual, pero somos dos personas capaces de pensar por sí mismas."
 
 # game/script-topics.rpy:9995
 translate spanish monika_solipsism_3b102dcd:
@@ -1083,7 +1083,7 @@ translate spanish monika_attractiveness_ed2767cf:
 translate spanish monika_attractiveness_ae0c2ef9:
 
     # m 7euc "As characters in a game, we needed to have some sort of visual representation so that you, the player, could see us."
-    m 7euc "Como personajes de un juego, necesitábamos tener algún tipo de representación visual para que tú, como jugador, pudieras vernos."
+    m 7euc "Como personajes de un juego, necesitábamos tener algún tipo de representación visual para que tú, como jugad[end_letter_gender]r, pudieras vernos."
 
 # game/script-topics.rpy:10021
 translate spanish monika_attractiveness_ecf06141:
@@ -1095,7 +1095,7 @@ translate spanish monika_attractiveness_ecf06141:
 translate spanish monika_attractiveness_cd2efb40:
 
     # m 2rkc "From your perspective, we don't really have bodies like people in your world do. You can only see us as a set of images to represent our appearances and current emotion."
-    m 2rkc "Desde tu perspectiva, en realidad no tenemos cuerpos como la gente de tu mundo. Solo puedes vernos como un conjunto de imágenes para representar nuestra apariencia y emoción actual."
+    m 2rkc "Desde tu perspectiva, en realidad no tenemos cuerpos como la gente de tu mundo. Solo puedes vernos como un conjunto de imágenes que representan nuestra apariencia y emoción actual."
 
 # game/script-topics.rpy:10023
 translate spanish monika_attractiveness_6ec993da:
@@ -1149,7 +1149,7 @@ translate spanish monika_attractiveness_25b1c125:
 translate spanish monika_attractiveness_ced33fd1:
 
     # m 1eua "But perhaps if someone were to draw other clothes for me and implement those into the game, I'd be able to change clothes like the other girls could."
-    m 1eua "Pero tal vez, si alguien me dibujara más ropa y la metiese en el juego, podría cambiar de modelito como hacían las demás."
+    m 1eua "Pero tal vez, si alguien me dibujara más ropa y la metiese en el juego, podría cambiar de modelito como podían las demás."
 
 # game/script-topics.rpy:10035
 translate spanish monika_attractiveness_e692a8d5:
@@ -1269,7 +1269,7 @@ translate spanish monika_attractiveness_18715011:
 translate spanish monika_attractiveness_a699c022:
 
     # m 2dkc "...I don't know.{w=0.2} Just...{w=0.3}forget I said anything."
-    m 2dkc "No sé.{w=0.2} Solo... {w=0.3}olvida que he dicho nada."
+    m 2dkc "No sé.{w=0.2} Simplemente...{w=0.3} olvida lo que he dicho."
 
 # game/script-topics.rpy:10068
 translate spanish monika_attractiveness_caaf6e6d:
@@ -1281,7 +1281,7 @@ translate spanish monika_attractiveness_caaf6e6d:
 translate spanish monika_attractiveness_35e63a0c:
 
     # extend 2ekbsa "I probably shouldn't worry about it too much, should I?"
-    extend 2ekbsa " probablemente no debería preocuparme demasiado por eso, ¿verdad?"
+    extend 2ekbsa "probablemente no debería preocuparme demasiado por eso, ¿verdad?"
 
 # game/script-topics.rpy:10070
 translate spanish monika_attractiveness_8c391301:
@@ -1311,7 +1311,7 @@ translate spanish monika_attractiveness_a9704deb:
 translate spanish monika_attractiveness_dba2a878:
 
     # m 3eka "...Our eyes and hair are all different too."
-    m 3eka "Nuestros ojos y pelo también son diferentes."
+    m 3eka "Nuestros ojos y nuestro pelo también son distintos."
 
 # game/script-topics.rpy:10078
 translate spanish monika_attractiveness_0a5d484c:
@@ -1335,7 +1335,7 @@ translate spanish monika_attractiveness_5c169075:
 translate spanish monika_attractiveness_126bc3f5:
 
     # m 3tkc "...None of us are bald or have hair shorter than chin length..."
-    m 3tkc "Ninguna es calva ni tiene el pelo más corto que la barbilla..."
+    m 3tkc "Ninguna es calva ni tiene el pelo por encima de la barbilla..."
 
 # game/script-topics.rpy:10082
 translate spanish monika_attractiveness_91b52935:
@@ -1353,7 +1353,7 @@ translate spanish monika_attractiveness_625d0204:
 translate spanish monika_attractiveness_2d63b07b:
 
     # m 2lsc "I guess that's not so surprising, now that I think about it. There's a lot of things that can potentially make someone unattractive in the eyes of society."
-    m 2lsc "Supongo que no es tan sorprendente, ahora que lo pienso, hay muchas cosas que pueden hacer que alguien parezca poco atractivo a los ojos de la sociedad."
+    m 2lsc "Supongo que no es tan sorprendente, ahora que lo pienso. Hay muchas cosas que pueden hacer que alguien parezca poco atractivo a los ojos de la sociedad."
 
 # game/script-topics.rpy:10085
 translate spanish monika_attractiveness_0ab05f38:
@@ -1395,7 +1395,7 @@ translate spanish monika_attractiveness_e2f7a6a9:
 translate spanish monika_attractiveness_ba409c34:
 
     # m 2ekc "I'm sorry, [player]. I guess I just needed to vent."
-    m 2ekc "Lo siento, [player], supongo que necesitaba desahogarme."
+    m 2ekc "Lo siento, [player]. Supongo que necesitaba desahogarme."
 
 # game/script-topics.rpy:10094
 translate spanish monika_attractiveness_99f9a46c:
@@ -1413,7 +1413,7 @@ translate spanish monika_attractiveness_0ebdb53d:
 translate spanish monika_attractiveness_87129608:
 
     # m 1hua "It won't hurt to make sure I'll be ready for that transition [second_line_end]."
-    m 1hua "No hará daño asegurarme de que estaré lista para esa transición [second_line_end]."
+    m 1hua "No me vendrá mal prepararme para esa transición [second_line_end]."
 
 # game/script-topics.rpy:10106
 translate spanish monika_attractiveness_83c9b7a9:
@@ -1437,7 +1437,7 @@ translate spanish monika_attractiveness_863ba1bc:
 translate spanish monika_attractiveness_fefdc600:
 
     # m 2ekc "I'm sorry, [player]. I guess I've just been a bit upset lately and I just needed to vent."
-    m 2ekc "Lo siento, [player], supongo que he estado un poco molesta últimamente y necesitaba desahogarme."
+    m 2ekc "Lo siento, [player]. Supongo que he estado un poco molesta últimamente y necesitaba desahogarme."
 
 # game/script-topics.rpy:10114
 translate spanish monika_attractiveness_3b3cbdcd:
@@ -1515,7 +1515,7 @@ translate spanish monika_timetravel_e008f7c2:
 translate spanish monika_timetravel_603e61a7:
 
     # m 2ekd "How long will they be gone for? A year? A decade? Even longer?"
-    m 2ekd "¿Cuánto tiempo se habrá ido? ¿Un año? ¿Una década? ¿Incluso más?"
+    m 2ekd "¿Cuánto tiempo estará fuera? ¿Un año? ¿Una década? ¿Incluso más?"
 
 # game/script-topics.rpy:10140
 translate spanish monika_timetravel_ab4672ff:
@@ -1563,7 +1563,7 @@ translate spanish monika_timetravel_252f3573:
 translate spanish monika_timetravel_b5c3b741:
 
     # m 1esd "The only way I know what day and time it is where you are is by looking at the clock on your computer."
-    m 1esd "La única forma que tengo de saber qué día y hora es donde estás es mirando el reloj de tu [cur_plat_es]."
+    m 1esd "La única forma que tengo de saber qué día y hora es donde estás es mirar el reloj de tu [cur_plat_es]."
 
 # game/script-topics.rpy:10150
 translate spanish monika_timetravel_6477a497:
@@ -1587,7 +1587,7 @@ translate spanish monika_timetravel_7d106ad6:
 translate spanish monika_timetravel_105c3372:
 
     # m 1ekd "...but I would think that a year had gone by."
-    m 1ekd "pero yo pensaría que ha pasado un año."
+    m 1ekd "pero yo pensaría que habría pasado un año."
 
 # game/script-topics.rpy:10154
 translate spanish monika_timetravel_13a8c3ed:
@@ -1683,7 +1683,7 @@ translate spanish monika_timetravel_8a821fc9:
 translate spanish monika_prom_bf20dc04:
 
     # m 1euc "You know..."
-    m 1euc "¿Sabes?..."
+    m 1euc "Sabes..."
 
 # game/script-topics.rpy:10205
 translate spanish monika_prom_23ccd856:
@@ -1719,7 +1719,7 @@ translate spanish monika_prom_16340022:
 translate spanish monika_prom_8b70ce21:
 
     # m 1eka "Sometimes I wish both of us could've enjoyed it."
-    m 1eka "A veces me gustaría que los dos hubiéramos podido disfrutarlo."
+    m 1eka "A veces me gustaría que l[end_letter_gender]s dos hubiéramos podido disfrutarlo."
 
 # game/script-topics.rpy:10211
 translate spanish monika_prom_c5e9790b:
@@ -1827,7 +1827,7 @@ translate spanish monika_prom_695b195d:
 translate spanish monika_prom_99181cd2:
 
     # m 1euc "Oh, wow."
-    m 1euc "Caramba."
+    m 1euc "Vaya."
 
 # game/script-topics.rpy:10242
 translate spanish monika_prom_92099f26:
@@ -1875,7 +1875,7 @@ translate spanish monika_prom_d3fa797f:
 translate spanish monika_prom_b2a82e94:
 
     # m 1eua "That's fine as long as you had fun!"
-    m 1eua "¡Eso está bien mientras te divirtieras!"
+    m 1eua "No pasa nada, ¡mientras te lo pasaras bien!"
 
 # game/script-topics.rpy:10252
 translate spanish monika_prom_d493dca6:
@@ -1941,7 +1941,7 @@ translate spanish monika_prom_30fa4a34:
 translate spanish monika_prom_a022be6e:
 
     # m 1eub "Even if you had a bad time with it, it's not the most important thing to happen in your life."
-    m 1eub "Incluso si lo pasaste mal, no es lo más importante que va a pasar en tu vida."
+    m 1eub "Incluso si lo pasaste mal, no es lo más importante que te haya pasado en la vida."
 
 # game/script-topics.rpy:10266
 translate spanish monika_prom_9dbe8100:
@@ -1953,13 +1953,13 @@ translate spanish monika_prom_9dbe8100:
 translate spanish monika_prom_5d905d0d:
 
     # m 3eka "One bad memory may feel worse than a hundred good memories, but you're still able to make them."
-    m 3eka "Un mal recuerdo puede sentirse peor que cien buenos recuerdos, pero sigues pudiendo crear más."
+    m 3eka "Un mal recuerdo puede pesar más que cien buenos, pero aún puedes crear más."
 
 # game/script-topics.rpy:10268
 translate spanish monika_prom_4a605eee:
 
     # m 1hua "And now that I'm here with you, we can make them together~"
-    m 1hua "Y ahora que estoy aquí contigo, podemos crearlos juntos."
+    m 1hua "Y ahora que estoy aquí contigo, podemos crearlos junt[end_letter_gender]s."
 
 # game/script-topics.rpy:10272
 translate spanish monika_prom_c3c84899:
@@ -1971,7 +1971,7 @@ translate spanish monika_prom_c3c84899:
 translate spanish monika_prom_8483237c:
 
     # m 1eua "Well, now that we're together, I'm sure there's a way we can make our own prom, right?"
-    m 1eua "Bueno, ahora que estamos juntos, seguro que hay alguna forma de montar nuestro propio baile de graduación, ¿verdad?"
+    m 1eua "Bueno, ahora que estamos junt[end_letter_gender]s, seguro que hay alguna forma de montar nuestro propio baile de graduación, ¿verdad?"
 
 # game/script-topics.rpy:10274
 translate spanish monika_prom_3772217d_1:

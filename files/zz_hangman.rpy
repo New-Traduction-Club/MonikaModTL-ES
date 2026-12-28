@@ -75,7 +75,7 @@ translate spanish mas_hangman_game_loop_9809a66e:
 translate spanish mas_hangman_game_loop_514482b6:
 
     # m 1lksdlc "You didn't even guess a single letter."
-    m 1lksdlc "No has acertado ni una sola letra."
+    m 1lksdlc "No has probado ni una sola letra."
 
 # game/zz_hangman.rpy:602
 translate spanish mas_hangman_game_loop_e612037c:
@@ -87,7 +87,7 @@ translate spanish mas_hangman_game_loop_e612037c:
 translate spanish mas_hangman_game_loop_fb39925b:
 
     # m 1ekc "I really enjoy playing with you, you know."
-    m 1ekc "Disfruto mucho jugando contigo, ¿sabes?"
+    m 1ekc "Me encanta jugar contigo, ¿sabes?"
 
 # game/zz_hangman.rpy:606
 translate spanish mas_hangman_game_loop_5f84907e:
@@ -99,19 +99,19 @@ translate spanish mas_hangman_game_loop_5f84907e:
 translate spanish mas_hangman_game_loop_39f4a1a9:
 
     # m 3eka "That was only your first wrong letter!"
-    m 3eka "¡Esa ha sido solo tu primera letra incorrecta!"
+    m 3eka "¡Ese ha sido solo tu primer fallo!"
 
 # game/zz_hangman.rpy:609
 translate spanish mas_hangman_game_loop_7a56b717:
 
     # m 1eka "You still had [chances] more lives left."
-    m 1eka "Todavía te quedaban [chances] vidas más."
+    m 1eka "Todavía te quedaban [chances] vidas."
 
 # game/zz_hangman.rpy:611
 translate spanish mas_hangman_game_loop_e2b0b1df:
 
     # m 1eka "You still had [chances] more life left."
-    m 1eka "Todavía te quedaba [chances] vida más."
+    m 1eka "Todavía te quedaba [chances] vida."
 
 # game/zz_hangman.rpy:613
 translate spanish mas_hangman_game_loop_0445ef5f:
@@ -195,7 +195,7 @@ translate spanish mas_hangman_dlg_game_end_long_5a7c1bd2:
 translate spanish mas_hangman_dlg_game_end_long_eba0111e:
 
     # m 1hua "The best way to improve that is to read more books!"
-    m 1hua "¡Y la mejor forma de mejorarlo es leyendo más libros!"
+    m 1hua "¡Y la mejor forma de mejorarlo es leer más libros!"
 
 # game/zz_hangman.rpy:722
 translate spanish mas_hangman_dlg_game_end_long_5e2797d5:
@@ -381,7 +381,7 @@ translate spanish strings:
 
     # game/zz_hangman.rpy:185
     old "{0} would like this word the most."
-    new "A {0} le gustaría más esta palabra."
+    new "{0} es a quien más le gustaría esta palabra."
 
     # game/zz_hangman.rpy:352
     old "Guess a letter: (Type {0}'!' to give up)"
@@ -401,7 +401,7 @@ translate spanish strings:
 
     # game/zz_hangman.rpy:382
     old "Missed:"
-    new "Fallaste:"
+    new "Fallos:"
 
     # game/zz_hangman.rpy:356
     old "'?' to repeat the hint, "

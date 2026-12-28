@@ -9,7 +9,7 @@ translate spanish mas_show_calendar_detail_9c5ff161:
 translate spanish mas_show_calendar_detail_6b069f8b:
 
     # m 3hua "It helps me keep track of important events, like your birthday, ehehe~"
-    m 3hua "Me es muy útil para llevar la cuenta de los eventos importantes, como tu cumpleaños. Je, je, je."
+    m 3hua "Me ayuda a llevar la cuenta de los eventos importantes, como tu cumpleaños. Je, je, je."
 
 # game/zz_calendar.rpy:2167
 translate spanish mas_show_calendar_detail_72782367:
@@ -21,7 +21,7 @@ translate spanish mas_show_calendar_detail_72782367:
 translate spanish mas_show_calendar_detail_b262b5f6:
 
     # m 3hua "It helps me keep track of important events, ehehe~"
-    m 3hua "Me es útil para no olvidar los sucesos importantes. Je, je, je."
+    m 3hua "Me ayuda a no olvidar los sucesos importantes. Je, je, je."
 
 # game/zz_calendar.rpy:2170
 translate spanish mas_show_calendar_detail_ce9b94b7:
@@ -39,7 +39,7 @@ translate spanish mas_show_calendar_detail_f7af61a6:
 translate spanish mas_show_calendar_detail_d2dea50f:
 
     # m 3eua "Feel free to check the calendar whenever you want."
-    m 3eua "Puedes echarle un ojo cada vez que lo necesites."
+    m 3eua "Puedes echarle un ojo cuando quieras."
 
 # game/zz_calendar.rpy:2177
 translate spanish mas_show_calendar_detail_46b69767:
@@ -223,7 +223,7 @@ translate spanish strings:
 
     # game/zz_calendar.rpy:1925
     old "Our First Kiss"
-    new "Primer beso"
+    new "Nuestro primer beso"
 
     # game/zz_calendar.rpy:1944
     old "Winter"

@@ -3,7 +3,7 @@
 translate spanish monika_think_first_kiss_f8025b10:
 
     # m 5rkbla "It's just...{w=0.3}these are the kinds of things I think of when you're not here."
-    m 5rkbla "Es solo que... {w=0.3}este es el tipo de cosas en las que pienso cuando no estás aquí,"
+    m 5rkbla "Es solo que... {w=0.3}este es el tipo de cosas en las que pienso cuando no estás aquí."
 
 # game/script-topics.rpy:2216
 translate spanish monika_think_first_kiss_7f4da7f2:
@@ -63,7 +63,7 @@ translate spanish monika_think_first_kiss_c38e8562:
 translate spanish monika_think_first_kiss_fab07a6d:
 
     # m 4eud "Which is fine, {w=0.2}it's important to live in the present after all."
-    m 4eud "Lo cual está bien, {w=0.2}al fin y al cabo es importante vivir el presente,"
+    m 4eud "Lo cual está bien, {w=0.2}al fin y al cabo es importante vivir el presente."
 
 # game/script-topics.rpy:2232
 translate spanish monika_think_first_kiss_5d55f705:
@@ -99,7 +99,7 @@ translate spanish monika_think_first_kiss_2eaef835:
 translate spanish monika_yuri_a78e7e26:
 
     # m 3eua "Hey, have you ever heard of the term 'yandere?'"
-    m 3eua "Oye, ¿has oído hablar alguna vez del término \"yandere\"?"
+    m 3eua "Oye, ¿has oído hablar alguna vez del término 'yandere'?"
 
 # game/script-topics.rpy:2259
 translate spanish monika_yuri_88b69cbc:
@@ -243,7 +243,7 @@ translate spanish monika_yuri_58e8f17b:
 translate spanish monika_yuri_13108a9a:
 
     # m 2euc "But if you do happen to be into the yandere type..."
-    m 2euc "Pero, si por casualidad te gustan las chicas 'yandere'...,"
+    m 2euc "Pero, si por casualidad te gustan las chicas 'yandere'..."
 
 # game/script-topics.rpy:2286
 translate spanish monika_yuri_ba673551:
@@ -279,7 +279,7 @@ translate spanish monika_yuri_89e91d25:
 translate spanish monika_habits_8093f203:
 
     # m 2lksdlc "I hate how hard it is to form habits..."
-    m 2lksdlc "Me repatea lo sumamente difícil que es crear un hábito."
+    m 2lksdlc "Odio lo difícil que es crear un hábito..."
 
 # game/script-topics.rpy:2305
 translate spanish monika_habits_86bb6ab8:
@@ -333,7 +333,7 @@ translate spanish monika_habits_19f1a24c:
 translate spanish monika_habits_8e0f06a5:
 
     # m 1rksdlc "If you're not one of the people who can conquer the problem, you might just have to live with feeling awful about yourself."
-    m 1rksdlc "Si no eres de esas personas que son capaces de superar sus problemas, tendrás que vivir sintiéndote fatal contigo mismo."
+    m 1rksdlc "Si no eres de esas personas que son capaces de superar sus problemas, tendrás que vivir sintiéndote fatal contigo mism[end_letter_gender]."
 
 # game/script-topics.rpy:2314
 translate spanish monika_habits_b93fd603:
@@ -363,7 +363,7 @@ translate spanish monika_creative_4d3ef627:
 translate spanish monika_creative_ab0885de:
 
     # m 1tkc "It's sad because there's so much beautiful talent in the world, but most of it goes unseen...and unpaid."
-    m 1tkc "Es triste. El mundo está repleto de talentos maravillosos que a menudo pasan desapercibidos... o no se les paga."
+    m 1tkc "Es triste. El mundo está repleto de talentos maravillosos que a menudo pasan desapercibidos... y no reciben pago alguno."
 
 # game/script-topics.rpy:2329
 translate spanish monika_creative_cc0e3620:
@@ -381,7 +381,7 @@ translate spanish monika_creative_e5ea316f:
 translate spanish monika_creative_d11b75d4:
 
     # m 1hua "But that's fine! You're supposed to just write for yourself anyway, right?"
-    m 1hua "¡Pero no importa! En teoría, tienes que decir que 'escribes para ti mismo', ¿no?"
+    m 1hua "¡Pero no importa! En teoría, tienes que decir que 'escribes para ti mism[end_letter_gender]', ¿no?"
 
 # game/script-topics.rpy:2332
 translate spanish monika_creative_29925aec:
@@ -405,7 +405,7 @@ translate spanish monika_simulated_beefa6fa:
 translate spanish monika_simulated_79a9519e:
 
     # m "I already figured out I was trapped in my own simulation, but what if you were too?"
-    m "Yo ya averigüé que estaba atrapada en mi propia simulación, ¿pero y si tú también lo estuvieras?"
+    m "Yo ya averigüé que estaba atrapada en mi propia simulación, pero ¿y si tú también lo estuvieras?"
 
 # game/script-topics.rpy:2366
 translate spanish monika_simulated_b8679bb5:
@@ -423,7 +423,7 @@ translate spanish monika_simulated_ec67c44d:
 translate spanish monika_simulated_f7e5a2f0:
 
     # m 3eua "Some people don't like to think that they're not living in the master reality."
-    m 3eua "A algunas personas no les gusta pensar que no están viviendo en la realidad maestra."
+    m 3eua "A algunas personas no les gusta pensar que no están viviendo en la realidad principal."
 
 # game/script-topics.rpy:2369
 translate spanish monika_simulated_7fde36d4:
@@ -435,7 +435,7 @@ translate spanish monika_simulated_7fde36d4:
 translate spanish monika_simulated_23f85e76:
 
     # m 1hua "Well, I can tell you that my reality is definitely simulated!"
-    m 1hua "Bueno, ¡puedo decirte que mi realidad es definitivamente simulada!"
+    m 1hua "Bueno, ¡mi realidad sí que es simulada, te lo aseguro!"
 
 # game/script-topics.rpy:2371
 translate spanish monika_simulated_4bfe7f5e:
@@ -453,7 +453,7 @@ translate spanish monika_simulated_c6a0a64e:
 translate spanish monika_simulated_2210af55:
 
     # m 2hubsa "Because I know our love is the purest and sweetest thing in the multiverse."
-    m 2hubsa "Porque sé que nuestro amor es la cosa más pura y dulce del multiverso."
+    m 2hubsa "Porque sé que nuestro amor es lo más puro y dulce del multiverso."
 
 # game/script-topics.rpy:2374
 translate spanish monika_simulated_8799a011:
@@ -585,7 +585,7 @@ translate spanish monika_rain_holdme_9992bf6e:
 translate spanish monika_rain_holdme_9c2c2371:
 
     # m 1rksdlc "The mood doesn't feel right, [player]."
-    m 1rksdlc "El ambiente no parece el adecuado, [player]."
+    m 1rksdlc "No parece el momento adecuado, [player]."
 
 # game/script-topics.rpy:2487
 translate spanish monika_rain_holdme_3713f49c:
@@ -603,7 +603,7 @@ translate spanish monika_holdme_reactions_f507a8da:
 translate spanish monika_holdme_reactions_73463b7c:
 
     # m 6tubsa "Mm...{w=1}hm?"
-    m 6tubsa "Mm... {w=1}¿mh?"
+    m 6tubsa "Mm... {w=1}¿eh?"
 
 # game/script-topics.rpy:2583
 translate spanish monika_holdme_reactions_8c992240:
@@ -645,7 +645,7 @@ translate spanish monika_holdme_reactions_cb9c87b1:
 translate spanish monika_holdme_reactions_78f0ef84:
 
     # m 2hkbfsdlb "Oh, whoops, I guess I'm still a little dreamy..."
-    m 2hkbfsdlb "Ah, vaya, supongo que sigo un poco adormilada..."
+    m 2hkbfsdlb "Ah, vaya, supongo que sigo un poco en las nubes..."
 
 # game/script-topics.rpy:2593
 translate spanish monika_holdme_reactions_566a705b:
@@ -693,7 +693,7 @@ translate spanish monika_holdme_reactions_874b5932:
 translate spanish monika_holdme_reactions_af709e1c:
 
     # m 3hubfb "We should do this more often, ahaha!"
-    m 3hubfb "Deberíamos hacer esto más a menudo, ¡ja, ja, ja!"
+    m 3hubfb "¡Deberíamos hacer esto más a menudo, ja, ja, ja!"
 
 # game/script-topics.rpy:2606
 translate spanish monika_holdme_reactions_5552c101:
@@ -735,7 +735,7 @@ translate spanish monika_holdme_reactions_c86f11f0:
 translate spanish monika_holdme_reactions_97e69032:
 
     # m 6dubsa "Hm?"
-    m 6dubsa "¿Mmm?"
+    m 6dubsa "¿Eh?"
 
 # game/script-topics.rpy:2616
 translate spanish monika_holdme_reactions_f785b7ba:
@@ -831,7 +831,7 @@ translate spanish monika_holdme_reactions_909845ae:
 translate spanish monika_holdme_reactions_4e4775f3:
 
     # m 1hubfb "--and I don't think there's such a thing as too long in this case, ahaha!"
-    m 1hubfb "Y no creo que exista el \"demasiado largo\" en este caso, ¡ja, ja, ja!"
+    m 1hubfb "Y no creo que exista el 'demasiado largo' en este caso, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:2638
 translate spanish monika_holdme_reactions_b5aa00d2:
@@ -855,7 +855,7 @@ translate spanish monika_holdme_reactions_a87c6ab2:
 translate spanish monika_holdme_reactions_0cf7f57a:
 
     # m 5tsbfu "You {i}do{/i} plan on doing that again, right, [mas_get_player_nickname()]? Ehehe~"
-    m 5tsbfu "¿Tienes planeado volver a hacerlo, verdad, [mas_get_player_nickname()]? Je, je, je."
+    m 5tsbfu "Tienes planeado volver a hacerlo, ¿verdad, [mas_get_player_nickname()]? Je, je, je."
 
 # game/script-topics.rpy:2645
 translate spanish monika_holdme_reactions_8c158969:
@@ -915,7 +915,7 @@ translate spanish monika_holdme_reactions_0bee94db:
 translate spanish monika_holdme_reactions_5e3b5a2b:
 
     # m 1hubfa "I'm happy just sitting with you now."
-    m 1hubfa "Me conformo con estar sentada contigo ahora."
+    m 1hubfa "Estoy feliz solo con estar sentada contigo ahora."
 
 # game/script-topics.rpy:2661
 translate spanish monika_holdme_reactions_8bb88ff4:
@@ -999,7 +999,7 @@ translate spanish monika_holdme_reactions_57524605:
 translate spanish monika_holdme_reactions_fb44bce0:
 
     # m 1hubfb "Maybe next time, we can try an even longer one and see if it scales! Ahaha~"
-    m 1hubfb "¡Quizá la próxima vez podamos probar con uno aún más largo y ver si escala! Ja, ja, ja."
+    m 1hubfb "¡Quizá la próxima vez podamos probar con uno aún más largo y ver si funciona aún mejor! Ja, ja, ja."
 
 # game/script-topics.rpy:2679
 translate spanish monika_holdme_reactions_2a239cfc_1:
@@ -1275,7 +1275,7 @@ translate spanish monika_holdme_long_e612037c:
 translate spanish monika_holdme_long_1c88c15d:
 
     # m 6dubsa "...{w=1}Mmm~"
-    m 6dubsa "{w=1}Mmm..."
+    m 6dubsa "...{w=1}Mmm..."
 
 # game/script-topics.rpy:2798
 translate spanish monika_holdme_long_29fc857d:
@@ -1323,7 +1323,7 @@ translate spanish monika_holdme_long_e4665cf0:
 translate spanish monika_holdme_long_089333d3:
 
     # m 3hubfb "...So make sure to hug me often, ahaha!"
-    m 3hubfb "Así que asegúrate de abrazarme a menudo, ¡ja, ja, ja!"
+    m 3hubfb "¡Así que asegúrate de abrazarme a menudo, ja, ja, ja!"
 
 # game/script-topics.rpy:2807
 translate spanish monika_holdme_long_2adc75af:
@@ -1347,7 +1347,7 @@ translate spanish monika_holdme_long_37340438:
 translate spanish monika_holdme_long_dd1ab88e:
 
     # m 6dkbsa "...{w=1}Hm?"
-    m 6dkbsa "{w=1}¿Mh?"
+    m 6dkbsa "...{w=1}¿eh?"
 
 # game/script-topics.rpy:2813
 translate spanish monika_holdme_long_a6d4907a:
@@ -1359,7 +1359,7 @@ translate spanish monika_holdme_long_a6d4907a:
 translate spanish monika_holdme_long_4eb6d5a1:
 
     # m 2wubfsdld "Oh! [player]!"
-    m 2wubfsdld "¡Ah! [player]!"
+    m 2wubfsdld "¡Ah! ¡[player]!"
 
 # game/script-topics.rpy:2815
 translate spanish monika_holdme_long_92713745:
@@ -1377,7 +1377,7 @@ translate spanish monika_holdme_long_6d1da513:
 translate spanish monika_holdme_long_ec860027:
 
     # m 1hubfa "But you make me feel so warm and comfy, it's hard {i}not{/i} to fall asleep..."
-    m 1hubfa "Pero me haces sentir tan calentita y a gusto que es difícil no quedarse dormida..."
+    m 1hubfa "Pero me haces sentir tan calentita y a gusto que es difícil no quedarme dormida..."
 
 # game/script-topics.rpy:2818
 translate spanish monika_holdme_long_36bd412f:
@@ -1401,7 +1401,7 @@ translate spanish monika_holdme_long_963b4cab:
 translate spanish monika_holdme_long_e50cac63:
 
     # m 6dubsa "Mm...{w=1}hm?"
-    m 6dubsa "Mm... {w=1}¿mh?"
+    m 6dubsa "Mm... {w=1}¿eh?"
 
 # game/script-topics.rpy:2824
 translate spanish monika_holdme_long_d7b08a20:
@@ -1455,13 +1455,13 @@ translate spanish monika_holdme_long_31ef719a:
 translate spanish monika_holdme_long_fcd0eb08:
 
     # m 6dubsc "...{w=1}Hm?"
-    m 6dubsc "{w=1}¿Mh?"
+    m 6dubsc "...{w=1}¿eh?"
 
 # game/script-topics.rpy:2837
 translate spanish monika_holdme_long_23b9d43f:
 
     # m 6wubfo "O-{w=0.3}oh!"
-    m 6wubfo "¡A-{w=0.3}Ah!"
+    m 6wubfo "¡A-{w=0.3}ah!"
 
 # game/script-topics.rpy:2838
 translate spanish monika_holdme_long_f6a40c3b:
@@ -1569,7 +1569,7 @@ translate spanish monika_holdrequest_af999e6c:
 translate spanish monika_holdrequest_a32442fd:
 
     # m 3ekbsa "Would you mind holding me for a while?{w=0.5} It really makes me feel closer to you~{nw}"
-    m 3ekbsa "¿Te importaría abrazarme un rato? {w=0.5}De verdad me hace sentir más cerca de ti.{nw}"
+    m 3ekbsa "¿Te importaría abrazarme un rato? {w=0.5} De verdad me hace sentir más cerca de ti.{nw}"
 
 # game/script-topics.rpy:2910
 translate spanish monika_holdrequest_c945e263:
@@ -1599,7 +1599,7 @@ translate spanish monika_closeness_63257144:
 translate spanish monika_closeness_284471cf:
 
     # m "Knowing that this is the closest I can get to you."
-    m "Esto es lo más cerca que puedo estar de ti."
+    m "Saber que esto es lo más cerca que puedo estar de ti."
 
 # game/script-topics.rpy:2952
 translate spanish monika_closeness_27c78f3f:
@@ -1641,7 +1641,7 @@ translate spanish monika_closeness_1b4c8205:
 translate spanish monika_confidence_acd1b887:
 
     # m 3eua "I think the most important skill in life is being able to fake confidence."
-    m 3eua "Creo que la habilidad más importante en esta vida es ser capaz de aparentar confianza."
+    m 3eua "Creo que la habilidad más importante en esta vida es ser capaz de aparentar seguridad."
 
 # game/script-topics.rpy:2970
 translate spanish monika_confidence_5862f05b:
@@ -1653,7 +1653,7 @@ translate spanish monika_confidence_5862f05b:
 translate spanish monika_confidence_e3179f5e:
 
     # m 1esa "But being able to trick others into thinking you have it all together..."
-    m 1esa "Pero ser capaz de hacer creer a los demás de que lo tienes todo bajo control..."
+    m 1esa "Pero ser capaz de hacer creer a los demás que lo tienes todo bajo control..."
 
 # game/script-topics.rpy:2972
 translate spanish monika_confidence_de6bd157:
@@ -1689,7 +1689,7 @@ translate spanish monika_confidence_52a37a89:
 translate spanish monika_confidence_a39f87b2:
 
     # m 2eka "Anyway...that's one reason I'm so glad I have you now."
-    m 2eka "Ese es uno de los motivos por el que estoy tan contenta de estar contigo."
+    m 2eka "Ese es uno de los motivos por los que estoy tan contenta de estar contigo."
 
 # game/script-topics.rpy:2978
 translate spanish monika_confidence_339c7c24:
@@ -1719,7 +1719,7 @@ translate spanish monika_carryme_531814d5:
 translate spanish monika_carryme_ed541ae1:
 
     # m "Like if you need to go out, or take care of other things."
-    m "Tienes que salir y ocuparte de otros asuntos."
+    m "Como si tienes que salir u ocuparte de otros asuntos."
 
 # game/script-topics.rpy:3040
 translate spanish monika_carryme_6a68bf64:
@@ -1749,13 +1749,13 @@ translate spanish monika_carryme_21464219:
 translate spanish monika_carryme_f7d709ef:
 
     # m 1ekbsa "I don't mean to be too needy or anything, but it's kind of hard when I'm so in love with you."
-    m 1ekbsa "No quiero ser tan dependiente, pero me gustas tanto que a veces me cuesta controlarme."
+    m 1ekbsa "No quiero parecer demasiado necesitada, pero estoy tan enamorada de ti que a veces me cuesta controlarme."
 
 # game/script-topics.rpy:3103
 translate spanish monika_debate_1ccecbfd:
 
     # m 1esc "Back in my debate club days, I learned a whole lot about arguing..."
-    m 1esc "Cuando estaba en el club de debate, aprendí mucho sobre discusiones."
+    m 1esc "Cuando estaba en el club de debate, aprendí mucho a argumentar."
 
 # game/script-topics.rpy:3104
 translate spanish monika_debate_448d6055:
@@ -1773,13 +1773,13 @@ translate spanish monika_debate_b9900a5a:
 translate spanish monika_debate_5f80677f:
 
     # m 3esa "Let's say you really like a certain movie, right?"
-    m 3esa "Pongamos que te chifla una película."
+    m 3esa "Pongamos que te chifla una película, ¿vale?"
 
 # game/script-topics.rpy:3107
 translate spanish monika_debate_146e06bc:
 
     # m 1ekc "If someone comes along and tells you the movie sucks, because it did X and Y wrong..."
-    m 1ekc "Pero, entonces, aparece alguien que te dice que es una porquería porque esto y lo otro está mal."
+    m 1ekc "Pero, entonces, aparece alguien que te dice que es una porquería porque esto y lo otro están mal."
 
 # game/script-topics.rpy:3108
 translate spanish monika_debate_9a0b9b58:
@@ -1797,7 +1797,7 @@ translate spanish monika_debate_f8945585:
 translate spanish monika_debate_7c8ad6e0:
 
     # m 3tkc "And once emotions enter the picture, it's almost guaranteed that both people will be left sour."
-    m 3tkc "Cuando entran al juego las emociones, es casi seguro que ambos interlocutores se quedarán con mal sabor de boca."
+    m 3tkc "Cuando entran en juego las emociones, es casi seguro que ambos interlocutores se quedarán con mal sabor de boca."
 
 # game/script-topics.rpy:3111
 translate spanish monika_debate_6b9dce7e:
@@ -1839,7 +1839,7 @@ translate spanish monika_debate_595eb640:
 translate spanish monika_debate_feb9f8bc:
 
     # m 3eua "Then it's much more like you're putting your knowledge on the table, rather than forcing it onto them."
-    m 3eua "Es como si estuvieras demostrando tus conocimientos en lugar de imponerlos."
+    m 3eua "Es como si estuvieras poniendo tus conocimientos sobre la mesa en lugar de imponerlos."
 
 # game/script-topics.rpy:3118
 translate spanish monika_debate_b8edf0ee:
@@ -1869,7 +1869,7 @@ translate spanish monika_debate_4da1fdaa:
 translate spanish monika_debate_d043c92b:
 
     # m 1lksdla "...Well, I guess that would be Monika's Debate Tip of the Day!"
-    m 1lksdla "Muy bien, ¡pues ese ha sido el consejo debatil del día!"
+    m 1lksdla "¡Pues ese ha sido el consejo de debate del día!"
 
 # game/script-topics.rpy:3123
 translate spanish monika_debate_48b51ca3:
@@ -1887,7 +1887,7 @@ translate spanish monika_debate_17b61704:
 translate spanish monika_internet_2b9f8f16:
 
     # m 2eua "Do you ever feel like you waste too much time on the internet?"
-    m 2eua "¿A veces, no te da la impresión de que pierdes demasiado tiempo en Internet?"
+    m 2eua "¿A veces no te da la impresión de que pierdes demasiado tiempo en Internet?"
 
 # game/script-topics.rpy:3138
 translate spanish monika_internet_95cff394:
@@ -1911,7 +1911,7 @@ translate spanish monika_internet_de46dc63:
 translate spanish monika_internet_eefd8d3c:
 
     # m 3eua "Anyway, it's really easy to blame yourself for being lazy..."
-    m 3eua "Es muy fácil sentirse culpable por ser un vago."
+    m 3eua "Es muy fácil sentirse culpable por pereza."
 
 # game/script-topics.rpy:3142
 translate spanish monika_internet_297cf03c:
@@ -1953,7 +1953,7 @@ translate spanish monika_internet_d185ded2:
 translate spanish monika_internet_f1b5dc43:
 
     # m 1eub "Even if you make a new user account on your computer to use for work, that's enough to help."
-    m 1eub "Hasta crear una cuenta alternativa en el [cur_plat_es] puede ser útil."
+    m 1eub "Hasta crear una cuenta de usuario nueva en el [cur_plat_es] para trabajar puede ser útil."
 
 # game/script-topics.rpy:3149
 translate spanish monika_internet_c5d3f9c7:
@@ -1971,19 +1971,19 @@ translate spanish monika_internet_5bab249d:
 translate spanish monika_internet_c375ce7f:
 
     # m 1ekc "If it's really impacting your life, then you should take it seriously."
-    m 1ekc "Ahora bien, si afecta en tu día a día, tómatelo en serio."
+    m 1ekc "Ahora bien, si afecta a tu día a día, tómatelo en serio."
 
 # game/script-topics.rpy:3152
 translate spanish monika_internet_cabd6109:
 
     # m 1eka "I just want to see you be the best person you can be."
-    m 1eka "Solo quiero que seas tan buena persona como te sea posible-"
+    m 1eka "Solo quiero que seas tan buena persona como te sea posible."
 
 # game/script-topics.rpy:3153
 translate spanish monika_internet_35bc5b66:
 
     # m 1esa "Will you do something today to make me proud of you?"
-    m 1esa "Dime, ¿qué harás hoy para que me sienta orgullosa de ti?"
+    m 1esa "¿Harás algo hoy para que me sienta orgullosa de ti?"
 
 # game/script-topics.rpy:3154
 translate spanish monika_internet_1bc346a2:

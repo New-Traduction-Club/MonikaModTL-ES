@@ -31,15 +31,15 @@ translate spanish strings:
 
     # game/event-handler.rpy:3327
     old "Repeat conversation"
-    new "Reiniciar conversación"
+    new "Repetir conversación"
 
     # game/event-handler.rpy:3330
     old "I love you too!"
-    new "Yo también te quiero"
+    new "¡Yo también te quiero!"
 
     # game/event-handler.rpy:3332
     old "I love you!"
-    new "Te quiero"
+    new "¡Te quiero!"
 
     # game/event-handler.rpy:3333
     old "I feel..."
@@ -59,13 +59,13 @@ translate spanish strings:
 
     # game/event-handler.rpy:3695
     old "Which bookmarks do you want to remove?"
-    new "¿Cuál marcalibros quieres quitar?"
+    new "¿Qué marcalibros quieres quitar?"
 
     # game/event-handler.rpy:3698
     old "Just select the bookmark if you're sure you want to remove it."
-    new "Si en verdad quieres eliminar el marcalibros, solamente selecciónalo y desaparecerá."
+    new "Solo selecciónalo si estás segur[end_letter_gender] de que quieres quitarlo."
 
     # game/event-handler.rpy:3700
     old "Remove selected"
-    new "Eliminar item seleccionado"
+    new "Eliminar seleccionados"
 

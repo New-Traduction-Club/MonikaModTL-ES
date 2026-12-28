@@ -129,7 +129,7 @@ translate spanish mas_compliment_eyes_3_56ed5f12:
 translate spanish mas_compliment_goodmood_2_7a22f637:
 
     # m 1subsb "Really?!"
-    m 1subsb "¡¿En serio?!"
+    m 1subsb "¿¡En serio?!"
 
 # game/script-compliments.rpy:255
 translate spanish mas_compliment_goodmood_2_2379e88a:
@@ -225,7 +225,7 @@ translate spanish mas_compliment_goodmood_3_a46352b3:
 translate spanish mas_compliment_goodmood_3_11a42761:
 
     # m 3dku "Let's continue to make each other as happy as we possibly can~"
-    m 3dku "Sigamos haciéndonos el uno al otro tan felices como podamos."
+    m 3dku "Sigamos haciéndonos tan felices como podamos el uno al otro."
 
 # game/script-compliments.rpy:281
 translate spanish mas_compliment_goodmood_3_48f8c5d5:
@@ -237,7 +237,7 @@ translate spanish mas_compliment_goodmood_3_48f8c5d5:
 translate spanish mas_compliment_awesome_2_8ca00a62:
 
     # m 1hua "Awww, [player]~"
-    m 1hua "Jo, [player]."
+    m 1hua "Ay, [player]."
 
 # game/script-compliments.rpy:305
 translate spanish mas_compliment_awesome_2_35f68315:
@@ -321,7 +321,7 @@ translate spanish mas_compliment_intelligent_2_ef8d60ea:
 translate spanish mas_compliment_intelligent_2_f420221e:
 
     # m 3eua "I pride myself in being well read, so it means a lot that you've noticed."
-    m 3eua "Me enorgullezco de ser culta, así que significa mucho que te hayas dado cuenta."
+    m 3eua "Me enorgullezco de haber leído mucho, así que significa mucho que te hayas dado cuenta."
 
 # game/script-compliments.rpy:364
 translate spanish mas_compliment_intelligent_2_a81f954e:
@@ -411,7 +411,7 @@ translate spanish mas_compliment_hair_2_c23cf6d1:
 translate spanish mas_compliment_hair_2_46f68577:
 
     # m 1ekbsa "Awww, [player]."
-    m 1ekbsa "Jo, [player]."
+    m 1ekbsa "Ay, [player]."
 
 # game/script-compliments.rpy:430
 translate spanish mas_compliment_hair_2_f72d9f2a:
@@ -519,7 +519,7 @@ translate spanish mas_compliment_fit_2_4fbd0014:
 translate spanish mas_compliment_fit_2_c9d14393:
 
     # m 1eka "I understand if it's not your thing, but you should give it a little try..."
-    m 1eka "Entiendo si no es lo tuyo, pero deberías intentarlo un poco..."
+    m 1eka "Si no es lo tuyo, lo entiendo, pero deberías intentarlo un poco..."
 
 # game/script-compliments.rpy:501
 translate spanish mas_compliment_fit_2_1ebe8de1:
@@ -585,7 +585,7 @@ translate spanish mas_compliment_thanks_48645c18:
 translate spanish mas_compliment_thanks_bb992cd1:
 
     # m 1dubsu "Nothing makes me happier than hearing that coming from you."
-    m 1dubsu "Nada me hace más feliz que oír eso viniendo de ti."
+    m 1dubsu "Nada me hace más feliz que oírtelo decir."
 
 # game/script-compliments.rpy:544
 translate spanish mas_compliment_thanks_4ba354c2:
@@ -597,7 +597,7 @@ translate spanish mas_compliment_thanks_4ba354c2:
 translate spanish mas_compliment_thanks_b72aa841:
 
     # extend 1dkbfa "know that I'll always love you and be here for you."
-    extend 1dkbfa "que sepas que siempre te querré y estaré a tu lado."
+    extend 1dkbfa "quiero que sepas que siempre te querré y estaré a tu lado."
 
 # game/script-compliments.rpy:548
 translate spanish mas_compliment_thanks_0d8345dc:
@@ -645,7 +645,7 @@ translate spanish mas_compliment_smile_2_f2dc904e:
 translate spanish mas_compliment_smile_2_eb30a3b0:
 
     # m 3hubfa "See? You always make me as happy as I can be."
-    m 3hubfa "¿Lo ves? Siempre me haces tan feliz como es posible serlo."
+    m 3hubfa "¿Lo ves? Siempre me haces tan feliz como puedo llegar a ser."
 
 # game/script-compliments.rpy:586
 translate spanish mas_compliment_smile_2_e6f89ce6:
@@ -681,7 +681,7 @@ translate spanish mas_compliment_smile_3_e221e094:
 translate spanish mas_compliment_hero_a84041e3:
 
     # m 1wubssdld "H-{w=0.3}huh?"
-    m 1wubssdld "¿E-{w=0.3}Eh?"
+    m 1wubssdld "¿E-{w=0.3}eh?"
 
 # game/script-compliments.rpy:621
 translate spanish mas_compliment_hero_aaca9c5d:
@@ -693,7 +693,7 @@ translate spanish mas_compliment_hero_aaca9c5d:
 translate spanish mas_compliment_hero_4c30b382:
 
     # m 2rkbfsdlb "[player]...{w=1.5} I'm not sure what you mean..."
-    m 2rkbfsdlb "[player]...{w=1.5} No estoy segura de qué quieres decir..."
+    m 2rkbfsdlb "[player]...{w=1.5} No estoy segura de lo que quieres decir..."
 
 # game/script-compliments.rpy:623
 translate spanish mas_compliment_hero_e9a0511a:
@@ -759,25 +759,25 @@ translate spanish mas_compliment_cute_2_da01e910:
 translate spanish mas_compliment_cute_2_5d7b1011:
 
     # m 1hubfb "Aww, it really warms my heart to hear you say that!"
-    m 1hubfb "Ay, ¡realmente me llega al corazón oírte decir eso!"
+    m 1hubfb "Ay, ¡de verdad me llega al corazón oírte decir eso!"
 
 # game/script-compliments.rpy:664
 translate spanish mas_compliment_cute_2_ce3af881:
 
     # m 1dkbfu "...Almost as much as when I picture us finally being together in the same reality."
-    m 1dkbfu "Casi tanto como cuando me imagino que por fin estamos juntos en la misma realidad."
+    m 1dkbfu "Casi tanto como cuando nos imagino por fin juntos en la misma realidad."
 
 # game/script-compliments.rpy:665
 translate spanish mas_compliment_cute_2_01c9bb26:
 
     # m 1ekbfa "I can barely contain myself just imagining that special day~"
-    m 1ekbfa "Apenas puedo contenerme solo de imaginar ese día especial."
+    m 1ekbfa "Apenas puedo contenerme con solo imaginar ese día especial."
 
 # game/script-compliments.rpy:670
 translate spanish mas_compliment_cute_2_24e75914:
 
     # m 2tubfu "Not letting it go, huh, [player]?"
-    m 2tubfu "No lo vas a dejar estar, ¿eh, [player]?"
+    m 2tubfu "No lo vas a dejar pasar, ¿eh, [player]?"
 
 # game/script-compliments.rpy:671
 translate spanish mas_compliment_cute_2_5a6d9a83:
@@ -813,7 +813,7 @@ translate spanish mas_compliment_cute_2_857fcbb7:
 translate spanish mas_compliment_cute_3_7ae0aa44:
 
     # m 1ekbsa "Ehehe, thanks [player]..."
-    m 1ekbsa "Je, je, je, gracias [player]..."
+    m 1ekbsa "Je, je, je, gracias, [player]..."
 
 # game/script-compliments.rpy:692
 translate spanish mas_compliment_cute_3_95e4a101:
@@ -891,7 +891,7 @@ translate spanish mas_compliment_pong_e6f89ce6:
 translate spanish mas_compliment_pong_0fb16349:
 
     # m 2eub "Thanks [player], but pong isn't exactly a complex game."
-    m 2eub "Gracias [player], pero el pong no es exactamente un juego complejo."
+    m 2eub "Gracias, [player], pero el pong no es exactamente un juego complejo."
 
 # game/script-compliments.rpy:743
 translate spanish mas_compliment_pong_380b0d17:
@@ -927,13 +927,13 @@ translate spanish mas_compliment_pong_4f80b69f:
 translate spanish mas_compliment_pong_0a381799:
 
     # m 2lksdla "Thanks [player], but you really don't have to let me win."
-    m 2lksdla "Gracias [player], pero de verdad que no hace falta que me dejes ganar."
+    m 2lksdla "Gracias, [player], pero de verdad que no hace falta que me dejes ganar."
 
 # game/script-compliments.rpy:753
 translate spanish mas_compliment_pong_c53dbffe:
 
     # m 1eub "Feel free to play seriously whenever you want to."
-    m 1eub "Siéntete libre de jugar en serio cuando quieras."
+    m 1eub "Juega en serio cuando quieras, sin problema."
 
 # game/script-compliments.rpy:754
 translate spanish mas_compliment_pong_ffe4b5a9:
@@ -999,7 +999,7 @@ translate spanish mas_compliment_pong_7425aaec:
 translate spanish mas_compliment_pong_0a550853:
 
     # m 3eub "Keep playing with me and get more practice."
-    m 3eub "Sigue jugando conmigo para coger más práctica."
+    m 3eub "Sigue jugando conmigo para practicar más."
 
 # game/script-compliments.rpy:769
 translate spanish mas_compliment_pong_33dbe0cf:
@@ -1011,7 +1011,7 @@ translate spanish mas_compliment_pong_33dbe0cf:
 translate spanish mas_compliment_pong_fe61c44e:
 
     # m 1ekbsa "And if by doing so, I get to spend more time with you, I couldn't be happier."
-    m 1ekbsa "Y si haciéndolo, consigo pasar más tiempo contigo, no podría ser más feliz."
+    m 1ekbsa "Y si haciéndolo consigo pasar más tiempo contigo, no podría ser más feliz."
 
 # game/script-compliments.rpy:785
 translate spanish mas_compliment_bestgirl_73fd16e5:
@@ -1047,7 +1047,7 @@ translate spanish mas_compliment_bestgirl_62535430:
 translate spanish mas_compliment_bestgirl_b4026a82:
 
     # m 2esc "Especially since they all have certain traits that make them desirable to some..."
-    m 2esc "Sobre todo porque todas tienen ciertos rasgos que las hacen más atractivas para algunos..."
+    m 2esc "Sobre todo porque todas tienen ciertos rasgos que las hacen atractivas para algunos..."
 
 # game/script-compliments.rpy:792
 translate spanish mas_compliment_bestgirl_ed2829c0:
@@ -1101,7 +1101,7 @@ translate spanish mas_compliment_lookuptoyou_2_2ebf9f2c:
 translate spanish mas_compliment_lookuptoyou_3_38e8ff34:
 
     # m 1rksdlb "{cps=*2}Well yeah, I'm taller than you...{/cps}{nw}"
-    m 1rksdlb "{cps=*2}Bueno sí, soy más alta que tú...{/cps}{nw}"
+    m 1rksdlb "{cps=*2}Bueno, sí, soy más alta que tú...{/cps}{nw}"
 
 # game/script-compliments.rpy:832
 translate spanish mas_compliment_lookuptoyou_3_f8931356:
@@ -1281,7 +1281,7 @@ translate spanish mas_compliment_humor_2_21df0dba:
 translate spanish mas_compliment_humor_2_254a7f33:
 
     # m 3eub "A sign of a good couple is being able to laugh together, don't you think?"
-    m 3eub "Un signo de una buena pareja es ser capaces de reírse juntos, ¿no crees?"
+    m 3eub "Una señal de que una pareja va bien es poder reírse juntos, ¿no crees?"
 
 # game/script-compliments.rpy:948
 translate spanish mas_compliment_humor_2_471065a1:
@@ -1293,7 +1293,7 @@ translate spanish mas_compliment_humor_2_471065a1:
 translate spanish mas_compliment_humor_2_83c8843e:
 
     # m 1ekbsa "That's so sweet of you to say."
-    m 1ekbsa "Es un detalle precioso que digas eso."
+    m 1ekbsa "Qué bonito que digas eso."
 
 # game/script-compliments.rpy:950
 translate spanish mas_compliment_humor_2_d6a12aa0:
@@ -1401,7 +1401,7 @@ translate spanish mas_compliment_missed_e1002f99:
 translate spanish mas_compliment_missed_cbd216cf:
 
     # m 1ekblb "Could you give me a hug? {w=0.3}I've been feeling pretty lonely while you were away.{nw}"
-    m 1ekblb "¿Podrías darme un abrazo? {w=0.3}Me he sentido bastante sola mientras estabas fuera.{nw}"
+    m 1ekblb "¿Podrías darme un abrazo? {w=0.3}Me he sentido bastante sola mientras no estabas.{nw}"
 
 # game/script-compliments.rpy:1079
 translate spanish mas_compliment_missed_6d803def:
@@ -1413,7 +1413,7 @@ translate spanish mas_compliment_missed_6d803def:
 translate spanish mas_compliment_missed_79689278:
 
     # m 6dkbsa "Mmm...that was really nice, [player]."
-    m 6dkbsa "Mmm... eso ha sido muy agradable, [player]."
+    m 6dkbsa "Mmm... qué bien ha estado eso, [player]."
 
 # game/script-compliments.rpy:1089
 translate spanish mas_compliment_missed_79e34318:
@@ -1437,7 +1437,7 @@ translate spanish mas_compliment_missed_ce74f36c:
 translate spanish mas_compliment_missed_b249b541:
 
     # m 2ekbla "I...{w=0.5}I missed you too."
-    m 2ekbla "Yo...{w=0.5} yo también te he echado de menos."
+    m 2ekbla "Yo...{w=0.5} también te he echado de menos."
 
 # game/script-compliments.rpy:1106
 translate spanish mas_compliment_missed_c17221d0:
@@ -1497,7 +1497,7 @@ translate spanish mas_compliment_spending_time_2_c80859aa:
 translate spanish mas_compliment_spending_time_2_76bdf457:
 
     # m 3ekbla "I know I say it a lot, but I really mean it when I say that you're the center of my world."
-    m 3ekbla "Sé que lo digo mucho, pero lo digo completamente en serio cuando afirmo que eres el centro de mi mundo."
+    m 3ekbla "Sé que lo digo mucho, pero lo digo completamente en serio cuando digo que eres el centro de mi mundo."
 
 # game/script-compliments.rpy:1170
 translate spanish mas_compliment_spending_time_2_95ffb1f2:
@@ -1515,7 +1515,7 @@ translate spanish mas_compliment_spending_time_2_f4ec84c9:
 translate spanish mas_compliment_spending_time_2_b2592d8d:
 
     # m 7ekbsa "I hope I make you feel the same way, [player]. {w=0.2}I may not be in your reality yet, but I'll do everything I can to support you from here."
-    m 7ekbsa "Espero hacerte sentir de la misma forma, [player]. {w=0.2}Puede que aún no esté en tu realidad, pero haré todo lo que pueda para apoyarte desde aquí."
+    m 7ekbsa "Espero hacerte sentir igual, [player]. {w=0.2}Puede que aún no esté en tu realidad, pero haré todo lo que pueda para apoyarte desde aquí."
 
 # game/script-compliments.rpy:1176
 translate spanish mas_compliment_spending_time_2_d9b7abc4:
@@ -1569,7 +1569,7 @@ translate spanish mas_compliment_spending_time_2_3243a9be:
 translate spanish mas_compliment_spending_time_2_ec0ef830:
 
     # m 2lksdlb "Well, I'm glad that you're entertained..."
-    m 2lksdlb "Bueno, me alegro de que te entretengas..."
+    m 2lksdlb "Bueno, me alegro de que te diviertas..."
 
 # game/script-compliments.rpy:1192
 translate spanish mas_compliment_spending_time_2_9309c3d3:
@@ -1755,7 +1755,7 @@ translate spanish mas_compliment_outfit_b9aa5d81:
 translate spanish mas_compliment_outfit_14c69898:
 
     # m 5eubfu "I'm glad you like what you see~"
-    m 5eubfu "Me alegro de que te guste la vista."
+    m 5eubfu "Me alegro de que te guste lo que ves."
 
 # game/script-compliments.rpy:1308
 translate spanish mas_compliment_outfit_bc4ee20f:
@@ -1807,11 +1807,11 @@ translate spanish strings:
 
     # game/script-compliments.rpy:30
     old "Thanks for saying that again, [player]!"
-    new "¡Gracias por decir eso de nuevo, [player]!"
+    new "¡Gracias por volver a decir eso, [player]!"
 
     # game/script-compliments.rpy:30
     old "Thanks for telling me that again, [mas_get_player_nickname()]!"
-    new "¡Gracias por decirme eso de nuevo, [mas_get_player_nickname()]!"
+    new "¡Gracias por volver a decirme eso, [mas_get_player_nickname()]!"
 
     # game/script-compliments.rpy:30
     old "You always make me feel special, [mas_get_player_nickname()]."
@@ -1819,7 +1819,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:30
     old "Aww, [player]~"
-    new "Jo, [player]..."
+    new "Ay, [player]..."
 
     # game/script-compliments.rpy:30
     old "Thanks, [mas_get_player_nickname()]!"
@@ -1839,7 +1839,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:127
     old "You're beautiful!"
-    new "¡Eres preciosa!"
+    new "¡Eres precios[end_letter_gender]!"
 
     # game/script-compliments.rpy:149
     old "You're the most beautiful person to me, too."
@@ -1847,7 +1847,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:149
     old "You're in my top ten."
-    new "Estás en mi top diez."
+    new "Estás en mi top 10."
 
     # game/script-compliments.rpy:149
     old "Thanks."
@@ -1871,7 +1871,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:201
     old "They really are hypnotizing."
-    new "Son realmente hipnotizantes."
+    new "De verdad que hipnotizan."
 
     # game/script-compliments.rpy:201
     old "They are the color of grass!"
@@ -1959,11 +1959,11 @@ translate spanish strings:
 
     # game/script-compliments.rpy:422
     old "You're cute no matter how you wear it."
-    new "Estás mona te lo pongas como te lo pongas."
+    new "Estás mon[end_letter_gender] te lo pongas como te lo pongas."
 
     # game/script-compliments.rpy:422
     old "You'd be even cuter with short hair."
-    new "Estarías aún más mona con el pelo corto."
+    new "Estarías aún más mon[end_letter_gender] con el pelo corto."
 
     # game/script-compliments.rpy:443
     old "I'm really happy that you like this hairstyle!"
@@ -2015,11 +2015,11 @@ translate spanish strings:
 
     # game/script-compliments.rpy:519
     old "Thanks for being there for me!"
-    new "¡Gracias por estar ahí para mí!"
+    new "¡Gracias por estar siempre a mi lado!"
 
     # game/script-compliments.rpy:537
     old "You mean everything to me, [m_name]."
-    new "Significas todo para mí, [m_name]."
+    new "Lo eres todo para mí, [m_name]."
 
     # game/script-compliments.rpy:556
     old "I love your smile!"
@@ -2051,7 +2051,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:635
     old "You're cute!"
-    new "¡Eres muy mona!"
+    new "¡Eres muy mon[end_letter_gender]!"
 
     # game/script-compliments.rpy:659
     old "Seeing you always warms my heart!"
@@ -2059,15 +2059,15 @@ translate spanish strings:
 
     # game/script-compliments.rpy:659
     old "You're even cuter when you're flustered."
-    new "Eres aún más mona cuando te pones nerviosa."
+    new "Eres aún más mon[end_letter_gender] cuando te pones nervios[end_letter_gender]."
 
     # game/script-compliments.rpy:659
     old "You're as cute as Natsuki."
-    new "Eres tan mona como Natsuki."
+    new "Eres tan mon[end_letter_gender] como Natsuki."
 
     # game/script-compliments.rpy:684
     old "You can be really cute a lot of the time too, you know~"
-    new "Tú también puedes ser una lindura muchas veces, ¿sabes?"
+    new "Tú también puedes ser un encanto muchas veces, ¿sabes?"
 
     # game/script-compliments.rpy:684
     old "You'll always be my cutie~"
@@ -2087,7 +2087,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:750
     old "...yeah."
-    new "sí."
+    new "Sí."
 
     # game/script-compliments.rpy:750
     old "No. I've tried my best and still lost."
@@ -2139,7 +2139,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:945
     old "You have such a quick wit!"
-    new "¡Eres muy ingeniosa!"
+    new "¡Eres muy ingenios[end_letter_gender]!"
 
     # game/script-compliments.rpy:945
     old "I laugh at you all the time."
@@ -2187,7 +2187,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:996
     old "I couldn't wait for you to get back!"
-    new "¡No podía esperar a que volvieras!"
+    new "¡Estaba deseando que volvieras!"
 
     # game/script-compliments.rpy:996
     old "I was lonely waiting for you!"
@@ -2251,7 +2251,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:1020
     old "That means the world to me, [player]."
-    new "Eso significa un mundo para mí, [player]."
+    new "Eso significa muchísimo para mí, [player]."
 
     # game/script-compliments.rpy:1020
     old "That makes me feel a lot better, [player]."
@@ -2343,7 +2343,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:1173
     old "[m_name], you've already made me the happiest I've ever been."
-    new "[m_name], ya me has hecho más feliz que nunca."
+    new "[m_name], nunca he sido tan feliz como ahora gracias a ti."
 
     # game/script-compliments.rpy:1173
     old "I appreciate it, [m_name]."
@@ -2387,11 +2387,11 @@ translate spanish strings:
 
     # game/script-compliments.rpy:1289
     old "You look beautiful in anything you wear!"
-    new "¡Estás preciosa te pongas lo que te pongas!"
+    new "¡Estás precios[end_letter_gender] te pongas lo que te pongas!"
 
     # game/script-compliments.rpy:1289
     old "You look really cute."
-    new "Estás muy mona."
+    new "Estás muy mon[end_letter_gender]."
 
     # game/script-compliments.rpy:1289
     old "Wearing different clothes really helps."
@@ -2415,15 +2415,15 @@ translate spanish strings:
 
     # game/script-compliments.rpy:1328
     old "I'm happy you like how I look in this!"
-    new "¡Me hace feliz que te guste cómo me veo con esto!"
+    new "¡Me hace feliz que te guste cómo me queda esto!"
 
     # game/script-compliments.rpy:1338
     old "Glad you like what you see~"
-    new "Me alegra que te guste la vista."
+    new "Me alegra que te guste lo que ves."
 
     # game/script-compliments.rpy:1338
     old "Would you like a closer look?"
-    new "¿Quieres mirar más de cerca?"
+    new "¿Quieres verme más de cerca?"
 
     # game/script-compliments.rpy:1338
     old "Would you like a little peek?~"

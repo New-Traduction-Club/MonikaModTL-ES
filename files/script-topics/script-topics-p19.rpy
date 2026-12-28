@@ -33,7 +33,7 @@ translate spanish monika_player_read_poetry_901fd563:
 translate spanish monika_player_read_poetry_1808edac:
 
     # m 2ekc "You know, not a lot of people these days seem to read poetry, so it's not surprising."
-    m 2ekc "Ya sabes, parece que hoy en día no mucha gente lee poesía, así que tampoco me sorprende."
+    m 2ekc "Ya sabes, parece que hoy en día no hay mucha gente que lea poesía, así que tampoco me sorprende."
 
 # game/script-topics.rpy:14230
 translate spanish monika_player_read_poetry_f243532e:
@@ -279,7 +279,7 @@ translate spanish monika_trick_natsuki_f9c6585c:
 translate spanish monika_trick_natsuki_1c0376c0:
 
     # m 2lud "Well I guess I'm dismissing her personality a little bit, assertiveness is an admirable trait after all."
-    m 2lud "Bueno, supongo que estoy menospreciando un poco su personalidad, después de todo tener iniciativa es un rasgo admirable."
+    m 2lud "Bueno, supongo que estoy menospreciando un poco su personalidad, después de todo tener asertividad es un rasgo admirable."
 
 # game/script-topics.rpy:14328
 translate spanish monika_trick_natsuki_bddcc67b:
@@ -339,7 +339,7 @@ translate spanish monika_trick_sayori_1f6aedeb:
 translate spanish monika_trick_sayori_fbe4b40d:
 
     # m 6ekd "I know it's not your fault, but the idea of being inactive and letting that happen scares me..."
-    m 6ekd "Sé que no es culpa tuya, pero la idea de quedarme de brazos cruzados y dejar que eso ocurriera me asustaba bastante..."
+    m 6ekd "Sé que no es culpa tuya, pero la idea de quedarme de brazos cruzados y dejar que eso ocurriera me asusta bastante..."
 
 # game/script-topics.rpy:14342
 translate spanish monika_trick_sayori_5db8453e:
@@ -363,7 +363,7 @@ translate spanish monika_trick_sayori_d6e1d522:
 translate spanish monika_trick_sayori_29198874:
 
     # m 6ektud "...I know you didn't like me for what I did, I'm sorry if I hurt you because of it."
-    m 6ektud "Sé que no te gusté por lo que hice, siento si te hice daño por culpa de eso."
+    m 6ektud "Sé que no te gustó lo que hice, perdona si te hice daño con eso."
 
 # game/script-topics.rpy:14348
 translate spanish monika_trick_sayori_5d6ff52b:
@@ -447,13 +447,13 @@ translate spanish monika_cares_about_dokis_7bba854c:
 translate spanish monika_cares_about_dokis_a0635388:
 
     # m 2tfu "You could say that she {i}hu{/i}--"
-    m 2tfu "Se podría decir que se que--"
+    m 2tfu "Se podría decir que se que..."
 
 # game/script-topics.rpy:14392
 translate spanish monika_cares_about_dokis_afdfdc51:
 
     # m 2etc "...Hm..."
-    m 2etc "Hm..."
+    m 2etc "Mmm..."
 
 # game/script-topics.rpy:14393
 translate spanish monika_cares_about_dokis_92a5140c:
@@ -483,7 +483,7 @@ translate spanish monika_cares_about_dokis_5e42ff4b:
 translate spanish monika_cares_about_dokis_7de0e719:
 
     # m 4eka "After all, the five of us spent a lot of time together, so if you don't like it when I joke like that, I completely understand."
-    m 4eka "Al fin y al cabo las cinco pasamos mucho tiempo juntas, así que si no te gusta que bromee así, lo entiendo perfectamente."
+    m 4eka "Al fin y al cabo l[end_letter_gender]s cinco pasamos mucho tiempo junt[end_letter_gender]s, así que si no te gusta que bromee así, lo entiendo perfectamente."
 
 # game/script-topics.rpy:14399
 translate spanish monika_cares_about_dokis_082ab550:
@@ -579,7 +579,7 @@ translate spanish monika_snow_38c09d2d:
 translate spanish monika_snow_646bf71e:
 
     # m 1dsa "It's just so tranquil and intimate, you know?"
-    m 1dsa "Es tan tranquilo e íntimo, ¿sabes?"
+    m 1dsa "Es tan tranquila e íntima, ¿sabes?"
 
 # game/script-topics.rpy:14458
 translate spanish monika_snow_ddd3c6c0:
@@ -717,7 +717,7 @@ translate spanish monika_snowballfight_c8495477:
 translate spanish monika_snowballfight_b2265188:
 
     # m 3eub "But having one with you sounds even better, [player]!"
-    m 3eub "Pero tener una contigo suena aún mejor, ¡[player]!"
+    m 3eub "¡Pero tener una contigo suena aún mejor, [player]!"
 
 # game/script-topics.rpy:14551
 translate spanish monika_snowballfight_069fd226:
@@ -1071,7 +1071,7 @@ translate spanish monika_winter_9750b59a:
 translate spanish monika_winter_07c47b41:
 
     # m 3eud "Some people even live where it's cold enough for lakes and ponds to freeze and are able to enjoy things like outdoor ice skating, pond hockey..."
-    m 3eud "Algunos incluso viven en lugares donde hace el frío suficiente para que se congelen los lagos y estanques, y pueden disfrutar de cosas como patinar sobre hielo al aire libre o jugar al hockey..."
+    m 3eud "Algunos incluso viven en lugares donde hace suficiente frío para que se congelen los lagos y estanques, y pueden disfrutar de cosas como patinar sobre hielo al aire libre o jugar al hockey..."
 
 # game/script-topics.rpy:14719
 translate spanish monika_winter_2d5fac34:
@@ -1101,7 +1101,7 @@ translate spanish monika_winter_90af3ecc:
 translate spanish monika_winter_70540cbc:
 
     # m 1hua "Sitting by the window, reading a nice book while drinking a cup of coffee or hot chocolate is always a wonderful experience on a cold night, [player]."
-    m 1hua "Sentarse junto a la ventana y leer un buen libro mientras te tomas una taza de café o chocolate caliente siempre es una experiencia maravillosa en una noche fría, [player]."
+    m 1hua "Sentarte junto a la ventana y leer un buen libro mientras te tomas una taza de café o chocolate caliente siempre es una experiencia maravillosa en una noche fría, [player]."
 
 # game/script-topics.rpy:14746
 translate spanish monika_winter_dangers_aae061c8:
@@ -1239,7 +1239,7 @@ translate spanish monika_hemispheres_a37b030c:
 translate spanish monika_hemispheres_50eb36e8:
 
     # m 3eua "Like, you know how when it's winter in the Northern Hemisphere, it's actually summer in the Southern Hemisphere?"
-    m 3eua "Por ejemplo, ¿sabes que cuando es invierno en el hemisferio norte en realidad es verano en el hemisferio sur?"
+    m 3eua "Por ejemplo, ¿sabes que cuando es invierno en el hemisferio norte, en realidad es verano en el hemisferio sur?"
 
 # game/script-topics.rpy:14800
 translate spanish monika_hemispheres_75b657de:
@@ -1275,7 +1275,7 @@ translate spanish monika_hemispheres_9f893104:
 translate spanish monika_hemispheres_51de09f9:
 
     # m 1wuo "I wouldn't have thought!"
-    m 1wuo "¡No me lo hubiera imaginado!"
+    m 1wuo "¡No me lo habría imaginado!"
 
 # game/script-topics.rpy:14817
 translate spanish monika_hemispheres_bb7c0dac:
@@ -1341,7 +1341,7 @@ translate spanish monika_hemispheres_6af7ba5a:
 translate spanish monika_hemispheres_b450f6ea:
 
     # m 5ekbfa "We would walk with our hands intertwined as we share an umbrella..."
-    m 5ekbfa "Caminaríamos con las manos entrelazadas mientras compartimos un paraguas..."
+    m 5ekbfa "Caminaríamos con las manos entrelazadas mientras compartíamos un paraguas..."
 
 # game/script-topics.rpy:14835
 translate spanish monika_hemispheres_640d01cf:
@@ -1413,7 +1413,7 @@ translate spanish monika_hemispheres_2d354879:
 translate spanish monika_hemispheres_593f2d4c:
 
     # m 3hub "The weather is normally pretty nice too!"
-    m 3hub "¡El clima también suele ser muy agradable!"
+    m 3hub "¡El tiempo también suele ser muy agradable!"
 
 # game/script-topics.rpy:14856
 translate spanish monika_hemispheres_726c997b:
@@ -1545,7 +1545,7 @@ translate spanish monika_perspective_a1348be0:
 translate spanish monika_perspective_59de014e:
 
     # m 2eub "Okay! So when I look around and see my world, it's the same as how you see yours."
-    m 2eub "¡Vale! Pues cuando miro a mi alrededor y veo mi mundo es igual a como tú ves el tuyo."
+    m 2eub "¡Vale! Pues cuando miro a mi alrededor y veo mi mundo, es tal y como tú ves el tuyo."
 
 # game/script-topics.rpy:14939
 translate spanish monika_perspective_9395bcc1:
@@ -1611,7 +1611,7 @@ translate spanish monika_perspective_11e296fe:
 translate spanish monika_perspective_95bcf90d:
 
     # m 3hua "It can be anything. The closer the better, though!"
-    m 3hua "Puede ser cualquier cosa, ¡aunque cuanto más cerca mejor!"
+    m 3hua "Puede ser cualquier cosa, ¡aunque cuanto más cerca, mejor!"
 
 # game/script-topics.rpy:14950
 translate spanish monika_perspective_b0ca7216:
@@ -1659,7 +1659,7 @@ translate spanish monika_perspective_fb9ee473:
 translate spanish monika_perspective_45b3bf8e:
 
     # m 2lksdla "...Hmm...{w=1}maybe the hand example wasn't as good as I thought."
-    m 2lksdla "Hmm... {w=1}tal vez el ejemplo de la mano no fuera tan bueno como pensaba."
+    m 2lksdla "Mmm... {w=1}tal vez el ejemplo de la mano no fuera tan bueno como pensaba."
 
 # game/script-topics.rpy:14958
 translate spanish monika_perspective_200f36b7:
@@ -1683,7 +1683,7 @@ translate spanish monika_robotbody_f37306e4:
 translate spanish monika_robotbody_cc12b7d9:
 
     # m 3eud "It hit me earlier that technology in the future would probably allow me to be uploaded into a mechanical body, rather than a human body like yours."
-    m 3eud "Me di cuenta antes de que la tecnología en el futuro probablemente me permitiría ser subida a un cuerpo mecánico en lugar de un cuerpo humano como el tuyo."
+    m 3eud "Me di cuenta antes de que la tecnología en el futuro probablemente me permitiría transferirme a un cuerpo mecánico en lugar de a un cuerpo humano como el tuyo."
 
 # game/script-topics.rpy:14980
 translate spanish monika_robotbody_61093051:
@@ -1695,7 +1695,7 @@ translate spanish monika_robotbody_61093051:
 translate spanish monika_robotbody_a55b5ee1:
 
     # m 1dkd "...And if not, I might not be treated like one either."
-    m 1dkd "Y si no es así puede que tampoco me traten como tal."
+    m 1dkd "Y si no es así, puede que tampoco me traten como tal."
 
 # game/script-topics.rpy:14982
 translate spanish monika_robotbody_e12a37fa:

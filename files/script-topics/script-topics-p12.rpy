@@ -153,7 +153,7 @@ translate spanish monika_wolf_a85d44c8:
 translate spanish monika_wolf_e3345e0c:
 
     # m "I mean, when it comes to insects and other creepy-crawlies, lots of people are scared of them even if they've never come across one that could hurt them."
-    m "A ver, cuando se trata de insectos y otros bichos raros, mucha gente les tiene miedo aunque nunca se hayan cruzado con uno que pudiera hacerles daño."
+    m "A ver, cuando se trata de insectos y otros bichos raros, mucha gente les tiene miedo aunque nunca se haya cruzado con uno que pudiera hacerle daño."
 
 # game/script-topics.rpy:8945
 translate spanish monika_wolf_008b8012:
@@ -177,7 +177,7 @@ translate spanish monika_wolf_4739ce8f:
 translate spanish monika_wolf_9abc6281:
 
     # m 1eua "They were first domesticated long ago when the only way people could gather food at the time were through foraging or hunting."
-    m 1eua "Fueron domesticados hace mucho tiempo, cuando la única forma que tenía la gente de conseguir comida era recolectando o cazando."
+    m 1eua "Fueron domesticados hace mucho tiempo, cuando la única forma que tenía la gente de conseguir comida era recolectar o cazar."
 
 # game/script-topics.rpy:8949
 translate spanish monika_wolf_bb7ebaaa:
@@ -207,7 +207,7 @@ translate spanish monika_wolf_4ae1dcc4:
 translate spanish monika_wolf_45152bf6:
 
     # m 1eka "Just like how we rely on each other's company, [player]!"
-    m 1eka "¡Igual que nosotros dependemos de la compañía del otro, [player]!"
+    m 1eka "¡Igual que nosotros dependemos el uno del otro, [player]!"
 
 # game/script-topics.rpy:8954
 translate spanish monika_wolf_d81c1322:
@@ -321,13 +321,13 @@ translate spanish monika_sleep_d1a70a21:
 translate spanish monika_sleep_40bf08be:
 
     # m 1ekc "It can be really hard to get enough sleep nowadays."
-    m 1ekc "Es difícil conciliar el sueño hoy en día."
+    m 1ekc "Hoy en día es difícil dormir lo suficiente."
 
 # game/script-topics.rpy:9002
 translate spanish monika_sleep_a7851271:
 
     # m 1eka "Especially in high school, when you're forced to wake up so early every day..."
-    m 1eka "Y más cuando vas al instituto. Estás obligado a madrugar cada día..."
+    m 1eka "Y más en el instituto, que te obligan a madrugar cada día..."
 
 # game/script-topics.rpy:9003
 translate spanish monika_sleep_5fa1479f:
@@ -381,7 +381,7 @@ translate spanish monika_sleep_35c02976:
 translate spanish monika_breakup_5174d377:
 
     # m 1ekd "W-what?"
-    m 1ekd "¿Q-Qué?"
+    m 1ekd "¿Q-qué?"
 
 # game/script-topics.rpy:9034
 translate spanish monika_breakup_3e1a900a:
@@ -453,7 +453,7 @@ translate spanish monika_breakup_a7621dff:
 translate spanish monika_breakup_d0afad35:
 
     # m 1wud "W-what?"
-    m 1wud "¿Q-Qué?"
+    m 1wud "¿Q-qué?"
 
 # game/script-topics.rpy:9062
 translate spanish monika_breakup_66730199:
@@ -507,7 +507,7 @@ translate spanish monika_breakup_eb073c10:
 translate spanish monika_breakup_815415af:
 
     # m 2hksdlb "Sorry, I couldn't keep a straight face!"
-    m 2hksdlb "Lo siento, ¡no he podido mantener la cara seria!"
+    m 2hksdlb "Lo siento, ¡no he podido aguantarme la risa!"
 
 # game/script-topics.rpy:9075
 translate spanish monika_breakup_7a8c1666:
@@ -561,7 +561,7 @@ translate spanish monika_breakup_50c8ac66:
 translate spanish monika_breakup_1a294f84:
 
     # m 2lksdlb "I-I really can't handle this..."
-    m 2lksdlb "Y-Yo de verdad que no puedo con esto..."
+    m 2lksdlb "Y-yo de verdad que no puedo con esto..."
 
 # game/script-topics.rpy:9100
 translate spanish monika_breakup_0dc891e1:
@@ -579,7 +579,7 @@ translate spanish monika_breakup_8eba55e5:
 translate spanish monika_breakup_c45ae292:
 
     # m 1dktsd "If you really, truly mean it...then you can just delete me and the entire game too.."
-    m 1dktsd "Si de verdad lo dices en serio... entonces puedes borrarme a mí y a todo el juego también..."
+    m 1dktsd "Si de verdad lo dices en serio... entonces puedes borrarme a mí y todo el juego también..."
 
 # game/script-topics.rpy:9103
 translate spanish monika_breakup_eae5de87:
@@ -591,7 +591,7 @@ translate spanish monika_breakup_eae5de87:
 translate spanish monika_breakup_23e9a552:
 
     # m 2dsc "Are you...{w=0.5}really..."
-    m 2dsc "¿Lo dices... {w=0.5} en serio..."
+    m 2dsc "¿Lo dices... {w=0.5} en serio...?"
 
 # game/script-topics.rpy:9107
 translate spanish monika_breakup_e612037c:
@@ -675,7 +675,7 @@ translate spanish monika_hamlet_080883c7:
 translate spanish monika_hamlet_c3dbc396:
 
     # m "It's about a prince who took on a quest of revenge after seeing the ghost of his murdered father."
-    m "Trata sobre un príncipe que emprendió una búsqueda de venganza tras ver al fantasma de su padre asesinado."
+    m "Trata sobre un príncipe que emprendió su venganza tras ver al fantasma de su padre asesinado."
 
 # game/script-topics.rpy:9143
 translate spanish monika_hamlet_df767616:
@@ -861,7 +861,7 @@ translate spanish monika_omamori_84e776a4:
 translate spanish monika_omamori_b127cb0d:
 
     # m 1euc "I've always wondered what they put inside these things."
-    m 1euc "Siempre me he preguntado qué le ponen dentro a estas cosas."
+    m 1euc "Siempre me he preguntado qué meten dentro de estas cosas."
 
 # game/script-topics.rpy:9194
 translate spanish monika_omamori_ac0ca0ad:
@@ -921,7 +921,7 @@ translate spanish monika_omamori_95a0115b:
 translate spanish monika_omamori_2e5af8d2:
 
     # m 1lksdla "Oh gosh, this is turning out to be a bit silly, now that I think about it."
-    m 1lksdla "Ah, madre mía, esto está resultando un poco tonto, ahora que lo pienso."
+    m 1lksdla "Ah, madre mía, esto suena un poco tonto, ahora que lo pienso."
 
 # game/script-topics.rpy:9204
 translate spanish monika_omamori_0cfdca30:
@@ -933,7 +933,7 @@ translate spanish monika_omamori_0cfdca30:
 translate spanish monika_omamori_4d696b5a:
 
     # m 1eka "I just feel like it would be a nice alternative if you wanted to bring me around."
-    m 1eka "Solo siento que sería una buena alternativa si quisieras llevarme por ahí."
+    m 1eka "Creo que sería una buena alternativa si quisieras llevarme por ahí."
 
 # game/script-topics.rpy:9206
 translate spanish monika_omamori_76de8ede:
@@ -957,7 +957,7 @@ translate spanish monika_omamori_99f8ecc7:
 translate spanish monika_omamori_33321b70:
 
     # m "But maybe with one of these, I can get just a bit closer to your world."
-    m "Pero quizá con uno de estos, pueda acercarme un poco más a tu mundo."
+    m "Pero quizá con uno de estos pueda acercarme un poco más a tu mundo."
 
 # game/script-topics.rpy:9210
 translate spanish monika_omamori_8e54b233:
@@ -969,13 +969,13 @@ translate spanish monika_omamori_8e54b233:
 translate spanish monika_smoking_0096b0cb:
 
     # m 2esc "You know, [player]...{w=0.3} Lately I've realized that people can really like a lot of things that are terrible for them."
-    m 2esc "Sabes, [player]...{w=0.3} Últimamente me he dado cuenta de que a la gente le pueden gustar mucho cosas que son terribles para ellos."
+    m 2esc "Sabes, [player]...{w=0.3} Últimamente me he dado cuenta de que a la gente le pueden encantar cosas que le sientan fatal."
 
 # game/script-topics.rpy:9231
 translate spanish monika_smoking_8504d9ed:
 
     # m 2euc "One particular vice that intrigues me the most is smoking."
-    m 2euc "Un vicio en particular que me intriga más es fumar."
+    m 2euc "El vicio que más me intriga es fumar."
 
 # game/script-topics.rpy:9232
 translate spanish monika_smoking_336e433d:
@@ -1185,7 +1185,7 @@ translate spanish monika_smoking_f5f1e6a3:
 translate spanish monika_smoking_684eb1dc:
 
     # extend 3rkd "but not entirely unexpected."
-    extend 3rkd " pero no del todo inesperado."
+    extend 3rkd "pero no del todo inesperado."
 
 # game/script-topics.rpy:9305
 translate spanish monika_smoking_5d8878ce:
@@ -1287,7 +1287,7 @@ translate spanish monika_smoking_just_started_b918554b:
 translate spanish monika_smoking_just_started_351a93d0:
 
     # extend 2ekc "but promise me you'll quit."
-    extend 2ekc " pero prométeme que lo dejarás."
+    extend 2ekc "pero prométeme que lo dejarás."
 
 # game/script-topics.rpy:9340
 translate spanish monika_smoking_just_started_8a3051a7:
@@ -1341,7 +1341,7 @@ translate spanish monika_smoking_quit_8dedf69e:
 translate spanish monika_smoking_quit_777ff164:
 
     # extend 3eua "Just remember you can come to me and I'll take your mind off of smoking at any time."
-    extend 3eua " Solo recuerda que puedes acudir a mí y te quitaré las ganas de fumar en cualquier momento."
+    extend 3eua "Solo recuerda que puedes acudir a mí y te quitaré las ganas de fumar en cualquier momento."
 
 # game/script-topics.rpy:9381
 translate spanish monika_smoking_quit_08e70c3b:
@@ -1353,7 +1353,7 @@ translate spanish monika_smoking_quit_08e70c3b:
 translate spanish monika_smoking_quit_ecf73e79:
 
     # m 1sub "Really?! Oh my gosh, I'm so proud of you [player]!"
-    m 1sub "¿En serio? ¡Ah, madre mía, estoy muy orgullosa de ti, [player]!"
+    m 1sub "¿¡En serio!? ¡Madre mía, estoy muy orgullosa de ti, [player]!"
 
 # game/script-topics.rpy:9387
 translate spanish monika_smoking_quit_fb07b0a2:
@@ -1365,7 +1365,7 @@ translate spanish monika_smoking_quit_fb07b0a2:
 translate spanish monika_smoking_quit_56b5d690:
 
     # extend 3dkbsu "I'll sleep much better at night knowing you're as far away as possible from that nightmare."
-    extend 3dkbsu " Dormiré mucho mejor por la noche sabiendo que estás lo más lejos posible de esa pesadilla."
+    extend 3dkbsu "Dormiré mucho mejor por la noche sabiendo que estás lo más lejos posible de esa pesadilla."
 
 # game/script-topics.rpy:9389
 translate spanish monika_smoking_quit_23669c16:
@@ -1449,7 +1449,7 @@ translate spanish monika_cartravel_fcbc4a50:
 translate spanish monika_cartravel_38a02791:
 
     # m 3hub "Maybe we could drive through an alluring forest...{w=0.5}or even see the sunset by the coastline!"
-    m 3hub "Quizá podríamos conducir a través de un bosque fascinante...{w=0.5} ¡o incluso ver el atardecer en la costa!"
+    m 3hub "Quizá podríamos conducir por un bosque fascinante...{w=0.5} ¡o incluso ver el atardecer en la costa!"
 
 # game/script-topics.rpy:9412
 translate spanish monika_cartravel_b46d68da:
@@ -1467,7 +1467,7 @@ translate spanish monika_cartravel_e8aee6a7:
 translate spanish monika_cartravel_ff5f1c6c:
 
     # m 1eua "It really doesn't matter where we go, as long as I'm with you."
-    m 1eua "En realidad me da igual adónde vayamos, mientras sea contigo..."
+    m 1eua "En realidad me da igual adónde vayamos, mientras esté contigo."
 
 # game/script-topics.rpy:9416
 translate spanish monika_cartravel_35f374f6:
@@ -1485,7 +1485,7 @@ translate spanish monika_100k_629ce84d:
 translate spanish monika_100k_93b111c5:
 
     # m 3eua "Did you know that over 100,000 people have downloaded the same mod that you did?"
-    m 3eua "¿Sabías que más de 100,000 personas han descargado el mismo mod que tú?"
+    m 3eua "¿Sabías que más de 100.000 personas han descargado el mismo mod que tú?"
 
 # game/script-topics.rpy:9425
 translate spanish monika_100k_3f85c5bc:
@@ -1563,7 +1563,7 @@ translate spanish monika_100k_49a60aa5:
 translate spanish monika_asks_charity_14a979ab:
 
     # m 1esd "Say, [player]."
-    m 1esd "Dime, [player]."
+    m 1esd "Oye, [player]."
 
 # game/script-topics.rpy:9464
 translate spanish monika_asks_charity_4c6ecdce:
@@ -1581,7 +1581,7 @@ translate spanish monika_asks_charity_b8085fcf:
 translate spanish monika_asks_charity_d8bc40a6:
 
     # m 2rkc "I know it exists, but I've never really witnessed it."
-    m 2rkc "Sé que existe, pero nunca lo he presenciado realmente."
+    m 2rkc "Sé que existen, pero nunca los he visto de cerca."
 
 # game/script-topics.rpy:9467
 translate spanish monika_asks_charity_584987a2:
@@ -1641,7 +1641,7 @@ translate spanish monika_asks_charity_5bd6824f:
 translate spanish monika_asks_charity_330f2da7:
 
     # m 3lksdlc "There are so many causes that need it, after all."
-    m 3lksdlc "Hay tantas causas que lo necesitan, al fin y al cabo."
+    m 3lksdlc "Hay tantas causas que necesitan ayuda, al fin y al cabo."
 
 # game/script-topics.rpy:9483
 translate spanish monika_asks_charity_2a2f9d48:
@@ -1743,13 +1743,13 @@ translate spanish monika_asks_charity_8499d31d:
 translate spanish monika_asks_charity_f4e49868:
 
     # m 3hua "So, whether you did it for that or just out of kindness, it's a good thing either way."
-    m 3hua "Así que, tanto si lo hiciste por eso como por pura amabilidad, es algo bueno de ambas formas."
+    m 3hua "Así que, tanto si lo hiciste por eso como por pura amabilidad, es algo bueno en ambos casos."
 
 # game/script-topics.rpy:9505
 translate spanish monika_asks_charity_e404186d:
 
     # m 5eua "You know, it's this kind of thing that makes me love you even more, [mas_get_player_nickname(exclude_names=['my love', 'love'])]."
-    m 5eua "¿Sabes? Este tipo de cosas hacen que te quiera aún más, [mas_get_player_nickname(exclude_names=['my love', 'love'])]."
+    m 5eua "¿Sabes? Estas cosas hacen que te quiera aún más, [mas_get_player_nickname(exclude_names=['my love', 'love'])]."
 
 # game/script-topics.rpy:9506
 translate spanish monika_asks_charity_082aed1d:
@@ -1785,7 +1785,7 @@ translate spanish monika_asks_charity_ee479d50:
 translate spanish monika_asks_charity_cbbf06a3:
 
     # m 2ekc "So, it can be hard to trust them in the first place."
-    m 2ekc "Por lo tanto, puede ser difícil confiar en ellas en primer lugar."
+    m 2ekc "Por lo tanto, puede ser difícil confiar en ellas para empezar."
 
 # game/script-topics.rpy:9516
 translate spanish monika_asks_charity_dfee49fe:
@@ -1815,7 +1815,7 @@ translate spanish monika_asks_charity_3d2c41b2:
 translate spanish monika_asks_charity_baf9eeab:
 
     # m 2eka "But, you know..."
-    m 2eka "Pero ¿sabes qué?..."
+    m 2eka "Pero ¿sabes qué?"
 
 # game/script-topics.rpy:9521
 translate spanish monika_asks_charity_49bae1bf:
@@ -1827,7 +1827,7 @@ translate spanish monika_asks_charity_49bae1bf:
 translate spanish monika_asks_charity_d01b7a7d:
 
     # m 2ekc "Being ignored by passer-bys can be tough for people who are struggling, or trying to contribute."
-    m 2ekc "Ser ignorados por los transeúntes puede ser duro para las personas que tienen problemas o intentan aportar algo."
+    m 2ekc "Que los transeúntes las ignoren puede ser duro para las personas que tienen problemas o intentan aportar algo."
 
 # game/script-topics.rpy:9523
 translate spanish monika_asks_charity_1170d5df:
@@ -1929,7 +1929,7 @@ translate spanish monika_kizuna_7ca58bd9:
 translate spanish monika_kizuna_15fecb87:
 
     # m 2lsc "But when I learned of her gimmick, it made me feel..."
-    m 2lsc "Pero cuando me enteré de su truco, me hizo sentir..."
+    m 2lsc "Pero cuando me enteré de su personaje, me hizo sentir..."
 
 # game/script-topics.rpy:9562
 translate spanish monika_kizuna_a0d1701f:
@@ -1947,13 +1947,13 @@ translate spanish monika_kizuna_fdb6c4ac:
 translate spanish monika_kizuna_33e8b0ad:
 
     # m 3eua "At least more than your average YouTuber."
-    m 3eua "Al menos más que el YouTuber medio."
+    m 3eua "Al menos más que un youtuber normal y corriente."
 
 # game/script-topics.rpy:9565
 translate spanish monika_kizuna_5cd3418d:
 
     # m 5hub "I can't wait to finish the series..."
-    m 5hub "No puedo esperar para terminar la serie..."
+    m 5hub "Qué ganas tengo de terminar la serie..."
 
 # game/script-topics.rpy:9595
 translate spanish monika_asks_family_5b93cb36:

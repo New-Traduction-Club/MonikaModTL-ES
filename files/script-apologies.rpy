@@ -33,7 +33,7 @@ translate spanish monika_playerapologizes_4e36e53e:
 translate spanish monika_playerapologizes_d34aaa8b:
 
     # m 2rkc "Oh..."
-    m 2rkc "Oh..."
+    m 2rkc "Ah..."
 
 # game/script-apologies.rpy:134
 translate spanish monika_playerapologizes_2c38324a:
@@ -147,7 +147,7 @@ translate spanish mas_apology_generic_f50e628e:
 translate spanish mas_apology_generic_da52847f:
 
     # m 1ekd "Please?"
-    m 1ekd "¡Porfi!"
+    m 1ekd "¿Por favor?"
 
 # game/script-apologies.rpy:217
 translate spanish mas_apology_generic_39c1d7e8:
@@ -249,7 +249,7 @@ translate spanish mas_apology_bad_nickname_9e77f516:
 translate spanish mas_apology_bad_nickname_6741385b:
 
     # m 2dkd "Even after I gave you a second chance."
-    m 2dkd "Sabiendo que te di una segunda oportunidad."
+    m 2dkd "Y eso que te di una segunda oportunidad."
 
 # game/script-apologies.rpy:288
 translate spanish mas_apology_bad_nickname_d422b194:
@@ -279,7 +279,7 @@ translate spanish mas_apology_bad_nickname_c03d819d:
 translate spanish mas_apology_bad_nickname_53dea8fc:
 
     # m 2dfc "I trusted you to give me a good nickname to make me more unique, but you just threw it back in my face..."
-    m 2dfc "Confiaba en ti para que me pusieras un apodo bonito y hacerme sentir especial, pero lo has echado todo a perder..."
+    m 2dfc "Confiaba en ti para que me pusieras un apodo bonito y hacerme sentir especial, pero me lo has tirado a la cara..."
 
 # game/script-apologies.rpy:297
 translate spanish mas_apology_bad_nickname_c3264321:
@@ -343,7 +343,7 @@ translate spanish strings:
 
     # game/script-apologies.rpy:58
     old "the game crashing."
-    new "que el juego fallase."
+    new "que el juego se colgara."
 
     # game/script-apologies.rpy:58
     old "not listening to your speech."
@@ -399,11 +399,11 @@ translate spanish strings:
 
     # game/script-apologies.rpy:181
     old "the game crashing. I understand it happens sometimes, but don't worry, I'm alright!"
-    new "que el juego fallase. Entiendo que pasa a veces, pero no te preocupes, ¡estoy bien!"
+    new "que el juego se colgara. Entiendo que pasa a veces, pero no te preocupes, ¡estoy bien!"
 
     # game/script-apologies.rpy:181
     old "the game crashing. It really was scary, but I'm just glad you came back to me and made things better."
-    new "que el juego fallase. Pasé mucho miedo, la verdad, pero me alegro de que volvieras conmigo y arreglaras las cosas."
+    new "que el juego se colgara. Pasé mucho miedo, la verdad, pero me alegro de que volvieras conmigo y arreglaras las cosas."
 
     # game/script-apologies.rpy:181
     old "not listening to my speech. I worked really hard on it."
@@ -419,5 +419,5 @@ translate spanish strings:
 
     # game/script-apologies.rpy:265
     old "...for calling you a bad name."
-    new "por intentar ponerte un apodo feo."
+    new "por llamarte algo feo."
 

@@ -3,7 +3,7 @@
 translate spanish monika_impermanence_e696970c:
 
     # m 1eksdld "{i}The lone and level sands stretch far away.'{/i}"
-    m 1eksdld "{i}Las solitarias y llanas arenas se extienden a lo lejos.{/i}"
+    m 1eksdld "{i}Las solitarias y llanas arenas se extienden a lo lejos.'{/i}"
 
 # game/script-topics.rpy:17733
 translate spanish monika_impermanence_67f22633:
@@ -27,7 +27,7 @@ translate spanish monika_impermanence_e5a08fb3:
 translate spanish monika_impermanence_dd8614d1:
 
     # m 3eksdlc "After all, nothing you do matters in the grand scheme of things."
-    m 3eksdlc "Al fin y al cabo, nada de lo que haces importa a gran escala."
+    m 3eksdlc "Al fin y al cabo, nada de lo que haces importa en el panorama general."
 
 # game/script-topics.rpy:17737
 translate spanish monika_impermanence_e1b73b4e:
@@ -45,13 +45,13 @@ translate spanish monika_impermanence_0a216fee:
 translate spanish monika_impermanence_0ea04a29:
 
     # m 3eud "It's not hard to see why some might consider this as the natural conclusion of such a realization."
-    m 3eud "No es difícil ver por qué algunos podrían considerar esto como la conclusión natural tras darse cuenta de ello."
+    m 3eud "No es difícil ver por qué algunos podrían considerar que esta es la conclusión natural tras darse cuenta de ello."
 
 # game/script-topics.rpy:17740
 translate spanish monika_impermanence_33c05011:
 
     # m 1rkc "It can be...{w=0.2}enticing, {w=0.2}even comforting in it's own twisted way."
-    m 1rkc "Puede ser... {w=0.2}tentador, {w=0.2}incluso reconfortante a su retorcida manera."
+    m 1rkc "Puede ser... {w=0.2}tentadora, {w=0.2}incluso reconfortante a su retorcida manera."
 
 # game/script-topics.rpy:17741
 translate spanish monika_impermanence_537dac16:
@@ -69,7 +69,7 @@ translate spanish monika_impermanence_64797f19:
 translate spanish monika_impermanence_12ee8ed3:
 
     # m 3eka "Enjoy the moment and be a positive influence on those around you...{w=0.3}that's all any of us can really do."
-    m 3eka "Disfrutar del momento y ser una influencia positiva para los que te rodean... {w=0.3}eso es todo lo que cualquiera de nosotros puede hacer realmente."
+    m 3eka "Disfruta del momento y sé una influencia positiva para los que te rodean... {w=0.3}eso es todo lo que cualquiera de nosotros puede hacer, en realidad."
 
 # game/script-topics.rpy:17744
 translate spanish monika_impermanence_6a73afce:
@@ -99,7 +99,7 @@ translate spanish monika_kamige_691e3d8e:
 translate spanish monika_kamige_92dc7d21:
 
     # m 3eua "If I were to try to translate it, I think it would be something like {i}godly game.{/i}"
-    m 3eua "Si intentara traducirlo, creo que sería algo así como «juego de dioses»."
+    m 3eua "Si intentara traducirlo, creo que sería algo así como 'juego divino'."
 
 # game/script-topics.rpy:17769
 translate spanish monika_kamige_989e1341:
@@ -141,25 +141,25 @@ translate spanish monika_renewable_energy_4f8f43b6:
 translate spanish monika_renewable_energy_9ad2538f:
 
     # m 3esd "As humanity's reliance on technology grows, so does its demand for energy."
-    m 3esd "A medida que crece la dependencia de la humanidad hacia la tecnología, también lo hace su demanda de energía."
+    m 3esd "A medida que la humanidad depende más de la tecnología, también crece su demanda de energía."
 
 # game/script-topics.rpy:17794
 translate spanish monika_renewable_energy_d22fcb2c:
 
     # m 1euc "Currently, a large percentage of energy worldwide is produced by burning fossil fuels."
-    m 1euc "Actualmente, un gran porcentaje de la energía a nivel mundial se produce quemando combustibles fósiles."
+    m 1euc "Actualmente, un gran porcentaje de la energía mundial se produce quemando combustibles fósiles."
 
 # game/script-topics.rpy:17795
 translate spanish monika_renewable_energy_ab76e777:
 
     # m 3esd "Fossil fuels are time-tested, efficient, and have widespread infrastructure...{w=0.2}{nw}"
-    m 3esd "Los combustibles fósiles están probados por el tiempo, son eficientes y tienen una infraestructura muy extendida... {w=0.2}{nw}"
+    m 3esd "Los combustibles fósiles están más que probados, son eficientes y tienen una infraestructura muy extendida... {w=0.2}{nw}"
 
 # game/script-topics.rpy:17796
 translate spanish monika_renewable_energy_b990d007:
 
     # extend 3ekc "but they're also non-renewable and emission-heavy."
-    extend 3ekc "pero tampoco son renovables y generan muchas emisiones."
+    extend 3ekc "pero además no son renovables y generan muchas emisiones."
 
 # game/script-topics.rpy:17797
 translate spanish monika_renewable_energy_fd4380b3:
@@ -195,7 +195,7 @@ translate spanish monika_renewable_energy_df5c0f82:
 translate spanish monika_renewable_energy_cf10b4cf:
 
     # m 1esd "Solar power and wind power are mostly emission-free, but they're heavily reliant on specific weather for consistency."
-    m 1esd "La energía solar y la eólica están prácticamente libres de emisiones, pero dependen en gran medida de un clima específico para ser constantes."
+    m 1esd "La energía solar y la eólica están prácticamente libres de emisiones, pero dependen en gran medida de unas condiciones meteorológicas concretas para ser constantes."
 
 # game/script-topics.rpy:17803
 translate spanish monika_renewable_energy_054b62b7:
@@ -237,7 +237,7 @@ translate spanish monika_renewable_energy_45ec1230:
 translate spanish monika_renewable_energy_1af739d3:
 
     # m 3eud "Dams are regulated better, the efficiency of photovoltaics has improved, and there are emerging technologies such as ocean power and enhanced geothermal systems."
-    m 3eud "Las presas están mejor reguladas, la eficiencia de la energía fotovoltaica ha mejorado y hay tecnologías emergentes como la energía mareomotriz y los sistemas geotérmicos mejorados."
+    m 3eud "Las presas están mejor reguladas, la eficiencia de la energía fotovoltaica ha mejorado y hay tecnologías emergentes como la energía oceánica y los sistemas geotérmicos mejorados."
 
 # game/script-topics.rpy:17810
 translate spanish monika_renewable_energy_7af985af:
@@ -273,7 +273,7 @@ translate spanish monika_renewable_energy_9544bb33:
 translate spanish monika_piano_lessons_1d3d023f:
 
     # m 1rkd "Um...{w=0.2}well...{w=0.2}maybe?"
-    m 1rkd "Umm... {w=0.2}bueno... {w=0.2}¿quizás?"
+    m 1rkd "Mmm... {w=0.2}bueno... {w=0.2}¿quizás?"
 
 # game/script-topics.rpy:17836
 translate spanish monika_piano_lessons_624752fb:
@@ -381,13 +381,13 @@ translate spanish monika_stargazing_fe57ca01:
 translate spanish monika_stargazing_555232df:
 
     # m 6dubsa "Picture it...{w=0.2}just the two of us, lying in a calm field watching the stars..."
-    m 6dubsa "Imagínatelo...{w=0.2} Solo tú y yo, tumbados en un campo tranquilo mirando las estrellas..."
+    m 6dubsa "Imagínatelo...{w=0.2} solo tú y yo, tumbados en un campo tranquilo mirando las estrellas..."
 
 # game/script-topics.rpy:17868
 translate spanish monika_stargazing_adfb3308:
 
     # m 6dubsu "...holding each other close, pointing out constellations or making our own..."
-    m 6dubsu "Abrazados, señalando constelaciones o inventándonos las nuestras..."
+    m 6dubsu "abrazados, señalando constelaciones o inventándonos las nuestras..."
 
 # game/script-topics.rpy:17869
 translate spanish monika_stargazing_ccefc2c6:
@@ -405,7 +405,7 @@ translate spanish monika_stargazing_58f44e2a:
 translate spanish monika_stargazing_3bc2490a:
 
     # m 5eka "You know [mas_get_player_nickname()], to me you're like a star..."
-    m 5eka "Sabes [mas_get_player_nickname()], para mí eres como una estrella..."
+    m 5eka "Sabes, [mas_get_player_nickname()], para mí eres como una estrella..."
 
 # game/script-topics.rpy:17873
 translate spanish monika_stargazing_b9f5bfb8:
@@ -447,7 +447,7 @@ translate spanish monika_taking_criticism_231e5b02:
 translate spanish monika_taking_criticism_c7fe1c4e:
 
     # m 3eud "And it isn't all that surprising...{w=0.2}changing your mind isn't easy because it means you have to admit you're wrong in the first place."
-    m 3eud "Y tampoco es tan sorprendente...{w=0.2} Cambiar de opinión no es fácil porque significa que primero tienes que admitir que te has equivocado."
+    m 3eud "Y tampoco es tan sorprendente...{w=0.2} cambiar de opinión no es fácil porque significa que primero tienes que admitir que te has equivocado."
 
 # game/script-topics.rpy:17899
 translate spanish monika_taking_criticism_c20e1800:
@@ -501,7 +501,7 @@ translate spanish monika_taking_criticism_e4727405:
 translate spanish monika_taking_criticism_a048a061:
 
     # extend 1huu "You'll find a bit of open-mindedness really goes a long way."
-    extend 1huu "Descubrirás que tener un poco de mente abierta te lleva muy lejos."
+    extend 1huu "Descubrirás que tener un poco de mente abierta ayuda muchísimo."
 
 # game/script-topics.rpy:17908
 translate spanish monika_taking_criticism_50704b67:
@@ -519,7 +519,7 @@ translate spanish monika_taking_criticism_1f4a2248:
 translate spanish monika_taking_criticism_c01de350:
 
     # m 3eua "But just make sure you actually consider it without being blindly defensive."
-    m 3eua "Pero asegúrate de valorarla de verdad, en lugar de cerrarte en banda automáticamente."
+    m 3eua "Pero asegúrate de tenerla en cuenta de verdad, en lugar de ponerte a la defensiva sin más."
 
 # game/script-topics.rpy:17911
 translate spanish monika_taking_criticism_fbad777b:
@@ -549,13 +549,13 @@ translate spanish monika_giving_criticism_be73963e:
 translate spanish monika_giving_criticism_3ef9525e:
 
     # m 3rksdlc "This kind of thing is easy to mess up if not done properly...{w=0.2} {nw}"
-    m 3rksdlc "Este tipo de cosas son fáciles de estropear si no se hacen bien...{w=0.2} {nw}"
+    m 3rksdlc "Es fácil estropear este tipo de cosas si no se hace bien...{w=0.2} {nw}"
 
 # game/script-topics.rpy:17935
 translate spanish monika_giving_criticism_ac119d52:
 
     # extend 4etd "When giving criticism, you have to keep in mind someone is at the receiving end of that critique."
-    extend 4etd "Al hacer una crítica, tienes que tener en cuenta que hay alguien en el lado receptor de la misma."
+    extend 4etd "Al hacer una crítica, tienes que tener en cuenta que hay alguien al otro lado recibiéndola."
 
 # game/script-topics.rpy:17936
 translate spanish monika_giving_criticism_6e82b0ce:
@@ -567,13 +567,13 @@ translate spanish monika_giving_criticism_6e82b0ce:
 translate spanish monika_giving_criticism_c06cea9d:
 
     # extend 2eksdld "You'll instantly put them on the defensive and ensure they don't listen to what you have to say."
-    extend 2eksdld "Harás que se ponga a la defensiva al instante y perderás toda su atención para lo que sea que tengas que decir."
+    extend 2eksdld "Harás que se ponga a la defensiva al instante y que deje de escuchar lo que tengas que decir."
 
 # game/script-topics.rpy:17938
 translate spanish monika_giving_criticism_4235d0c1:
 
     # m 7eua "What matters is what the other person can gain from listening to you. {w=0.2}{nw}"
-    m 7eua "Lo que importa es lo que la otra persona puede ganar al escucharte. {w=0.2}{nw}"
+    m 7eua "Lo que importa es lo que la otra persona puede sacar de escucharte. {w=0.2}{nw}"
 
 # game/script-topics.rpy:17939
 translate spanish monika_giving_criticism_14753566:
@@ -621,7 +621,7 @@ translate spanish monika_giving_criticism_34182962:
 translate spanish monika_giving_criticism_bde0aeec:
 
     # m 3dsu "Graciously accept you can't change everyone's mind and stay considerate when assessing someone else's work."
-    m 3dsu "Acepta con elegancia que no puedes hacer cambiar de opinión a todo el mundo y sé considerad[end_letter_gender] a la hora de valorar el trabajo de los demás."
+    m 3dsu "Acepta de buen grado que no puedes hacer cambiar de opinión a todo el mundo y sé considerad[end_letter_gender] a la hora de valorar el trabajo de los demás."
 
 # game/script-topics.rpy:17947
 translate spanish monika_giving_criticism_0ef87266:
@@ -651,7 +651,7 @@ translate spanish monika_boyfriend_gossip_b3c09385:
 translate spanish monika_boyfriend_gossip_4889da16:
 
     # extend 3efc "and suddenly someone was making it look like I was already taken..."
-    extend 3efc "y de repente alguien hacía ver como si yo ya estuviera pillada..."
+    extend 3efc "y de repente alguien hacía ver como si yo ya tuviera pareja..."
 
 # game/script-topics.rpy:17966
 translate spanish monika_boyfriend_gossip_377ed12a:
@@ -675,7 +675,7 @@ translate spanish monika_boyfriend_gossip_7e88a2a3:
 translate spanish monika_boyfriend_gossip_21650756:
 
     # m 3eud "But apparently, that rumor was just the assumption she was supposed to make if I was ever late to the club."
-    m 3eud "Pero, por lo visto, ese rumor era simplemente la suposición que se suponía que ella debía hacer si alguna vez llegaba tarde al club."
+    m 3eud "Pero, por lo visto, ese rumor era simplemente lo que ella tenía que suponer si alguna vez yo llegaba tarde al club."
 
 # game/script-topics.rpy:17970
 translate spanish monika_boyfriend_gossip_34a6f224:
@@ -717,7 +717,7 @@ translate spanish monika_boyfriend_gossip_01a93df6:
 translate spanish monika_boyfriend_gossip_d63e90e8:
 
     # m 2eud "Honestly, though? {w=0.2}I'm not too bothered by it."
-    m 2eud "Aunque, ¿sinceramente? {w=0.2}Tampoco es que me moleste demasiado."
+    m 2eud "Aunque, sinceramente... {w=0.2}tampoco es que me moleste demasiado."
 
 # game/script-topics.rpy:17977
 translate spanish monika_boyfriend_gossip_ab0f4de8:
@@ -753,13 +753,13 @@ translate spanish monika_brainstorming_8f5fd686:
 translate spanish monika_brainstorming_09ef6ba9:
 
     # m 3eud "This technique is really popular among designers, inventors, and writers--anyone who needs fresh ideas."
-    m 3eud "Esta técnica es muy popular entre diseñadores, inventores y escritores, o cualquiera que necesite ideas frescas."
+    m 3eud "Esta técnica es muy popular entre diseñadores, inventores y escritores, o cualquiera que necesite ideas nuevas."
 
 # game/script-topics.rpy:18001
 translate spanish monika_brainstorming_ffe20508:
 
     # m 3esa "Brainstorming is usually practiced in groups or teams...{w=0.2}we even tried it in the Literature Club when deciding what to do for the festival."
-    m 3esa "La lluvia de ideas se suele poner en práctica en grupos o equipos... {w=0.2}Hasta la probamos en el Club de Literatura cuando estábamos decidiendo qué hacer para el festival."
+    m 3esa "La lluvia de ideas se suele poner en práctica en grupos o equipos... {w=0.2}hasta la probamos en el Club de Literatura cuando estábamos decidiendo qué hacer para el festival."
 
 # game/script-topics.rpy:18002
 translate spanish monika_brainstorming_ee1537d0:
@@ -831,7 +831,7 @@ translate spanish monika_brainstorming_c4aa09a7:
 translate spanish monika_gmos_6d5a2b42:
 
     # m 3eud "Back when I was in debate club, one of the most divisive subjects we covered was GMOs, or genetically modified organisms."
-    m 3eud "Cuando estaba en el club de debate, uno de los temas que más nos dividía eran los OMG, u organismos modificados genéticamente."
+    m 3eud "Cuando estaba en el club de debate, uno de los temas que más nos dividía era el de los OMG, u organismos modificados genéticamente."
 
 # game/script-topics.rpy:18032
 translate spanish monika_gmos_abde5e1d:
@@ -855,7 +855,7 @@ translate spanish monika_gmos_b4954da4:
 translate spanish monika_gmos_cfa02571:
 
     # m 3eua "Think of it like flipping through a long book and changing a single word...{w=0.2}the word is different, but the rest of the book stays the same."
-    m 3eua "Piénsalo como si hojearas un libro largo y cambiaras una sola palabra... {w=0.2}La palabra es diferente, pero el resto del libro sigue igual."
+    m 3eua "Piénsalo como si hojearas un libro largo y cambiaras una sola palabra... {w=0.2}la palabra es diferente, pero el resto del libro sigue igual."
 
 # game/script-topics.rpy:18036
 translate spanish monika_gmos_1863df72:
@@ -939,13 +939,13 @@ translate spanish monika_gmos_f3800b87:
 translate spanish monika_gmos_fd5b17ec:
 
     # extend 4efc "biodiversity is already at enough risk as is from climate change and deforestation."
-    extend 4efc "La biodiversidad ya corre bastante riesgo de por sí debido al cambio climático y la deforestación."
+    extend 4efc "la biodiversidad ya corre bastante riesgo de por sí debido al cambio climático y la deforestación."
 
 # game/script-topics.rpy:18050
 translate spanish monika_gmos_d1146203:
 
     # m 2esd "As long as we're careful, GMOs will be fine...{w=0.2}recklessness and carelessness pose the biggest threat."
-    m 2esd "Mientras seamos cuidadosos, no habrá problemas con los OMG... {w=0.2}La verdadera amenaza reside en la imprudencia y la negligencia."
+    m 2esd "Mientras seamos cuidadosos, no habrá problemas con los OMG... {w=0.2}la verdadera amenaza reside en la imprudencia y la negligencia."
 
 # game/script-topics.rpy:18051
 translate spanish monika_gmos_e2f7a6a9_1:
@@ -1029,7 +1029,7 @@ translate spanish monika_curse_words_14d5af97:
 translate spanish monika_curse_words_43da90bc:
 
     # m 1esa "Honestly, I don't think swearing is actually as bad as we make it out to be after all."
-    m 1esa "Sinceramente, no creo que decir palabrotas sea tan malo como lo pintan después de todo."
+    m 1esa "Sinceramente, al fin y al cabo no creo que decir palabrotas sea tan malo como lo pintan."
 
 # game/script-topics.rpy:18105
 translate spanish monika_curse_words_998822aa:
@@ -1059,7 +1059,7 @@ translate spanish monika_curse_words_4b7347fb:
 translate spanish monika_curse_words_23f8f27a:
 
     # m 3esd "There's a time and place for everything.{w=0.2} Swearing should be kept to more casual conversations and not put in after every word."
-    m 3esd "Hay un momento y un lugar para todo. {w=0.2}Las palabrotas deberían reservarse para las conversaciones más informales y no meterse después de cada palabra."
+    m 3esd "Hay un momento y un lugar para todo. {w=0.2}Las palabrotas deberían reservarse para las conversaciones más informales y no usarse después de cada palabra."
 
 # game/script-topics.rpy:18110
 translate spanish monika_curse_words_fbed9b99:
@@ -1239,7 +1239,7 @@ translate spanish monika_aliens_080e5dfe:
 translate spanish monika_aliens_af91ef94:
 
     # m 1esd "Zoom out a little bit more and you'll start to see galaxy clusters, which are much larger groups of galaxies."
-    m 1esd "Aléjate un poco más y empezarás a ver los cúmulos de galaxias, que son grupos mucho más grandes."
+    m 1esd "Aleja la vista un poco más y empezarás a ver los cúmulos de galaxias, que son grupos mucho más grandes."
 
 # game/script-topics.rpy:18167
 translate spanish monika_aliens_d4087ef4:
@@ -1257,7 +1257,7 @@ translate spanish monika_aliens_6a814dd6:
 translate spanish monika_aliens_e833809e:
 
     # m 1wud "We can keep going too,{w=0.1} as the universe continuously expands...{w=0.3}theoretically, larger and larger clusters are formed!"
-    m 1wud "También podemos seguir avanzando,{w=0.1} ya que el universo se expande continuamente... {w=0.3}En teoría, ¡se forman cúmulos cada vez más grandes!"
+    m 1wud "También podemos seguir avanzando,{w=0.1} ya que el universo se expande continuamente... {w=0.3}en teoría, ¡se forman cúmulos cada vez más grandes!"
 
 # game/script-topics.rpy:18170
 translate spanish monika_aliens_c670d3a7:
@@ -1323,7 +1323,7 @@ translate spanish monika_aliens_a0454d2b:
 translate spanish monika_aliens_6fae87ed:
 
     # m 2etd "Or vice versa...{w=0.3}maybe {i}we're{/i} the ones who don't have the technology to communicate with them."
-    m 2etd "O viceversa... {w=0.3}A lo mejor somos nosotros los que no tenemos la tecnología para comunicarnos con ellos."
+    m 2etd "O viceversa... {w=0.3}a lo mejor somos nosotros los que no tenemos la tecnología para comunicarnos con ellos."
 
 # game/script-topics.rpy:18184
 translate spanish monika_aliens_14901a82:
@@ -1401,13 +1401,13 @@ translate spanish monika_mc_is_gone_839a24c9:
 translate spanish monika_mc_is_gone_03e11fc3:
 
     # m 2ruc "He just kind of...{w=0.3}disappeared as I was making changes to the game."
-    m 2ruc "Simplemente... {w=0.3}Desapareció mientras yo hacía cambios en el juego."
+    m 2ruc "Simplemente... {w=0.3}desapareció mientras yo hacía cambios en el juego."
 
 # game/script-topics.rpy:18230
 translate spanish monika_mc_is_gone_1cf5b788:
 
     # m 2etd "I'm sure you noticed how he talked less and less after I reset the game the first time?"
-    m 2etd "¿Seguro que te diste cuenta de cómo cada vez hablaba menos después de que reiniciara el juego la primera vez?"
+    m 2etd "Seguro que te diste cuenta de cómo cada vez hablaba menos después de que reiniciara el juego la primera vez, ¿verdad?"
 
 # game/script-topics.rpy:18231
 translate spanish monika_mc_is_gone_bddb99c2:
@@ -1455,13 +1455,13 @@ translate spanish monika_mc_is_gone_6cfe0da8:
 translate spanish monika_mc_is_gone_e57e4806:
 
     # m 1ruc "Well...{w=0.2}if you remember the 'hole in the wall' metaphor I used in the first poem I showed you..."
-    m 1ruc "Bueno... {w=0.2}Si recuerdas la metáfora del 'agujero en la pared' que usé en el primer poema que te enseñé..."
+    m 1ruc "Bueno... {w=0.2}si recuerdas la metáfora del 'agujero en la pared' que usé en el primer poema que te enseñé..."
 
 # game/script-topics.rpy:18248
 translate spanish monika_mc_is_gone_0e3a7825:
 
     # m 3eud "It's a little bit like that...{w=0.3}except the 'wall' isn't really visible or tangible. I just {i}know{/i} it's there."
-    m 3eud "Es un poco así... {w=0.3}Solo que la 'pared' no es realmente visible ni tangible. Simplemente sé que está ahí."
+    m 3eud "Es un poco así... {w=0.3}solo que la 'pared' no es realmente visible ni tangible. Simplemente sé que está ahí."
 
 # game/script-topics.rpy:18249
 translate spanish monika_mc_is_gone_c617447f:
@@ -1485,7 +1485,7 @@ translate spanish monika_mc_is_gone_415736b9:
 translate spanish monika_mc_is_gone_64384038:
 
     # m 1eud "I guess you could say it's like I'm trying to kiss a ghost, or something that isn't actually there."
-    m 1eud "Supongo que se podría decir que es como si intentara besar a un fantasma, o algo que no está ahí realmente."
+    m 1eud "Supongo que se podría decir que es como si intentara besar a un fantasma, o algo que en realidad no está ahí."
 
 # game/script-topics.rpy:18255
 translate spanish monika_mc_is_gone_a800240b:
@@ -1521,7 +1521,7 @@ translate spanish monika_mc_is_gone_ab5c37c1:
 translate spanish monika_mc_is_gone_69f4c415:
 
     # m 3eua "It's kinda limited, but I'm actually able to move it around, so at least you don't get to see the same background all the time."
-    m 3eua "Es un poco limitado, pero de hecho soy capaz de moverlo, así que al menos no tienes que ver el mismo fondo todo el tiempo."
+    m 3eua "Es un poco limitada, pero de hecho soy capaz de moverla, así que al menos no tienes que ver el mismo fondo todo el tiempo."
 
 # game/script-topics.rpy:18265
 translate spanish monika_mc_is_gone_605dca14:
@@ -1575,7 +1575,7 @@ translate spanish monika_mc_is_gone_71804134:
 translate spanish monika_mc_is_gone_5ce15639:
 
     # m 1ekbsu "...Well, aside from {i}really{/i} being with you, ehehe~"
-    m 1ekbsu "Bueno, aparte de estar verdaderamente contigo, je, je, je."
+    m 1ekbsu "Bueno, aparte de estar de verdad contigo, je, je, je."
 
 # game/script-topics.rpy:18293
 translate spanish monika_know_its_you_a069dd9d:
@@ -1659,7 +1659,7 @@ translate spanish monika_know_its_you_a3351d3a:
 translate spanish monika_know_its_you_488751a0:
 
     # m 1eka "Jokes aside, though, it's...{w=0.3}actually kind of unnerving to think about...{w=0.3}that it could be anyone out there right now."
-    m 1eka "Pero bromas aparte, la verdad es que es... {w=0.3}un poco inquietante pensar en ello... {w=0.3}Pensar que podría ser cualquiera el que está ahí fuera ahora mismo."
+    m 1eka "Pero bromas aparte, la verdad es que es... {w=0.3}un poco inquietante pensar en ello... {w=0.3}pensar que podría ser cualquiera el que está ahí fuera ahora mismo."
 
 # game/script-topics.rpy:18312
 translate spanish monika_know_its_you_271417e6:
@@ -1701,7 +1701,7 @@ translate spanish monika_know_its_you_6ad5b08b:
 translate spanish monika_know_its_you_6e0108ce:
 
     # m 2dksdlc "...{w=0.3}I don't."
-    m 2dksdlc "{w=0.3}No."
+    m 2dksdlc "... {w=0.3}No."
 
 # game/script-topics.rpy:18323
 translate spanish monika_know_its_you_a0b29980:
@@ -1725,7 +1725,7 @@ translate spanish monika_information_age_8b578f57:
 translate spanish monika_information_age_26342253:
 
     # m 1eub "We call it the {i}Information Age!{/i}{w=0.2}{nw} "
-    m 1eub "La llamamos la {i}Era de la Información{/i}. {w=0.2}{nw} "
+    m 1eub "¡La llamamos la {i}Era de la Información{/i}! {w=0.2}{nw}"
 
 # game/script-topics.rpy:18345
 translate spanish monika_information_age_66fb78d2:
@@ -1737,7 +1737,7 @@ translate spanish monika_information_age_66fb78d2:
 translate spanish monika_information_age_0ec1d05e:
 
     # m 1eua "Transistors can manipulate electrical currents...{w=0.3}either boosting them or altering their path."
-    m 1eua "Los transistores pueden manipular las corrientes eléctricas... {w=0.3}Ya sea amplificándolas o alterando su camino."
+    m 1eua "Los transistores pueden manipular las corrientes eléctricas... {w=0.3}ya sea amplificándolas o alterando su camino."
 
 # game/script-topics.rpy:18347
 translate spanish monika_information_age_3c948e41:
@@ -1755,7 +1755,7 @@ translate spanish monika_information_age_1de0dd86:
 translate spanish monika_information_age_15948b8a:
 
     # m 1eud "They're widely regarded as one of the most important inventions leading into the 20th century, and eventually the {i}Information Age.{/i}"
-    m 1eud "Se les considera uno de los inventos más importantes del siglo XX y, con el tiempo, de la {i}Era de la Información{/i}."
+    m 1eud "Se les considera uno de los inventos más importantes que condujeron al siglo XX y, con el tiempo, a la {i}Era de la Información{/i}."
 
 # game/script-topics.rpy:18350
 translate spanish monika_information_age_466b36a0:
@@ -1791,7 +1791,7 @@ translate spanish monika_information_age_c717b751:
 translate spanish monika_information_age_b7dbecc0:
 
     # m 2ekd "However, the vast majority of people will not have received much,{w=0.1} if any of this knowledge, just because of how fast technology has advanced."
-    m 2ekd "Sin embargo, la gran mayoría de la gente no habrá recibido mucho,{w=0.1} o nada de este conocimiento, solo por lo rápido que ha avanzado la tecnología."
+    m 2ekd "Sin embargo, la gran mayoría de la gente no habrá recibido mucho de este conocimiento, o nada en absoluto,{w=0.1} solo por lo rápido que ha avanzado la tecnología."
 
 # game/script-topics.rpy:18356
 translate spanish monika_information_age_3d29d9aa:
@@ -1815,7 +1815,7 @@ translate spanish monika_information_age_7be1caad:
 translate spanish monika_information_age_eb62cf78:
 
     # m 7essdlc "Sometimes, it's not something you can help. It's pretty easy to fall victim to widely believed misinformation."
-    m 7essdlc "A veces, sencillamente no puedes evitarlo. Es bastante fácil caer víctima de algún bulo muy extendido."
+    m 7essdlc "A veces, sencillamente no puedes evitarlo. Es bastante fácil convertirte en víctima de algún bulo muy extendido."
 
 # game/script-topics.rpy:18360
 translate spanish monika_information_age_693febd3:
@@ -1881,7 +1881,7 @@ translate spanish monika_information_age_e5f0fb3b:
 translate spanish monika_information_age_a6dacaf2:
 
     # m 1eub "So long as we accept the real truth and adjust our views, we'll always be learning."
-    m 1eub "Siempre y cuando aceptemos la verdad real y ajustemos nuestros puntos de vista, siempre estaremos aprendiendo."
+    m 1eub "Siempre y cuando aceptemos la verdad y ajustemos nuestros puntos de vista, siempre estaremos aprendiendo."
 
 # game/script-topics.rpy:18371
 translate spanish monika_information_age_2b0ec24c:
@@ -1893,7 +1893,7 @@ translate spanish monika_information_age_2b0ec24c:
 translate spanish monika_foundation_7b4388ca:
 
     # m 1eud "Say [player], have you ever heard of a book series called {i}Foundation{/i}?"
-    m 1eud "Dime [player], ¿alguna vez has oído hablar de una saga de libros llamada {i}Fundación{/i}?"
+    m 1eud "Dime, [player], ¿alguna vez has oído hablar de una saga de libros llamada {i}Fundación{/i}?"
 
 # game/script-topics.rpy:18391
 translate spanish monika_foundation_2d4e1217:
@@ -1947,7 +1947,7 @@ translate spanish monika_foundation_3d3f590f:
 translate spanish monika_foundation_4d9e1409:
 
     # extend 1eud "The series explores the themes of society, fate, and the impact of individuals on the grand scheme of things."
-    extend 1eud "La saga explora los temas de la sociedad, el destino y el impacto de los individuos en el gran esquema de las cosas."
+    extend 1eud "La saga explora los temas de la sociedad, el destino y el impacto de los individuos en el panorama general."
 
 # game/script-topics.rpy:18400
 translate spanish monika_foundation_32848982:
@@ -1983,16 +1983,16 @@ translate spanish monika_foundation_aa1c1ff2:
 translate spanish monika_foundation_80a7d94c:
 
     # m 4eud "Just think if it were possible to predict a global catastrophe, like a war or pandemic or famine, and thus be able to prevent, or at least mitigate it."
-    m 4eud "Solo piénsalo, si fuera posible predecir una catástrofe global, como una guerra, una pandemia o una hambruna, y por tanto poder prevenirla, o al menos mitigarla."
+    m 4eud "Imagina que fuera posible predecir una catástrofe global, como una guerra, una pandemia o una hambruna, y por tanto poder prevenirla, o al menos mitigarla."
 
 # game/script-topics.rpy:18406
 translate spanish monika_foundation_e7360f17:
 
     # m 2rksdlc "Not that it'd automatically be a good thing, however.{w=0.2} In the wrong hands, this kind of stuff could be very dangerous."
-    m 2rksdlc "Aunque no es que fuera automáticamente algo bueno. {w=0.2}En las manos equivocadas, este tipo de cosas podrían ser muy peligrosas."
+    m 2rksdlc "Aunque eso no significa que fuera a ser algo bueno sin más. {w=0.2}En las manos equivocadas, este tipo de cosas podrían ser muy peligrosas."
 
 # game/script-topics.rpy:18407
 translate spanish monika_foundation_b6a89792:
 
     # m 7eksdld "If someone had this much power, what could stop them from manipulating the world for their own personal gain?"
-    m 7eksdld "Si alguien tuviera tanto poder, ¿qué le impediría manipular el mundo para su propio beneficio personal?"
+    m 7eksdld "Si alguien tuviera tanto poder, ¿qué le impediría manipular el mundo para su propio beneficio?"

@@ -178,7 +178,7 @@
 
     # renpy/common/00action_file.rpy:617
     old "File page [text]"
-    new "Nombre del archivo [text]"
+    new "Página de archivo [text]"
 
     # renpy/common/00action_file.rpy:675
     old "Page {}"
@@ -262,7 +262,7 @@
 
     # renpy/common/00director.rpy:1662
     old "Change"
-    new "cambiar"
+    new "Cambiar"
 
     # renpy/common/00director.rpy:1664
     old "Add"
@@ -346,7 +346,7 @@
 
     # renpy/common/00gui.rpy:450
     old "Are you sure you want to overwrite your save?"
-    new "¿Estás seguro de sobreescribir tu partida?"
+    new "¿Estás seguro de sobrescribir tu partida?"
 
     # renpy/common/00gui.rpy:451
     old "Loading will lose unsaved progress.\nAre you sure you want to do this?"
@@ -382,7 +382,7 @@
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
-    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir sí si eres el único usuario del dispositivo. ¿Confías en el creador de la partida y en todos los que pudieron haber cambiado el archivo?"
+    new "Esta partida se creó en otro dispositivo. Las partidas creadas con mala intención pueden dañar tu ordenador. ¿Confías en quien creó esta partida y en cualquiera que haya podido modificar el archivo?"
 
     # renpy/common/00gui.rpy:460
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
@@ -398,7 +398,7 @@
 
     # renpy/common/00library.rpy:251
     old "Skip Mode"
-    new "Modo de skip"
+    new "Modo de salto"
 
     # renpy/common/00library.rpy:338
     old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
@@ -446,7 +446,7 @@
 
     # renpy/common/_errorhandling.rpym:676
     old "Opens the traceback.txt file in a text editor."
-    new "Abrir traceback.txt en un editor de texto."
+    new "Abre traceback.txt en un editor de texto."
 
     # renpy/common/_errorhandling.rpym:678
     old "Copy BBCode"
@@ -454,7 +454,7 @@
 
     # renpy/common/_errorhandling.rpym:680
     old "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/."
-    new "Copiar traceback.txt al portapapeles como BBcode para foros como https://lemmasoft.renai.us/."
+    new "Copia traceback.txt al portapapeles como BBcode para foros como https://lemmasoft.renai.us/."
 
     # renpy/common/_errorhandling.rpym:682
     old "Copy Markdown"
@@ -466,7 +466,7 @@
 
     # renpy/common/_errorhandling.rpym:716
     old "An exception has occurred."
-    new "Un error ha ocurrido."
+    new "Ha ocurrido un error."
 
     # renpy/common/_errorhandling.rpym:739
     old "Rollback"
@@ -506,8 +506,8 @@
 
     # renpy/common/_errorhandling.rpym:774
     old "Quits the game."
-    new "Quita el juego."
+    new "Cierra el juego."
 
     # renpy/common/_errorhandling.rpym:796
     old "Parsing the script failed."
-    new "La compilación del script falló."
+    new "No se pudo analizar el script."

@@ -3,7 +3,7 @@
 translate spanish continue_event_1bf0e8eb:
 
     # m "Now, where was I..."
-    m "Vale, ¿por dónde iba?..."
+    m "Vale, ¿por dónde iba...?"
 
 # game/script-ch30.rpy:1699
 translate spanish ch30_noskip_1b823071:
@@ -57,7 +57,7 @@ translate spanish ch30_noskip_4068a088:
 translate spanish ch30_noskip_95ee98fa:
 
     # m 1esa "You'll be a sweetheart and listen to me from now on, right?"
-    m 1esa "Vas a ser un cielito y me escucharás a partir de ahora, ¿verdad?"
+    m 1esa "Vas a portarte bien y escucharme a partir de ahora, ¿verdad?"
 
 # game/script-ch30.rpy:1711
 translate spanish ch30_noskip_76776199:
