@@ -2871,7 +2871,7 @@ translate spanish mas_scary_story_mujina_cb5fe030:
 translate spanish mas_scary_story_mujina_4972fe4c:
 
     # m 2tub "The salesman responded, 'Oh, you mean like this?'"
-    m 2tub "El vendedor respondió: 'Ah, ¿te refieres a esto?'"
+    m 2tub "El vendedor respondió: 'Ah, ¿quieres decir como esta?'"
 
 # game/script-stories.rpy:1269
 translate spanish mas_scary_story_mujina_78c38ea8:

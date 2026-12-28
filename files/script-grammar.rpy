@@ -657,7 +657,7 @@ translate spanish monika_gtod_tip007_f12d9e50:
 translate spanish monika_gtod_tip007_c8a67776:
 
     # m 3eud "Simply replace the possible '{b}who{/b}' or '{b}whom{/b}' with '{b}he{/b}/{b}she{/b}/{b}they{/b}' or '{b}him{/b}/{b}her{/b}/{b}them{/b}.'"
-    m 3eud "Simplemente reemplaza el posible '{b}quien{/b}' o '{b}a quien{/b}' por '{b}él{/b}/{b}ella{/b}' o '{b}a él{/b}/{b}a ella{/b}'."
+    m 3eud "Simplemente reemplaza el posible '{b}quien{/b}' o '{b}a quien{/b}' por '{b}él{/b}/{b}ella{/b}/{b}ellos{/b}' o '{b}a él{/b}/{b}a ella{/b}/{b}a ellos{/b}'."
 
 # game/script-grammar.rpy:328
 translate spanish monika_gtod_tip007_d7e1b90c:

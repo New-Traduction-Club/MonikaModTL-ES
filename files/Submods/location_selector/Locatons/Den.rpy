@@ -117,7 +117,7 @@ translate spanish bg_room_installed_164933f7:
 translate spanish bg_room_installed_aa98fc08:
 
     # m 3eua "All you have to do now is go to 'Hey, [m_name]...' in the 'Talk' menu, go to 'Location', and select 'Can we go somewhere else?'"
-    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en la sección de menú de 'Hablar', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lugar?'"
+    m 3eua "Todo lo que tienes que hacer es dirigirte a 'Oye, [m_name]...' en la sección de menú de 'Hablar', ir a 'Ubicación' y seleccionar '¿Podemos irnos a otro lado?'"
 
 # game/Submods/location_selector/Locatons/Den.rpy:350
 translate spanish bg_room_installed_69058ce9:

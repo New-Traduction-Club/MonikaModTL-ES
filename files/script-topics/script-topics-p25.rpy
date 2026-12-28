@@ -525,7 +525,7 @@ translate spanish monika_materialism_1d3c1c0d:
 translate spanish monika_materialism_63c442c8:
 
     # extend 3eka "just maybe not {i}all{/i} of them."
-    extend 3eka "solo que quizá no todas."
+    extend 3eka "solo que quizá no a todas."
 
 # game/script-topics.rpy:18594
 translate spanish monika_materialism_8fcdd3e9:
@@ -879,7 +879,7 @@ translate spanish monika_ddlcroleplay_396ec07c:
 translate spanish monika_ddlcroleplay_9e2ffb69:
 
     # m 3euc "It also seems like some people like to make these pages for characters that they really relate to, so...{w=0.2}{nw}"
-    m 3euc "También parece que a algunas personas les gusta hacer estas páginas para personajes con los que de verdad se sienten identificados, así que... {w=0.2}{nw}"
+    m 3euc "También parece que a algunas personas les gusta hacer estas páginas para personajes con los que de verdad se sienten identificadas, así que... {w=0.2}{nw}"
 
 # game/script-topics.rpy:18745
 translate spanish monika_ddlcroleplay_e8b61aa1:

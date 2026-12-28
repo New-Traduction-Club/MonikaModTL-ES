@@ -849,7 +849,7 @@ translate spanish monika_sledding_a1883733:
 translate spanish monika_sledding_472013b9:
 
     # m 3eub "We could try using an inner tube, a kicksled, a saucer, or even a traditional toboggan."
-    m 3eub "Podríamos probar a usar una cámara de aire, un trineo de patadas, un platillo o incluso un trineo tradicional."
+    m 3eub "Podríamos probar a usar una cámara de aire, un trineo-patinete, un platillo o incluso un trineo tradicional."
 
 # game/script-topics.rpy:14615
 translate spanish monika_sledding_dd9322e5:
@@ -861,7 +861,7 @@ translate spanish monika_sledding_dd9322e5:
 translate spanish monika_sledding_6cf76cb4:
 
     # m 1euc "The kicksled is a bit small, though."
-    m 1euc "Aunque el trineo de patadas es un poco pequeño."
+    m 1euc "Aunque el trineo-patinete es un poco pequeño."
 
 # game/script-topics.rpy:14619
 translate spanish monika_sledding_3772217d:

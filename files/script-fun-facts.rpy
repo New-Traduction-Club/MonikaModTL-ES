@@ -1779,7 +1779,7 @@ translate spanish mas_fun_fact_round_earth_d2907a59:
 translate spanish mas_fun_fact_round_earth_5b13c4b5:
 
     # extend "--it's just one of many stars in the galaxy."
-    extend " es solo una de las muchas estrellas de la galaxia."
+    extend ": es solo una de las muchas estrellas de la galaxia."
 
 # game/script-fun-facts.rpy:903
 translate spanish mas_fun_fact_round_earth_b50b4fad:

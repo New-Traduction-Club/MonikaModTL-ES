@@ -1701,7 +1701,7 @@ translate spanish monika_grad_speech_3be5c0f6:
 translate spanish monika_grad_speech_e2353b54:
 
     # m 4hub "{w=0.2}I met the best friends I could have possibly imagined,{w=0.3} and I learned a lot about leadership.{w=0.6}{nw}"
-    m 4hub "{w=0.2}Conocí a los mejores amigos que jamás hubiera podido imaginar,{w=0.3} y aprendí muchísimo sobre liderazgo.{w=0.6}{nw}"
+    m 4hub "{w=0.2}Conocí a las mejores amigas que jamás hubiera podido imaginar,{w=0.3} y aprendí muchísimo sobre liderazgo.{w=0.6}{nw}"
 
 # game/script-topics.rpy:12280
 translate spanish monika_grad_speech_4a57741b:
