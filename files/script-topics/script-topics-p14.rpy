@@ -171,7 +171,7 @@ translate spanish monika_prom_95496980:
 translate spanish monika_prom_9771b5c7:
 
     # m "They can be pretty messy."
-    m "Pueden ser un poco caóticos."
+    m "Esos bailes pueden ser un poco caóticos."
 
 # game/script-topics.rpy:10339
 translate spanish monika_prom_e4d75045:

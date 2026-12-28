@@ -483,7 +483,7 @@ translate spanish monika_cares_about_dokis_5e42ff4b:
 translate spanish monika_cares_about_dokis_7de0e719:
 
     # m 4eka "After all, the five of us spent a lot of time together, so if you don't like it when I joke like that, I completely understand."
-    m 4eka "Al fin y al cabo los cinco pasamos mucho tiempo juntos, así que si no te gusta que bromee así, lo entiendo perfectamente."
+    m 4eka "Al fin y al cabo l[end_letter_gender]s cinco pasamos mucho tiempo junt[end_letter_gender]s, así que si no te gusta que bromee así, lo entiendo perfectamente."
 
 # game/script-topics.rpy:14399
 translate spanish monika_cares_about_dokis_082ab550:

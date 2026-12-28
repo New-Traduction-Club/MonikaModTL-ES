@@ -207,7 +207,7 @@ translate spanish mas_song_this_christmas_kiss_455f3b18:
 translate spanish mas_song_this_christmas_kiss_e6ac04e7:
 
     # m 1hub "{i}~Two turtle doves,{w=0.2} they call us~{/i}"
-    m 1hub "{i}Dos tortolitos,{w=0.2} nos llaman{/i}"
+    m 1hub "{i}Dos tortolit[end_letter_gender]s,{w=0.2} nos llaman{/i}"
 
 # game/script-songs.rpy:528
 translate spanish mas_song_this_christmas_kiss_f95124fc:

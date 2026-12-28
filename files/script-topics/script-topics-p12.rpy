@@ -711,7 +711,7 @@ translate spanish monika_hamlet_28a15692:
 translate spanish monika_hamlet_ddea8560:
 
     # m 1esc "{i}Whether 'tis nobler in the mind to suffer the slings and arrows of outrageous fortune{/i}"
-    m 1esc "{i}Si es más noble en el espíritu sufrir los golpes y dardos de la atroz fortuna{/i}"
+    m 1esc "{i}¿Si es más noble en el espíritu sufrir los golpes y dardos de la atroz fortuna{/i}"
 
 # game/script-topics.rpy:9149
 translate spanish monika_hamlet_c5f81e41:

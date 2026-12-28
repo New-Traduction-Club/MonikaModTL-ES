@@ -7461,7 +7461,7 @@ translate spanish mas_f14_happy_vday_5cf9691c:
 translate spanish mas_f14_happy_vday_8c6045bc:
 
     # extend 6lkblu "actually means a lot to hear."
-    extend 6lkblu " realmente significa mucho escucharlo."
+    extend 6lkblu " de verdad significa mucho para mí oírte decir eso."
 
 # game/script-holidays.rpy:6660
 translate spanish mas_f14_happy_vday_d3d6fa88:

@@ -801,7 +801,7 @@ translate spanish monika_sayori_aa5192b3:
 translate spanish monika_sayori_c77abc68:
 
     # m 1eka "I guess we'd all still be in the clubroom, writing poems and having fun together."
-    m 1eka "Probablemente seguiríamos todos en el club, escribiendo poemas y pasándonoslo bien juntos."
+    m 1eka "Probablemente seguiríamos tod[end_letter_gender]s en el club, escribiendo poemas y pasándonoslo bien junt[end_letter_gender]s."
 
 # game/script-topics.rpy:1065
 translate spanish monika_sayori_1782a721:

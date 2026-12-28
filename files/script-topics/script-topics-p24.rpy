@@ -333,7 +333,7 @@ translate spanish monika_piano_lessons_5a79f7a7:
 translate spanish monika_piano_lessons_a056f30a:
 
     # m 2etd "I don't think the others ever recognized that there's background music in the game. {w=0.2}It would have been silly for them to, right?"
-    m 2etd "No creo que los demás se dieran cuenta nunca de que hay música de fondo en el juego. {w=0.2}Habría sido una tontería por su parte, ¿verdad?"
+    m 2etd "No creo que las demás se dieran cuenta nunca de que hay música de fondo en el juego. {w=0.2}Habría sido una tontería por su parte, ¿verdad?"
 
 # game/script-topics.rpy:17850
 translate spanish monika_piano_lessons_af215a7d:

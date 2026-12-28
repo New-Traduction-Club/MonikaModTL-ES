@@ -6276,7 +6276,7 @@ translate spanish greeting_back_from_game_d7a0bf1c:
 translate spanish greeting_back_from_game_e93334f9:
 
     # m 3efc "I thought I told you to go straight to bed after you finished!"
-    m 3efc "¡Creía haberte dicho que te fueras directo a la cama cuando terminaras!"
+    m 3efc "¡Creía haberte dicho que te fueras direct[end_letter_gender] a la cama cuando terminaras!"
 
 # game/script-greetings.rpy:3794
 translate spanish greeting_back_from_game_4a5dbb24:
@@ -7050,7 +7050,7 @@ translate spanish greeting_back_from_eat_0d88822c:
 translate spanish greeting_back_from_eat_23d6623a:
 
     # m 3ekd "Didn't I tell you just to go straight to bed after?"
-    m 3ekd "¿No te dije que te fueras directo a la cama al terminar?"
+    m 3ekd "¿No te dije que te fueras direct[end_letter_gender] a la cama al terminar?"
 
 # game/script-greetings.rpy:4005
 translate spanish greeting_back_from_eat_70aafe15:

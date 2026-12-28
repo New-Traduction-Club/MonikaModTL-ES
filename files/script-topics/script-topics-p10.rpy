@@ -1209,7 +1209,7 @@ translate spanish monika_promisering_96c7c26b:
 translate spanish monika_promisering_799e5cbe:
 
     # m 1ekblu "Well, I'm sure you know that when people get engaged they do at least..."
-    m 1ekblu "Bueno, seguro que sabes que cuando la gente se compromete, al menos se ponen uno..."
+    m 1ekblu "Bueno, seguro que sabes que cuando la gente se compromete, al menos se pone uno..."
 
 # game/script-topics.rpy:7953
 translate spanish monika_promisering_6d1870c4:

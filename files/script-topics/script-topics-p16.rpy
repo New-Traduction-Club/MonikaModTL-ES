@@ -1983,7 +1983,7 @@ translate spanish monika_justice_7d8914a8:
 translate spanish monika_justice_11613299:
 
     # m 2ekd "It doesn't even have to be some famous bank robber or anything; even everyday people like you and me can be brought to some sort of righteousness!"
-    m 2ekd "Ni siquiera tiene que ser un famoso atracador de bancos ni nada de eso; ¡incluso personas normales como tú y yo podemos acabar siendo juzgadas en nombre de la justicia!"
+    m 2ekd "Ni siquiera tiene que ser un famoso atracador de bancos ni nada de eso; ¡incluso personas normales como tú y yo podemos acabar siendo juzgad[end_letter_gender]s en nombre de la justicia!"
 
 # game/script-topics.rpy:12375
 translate spanish monika_justice_f742eb7e:
