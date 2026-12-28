@@ -723,7 +723,7 @@ translate spanish monika_algernon_4d64692d:
 translate spanish monika_algernon_113c5610:
 
     # m 3eua "Have you heard of it? If you haven't, I won't spoil too much for you, so don't worry."
-    m 3eua "¿Has oído hablar de ella? Si no, no te destriparé demasiado la historia, así que no te preocupes."
+    m 3eua "¿Has oído hablar de él? Si no, no te destriparé demasiado la historia, así que no te preocupes."
 
 # game/script-topics.rpy:5146
 translate spanish monika_algernon_478198d6:
@@ -1167,7 +1167,7 @@ translate spanish monika_impression_e612037c_2:
 translate spanish monika_impression_8a7cd4cf:
 
     # m 1lksdla "O-oh um, hello there..."
-    m 1lksdla "A-ah, hola..."
+    m 1lksdla "A-Ah, hola..."
 
 # game/script-topics.rpy:5301
 translate spanish monika_impression_b5ab8d81:
@@ -1251,7 +1251,7 @@ translate spanish monika_impression_28a15692:
 translate spanish monika_impression_83f8e8da:
 
     # m 2tfp "Hmph! I-it's not like I made these cupcakes for you to eat, b-baka!"
-    m 2tfp "¡Jum! N-no es que haya hecho estos pastelitos para que te los comas tú, ¡i-idiota!"
+    m 2tfp "¡Jum! N-No es que haya hecho estos pastelitos para que te los comas tú, ¡i-idiota!"
 
 # game/script-topics.rpy:5322
 translate spanish monika_impression_5129e10a:
@@ -1707,13 +1707,13 @@ translate spanish monika_eternity_0abb1af1:
 translate spanish monika_eternity_9edf14d3:
 
     # m 6dstsc "Y-{w=0.3}you m-{w=0.2}might..."
-    m 6dstsc "T-{w=0.3}tú p-{w=0.2}podrías..."
+    m 6dstsc "T-{w=0.3}Tú p-{w=0.2}podrías..."
 
 # game/script-topics.rpy:5471
 translate spanish monika_eternity_3153731c:
 
     # m "Y-{w=0.5}you know..."
-    m "Y-{w=0.5}ya sabes..."
+    m "Y-{w=0.5}Ya sabes..."
 
 # game/script-topics.rpy:5472
 translate spanish monika_eternity_4b7bd2cf:
@@ -1749,7 +1749,7 @@ translate spanish monika_eternity_77c23816:
 translate spanish monika_eternity_46978725:
 
     # m 2wubssdld "O-oh!"
-    m 2wubssdld "¡A-ah!"
+    m 2wubssdld "¡A-Ah!"
 
 # game/script-topics.rpy:5482
 translate spanish monika_eternity_9b261ff2:
@@ -1779,7 +1779,7 @@ translate spanish monika_eternity_733ee737:
 translate spanish monika_eternity_3b3f76de:
 
     # m 6dstsc "What might{w=0.5} happen{w=0.3} to you..."
-    m 6dstsc "Qué podría {w=0.5}pasarte {w=0.3}..."
+    m 6dstsc "Qué podría {w=0.5}pasarte{w=0.3}..."
 
 # game/script-topics.rpy:5487
 translate spanish monika_eternity_e305ba4b:

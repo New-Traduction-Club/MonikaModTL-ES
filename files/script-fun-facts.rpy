@@ -687,7 +687,7 @@ translate spanish mas_fun_fact_bananas_8018692b:
 translate spanish mas_fun_fact_bananas_95637595:
 
     # m 3hub "D-Did you also know that bananas aren't actually fruits but berries?"
-    m 3hub "¿S-sabías también que los plátanos no son realmente frutas, sino bayas?"
+    m 3hub "¿S-Sabías también que los plátanos no son realmente frutas, sino bayas?"
 
 # game/script-fun-facts.rpy:386
 translate spanish mas_fun_fact_bananas_f049e19c:

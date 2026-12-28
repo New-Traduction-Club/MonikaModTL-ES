@@ -1269,7 +1269,7 @@ translate spanish monika_promisering_93196c9c:
 translate spanish monika_promisering_fa372ba8:
 
     # m "Anyway, I was just wondering... Do you wear a ring for me, [player]?{fast}" nointeract
-    m "¿Llevas un anillo por mí, [player]?{nw}" nointeract
+    m "En fin, solo me preguntaba... ¿Llevas un anillo por mí, [player]?{fast}" nointeract
 
 # game/script-topics.rpy:7973
 translate spanish monika_promisering_e726eb79:

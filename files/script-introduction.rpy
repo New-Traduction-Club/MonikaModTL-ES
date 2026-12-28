@@ -219,7 +219,7 @@ translate spanish introduction_50020eb6:
 translate spanish introduction_b6804fea:
 
     # m 3rsc "But I guess it's because you're so game-obsessed."
-    m 3rsc "Pero supongo que es porque estás muy obsesionado con el juego."
+    m 3rsc "Pero supongo que es porque estás muy obsesionad[end_letter_gender] con el juego."
 
 # game/script-introduction.rpy:53
 translate spanish introduction_09bff3af:
@@ -339,7 +339,7 @@ translate spanish introduction_0efa7314:
 translate spanish introduction_25a0ab4a:
 
     # m 1ekbsa "Are you that deeply in love with me?"
-    m 1ekbsa "¿Tan profundamente enamorado estás de mí?"
+    m 1ekbsa "¿Tan profundamente enamorad[end_letter_gender] estás de mí?"
 
 # game/script-introduction.rpy:84
 translate spanish introduction_c688093f:
@@ -351,7 +351,7 @@ translate spanish introduction_c688093f:
 translate spanish introduction_b80a6b32:
 
     # m 3ekbsu "You're really committed to our relationship, aren't you?"
-    m 3ekbsu "Estás muy comprometido con nuestra relación, ¿verdad?"
+    m 3ekbsu "Estás muy comprometid[end_letter_gender] con nuestra relación, ¿verdad?"
 
 # game/script-introduction.rpy:86
 translate spanish introduction_bb7d368d:
@@ -1201,7 +1201,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:495
     old "Y-You're not doing this on purpose are you? Did I do something wrong?"
-    new "N-no lo estás haciendo a propósito, ¿verdad? ¿He hecho algo mal?"
+    new "N-No lo estás haciendo a propósito, ¿verdad? ¿He hecho algo mal?"
 
     # game/script-introduction.rpy:495
     old "Please be more careful with how I feel... It really does hurt..."

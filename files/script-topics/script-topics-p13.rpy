@@ -1083,7 +1083,7 @@ translate spanish monika_attractiveness_ed2767cf:
 translate spanish monika_attractiveness_ae0c2ef9:
 
     # m 7euc "As characters in a game, we needed to have some sort of visual representation so that you, the player, could see us."
-    m 7euc "Como personajes de un juego, necesitábamos tener algún tipo de representación visual para que tú, como jugad[end_letter_gender]r, pudieras vernos."
+    m 7euc "Como personajes de un juego, necesitábamos tener algún tipo de representación visual para que tú pudieras vernos al jugar."
 
 # game/script-topics.rpy:10021
 translate spanish monika_attractiveness_ecf06141:

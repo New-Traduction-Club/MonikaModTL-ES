@@ -681,7 +681,7 @@ translate spanish mas_compliment_smile_3_e221e094:
 translate spanish mas_compliment_hero_a84041e3:
 
     # m 1wubssdld "H-{w=0.3}huh?"
-    m 1wubssdld "¿E-{w=0.3}eh?"
+    m 1wubssdld "¿E-{w=0.3}Eh?"
 
 # game/script-compliments.rpy:621
 translate spanish mas_compliment_hero_aaca9c5d:
@@ -1407,7 +1407,7 @@ translate spanish mas_compliment_missed_cbd216cf:
 translate spanish mas_compliment_missed_6d803def:
 
     # m "Could you give me a hug? I've been feeling pretty lonely while you were away.{fast}" nointeract
-    m "¿Podrías darme un abrazo? {w=0.3}Me he sentido bastante sola mientras estabas fuera.{nw}" nointeract
+    m "¿Podrías darme un abrazo? Me he sentido bastante sola mientras estabas fuera.{fast}" nointeract
 
 # game/script-compliments.rpy:1088
 translate spanish mas_compliment_missed_79689278:

@@ -1467,7 +1467,7 @@ translate spanish monika_toxin_puzzle_e5ad2f1c:
 translate spanish monika_toxin_puzzle_6eb0198b:
 
     # m 3euc "{i}All you have to do is.{w=0.2}.{w=0.2}.{w=0.2}intend at midnight tonight to drink the stuff tomorrow afternoon. You are perfectly free to change your mind after receiving the money and not drink the toxin.{/i}"
-    m 3euc "{i}Todo lo que tienes que hacer es... {w=0.2} tener la intención, esta noche a medianoche, de beberte eso mañana por la tarde. Eres totalmente libre de cambiar de opinión después de recibir el dinero y no beberte la toxina.{/i}"
+    m 3euc "{i}Todo lo que tienes que hacer es.{w=0.2}.{w=0.2}.{w=0.2} tener la intención, esta noche a medianoche, de beberte eso mañana por la tarde. Eres totalmente libre de cambiar de opinión después de recibir el dinero y no beberte la toxina.{/i}"
 
 # game/script-topics.rpy:16240
 translate spanish monika_toxin_puzzle_9429bc21:

@@ -1137,13 +1137,13 @@ translate spanish monika_panties_b79e5e03:
 translate spanish monika_panties_cfe3920d:
 
     # m 1wud "O-oh..."
-    m 1wud "A-ah..."
+    m 1wud "A-Ah..."
 
 # game/script-topics.rpy:7296
 translate spanish monika_panties_09d7cb5b:
 
     # m 1lkbsa "I-if you're into that, you could just ask me, you know?"
-    m 1lkbsa "S-si te va eso, podrías pedírmelo, ¿sabes?"
+    m 1lkbsa "S-Si te va eso, podrías pedírmelo, ¿sabes?"
 
 # game/script-topics.rpy:7297
 translate spanish monika_panties_25aab615:

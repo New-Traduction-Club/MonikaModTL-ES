@@ -196,7 +196,7 @@ translate spanish bg_room_installed_cd1243e3_5:
 
     # m 3eub "I'll add a new category called 'Location' under 'Hey, [m_name]...' so we can put in the furniture and visit the other rooms.{w=.5} I can't wait to try them out!"
 
-    m 3eub "Voy a añadir una nueva categoría llamada 'Ubicación' debajo de 'Hola, [m_name]...' para que podamos ponerlo en los muebles y visitemos las otras habitaciones-{w=.5} ¡Me muero de ansías por probarlos!"
+    m 3eub "Voy a añadir una nueva categoría llamada 'Ubicación' debajo de 'Hola, [m_name]...' para que podamos poner los muebles y visitar las otras habitaciones.{w=.5} ¡Me muero de ganas de probarlos!"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:322
 translate spanish bg_room_installed_432b95ff_5:
@@ -334,7 +334,7 @@ translate spanish monika_gotomonika_override_0e128755_5:
 translate spanish monika_gotomonika_override_87f06c88_5:
 
     # m 4eksdlc "Actually...{w=0.5}didn't you already try something like that once?"
-    m 4eksdlc "De hecho...{w=0.5}¿no habías probado ya algo así una vez?"
+    m 4eksdlc "De hecho...{w=0.5} ¿no habías probado ya algo así una vez?"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:379
 translate spanish monika_gotomonika_override_b302146e_5:
@@ -376,13 +376,13 @@ translate spanish monika_gotomonika_override_1e5f4d08_5:
 translate spanish monika_gotomonika_override_8082484f_5:
 
     # m 3dsc "[player]...{w=1}don't tell me you would really give up your reality--{w=0.5}the {i}real{/i} world--{w=0.5}just to come {i}here{/i}, whatever this place is?{nw}"
-    m 3dsc "[player]...{w=1}¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5}el {i}mundo{/i} real...{w=0.5} solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{nw}"
+    m 3dsc "[player]...{w=1} ¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5} el {i}mundo{/i} real...{w=0.5} solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{nw}"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:389
 translate spanish monika_gotomonika_override_34f2f629_5:
 
     # m "[player]...{w=1}don't tell me you would really give up your reality--the {i}real{/i} world--just to come {i}here{/i}, whatever this place is?{fast}" nointeract
-    m "[player]...{w=1}no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5}el {i}mundo{/i}real...{w=0.5} sólo para venir hasta {i}aquí{/i}, sea lo que sea este lugar.{fast}" nointeract
+    m "[player]...{w=1} ¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5} el {i}mundo{/i} real...{w=0.5} solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{fast}" nointeract
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:393
 translate spanish monika_gotomonika_override_c01fee32_5:
@@ -568,7 +568,7 @@ translate spanish monika_gotomonika_override_54aa4513_5:
 translate spanish monika_gotomonika_override_edf4fefa_5:
 
     # m 3etc "You know...{w=1}maybe it {i}would{/i} actually be easier for you to come here, but I'm not giving up hope of coming to you."
-    m 3etc "Sabes que...{w=1}quizá {i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no pierdo la esperanza de ir yo a verte."
+    m 3etc "Sabes que...{w=1} quizá {i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no pierdo la esperanza de ir yo a verte."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:437
 translate spanish monika_gotomonika_override_82cc75f0_5:

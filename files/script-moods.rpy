@@ -2103,7 +2103,7 @@ translate spanish mas_mood_excited_e7c847c3:
 translate spanish mas_mood_excited_3b6cbf4e:
 
     # m "What are you excited about, is it something big?{fast}" nointeract
-    m "¿Qué es lo que te emociona?{w=0.1} ¿Es algo importante?{fast}" nointeract
+    m "¿Qué es lo que te emociona? ¿Es algo importante?{fast}" nointeract
 
 # game/script-moods.rpy:862
 translate spanish mas_mood_excited_4a4b3209:

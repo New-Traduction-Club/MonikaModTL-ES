@@ -2387,7 +2387,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:1927
     old "You need to play a{} '{}' or any {} card."
-    new "Necesitas jugar un{} '{}' o cualquier carta {}."
+    new "Necesitas jugar un '{}' o cualquier carta {}."
 
     # game/zz_cardgames.rpy:1936
     old " Since you drew a card, you can try to play it or skip your turn."

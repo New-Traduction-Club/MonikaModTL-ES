@@ -285,7 +285,7 @@ translate spanish mas_song_lover_boy_e6f89ce6:
 translate spanish mas_song_lover_boy_e6adece2:
 
     # m 1ekbsa "Will you be my good old fashioned lover boy, [player]?"
-    m 1ekbsa "¿Serás mi chico chapado a la antigua, [player]?"
+    m 1ekbsa "¿Serás mi chic[end_letter_gender] chapad[end_letter_gender] a la antigua, [player]?"
 
 # game/script-songs.rpy:573
 translate spanish mas_song_burning_love_eeb00074:
@@ -3915,7 +3915,7 @@ translate spanish mas_song_fly_me_to_the_moon_34f35126:
 translate spanish mas_song_fly_me_to_the_moon_6f92d70a:
 
     # extend 3fkbsb "{i}I {w=0.2}love {w=0.2}you~{/i}"
-    extend 3fkbsb "{i}te {w=0.2}quiero{/i}"
+    extend 3fkbsb "{i}te {w=0.2}quiero~{/i}"
 
 # game/script-songs.rpy:2010
 translate spanish mas_song_fly_me_to_the_moon_bb8b8e76:

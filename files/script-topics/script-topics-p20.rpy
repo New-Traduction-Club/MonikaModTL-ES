@@ -747,7 +747,7 @@ translate spanish monika_unknown_b0481c70:
 translate spanish monika_unknown_f0b27208:
 
     # m 1eksdlc "A-anyway..."
-    m 1eksdlc "E-en fin..."
+    m 1eksdlc "E-En fin..."
 
 # game/script-topics.rpy:15318
 translate spanish monika_unknown_b9fa2d59:

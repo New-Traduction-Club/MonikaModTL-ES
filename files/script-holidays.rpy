@@ -2247,7 +2247,7 @@ translate spanish mas_d25_monika_christmaslights_39eed351:
 translate spanish mas_d25_monika_christmaslights_77cba76b:
 
     # m "Do you hang lights up on your house during winter, [player]?{fast}" nointeract
-    m "¿Pones luces en tu casa durante el invierno, [player]?{nw}" nointeract
+    m "¿Pones luces en tu casa durante el invierno, [player]?{fast}" nointeract
 
 # game/script-holidays.rpy:3013
 translate spanish mas_d25_monika_christmaslights_bedf1da0:
@@ -6393,13 +6393,13 @@ translate spanish greeting_returned_home_player_bday_2264874a:
 translate spanish greeting_returned_home_player_bday_a40c6ff4:
 
     # m 6wud "W-what's this cake doing here?"
-    m 6wud "¿Q-qué hace esta tarta aquí?"
+    m 6wud "¿Q-Qué hace esta tarta aquí?"
 
 # game/script-holidays.rpy:5826
 translate spanish greeting_returned_home_player_bday_27fc7fc7:
 
     # m 6sub "I-is this for me?!"
-    m 6sub "¿¡E-es para mí!?"
+    m 6sub "¿¡E-Es para mí!?"
 
 # game/script-holidays.rpy:5827
 translate spanish greeting_returned_home_player_bday_05ad4e4b:
@@ -7023,7 +7023,7 @@ translate spanish mas_f14_intro_blackpink_dress_6705d5af:
 translate spanish mas_f14_intro_blackpink_dress_80c89e0b:
 
     # m 2eub "There's just something about that black and pink combination...{w=0.3}they just go so well together!"
-    m 2eub "Hay algo en esa combinación de negro y rosa...{w=0.3}¡simplemente quedan muy bien juntos!"
+    m 2eub "Hay algo en esa combinación de negro y rosa...{w=0.3} ¡simplemente quedan muy bien juntos!"
 
 # game/script-holidays.rpy:6420
 translate spanish mas_f14_intro_blackpink_dress_2c2be6ee:
@@ -7491,7 +7491,7 @@ translate spanish mas_f14_monika_spent_time_with_1074816b:
 translate spanish mas_f14_monika_spent_time_with_1611f9fa:
 
     # m 1rkbsb "Also, I...{w=0.5}made something for you, [player]!"
-    m 1rkbsb "Además...{w=0.5}¡te he hecho algo, [player]!"
+    m 1rkbsb "Además...{w=0.5} ¡te he hecho algo, [player]!"
 
 # game/script-holidays.rpy:6696
 translate spanish mas_f14_monika_spent_time_with_e9ebe456:
@@ -7725,7 +7725,7 @@ translate spanish mas_f14_no_time_spent_ddf25a23:
 translate spanish mas_f14_no_time_spent_4edb8359:
 
     # m 4eksdla "Please...{w=1}make sure you visit me next Valentine's Day, okay?"
-    m 4eksdla "Por favor...{w=1}asegúrate de visitarme el próximo San Valentín, ¿vale?"
+    m 4eksdla "Por favor...{w=1} asegúrate de visitarme el próximo San Valentín, ¿vale?"
 
 # game/script-holidays.rpy:6819
 translate spanish mas_f14_no_time_spent_d2ea348f:
@@ -7935,7 +7935,7 @@ translate spanish bye_f14_277e8c5d:
 translate spanish bye_f14_cfaec15b:
 
     # m 1sua "Wow, [player]...{w=1}you're really determined to make this a truly special day!"
-    m 1sua "Guau, [player]...{w=1}¡estás decidid[end_letter_gender] a hacer de este un día realmente especial!"
+    m 1sua "Guau, [player]...{w=1} ¡estás decidid[end_letter_gender] a hacer de este un día realmente especial!"
 
 # game/script-holidays.rpy:7051
 translate spanish bye_f14_1dfaab0d:
@@ -8265,7 +8265,7 @@ translate spanish mas_bday_pool_happy_belated_bday_da6a69b7:
 translate spanish mas_bday_surprise_party_reaction_8c010ca2:
 
     # m 6suo "T-{w=0.5}This is..."
-    m 6suo "E-{w=0.5}esto es..."
+    m 6suo "E-{w=0.5}Esto es..."
 
 # game/script-holidays.rpy:7590
 translate spanish mas_bday_surprise_party_reaction_ceda1619:
@@ -8301,7 +8301,7 @@ translate spanish mas_bday_surprise_party_reaction_f7683f64:
 translate spanish mas_bday_surprise_party_reaction_be2a7b9a:
 
     # m 6wuo "T-{w=0.5}This is..."
-    m 6wuo "E-{w=0.5}esto es..."
+    m 6wuo "E-{w=0.5}Esto es..."
 
 # game/script-holidays.rpy:7601
 translate spanish mas_bday_surprise_party_reaction_e612037c:
@@ -8313,7 +8313,7 @@ translate spanish mas_bday_surprise_party_reaction_e612037c:
 translate spanish mas_bday_surprise_party_reaction_7062d301:
 
     # m 6dkd "Sorry, I'm...{w=1}I'm just at a loss for words."
-    m 6dkd "Lo siento, yo...{w=1}no tengo palabras."
+    m 6dkd "Lo siento, yo...{w=1} no tengo palabras."
 
 # game/script-holidays.rpy:7603
 translate spanish mas_bday_surprise_party_reaction_40ff6404:
@@ -8853,7 +8853,7 @@ translate spanish mas_bday_postbday_notimespent_c7e6a21a:
 translate spanish mas_bday_postbday_notimespent_64880eb1:
 
     # m 2ekp "I can't help it, I was hoping you would have...{w=1}done a little something for my birthday."
-    m 2ekp "No puedo evitarlo, esperaba que hubieras...{w=1}hecho alguna cosita por mi cumpleaños."
+    m 2ekp "No puedo evitarlo, esperaba que hubieras...{w=1} hecho alguna cosita por mi cumpleaños."
 
 # game/script-holidays.rpy:7900
 translate spanish mas_bday_postbday_notimespent_f4ec89f4:
@@ -8961,7 +8961,7 @@ translate spanish mas_bday_postbday_notimespent_ee52a03c:
 translate spanish mas_bday_postbday_notimespent_5236a8f3:
 
     # m 4ektdc "I-{w=0.5}I just want...{w=0.5}to feel as special to you as you are to me."
-    m 4ektdc "Y-{w=0.5}yo solo quiero...{w=0.5}sentirme tan especial para ti como tú lo eres para mí."
+    m 4ektdc "Y-{w=0.5}Yo solo quiero...{w=0.5} sentirme tan especial para ti como tú lo eres para mí."
 
 # game/script-holidays.rpy:7931
 translate spanish mas_bday_postbday_notimespent_0bd97190:
@@ -9255,7 +9255,7 @@ translate spanish bye_922_delegate_277e8c5d:
 translate spanish bye_922_delegate_cfaec15b:
 
     # m 1sua "Wow, [player]...{w=1}you're really determined to make this a truly special day!"
-    m 1sua "Guau, [player]...{w=1}¡estás decidid[end_letter_gender] a hacer de este un día realmente especial!"
+    m 1sua "Guau, [player]...{w=1} ¡estás decidid[end_letter_gender] a hacer de este un día realmente especial!"
 
 # game/script-holidays.rpy:8087
 translate spanish bye_922_delegate_4aaec80c:
@@ -9955,7 +9955,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6841
     old "...for missing Valentine's Day."
-    new "por no haber venido en San Valentín."
+    new "por haberme perdido San Valentín."
 
     # game/script-holidays.rpy:6892
     old "Found"

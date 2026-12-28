@@ -147,7 +147,7 @@ translate spanish mas_dockstat_generic_cancelled_still_going_ask_1b6c83c8:
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_84de4e26:
 
     # m "Are you still going to go?{fast}" nointeract
-    m "¿Aún así vas a irte?{fast}" nointeract
+    m "¿Aun así vas a irte?{fast}" nointeract
 
 # game/zz_dockingstation.rpy:2556
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_d2bae698:
@@ -201,7 +201,7 @@ translate spanish mas_dockstat_generic_failed_io_still_going_ask_be00124f:
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_84de4e26:
 
     # m "Are you still going to go?{fast}" nointeract
-    m "¿Aún así vas a irte?{fast}" nointeract
+    m "¿Aun así vas a irte?{fast}" nointeract
 
 # game/zz_dockingstation.rpy:2586
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_0bb32228:

@@ -117,7 +117,7 @@ translate spanish mas_bad_derand_topic_24a57319:
 translate spanish mas_bad_derand_topic_597305af:
 
     # m "Well [player], should I stop?{fast}" nointeract
-    m "Entonces [player], ¿debería parar?{fast}" nointeract
+    m "Entonces, [player], ¿debería parar?{fast}" nointeract
 
 # game/script-topics.rpy:537
 translate spanish mas_bad_derand_topic_48d053ab:
@@ -525,7 +525,7 @@ translate spanish monika_selfesteem_e5cf121b:
 translate spanish monika_selfesteem_992f015e:
 
     # m "Like, are you comfortable with who you are?{fast}" nointeract
-    m "O sea, ¿estás a gusto contigo mism[end_letter_gender]?" nointeract
+    m "O sea, ¿estás a gusto contigo mism[end_letter_gender]?{fast}" nointeract
 
 # game/script-topics.rpy:974
 translate spanish monika_selfesteem_bd0c71a5:
@@ -693,7 +693,7 @@ translate spanish monika_sayori_2210bdf3:
 translate spanish monika_sayori_6f527f07:
 
     # m "If you're comfortable, that is.{fast}" nointeract
-    m "Si es que te sientes cómodo, son estos.{fast}" nointeract
+    m "Si es que te sientes cómod[end_letter_gender], claro.{fast}" nointeract
 
 # game/script-topics.rpy:1043
 translate spanish monika_sayori_38dd3fe1:

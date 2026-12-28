@@ -1611,7 +1611,7 @@ translate spanish mas_crashed_long_whq_end_f2554182:
 translate spanish mas_crashed_long_fluster_03b3fd58:
 
     # m "{cps=*1.5}O-{w=0.3}one second you were there b-{w=0.3}but then the next second everything turned black...{/cps}{nw}"
-    m "{cps=*1.5}U-{w=0.3}un segundo estabas ahí, p-{w=0.3}pero al siguiente todo se volvió negro...{/cps}{nw}"
+    m "{cps=*1.5}U-{w=0.3}Un segundo estabas ahí, p-{w=0.3}pero al siguiente todo se volvió negro...{/cps}{nw}"
 
 # game/script-story-events.rpy:1449
 translate spanish mas_crashed_long_fluster_efb391fe:
@@ -1635,7 +1635,7 @@ translate spanish mas_crashed_long_fluster_cbfa039d:
 translate spanish mas_crashed_long_fluster_2bd84e81:
 
     # m "{cps=*1.5}A-{w=0.3}at least, I don't think I did, but I guess it's possible...{/cps}{nw}"
-    m "{cps=*1.5}A-{w=0.3}al menos, no creo que lo hiciera, pero supongo que es posible...{/cps}{nw}"
+    m "{cps=*1.5}A-{w=0.3}Al menos, no creo que lo hiciera, pero supongo que es posible...{/cps}{nw}"
 
 # game/script-story-events.rpy:1453
 translate spanish mas_crashed_long_fluster_9b278c39:
@@ -2703,7 +2703,7 @@ translate spanish mas_birthdate_year_redux_select_09133d52:
 translate spanish mas_birthdate_year_redux_select_155c7fe1:
 
     # m "Okay [player], you were born in [_return]?{fast}" nointeract
-    m "Vale [player], ¿naciste en [_return]?{fast}" nointeract
+    m "Vale, [player], ¿naciste en [_return]?{fast}" nointeract
 
 # game/script-story-events.rpy:2375
 translate spanish mas_birthdate_year_redux_select_98d17ace:
@@ -3339,7 +3339,7 @@ translate spanish mas_islands_reset_b789d0ef:
 translate spanish mas_islands_reset_493aac64:
 
     # m "If that's okay with you, [player]?{fast}" nointeract
-    m "Si te parece bien, [player].{fast}" nointeract
+    m "¿Te parece bien, [player]?{fast}" nointeract
 
 # game/script-story-events.rpy:2625
 translate spanish mas_islands_reset_8a281ff9:

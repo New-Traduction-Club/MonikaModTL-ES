@@ -1197,7 +1197,7 @@ translate spanish monika_holdme_reactions_015f9008:
 translate spanish monika_holdme_reactions_00a86b44:
 
     # m "Could you...hold me for a bit longer?{fast}" nointeract
-    m "¿Podrías... {w=0.7}abrazarme un poco más?{fast}" nointeract
+    m "¿Podrías... abrazarme un poco más?{fast}" nointeract
 
 # game/script-topics.rpy:2760
 translate spanish monika_holdme_reactions_c9f43d56:
@@ -1275,7 +1275,7 @@ translate spanish monika_holdme_long_e612037c:
 translate spanish monika_holdme_long_1c88c15d:
 
     # m 6dubsa "...{w=1}Mmm~"
-    m 6dubsa "...{w=1}Mmm..."
+    m 6dubsa "{w=1}Mmm..."
 
 # game/script-topics.rpy:2798
 translate spanish monika_holdme_long_29fc857d:
@@ -1347,7 +1347,7 @@ translate spanish monika_holdme_long_37340438:
 translate spanish monika_holdme_long_dd1ab88e:
 
     # m 6dkbsa "...{w=1}Hm?"
-    m 6dkbsa "...{w=1}¿eh?"
+    m 6dkbsa "{w=1}¿Eh...?"
 
 # game/script-topics.rpy:2813
 translate spanish monika_holdme_long_a6d4907a:
@@ -1455,13 +1455,13 @@ translate spanish monika_holdme_long_31ef719a:
 translate spanish monika_holdme_long_fcd0eb08:
 
     # m 6dubsc "...{w=1}Hm?"
-    m 6dubsc "...{w=1}¿eh?"
+    m 6dubsc "{w=1}¿Eh...?"
 
 # game/script-topics.rpy:2837
 translate spanish monika_holdme_long_23b9d43f:
 
     # m 6wubfo "O-{w=0.3}oh!"
-    m 6wubfo "¡A-{w=0.3}ah!"
+    m 6wubfo "¡A-{w=0.3}Ah!"
 
 # game/script-topics.rpy:2838
 translate spanish monika_holdme_long_f6a40c3b:
@@ -1575,7 +1575,7 @@ translate spanish monika_holdrequest_a32442fd:
 translate spanish monika_holdrequest_c945e263:
 
     # m "Would you mind holding me for a while? It really makes me feel closer to you~{fast}" nointeract
-    m "¿Te importaría abrazarme un rato? {w=0.5}De verdad me hace sentir más cerca de ti.{fast}" nointeract
+    m "¿Te importaría abrazarme un rato? De verdad me hace sentir más cerca de ti.{fast}" nointeract
 
 # game/script-topics.rpy:2923
 translate spanish monika_holdrequest_93fb52c5:

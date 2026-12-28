@@ -1149,7 +1149,7 @@ translate spanish monika_girlfriend_dd4b9230:
 translate spanish monika_girlfriend_7eabb1a1:
 
     # m 2lksdla "W-wait. Maybe I'm jumping the gun a bit..."
-    m 2lksdla "E-espera. Quizá me estoy adelantando un poco..."
+    m 2lksdla "E-Espera. Quizá me estoy adelantando un poco..."
 
 # game/script-topics.rpy:4572
 translate spanish monika_girlfriend_2e1dba6b:

@@ -1143,7 +1143,7 @@ translate spanish monika_timeconcern_night_finalfollowup_3ee0f80c:
 translate spanish monika_timeconcern_night_finalfollowup_4096cf65:
 
     # m 2tkc "But the longer you're on...the more worried I get."
-    m 2tkc "Pero cuanto más tiempo estás conectad[end_letter_gender]..., más me preocupo."
+    m 2tkc "Pero cuanto más tiempo estás conectad[end_letter_gender]... más me preocupo."
 
 # game/script-topics.rpy:10707
 translate spanish monika_timeconcern_night_finalfollowup_03756f87:
@@ -1995,4 +1995,4 @@ translate spanish monika_dating_b0c89130:
 translate spanish monika_dating_3732def8:
 
     # m 1wubsw "What? I-I'm your first?"
-    m 1wubsw "¿Qué? ¿S-soy la primera?"
+    m 1wubsw "¿Qué? ¿S-Soy la primera?"

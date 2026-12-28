@@ -235,7 +235,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:2627
     old "n-nya..."
-    new "M-miau..."
+    new "M-Miau..."
 
     # game/zz_spriteobjects.rpy:2627
     old "Nya!"

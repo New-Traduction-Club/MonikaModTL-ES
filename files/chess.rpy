@@ -669,7 +669,7 @@ translate spanish mas_chess_dlg_quickfile_lost_1c3a5d15:
 translate spanish mas_chess_dlg_quickfile_lost_f27f6469:
 
     # m "Did you mess with the saves, [player]?{fast}" nointeract
-    m "De casualidad no habrás tocado las partidas guardadas, [player]?{fast}" nointeract
+    m "¿De casualidad no habrás tocado las partidas guardadas, [player]?{fast}" nointeract
 
 # game/chess.rpy:1525
 translate spanish mas_chess_dlg_quickfile_lost_deleted_e87f814d:
@@ -687,7 +687,7 @@ translate spanish mas_chess_dlg_quickfile_lost_deleted_7fc2ae0b:
 translate spanish mas_chess_dlg_quickfile_lost_deleted_ae2adb13:
 
     # m "Did you not want to continue that game?{fast}" nointeract
-    m "¿Te gustaría continuar aquella partida?{fast}" nointeract
+    m "¿No querías continuar esa partida?{fast}" nointeract
 
 # game/chess.rpy:1533
 translate spanish mas_chess_dlg_quickfile_lost_deleted_eb42e33a:
@@ -1005,7 +1005,7 @@ translate spanish mas_chess_dlg_quickfile_edited_76684384:
 translate spanish mas_chess_dlg_quickfile_edited_d8d1b624:
 
     # m "Did you edit the save file?{fast}" nointeract
-    m "¿Acaso es modificado el archivo de guardado?{fast}" nointeract
+    m "¿Acaso has modificado el archivo de guardado?{fast}" nointeract
 
 # game/chess.rpy:1722
 translate spanish mas_chess_dlg_quickfile_edited_yes_85c15399:

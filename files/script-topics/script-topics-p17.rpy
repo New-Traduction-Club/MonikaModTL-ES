@@ -735,7 +735,7 @@ translate spanish monika_gotomonika_8082484f:
 translate spanish monika_gotomonika_34f2f629:
 
     # m "[player]...{w=1}don't tell me you would really give up your reality--the {i}real{/i} world--just to come {i}here{/i}, whatever this place is?{fast}" nointeract
-    m "[player]... {w=1}no me digas que de verdad renunciarías a tu realidad, el mundo real, solo para venir aquí, sea lo que sea este lugar.{fast}" nointeract
+    m "[player]... {w=1}¿no me digas que de verdad renunciarías a tu realidad, el mundo real, solo para venir aquí, sea lo que sea este lugar?{fast}" nointeract
 
 # game/script-topics.rpy:12626
 translate spanish monika_gotomonika_c01fee32:

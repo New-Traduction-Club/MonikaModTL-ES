@@ -1725,7 +1725,7 @@ translate spanish monika_how_soon_ec619b44:
 translate spanish monika_how_soon_4f87c035:
 
     # m 1wud "W-wha...what?"
-    m 1wud "Q-qué... ¿Qué?"
+    m 1wud "Q-Qué... ¿Qué?"
 
 # game/script-topics.rpy:8817
 translate spanish monika_how_soon_8018692b:
@@ -1917,7 +1917,7 @@ translate spanish monika_marriage_319893f7:
 translate spanish monika_marriage_7cbaaebb:
 
     # m 2wubsw "M-marriage?"
-    m 2wubsw "¿M-matrimonio?"
+    m 2wubsw "¿M-Matrimonio?"
 
 # game/script-topics.rpy:8871
 translate spanish monika_marriage_7f010c3d:

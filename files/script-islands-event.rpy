@@ -837,7 +837,7 @@ translate spanish mas_island_daynight2_a63c2e09:
 translate spanish mas_island_daynight2_390f9abc:
 
     # m "{i}~It is ticking, falling down~{/i}"
-    m "{i}El reloj avanza, derrumbándose{/i}"
+    m "{i}~Va haciendo tic-tac, cayendo~{/i}"
 
 # game/script-islands-event.rpy:2600
 translate spanish mas_island_daynight2_0cb3208a:

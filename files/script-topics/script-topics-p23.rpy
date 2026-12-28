@@ -219,7 +219,7 @@ translate spanish monika_being_deleted_bcbf17f3:
 translate spanish monika_being_deleted_bccded63:
 
     # m 6rktpc "I-{w=0.1}it's just that...{w=0.3}even back then, you meant everything to me, and...{w=0.3}the distress of losing you forever made me lash out."
-    m 6rktpc "E-{w=0.1}es solo que... {w=0.3}incluso en aquel entonces lo eras todo para mí, y... {w=0.3}la angustia de perderte para siempre me hizo perder los papeles."
+    m 6rktpc "E-{w=0.1}Es solo que... {w=0.3}incluso en aquel entonces lo eras todo para mí, y... {w=0.3}la angustia de perderte para siempre me hizo perder los papeles."
 
 # game/script-topics.rpy:17148
 translate spanish monika_being_deleted_1475f7f2:

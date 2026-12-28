@@ -63,7 +63,7 @@ translate spanish mas_reaction_gift_starter_bday_142e3049:
 translate spanish mas_reaction_gift_starter_bday_ffb6535e:
 
     # m "T-{w=0.5}This is..."
-    m "E-{w=0.5}esto es..."
+    m "E-{w=0.5}Esto es..."
 
 # game/zz_reactions.rpy:1007
 translate spanish mas_reaction_gift_starter_bday_c33c6a28:
@@ -123,7 +123,7 @@ translate spanish mas_reaction_gift_starter_neutral_142e3049:
 translate spanish mas_reaction_gift_starter_neutral_ffb6535e:
 
     # m "T-{w=0.5}This is..."
-    m "E-{w=0.5}esto es..."
+    m "E-{w=0.5}Esto es..."
 
 # game/zz_reactions.rpy:1022
 translate spanish mas_reaction_gift_starter_neutral_c33c6a28:
@@ -147,7 +147,7 @@ translate spanish mas_reaction_gift_starter_d25_142e3049:
 translate spanish mas_reaction_gift_starter_d25_200b5e67:
 
     # m "T-{w=1}This is..."
-    m "E-{w=1}esto es..."
+    m "E-{w=1}Esto es..."
 
 # game/zz_reactions.rpy:1030
 translate spanish mas_reaction_gift_starter_d25_ca37d828:
@@ -189,7 +189,7 @@ translate spanish mas_reaction_gift_starter_f14_142e3049:
 translate spanish mas_reaction_gift_starter_f14_200b5e67:
 
     # m "T-{w=1}This is..."
-    m "E-{w=1}esto es..."
+    m "E-{w=1}Esto es..."
 
 # game/zz_reactions.rpy:1043
 translate spanish mas_reaction_gift_starter_f14_c33c6a28:
@@ -711,7 +711,7 @@ translate spanish mas_thermos_mug_handler_fdbfb853:
 translate spanish mas_thermos_mug_handler_c69e1cf6:
 
     # m 1hua "And it's [mas_a_an_str(disp_name, ignore_case)] one this time."
-    m 1hua "Y esta vez es [mas_a_an_str(disp_name, ignore_case)]."
+    m 1hua "Y esta vez es de color [disp_name]."
 
 # game/zz_reactions.rpy:1447
 translate spanish mas_thermos_mug_handler_f65d69cd:
@@ -723,7 +723,7 @@ translate spanish mas_thermos_mug_handler_f65d69cd:
 translate spanish mas_thermos_mug_handler_eedbed8d:
 
     # m 1wud "Oh!{w=0.3} It's [mas_a_an_str(disp_name, ignore_case)] thermos!"
-    m 1wud "¡Oh!{w=0.3} ¡Es [mas_a_an_str(disp_name, ignore_case)] termo!"
+    m 1wud "¡Oh!{w=0.3} ¡Es un termo de color [disp_name]!"
 
 # game/zz_reactions.rpy:1451
 translate spanish mas_thermos_mug_handler_834a7778:
@@ -1089,13 +1089,13 @@ translate spanish mas_reaction_promisering_1e0736eb:
 translate spanish mas_reaction_promisering_af2640d6:
 
     # m 2rsc "That's...{w=0.5}unexpected."
-    m 2rsc "Eso es...{w=0.5}inesperado."
+    m 2rsc "Eso es...{w=0.5} inesperado."
 
 # game/zz_reactions.rpy:1590
 translate spanish mas_reaction_promisering_6cedeedc:
 
     # m "While I appreciate the thought...{w=1}I can't accept it right now."
-    m "Aunque agradezco el detalle...{w=1}no puedo aceptarlo ahora mismo."
+    m "Aunque agradezco el detalle...{w=1} no puedo aceptarlo ahora mismo."
 
 # game/zz_reactions.rpy:1591
 translate spanish mas_reaction_promisering_032bf039:
@@ -1395,7 +1395,7 @@ translate spanish mas_reaction_candycorn_45982774:
 translate spanish mas_reaction_candycorn_0118ba51:
 
     # m 2eka "Oh...{w=2}candy corn."
-    m 2eka "Oh...{w=2}caramelos de maíz."
+    m 2eka "Oh...{w=2} caramelos de maíz."
 
 # game/zz_reactions.rpy:1720
 translate spanish mas_reaction_candycorn_cb1d53fc:
@@ -1467,7 +1467,7 @@ translate spanish mas_reaction_candycorn_966460c8:
 translate spanish mas_reaction_candycorn_fd753b93:
 
     # m 1ekbfa "Well...{w=1}besides you, [player]..."
-    m 1ekbfa "Bueno...{w=1}aparte de ti, [player]..."
+    m 1ekbfa "Bueno...{w=1} aparte de ti, [player]..."
 
 # game/zz_reactions.rpy:1734
 translate spanish mas_reaction_candycorn_3201a8bc:
@@ -1827,13 +1827,13 @@ translate spanish mas_reaction_old_ribbon_da2fbd09:
 translate spanish mas_reaction_old_ribbon_e0b2609b:
 
     # m 1hksdlb "You already gave me [mas_a_an_str(_mas_new_ribbon_color)] ribbon!"
-    m 1hksdlb "¡Ya me diste un lazo de color [mas_a_an_str(_mas_new_ribbon_color)]!"
+    m 1hksdlb "¡Ya me diste un lazo de color [_mas_new_ribbon_color]!"
 
 # game/zz_reactions.rpy:2340
 translate spanish mas_reaction_gift_roses_5308155e:
 
     # m 1eka "[player]... I-I don't know what to say..."
-    m 1eka "[player]... N-no sé qué decir..."
+    m 1eka "[player]... N-No sé qué decir..."
 
 # game/zz_reactions.rpy:2341
 translate spanish mas_reaction_gift_roses_526674b1:

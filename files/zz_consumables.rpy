@@ -472,15 +472,15 @@ translate spanish strings:
 
     # game/zz_consumables.rpy:1386
     old "I'm going to get [mas_a_an_str(container)] of [consumable.disp_name][plur]."
-    new "Voy a por [mas_a_an_str(container)] de [consumable.disp_name][plur]."
+    new "Voy a por un [container] de [consumable.disp_name][plur]."
 
     # game/zz_consumables.rpy:1390
     old "I'm going to get [mas_a_an_str(obj_ref)] of [consumable.disp_name][plur]."
-    new "Voy a por [mas_a_an_str(obj_ref)] de [consumable.disp_name][plur]."
+    new "Voy a por un [obj_ref] de [consumable.disp_name][plur]."
 
     # game/zz_consumables.rpy:1395
     old "I'm going to get [a_an] [consumable.disp_name][plur]."
-    new "Voy a por [a_an] [consumable.disp_name][plur]."
+    new "Voy a por [consumable.disp_name][plur]."
 
     # game/zz_consumables.rpy:1447
     old "I'm going to put this [container] away."

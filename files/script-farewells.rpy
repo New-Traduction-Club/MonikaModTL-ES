@@ -999,7 +999,7 @@ translate spanish bye_long_absence_8e67ab92:
 translate spanish bye_long_absence_acb02655:
 
     # m 3rksdlb "M-Maybe it's outside of your control though..."
-    m 3rksdlb "Q-quizás está fuera de tu control..."
+    m 3rksdlb "Q-Quizás está fuera de tu control..."
 
 # game/script-farewells.rpy:1076
 translate spanish bye_long_absence_40070795:
@@ -2025,7 +2025,7 @@ translate spanish bye_going_shopping_531720a1:
 translate spanish bye_going_shopping_d7528df7:
 
     # extend 3tuu "but I might need help with the zippers."
-    extend 3tuu " pero puede que necesite ayuda con las cremalleras."
+    extend 3tuu "pero puede que necesite ayuda con las cremalleras."
 
 # game/script-farewells.rpy:1799
 translate spanish bye_going_shopping_239f35e2:
@@ -2091,7 +2091,7 @@ translate spanish bye_prompt_hangout_022b038f:
 translate spanish bye_prompt_hangout_15b7d0c1:
 
     # extend 1eub "I know how important it is for you to have friends in your own reality!"
-    extend 1eub " ¡sé lo importante que es para ti tener amigos en tu propia realidad!"
+    extend 1eub "¡sé lo importante que es para ti tener amigos en tu propia realidad!"
 
 # game/script-farewells.rpy:1844
 translate spanish bye_prompt_hangout_c5197cdc:

@@ -33,7 +33,7 @@ translate spanish demo_minigame_pong_896ad903:
 translate spanish demo_minigame_pong_32d0248c:
 
     # m "Would you like to play again?{fast}" nointeract
-    m "¿Quieres echar otra?{nw}" nointeract
+    m "¿Quieres echar otra?{fast}" nointeract
 
 # game/pong.rpy:619
 translate spanish mas_pong_dlg_winner_5687489f:
@@ -861,7 +861,7 @@ translate spanish mas_pong_dlg_loser_985307ce:
 translate spanish mas_pong_dlg_loser_138626f7:
 
     # m 2wuo "Wow,{w=0.1} I'm really trying...{w=0.3}you're unstoppable!"
-    m 2wuo "Vaya,{w=0.1} me estoy esforzando de verdad...{w=0.3}¡eres imbatible!"
+    m 2wuo "Vaya,{w=0.1} me estoy esforzando de verdad...{w=0.3} ¡eres imbatible!"
 
 # game/pong.rpy:1051
 translate spanish mas_pong_dlg_loser_08aba477:

@@ -117,7 +117,7 @@ translate spanish bg_room_installed_low_affection_f27eea59_4:
 translate spanish bg_room_installed_low_affection_f8f4ec8c_4:
 
     # m 3rksdla "But...{w=0.3}I kinda don't know how to use them.{w=0.5} {nw}"
-    m 3rksdla "Pero...{w=0.3}creo que no sé cómo utilizarlas.{w=0.5} {nw}"
+    m 3rksdla "Pero...{w=0.3} creo que no sé cómo utilizarlas.{w=0.5} {nw}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:397
 translate spanish bg_room_installed_low_affection_b71a03b1_4:
@@ -381,7 +381,7 @@ translate spanish monika_gotomonika_override_0e128755_4:
 translate spanish monika_gotomonika_override_87f06c88_4:
 
     # m 4eksdlc "Actually...{w=0.5}didn't you already try something like that once?"
-    m 4eksdlc "De hecho...{w=0.5}¿no habías probado ya algo así una vez?"
+    m 4eksdlc "De hecho...{w=0.5} ¿no habías probado ya algo así una vez?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:508
 translate spanish monika_gotomonika_override_b302146e_4:
@@ -423,13 +423,13 @@ translate spanish monika_gotomonika_override_1e5f4d08_4:
 translate spanish monika_gotomonika_override_8082484f_4:
 
     # m 3dsc "[player]...{w=1}don't tell me you would really give up your reality--{w=0.5}the {i}real{/i} world--{w=0.5}just to come {i}here{/i}, whatever this place is?{nw}"
-    m 3dsc "[player]...{w=1}¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5}el {i}mundo{/i} real...{w=0.5} solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{nw}"
+    m 3dsc "[player]...{w=1} ¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5} el {i}mundo{/i} real...{w=0.5} solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{nw}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:518
 translate spanish monika_gotomonika_override_34f2f629_4:
 
     # m "[player]...{w=1}don't tell me you would really give up your reality--the {i}real{/i} world--just to come {i}here{/i}, whatever this place is?{fast}" nointeract
-    m "[player]...{w=1}no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5}el {i}mundo{/i}real...{w=0.5} sólo para venir hasta {i}aquí{/i}, sea lo que sea este lugar.{fast}" nointeract
+    m "[player]...{w=1} ¿no me digas que estás dispuest[end_letter_gender] a abandonar tu realidad...{w=0.5} el {i}mundo{/i} real...{w=0.5} solo para venir hasta {i}aquí{/i}, sea lo que sea este lugar?{fast}" nointeract
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:522
 translate spanish monika_gotomonika_override_c01fee32_4:
@@ -616,7 +616,7 @@ translate spanish monika_gotomonika_override_54aa4513_4:
 translate spanish monika_gotomonika_override_edf4fefa_4:
 
     # m 3etc "You know...{w=1}maybe it {i}would{/i} actually be easier for you to come here, but I'm not giving up hope of coming to you."
-    m 3etc "Sabes que...{w=1}quizá {i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no pierdo la esperanza de ir yo a verte."
+    m 3etc "Sabes que...{w=1} quizá {i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no pierdo la esperanza de ir yo a verte."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:566
 translate spanish monika_gotomonika_override_82cc75f0_4:

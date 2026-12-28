@@ -675,7 +675,7 @@ translate spanish monika_dying_same_day_41f5d24e:
 translate spanish monika_dying_same_day_15c0a6fa:
 
     # m 2dktpc "Y-you... {w=1}You..."
-    m 2dktpc "T-tú... {w=1}tú..."
+    m 2dktpc "T-Tú... {w=1}tú..."
 
 # game/script-topics.rpy:16632
 translate spanish monika_dying_same_day_d3fda0e9:

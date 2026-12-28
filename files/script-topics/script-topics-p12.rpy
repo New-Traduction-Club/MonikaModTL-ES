@@ -381,7 +381,7 @@ translate spanish monika_sleep_35c02976:
 translate spanish monika_breakup_5174d377:
 
     # m 1ekd "W-what?"
-    m 1ekd "¿Q-qué?"
+    m 1ekd "¿Q-Qué?"
 
 # game/script-topics.rpy:9034
 translate spanish monika_breakup_3e1a900a:
@@ -453,7 +453,7 @@ translate spanish monika_breakup_a7621dff:
 translate spanish monika_breakup_d0afad35:
 
     # m 1wud "W-what?"
-    m 1wud "¿Q-qué?"
+    m 1wud "¿Q-Qué?"
 
 # game/script-topics.rpy:9062
 translate spanish monika_breakup_66730199:
@@ -561,7 +561,7 @@ translate spanish monika_breakup_50c8ac66:
 translate spanish monika_breakup_1a294f84:
 
     # m 2lksdlb "I-I really can't handle this..."
-    m 2lksdlb "Y-yo de verdad que no puedo con esto..."
+    m 2lksdlb "Y-Yo de verdad que no puedo con esto..."
 
 # game/script-topics.rpy:9100
 translate spanish monika_breakup_0dc891e1:

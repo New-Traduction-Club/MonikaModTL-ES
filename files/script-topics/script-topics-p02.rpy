@@ -285,7 +285,7 @@ translate spanish monika_why_34e86dc1:
 translate spanish monika_why_56dd6079:
 
     # m "...What made you consider even playing in the first place?"
-    m "¿qué te impulsó a jugar en primer lugar?"
+    m "¿Qué te impulsó a jugar en primer lugar?"
 
 # game/script-topics.rpy:1528
 translate spanish monika_why_6b039283:
@@ -1431,7 +1431,7 @@ translate spanish monika_horror_510d507d:
 translate spanish monika_horror_ba2a3a7d:
 
     # m "It really needs to etch them deeply into the story and characters, and just mess with your mind."
-    m "Tiene que grabarlos a fuego en la historia y en los personajes y trastocarte la mente."
+    m "Tiene que grabar ese miedo a fuego en la historia y en los personajes y trastocarte la mente."
 
 # game/script-topics.rpy:1950
 translate spanish monika_horror_7f7ce74d:
@@ -1707,7 +1707,7 @@ translate spanish monika_wine_dd4a8dff:
 translate spanish monika_wine_717a3f3a:
 
     # m 1lksdla "Maybe if we all met up outside of school, but we never bonded enough to get to that point..."
-    m 1lksdla "A lo mejor, si nos hubiéramos visto fuera del instituto..., pero nunca llegamos a ese punto."
+    m 1lksdla "A lo mejor, si nos hubiéramos visto fuera del instituto... pero nunca llegamos a ese punto."
 
 # game/script-topics.rpy:2046
 translate spanish monika_wine_1a54d709:
@@ -1821,7 +1821,7 @@ translate spanish monika_kiss_68ab22bd:
 translate spanish monika_kiss_0ecfc81d:
 
     # m 2lsbssdlb "But...if it's with you...I-I might be okay with it..."
-    m 2lsbssdlb "Pero..., si es contigo... m-me parece bien."
+    m 2lsbssdlb "Pero... si es contigo... m-me parece bien."
 
 # game/script-topics.rpy:2152
 translate spanish monika_kiss_d646f25d:

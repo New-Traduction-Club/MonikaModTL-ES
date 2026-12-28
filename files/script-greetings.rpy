@@ -204,7 +204,7 @@ translate spanish greeting_gooday_38a22c2a:
 translate spanish greeting_gooday_b92a7cfe:
 
     # m "H-How is your day going?{nw}"
-    m "¿C-cómo te va el día?{nw}"
+    m "¿C-Cómo te va el día?{nw}"
 
 # game/script-greetings.rpy:420
 translate spanish greeting_gooday_bfb88e6d:
@@ -228,7 +228,7 @@ translate spanish greeting_gooday_ec32250b:
 translate spanish greeting_gooday_fa8db892:
 
     # m 6rkc "I-I see."
-    m 6rkc "Y-ya veo."
+    m 6rkc "Y-Ya veo."
 
 # game/script-greetings.rpy:426
 translate spanish greeting_gooday_2b3d478e:
@@ -966,7 +966,7 @@ translate spanish greeting_hamlet_d79cd6a5:
 translate spanish greeting_hamlet_ca0dcede:
 
     # m 2rksdlc "I-I was--I wasn't sure you--"
-    m 2rksdlc "Y-yo estaba... No estaba segura de que tú..."
+    m 2rksdlc "Y-Yo estaba... No estaba segura de que tú..."
 
 # game/script-greetings.rpy:915
 translate spanish greeting_hamlet_c61f257d:
@@ -1368,7 +1368,7 @@ translate spanish monikaroom_greeting_ear_narration_d3a9ded3:
 translate spanish monikaroom_greeting_ear_narration_967e5335:
 
     # m "You'll change, right? For me?{fast}" nointeract
-    m "Cambiarás, ¿verdad?{w=1} ¿Por mí?{fast}" nointeract
+    m "Cambiarás, ¿verdad? ¿Por mí?{fast}" nointeract
 
 # game/script-greetings.rpy:1351
 translate spanish monikaroom_greeting_ear_narration_c9f3f522:
@@ -2046,7 +2046,7 @@ translate spanish monikaroom_greeting_opendoor_locked_18724641:
 translate spanish monikaroom_greeting_opendoor_locked_af550457:
 
     # m "...{fast}" nointeract
-    m "..." nointeract
+    m "...{fast}" nointeract
 
 # game/script-greetings.rpy:1747
 translate spanish monikaroom_greeting_opendoor_locked_449e8f3e:
@@ -2208,7 +2208,7 @@ translate spanish monikaroom_greeting_opendoor_aa66512d:
 translate spanish monikaroom_greeting_opendoor_f3c4e141:
 
     # m 1eud_static "E-Eh?! [player]!"
-    m 1eud_static "¡¿E-eh?! ¡[player]!"
+    m 1eud_static "¡¿E-Eh?! ¡[player]!"
 
 # game/script-greetings.rpy:1882
 translate spanish monikaroom_greeting_opendoor_69ea19f4:
@@ -2700,7 +2700,7 @@ translate spanish greeting_sunshine_bac230dd:
 translate spanish greeting_sunshine_1945e6d2:
 
     # m "H-Huh?!"
-    m "¡¿E-eh?!"
+    m "¡¿E-Eh?!"
 
 # game/script-greetings.rpy:2114
 translate spanish greeting_sunshine_18c88d30:
@@ -2718,7 +2718,7 @@ translate spanish greeting_sunshine_42cc1ab0:
 translate spanish greeting_sunshine_116b22d7:
 
     # m "I w-was just singing to myself to pass time!"
-    m "¡S-solo estaba cantando para entretenerme!"
+    m "¡S-Solo estaba cantando para entretenerme!"
 
 # game/script-greetings.rpy:2117
 translate spanish greeting_sunshine_3155fb62:
@@ -3798,7 +3798,7 @@ translate spanish greeting_long_absence_278a24cd:
 translate spanish greeting_long_absence_7978faa8:
 
     # m 1wud "O-oh, [player]!"
-    m 1wud "¡A-ah, [player]!"
+    m 1wud "¡A-Ah, [player]!"
 
 # game/script-greetings.rpy:2521
 translate spanish greeting_long_absence_f3f44670:
@@ -4290,7 +4290,7 @@ translate spanish greeting_long_absence_9a14dcc1:
 translate spanish greeting_long_absence_dd5f9cd0:
 
     # m 1wubsw "O-Oh! [player]!"
-    m 1wubsw "¡A-ah! ¡[player]!"
+    m 1wubsw "¡A-Ah! ¡[player]!"
 
 # game/script-greetings.rpy:2644
 translate spanish greeting_long_absence_b040219e:
@@ -5142,7 +5142,7 @@ translate spanish greeting_back_from_school_sick_440fb209:
 translate spanish greeting_back_from_school_sick_89e4838e:
 
     # m 6dkc "I-I just hope it wasn't the...{w=2} 'being away from me' part that made it a good day."
-    m 6dkc "S-solo espero que no fuera la parte de...{w=2} 'estar lejos de mí' lo que hizo que fuera un buen día."
+    m 6dkc "S-Solo espero que no fuera la parte de...{w=2} 'estar lejos de mí' lo que hizo que fuera un buen día."
 
 # game/script-greetings.rpy:3144
 translate spanish greeting_back_from_school_sick_e7e2d464:
@@ -5280,7 +5280,7 @@ translate spanish greeting_back_from_work_a46fe74f:
 translate spanish greeting_back_from_work_f8dddb9c:
 
     # m 3tubsu "Would you like your dinner, your bath, or..."
-    m 3tubsu "¿Quieres la cena, el baño o..."
+    m 3tubsu "¿Quieres la cena, el baño o...?"
 
 # game/script-greetings.rpy:3217
 translate spanish greeting_back_from_work_a7b33a6a:
@@ -5838,13 +5838,13 @@ translate spanish greeting_siat_503a233e:
 translate spanish greeting_siat_453425b4:
 
     # m 3wubfsdlo "W-wha?!"
-    m 3wubfsdlo "¡¿Q-qué?!"
+    m 3wubfsdlo "¡¿Q-Qué?!"
 
 # game/script-greetings.rpy:3449
 translate spanish greeting_siat_4c314133:
 
     # m 2wubfsdld "[player]! H-how long have you been there?!"
-    m 2wubfsdld "¡[player]! ¡¿C-cuánto tiempo llevas ahí?!"
+    m 2wubfsdld "¡[player]! ¡¿C-Cuánto tiempo llevas ahí?!"
 
 # game/script-greetings.rpy:3450
 translate spanish greeting_siat_54f8174f:
@@ -6210,7 +6210,7 @@ translate spanish greeting_returned_home_lessthan5mins_e2e6c954:
 translate spanish greeting_returned_home_lessthan5mins_b2cd8517:
 
     # m 6rktda "I-I thought...{w=0.5}maybe...{w=0.5}things were finally going to change."
-    m 6rktda "Y-yo pensé...{w=0.5} quizá...{w=0.5} que las cosas iban a cambiar por fin."
+    m 6rktda "Y-Yo pensé...{w=0.5} quizá...{w=0.5} que las cosas iban a cambiar por fin."
 
 # game/script-greetings.rpy:3706
 translate spanish greeting_returned_home_lessthan5mins_9d6096c1:
@@ -7236,7 +7236,7 @@ translate spanish greeting_code_help_8a3bf3ab:
 translate spanish greeting_code_help_ba894357:
 
     # extend 2efc " That's not supposed to happen!"
-    extend 2efc "  ¡Eso no debería pasar!"
+    extend 2efc " ¡Eso no debería pasar!"
 
 # game/script-greetings.rpy:4141
 translate spanish greeting_code_help_3cbd4b71:
@@ -7866,7 +7866,7 @@ translate spanish greeting_found_nou_shirt_0218a598:
 translate spanish greeting_found_nou_shirt_bf1afb14:
 
     # m "I have to admit, I don't know how you were able to put this in my wardrobe without me noticing, [player]...{fast}" nointeract
-    m "Tengo que admitir {w=0.1}que no sé cómo has podido meter esto en mi armario sin que me diera cuenta, [player]...{fast}" nointeract
+    m "Tengo que admitir que no sé cómo has podido meter esto en mi armario sin que me diera cuenta, [player]...{fast}" nointeract
 
 # game/script-greetings.rpy:4753
 translate spanish greeting_found_nou_shirt_post_menu_18044962:

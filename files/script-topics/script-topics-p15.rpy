@@ -1119,13 +1119,13 @@ translate spanish monika_beingevil_a181c7cd:
 translate spanish monika_beingevil_1a3186c1:
 
     # m 2ekd "W-wait, [player]!"
-    m 2ekd "¡E-espera, [player]!"
+    m 2ekd "¡E-Espera, [player]!"
 
 # game/script-topics.rpy:11376
 translate spanish monika_beingevil_5c32f388:
 
     # m 2rksdlc "Y-you don't {i}really{/i} think that, do you?{nw}"
-    m 2rksdlc "¿D-de verdad no piensas eso?{nw}"
+    m 2rksdlc "¿D-De verdad no piensas eso?{nw}"
 
 # game/script-topics.rpy:11379
 translate spanish monika_beingevil_61bfd02c:
