@@ -117,7 +117,7 @@ translate spanish monika_playerswriting_68872589:
 translate spanish monika_playerswriting_8e742a89:
 
     # m 1eua "Back when I was really young...I've been writing since I could hold a pen."
-    m 1eua "Cuando era muy joven... he estado escribiendo desde que podía sostener un bolígrafo."
+    m 1eua "Desde muy pequeña... escribo desde que podía sostener un bolígrafo."
 
 # game/script-topics.rpy:4939
 translate spanish monika_playerswriting_cc878793:

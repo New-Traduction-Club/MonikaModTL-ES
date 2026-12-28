@@ -93,7 +93,7 @@ translate spanish monika_boardgames_history_93a39750:
 translate spanish monika_boardgames_history_27f05e2d:
 
     # extend 3hksdlu "It beats the boring, traditional school classes, I'll give them that."
-    extend 3hksdlu "Le dan mil vueltas a las aburridas clases tradicionales del instituto, las cosas como son."
+    extend 3hksdlu "Les dan mil vueltas a las aburridas clases tradicionales del instituto, las cosas como son."
 
 # game/script-topics.rpy:15751
 translate spanish monika_boardgames_history_a6105373:

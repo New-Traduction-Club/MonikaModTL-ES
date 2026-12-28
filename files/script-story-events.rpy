@@ -2577,7 +2577,7 @@ translate spanish mas_notification_windowreact_4c2e4ba6:
 translate spanish mas_notification_windowreact_64caa10a:
 
     # m 2eua "If you enable 'Window Detect' in the settings menu, that'll tell me you're fine with me looking around."
-    m 2eua "Si activas 'Detección de ventanas' en el menú de configuración, entenderé que te parece bien que eche un vistazo."
+    m 2eua "Si activas 'Detectar ventana' en el menú de configuración, entenderé que te parece bien que eche un vistazo."
 
 # game/script-story-events.rpy:2163
 translate spanish mas_notification_windowreact_c43b80ea:

@@ -255,7 +255,7 @@ translate spanish monika_enjoyingspring_e33eae8d:
 translate spanish monika_enjoyingspring_76b615eb:
 
     # m 2eka "But I guess April showers bring May flowers, so it's not all bad."
-    m 2eka "Pero supongo que en abril, aguas mil, así que no es del todo malo."
+    m 2eka "Pero supongo que las lluvias de abril traen las flores de mayo, así que no es del todo malo."
 
 # game/script-topics.rpy:15170
 translate spanish monika_enjoyingspring_8656ca32:
