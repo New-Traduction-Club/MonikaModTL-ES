@@ -159,7 +159,7 @@ translate spanish mas_hangman_game_loop_17be01df:
 translate spanish mas_hangman_game_loop_c7891309:
 
     # m 1hua "Wow, you guessed [the_word] correctly!"
-    m 1hua "¡Hala, has acertado [the_word]!"
+    m 1hua "¡Hala, has acertado '[the_word]'!"
 
 # game/zz_hangman.rpy:659
 translate spanish mas_hangman_game_loop_73956dbf:

@@ -9363,7 +9363,7 @@ translate spanish greeting_returned_home_bday_f3c83038:
 translate spanish greeting_returned_home_bday_6f912bf3:
 
     # m 3eua "It was very considerate of you."
-    m 3eua "Muy considerado por tu parte."
+    m 3eua "Muy considerad[end_letter_gender] por tu parte."
 
 # game/script-holidays.rpy:8182
 translate spanish greeting_returned_home_bday_dbb4e28f:

@@ -759,7 +759,7 @@ translate spanish monika_writingtip2_0d7befb4:
 translate spanish monika_writingtip2_8e960935:
 
     # m "'The effort you put forth to anything transcends yourself. For there is no futility even in death.'"
-    m "'El esfuerzo que dedicas a cualquier cosa trasciende a ti mism[end_letter_gender]. Porque nada es inútil, ni siquiera en la muerte'."
+    m "'El esfuerzo que dedicas a cualquier cosa te trasciende a ti mism[end_letter_gender]. Porque nada es inútil, ni siquiera en la muerte'."
 
 # game/script-topics.rpy:8512
 translate spanish monika_writingtip2_2d9cbbd7:

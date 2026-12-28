@@ -1185,7 +1185,7 @@ translate spanish monika_impression_65c855f5:
 translate spanish monika_impression_d432786f:
 
     # m "I like tea, knives, and anything with [player]'s scent..."
-    m "Me gusta el té, los cuchillos y cualquier cosa con el aroma de [player]..."
+    m "Me gustan el té, los cuchillos y cualquier cosa con el aroma de [player]..."
 
 # game/script-topics.rpy:5304
 translate spanish monika_impression_4b7c448b_1:

@@ -735,7 +735,7 @@ translate spanish mas_song_im_glad_youre_evil_too_c6be6df9:
 translate spanish mas_song_im_glad_youre_evil_too_59b860fd:
 
     # m 1dubfb "{i}~That's us- Two slightly lonely souls, leaning on each other's shoulders~{/i}"
-    m 1dubfb "{i}Es[end_letter_gender]s somos nosotr[end_letter_gender]s: dos almas un poco solitarias apoyándose la una en el hombro de la otra{/i}"
+    m 1dubfb "{i}Es[end_letter_gender]s somos nosotr[end_letter_gender]s: dos almas un poco solitarias apoyándose en el hombro de la otra persona{/i}"
 
 # game/script-songs.rpy:792
 translate spanish mas_song_im_glad_youre_evil_too_dd1f0048:
