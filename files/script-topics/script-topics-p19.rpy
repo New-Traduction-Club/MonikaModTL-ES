@@ -1899,7 +1899,7 @@ translate spanish monika_relationship_comfort_9ef13c9b:
 translate spanish monika_relationship_comfort_25211b34:
 
     # m 1hubsb "Maybe you're just that special, but know that no matter how slow it goes, I'll never get bored with you."
-    m 1hubsb "A lo mejor eres así de especial, pero, vaya como vaya la cosa de despacio, nunca me aburriré contigo."
+    m 1hubsb "A lo mejor eres así de especial, pero, por muy despacio que vaya la cosa, nunca me aburriré contigo."
 
 # game/script-topics.rpy:15050
 translate spanish monika_relationship_comfort_73ae536b:
@@ -1953,7 +1953,7 @@ translate spanish monika_relationship_comfort_1ab1877c:
 translate spanish monika_relationship_comfort_748dc9f0:
 
     # m 1kua "Let's try not to fall into the same trap, [player].{w=0.2} {nw}"
-    m 1kua "No caigamos nosotros en la misma trampa, [player].{w=0.2} {nw}"
+    m 1kua "No caigamos nosotr[end_letter_gender]s en la misma trampa, [player].{w=0.2} {nw}"
 
 # game/script-topics.rpy:15059
 translate spanish monika_relationship_comfort_a4b5997d:

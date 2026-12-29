@@ -1305,7 +1305,7 @@ translate spanish monika_promisering_eaaada92:
 translate spanish monika_promisering_e7d971fa:
 
     # m 2eua "I mean, we're already in a relationship. So, why not show off that love and dedication?"
-    m 2eua "A ver, ya estamos juntos, ¿por qué no presumir de lo nuestro?"
+    m 2eua "A ver, ya estamos junt[end_letter_gender]s, ¿por qué no presumir de lo nuestro?"
 
 # game/script-topics.rpy:7983
 translate spanish monika_promisering_6efbaef1:

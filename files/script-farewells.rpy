@@ -339,7 +339,7 @@ translate spanish bye_prompt_to_work_5637fd64:
 translate spanish bye_prompt_to_work_e38d7bec:
 
     # m 3eka "You must be really short on time if you're leaving already."
-    m 3eka "Andarás justísimo de tiempo si ya te vas."
+    m 3eka "Andarás justísim[end_letter_gender] de tiempo si ya te vas."
 
 # game/script-farewells.rpy:510
 translate spanish bye_prompt_to_work_f63c7c89:

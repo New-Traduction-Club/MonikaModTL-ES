@@ -567,7 +567,7 @@ translate spanish monika_explain_nou_rules_892f5a36:
 translate spanish monika_explain_nou_rules_4cd45a56:
 
     # m 3eua "Usually, you can only play them if you have no other cards of the same color as the discard pile, but we're playing with our own rules."
-    m 3eua "Normalmente solo puedes jugarlos si no tienes ninguna otra carta del color que hay en el montón de descartes, pero nosotros jugamos con reglas caseras."
+    m 3eua "Normalmente solo puedes jugarlos si no tienes ninguna otra carta del color que hay en el montón de descartes, pero nosotr[end_letter_gender]s jugamos con reglas caseras."
 
 # game/zz_cardgames.rpy:4366
 translate spanish monika_explain_nou_rules_23d4d830:

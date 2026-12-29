@@ -399,7 +399,7 @@ translate spanish monika_idle_shower_callback_530a7cae:
 translate spanish monika_idle_shower_callback_cf2229f4:
 
     # m 3hub "I guess you must just be really efficient, ahaha!"
-    m 3hub "Supongo que eres de lo más rápido, ¡ja, ja, ja!"
+    m 3hub "Supongo que eres de lo más rápid[end_letter_gender], ¡ja, ja, ja!"
 
 # game/script-brbs.rpy:476
 translate spanish monika_idle_shower_callback_3f963eb3:

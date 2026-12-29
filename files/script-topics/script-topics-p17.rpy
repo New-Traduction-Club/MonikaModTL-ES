@@ -1347,7 +1347,7 @@ translate spanish monika_vehicle_motorcycle_434dcbac:
 translate spanish monika_vehicle_motorcycle_1280e68a:
 
     # m 3kua "That's pretty sneaky of you, [player]."
-    m 3kua "Qué listo eres, [player]."
+    m 3kua "Qué list[end_letter_gender] eres, [player]."
 
 # game/script-topics.rpy:12842
 translate spanish monika_vehicle_motorcycle_3772217d:

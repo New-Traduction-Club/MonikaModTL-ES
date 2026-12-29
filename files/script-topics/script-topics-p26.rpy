@@ -2130,7 +2130,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:15434
     old "We"
-    new "Nosotros"
+    new "Nosotr[end_letter_gender]s"
 
     # game/script-topics.rpy:15491
     old "Dystopias"

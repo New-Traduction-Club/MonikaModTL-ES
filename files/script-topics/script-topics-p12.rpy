@@ -903,7 +903,7 @@ translate spanish monika_omamori_338e51aa:
 translate spanish monika_omamori_ae5a6c99:
 
     # m 1hua "Make sure that the pouch is bright and colorful!"
-    m 1hua "¡Que la bolsita sea llamativa y bien colorida, ¿eh?"
+    m 1hua "Que la bolsita sea llamativa y bien colorida, ¿eh?"
 
 # game/script-topics.rpy:9201
 translate spanish monika_omamori_a95b7fdf:
@@ -915,7 +915,7 @@ translate spanish monika_omamori_a95b7fdf:
 translate spanish monika_omamori_95a0115b:
 
     # m 1eka "Make sure it only has my name on it! After all, it's just one for me. Not someone else, or some shrine deity."
-    m 1eka "¡Que solo lleve mi nombre, ¿eh? Que es solo para mí, no para otra persona ni para una deidad de un santuario."
+    m 1eka "Que solo lleve mi nombre, ¿eh? Que es solo para mí, no para otra persona ni para una deidad de un santuario."
 
 # game/script-topics.rpy:9203
 translate spanish monika_omamori_2e5af8d2:
