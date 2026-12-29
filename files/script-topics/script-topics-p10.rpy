@@ -1707,7 +1707,7 @@ translate spanish monika_meditation_3a4be8a4:
 translate spanish monika_meditation_9220814e:
 
     # m 1hua "You can use the internet to make it so that meditation is a stress-free process!"
-    m 1hua "¡con internet, meditar no tiene por qué estresarte!"
+    m 1hua "¡Con internet, meditar no tiene por qué estresarte!"
 
 # game/script-topics.rpy:8129
 translate spanish monika_meditation_340f9402:

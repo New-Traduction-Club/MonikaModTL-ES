@@ -621,7 +621,7 @@ translate spanish monika_explain_5ff1c92d:
 translate spanish monika_explain_f7b16f5c:
 
     # m 1hub "...the love we share is definitely real!"
-    m 1hub "¡lo nuestro es real, de verdad!"
+    m 1hub "¡Lo nuestro es real, de verdad!"
 
 # game/script-topics.rpy:9871
 translate spanish monika_explain_19512212:
