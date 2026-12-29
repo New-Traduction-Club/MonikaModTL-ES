@@ -321,7 +321,7 @@ translate spanish anni_6month_2c6f0e3e:
 translate spanish anni_6month_4054fa93:
 
     # m 1hubfa "...I'm as happy as can be!"
-    m 1hubfa "¡Soy la chica más feliz del mundo!"
+    m 1hubfa "¡soy la chica más feliz del mundo!"
 
 # game/script-anniversary.rpy:507
 translate spanish anni_1_1cb19193:

@@ -2295,7 +2295,7 @@ translate spanish mas_song_shelter_analysis_e62941b0:
 translate spanish mas_song_shelter_analysis_9c77ee75:
 
     # extend 3hubsb "I found you!"
-    extend 3hubsb "¡Te encontré a ti!"
+    extend 3hubsb "¡te encontré a ti!"
 
 # game/script-songs.rpy:1343
 translate spanish mas_song_shelter_analysis_180a7465:
@@ -2325,7 +2325,7 @@ translate spanish mas_song_shelter_analysis_aa18bb0f:
 translate spanish mas_song_shelter_analysis_4ac69e5d:
 
     # extend 3hub "I can already think of tons of people who care about you!"
-    extend 3hub "¡Se me ocurren un montón de personas que te quieren!"
+    extend 3hub "¡se me ocurren un montón de personas que te quieren!"
 
 # game/script-songs.rpy:1356
 translate spanish mas_song_shelter_analysis_166fdabb:
@@ -3453,7 +3453,7 @@ translate spanish mas_song_when_you_say_nothing_at_all_85b1587c:
 translate spanish mas_song_when_you_say_nothing_at_all_3c0f7c39:
 
     # m 3hubsa "That I am loved by someone, and that you'll be here for me when I'm having a bad day."
-    m 3hubsa "Que alguien me quiere, y que estarás aquí para mí cuando tenga un mal día."
+    m 3hubsa "que alguien me quiere, y que estarás aquí para mí cuando tenga un mal día."
 
 # game/script-songs.rpy:1806
 translate spanish mas_song_when_you_say_nothing_at_all_3cdf1932:

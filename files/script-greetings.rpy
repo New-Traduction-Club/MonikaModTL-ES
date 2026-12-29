@@ -6546,13 +6546,13 @@ translate spanish greeting_back_from_game_e2cfbd13:
 translate spanish greeting_back_from_game_af2ed850:
 
     # m 2rksdla "It's one thing staying up late just for me..."
-    m 2rksdla "Una cosa es quedarse despiert[end_letter_gender] hasta tarde solo por mí..."
+    m 2rksdla "Una cosa es quedarte despiert[end_letter_gender] hasta tarde solo por mí..."
 
 # game/script-greetings.rpy:3861
 translate spanish greeting_back_from_game_bc13dc33:
 
     # m 3rksdla "But leaving and playing another game that late?"
-    m 3rksdla "¿Pero irse y jugar a otro juego tan tarde?"
+    m 3rksdla "¿Pero irte y jugar a otro juego tan tarde?"
 
 # game/script-greetings.rpy:3862
 translate spanish greeting_back_from_game_0f56d154:

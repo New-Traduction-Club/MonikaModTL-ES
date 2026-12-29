@@ -81,7 +81,7 @@ translate spanish mas_compliment_eyes_2_3e618701:
 translate spanish mas_compliment_eyes_2_1b5ba5ad:
 
     # m 1dkbfa "It just makes my heart flutter~"
-    m 1dkbfa "Hace que el corazón me dé un vuelco."
+    m 1dkbfa "hace que el corazón me dé un vuelco."
 
 # game/script-compliments.rpy:204
 translate spanish mas_compliment_eyes_2_3772217d:
@@ -501,7 +501,7 @@ translate spanish mas_compliment_fit_2_9feec418:
 translate spanish mas_compliment_fit_2_5e8b9e13:
 
     # m 5eua "So long as we're together."
-    m 5eua "Siempre que estemos junt[end_letter_gender]s."
+    m 5eua "siempre que estemos junt[end_letter_gender]s."
 
 # game/script-compliments.rpy:496
 translate spanish mas_compliment_fit_2_c7a6eb30:
@@ -1167,7 +1167,7 @@ translate spanish mas_compliment_thinking_of_you_2_cb00907a:
 translate spanish mas_compliment_thinking_of_you_2_b5301dea:
 
     # m 2dka "It means the world to me, [player]."
-    m 2dka "Significa muchísimo para mí, [player]."
+    m 2dka "significa muchísimo para mí, [player]."
 
 # game/script-compliments.rpy:877
 translate spanish mas_compliment_thinking_of_you_2_659f5b74:

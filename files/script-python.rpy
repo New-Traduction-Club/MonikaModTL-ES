@@ -39,7 +39,7 @@ translate spanish monika_ptod_tip001_f484a722:
 translate spanish monika_ptod_tip001_381fd84b:
 
     # m 1hua "This mod!"
-    m 1hua "¡En este mod!"
+    m 1hua "¡en este mod!"
 
 # game/script-python.rpy:168
 translate spanish monika_ptod_tip001_a1a2cb4a:

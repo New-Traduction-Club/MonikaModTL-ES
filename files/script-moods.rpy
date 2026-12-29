@@ -1173,7 +1173,7 @@ translate spanish mas_mood_inadequate_07b2ed6f:
 translate spanish mas_mood_inadequate_abfa5f62:
 
     # m 1ekbsa "On Valentine's Day..."
-    m 1ekbsa "En San Valentín..."
+    m 1ekbsa "en San Valentín..."
 
 # game/script-moods.rpy:485
 translate spanish mas_mood_inadequate_85d98e83:
@@ -1323,7 +1323,7 @@ translate spanish mas_mood_lazy_16a272fc:
 translate spanish mas_mood_lazy_4610787e:
 
     # m 1dkbsu "Getting your good morning kiss, ehehe..."
-    m 1dkbsu "Recibir tu beso de buenos días, je, je, je..."
+    m 1dkbsu "recibir tu beso de buenos días, je, je, je..."
 
 # game/script-moods.rpy:547
 translate spanish mas_mood_lazy_6e0b815c:

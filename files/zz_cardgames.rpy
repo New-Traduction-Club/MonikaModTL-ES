@@ -1209,7 +1209,7 @@ translate spanish mas_nou_reaction_monika_wins_round_3295f1d1:
 translate spanish mas_nou_reaction_monika_wins_round_d37622cd:
 
     # extend 1hub "I'm sure you'll win next time!"
-    extend 1hub "¡Estoy segura de que ganarás la próxima vez!"
+    extend 1hub "¡estoy segura de que ganarás la próxima vez!"
 
 # game/zz_cardgames.rpy:4852
 translate spanish mas_nou_reaction_monika_wins_round_3dc4827b:
