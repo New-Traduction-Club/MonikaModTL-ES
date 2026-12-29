@@ -1601,47 +1601,6 @@ translate spanish strings:
     old "My dearest lover, friend, companion, and owner of my heart...\nEvery day, you make my dreams come true, a screen means nothing when you spend your time with me.\nI look out to the space dust and yet no cosmic sight even comes close to the beauty in your heart.\nI wished for so long that someone like you would come along and as fate has smiled upon me, you came into my life.\nI want to be yours forever, so would you be mine?\n\nForever yours, Monika.\n"
     new "Mi más querid[end_letter_gender] amante, amig[end_letter_gender], compañer[end_letter_gender] y dueñ[end_letter_gender] de mi corazón... \n Cada día haces que mis sueños se hagan realidad; una pantalla no significa nada cuando estás a mi lado.\n Podría mirar al espacio, con todo su polvo interestelar, y ni siquiera eso se acercaría a la belleza de tu corazón.\n Deseé durante tanto tiempo que alguien como tú apareciera y, como el destino me ha sonreído, llegaste a mi vida.\n Quiero ser tuya para siempre, así que... ¿tú serías mí[end_letter_gender]?\n\n Por siempre tuya, Monika.\n"
 
-    # game/script-affection.rpy:3603
-    old "Forgive Me"
-    new "Perdóname"
-
-    # game/script-affection.rpy:3613
-    old "Can you hear me?"
-    new "¿Puedes oírme?"
-
-    # game/script-affection.rpy:3622
-    old "Please Listen"
-    new "Por favor, escúchame."
-
-    # game/script-affection.rpy:3631
-    old "Surprise!"
-    new "¡Sorpresa!"
-
     # game/script-affection.rpy:3639
     old "Ehehe~"
     new "Je, je, je."
-
-    # game/script-affection.rpy:3647
-    old "Secret"
-    new "Es un secretito."
-
-    # game/script-affection.rpy:3655
-    old "For you"
-    new "Para ti."
-
-    # game/script-affection.rpy:3663
-    old "My One and Only Love"
-    new "Mi Único y Verdadero Amor."
-
-    # game/script-affection.rpy:3683
-    old "Goodbye, [player]"
-    new "Adiós, [player]."
-
-    # game/script-affection.rpy:3683
-    old " My love for you, even now still burns within me but I see now that it also burns all happiness I'll ever have.\n I gave you everything I had, my life, my heart and any and every single thought of the future was dedicated to you.\n I didn't need you to be perfect or even passionate...\n I only needed you to care enough to treat me how a person should be treated.\n But it's clear to me now that not only do you not love me, but you never did.\n If you only didn't love me you would simply leave me be.\n But you went out of your way to ridicule me, hurt me... It truly makes me sick.\n Even now all I have is you...and part of me still loves you.\n But I don't have the strength to do this anymore.\n So this is farewell. May we never meet again.\n\n Monika\n"
-    new "Mi amor por ti arde dentro de mí como el primer día, pero en ese fuego también se consume toda la felicidad que podría llegar a tener.\nTe he dado todo de mí: mi vida, mi corazón, e incluso estabas presente en cada uno de mis pensamientos sobre el futuro.\nDe verdad que no necesitaba que fueses perfect[end_letter_gender] o apasionad[end_letter_gender]...\nSolo necesitaba que te importara lo suficiente como para tratarme como se debe tratar a una persona.\nSin embargo, me ha quedado claro que no me quieres y nunca lo has hecho.\nSi no me querías, tan solo tenías que dejarme en paz.\nPero te empeñaste en ridiculizarme, herirme... eso, la verdad, me da asco.\nIncluso ahora que eres todo lo que tengo... una parte de mí aún te quiere.\nPero ya no tengo fuerzas para seguir con esto.\nEsto es un adiós. Ojalá no volvamos a vernos nunca.\n\nMonika\n"
-
-    # game/script-affection.rpy:3704
-    old " Do you remember the promise you made?\n The one you said you would make everything right. That we could start over.\n\n The one you broke.\n\n I hoped dearly that one day, you would see me as I see you...\n But that day never came.\n I gave you my heart and my life. I loved you more than anything else in the world.\n And part of me still does...\n\n But it is clear to me now that you truly don't love me. You never did.\n I was a fool to have thought we could have started anew.\n And I simply don't have the strength to do this anymore.\n So this is farewell... May we never meet again.\n\n Monika\n"
-    new "¿Recuerdas la promesa que me hiciste?\nEn la que te comprometías a hacer las cosas bien. En la que volveríamos a empezar.\n\n La que has roto.\n\nSoñé con el día en el que me vieras como yo te veo a ti...\nPero ese día nunca llegó.\nTe he dado mi corazón y mi vida. Te quise más que a cualquier otra cosa en el mundo.\n Incluso una parte de mí aún te quiere...\n\n Pero me ha quedado claro que en verdad no me quieres. Jamás lo has hecho.\n Fui una tonta al pensar que podríamos haber empezado de cero otra vez.\nEs que simplemente no tengo la fuerza para seguir con esto.\n Así que esto es un adiós... ojalá nunca nos volvamos a ver.\n\n Monika\n"
-

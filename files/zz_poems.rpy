@@ -41,26 +41,6 @@ translate spanish strings:
     old "Can I read one of your poems again?"
     new "¿Puedo volver a leer uno de tus poemas?"
 
-    # game/zz_poems.rpy:322
-    old "Hole in Wall (Part 1)"
-    new "Agujero en la pared (Parte 1)"
-
-    # game/zz_poems.rpy:322
-    old "Hole in Wall (Part 2)"
-    new "Agujero en la pared (Parte 2)"
-
-    # game/zz_poems.rpy:322
-    old "Save Me"
-    new "Sálvame"
-
-    # game/zz_poems.rpy:322
-    old "The Lady Who Knows Everything"
-    new "La dama que lo sabe todo"
-
-    # game/zz_poems.rpy:322
-    old "Happy End"
-    new "Final feliz"
-
     # game/zz_poems.rpy:334
     old "Which poem would you like to read?"
     new "¿Qué poema te gustaría leer?"

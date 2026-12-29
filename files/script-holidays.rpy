@@ -9789,42 +9789,6 @@ translate spanish strings:
     old "Merry Christmas, [m_name]."
     new "Feliz Navidad, [m_name]."
 
-    # game/script-holidays.rpy:3037
-    old "The Joy to my World"
-    new "La alegría de mi mundo"
-
-    # game/script-holidays.rpy:3037
-    old "     My dearest [player],"
-    new "     Mi queridísim[end_letter_gender] [player],"
-
-    # game/script-holidays.rpy:3037
-    old "     You truly are the joy to my world.\n     Neither the light emitted by the tallest Christmas tree,\n     Nor that of the brightest star,\n     Could come close to matching your brilliance.\n     This once frostbitten heart of mine needed only your warmth to beat anew.\n     Should there ever be nothing under the tree, and my stocking remain empty,\n     It simply would not matter as long as I have you by my side.\n     You'll always be the only present I ever need.\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "     Realmente eres la alegría de mi mundo.\n     Ni la luz que emite el árbol de Navidad más alto,\n     Ni la de la estrella más brillante,\n     Podrían acercarse a igualar tu brillo.\n     Este corazón mío, una vez congelado, solo necesitaba tu calor para volver a latir.\n     Si alguna vez no hubiera nada bajo el árbol y mi calcetín permaneciera vacío,\n     Simplemente no importaría mientras te tenga a mi lado.\n     Siempre serás el único regalo que necesite.\n\n     Feliz Navidad~\n\n     Siempre tuya,\n     Monika\n"
-
-    # game/script-holidays.rpy:3060
-    old "Incomparable"
-    new "Incomparable"
-
-    # game/script-holidays.rpy:3060
-    old "     Nothing can compare to the warmth you give me.\n     Not even the feeling of wrapping my hands around a mug of hot chocolate\n     Or fuzzy socks, warming my feet on a freezing day.\n     In such a cold world, just your presence is my present alone.\n\n     Nothing can compare to the beauty you hold,\n     Not a single thing can compare to the excitement you bring,\n     Not the bright lights that hang in this very room.\n     Not even the sight of an unopened gift, under the tree.\n\n     [player], you are truly one of a kind.\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "      Nada se puede comparar con el calor que me das.\n     Ni siquiera la sensación de rodear una taza de chocolate caliente con las manos\n     O unos calcetines suaves calentando mis pies en un día helado.\n     En un mundo tan frío, solo tu presencia es mi regalo.\n\n     Nada se puede comparar con la belleza que posees,\n     Ni una sola cosa se puede comparar con la emoción que traes,\n     Ni las luces brillantes que cuelgan en esta misma habitación.\n     Ni siquiera la vista de un regalo sin abrir bajo el árbol.\n\n     [player], realmente eres únic[end_letter_gender].\n\n     Feliz Navidad~\n\n     Siempre tuya,\n     Monika\n"
-
-    # game/script-holidays.rpy:3085
-    old "Someday"
-    new "Algún día"
-
-    # game/script-holidays.rpy:3085
-    old "     Warmer than the fire in the hearth,\n     Brighter than any star on top of the tree,\n     More comforting than any cup of hot chocolate,\n     It's my [player], who's always there for me.\n\n     Someday, we'll light the fire together.\n     Someday, we'll decorate the tree.\n     Someday, we'll have a cup of cocoa.\n     Someday, you'll be next to me.\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "     Más cálid[end_letter_gender] que el fuego en la chimenea,\n     Más brillante que cualquier estrella en la cima del árbol,\n     Más reconfortante que cualquier taza de chocolate caliente,\n     Es mi [player], que siempre está ahí para mí.\n\n     Algún día, encenderemos el fuego junt[end_letter_gender]s.\n     Algún día, decoraremos el árbol.\n     Algún día, tomaremos una taza de cacao.\n     Algún día, estarás junto a mí.\n\n     Feliz Navidad~\n\n     Siempre tuya,\n     Monika\n"
-
-    # game/script-holidays.rpy:3108
-    old "This Christmas"
-    new "Esta Navidad"
-
-    # game/script-holidays.rpy:3108
-    old "\n     This Christmas I never needed more gifts other than your love,\n     Because having you by my side already brings me happiness,\n     Because having you here is the most beautiful gift,\n     Because finding you was the best thing I could've ever asked for!\n\n     I knew this Christmas would be special...\n     I spent it with the one who makes my heart jump,\n     The one who makes me smile every day,\n     The one who I trust the most.\n\n     Thanks for being there for me, [player],\n     I will always be there for you!\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "\n     Esta Navidad nunca necesité más regalos que tu amor,\n     Porque tenerte a mi lado ya me trae felicidad,\n     Porque tenerte aquí es el regalo más hermoso,\n     ¡Porque encontrarte fue lo mejor que podría haber pedido!\n\n     Sabía que esta Navidad sería especial...\n     La pasé con quien hace que mi corazón salte,\n     Quien me hace sonreír cada día,\n     En quien más confío.\n\n     Gracias por estar ahí para mí, [player],\n     ¡Siempre estaré ahí para ti!\n\n     Feliz Navidad\n\n     Siempre tuya,\n     Monika\n"
-
     # game/script-holidays.rpy:3236
     old "I love you, [m_name]."
     new "Te quiero, [m_name]."
