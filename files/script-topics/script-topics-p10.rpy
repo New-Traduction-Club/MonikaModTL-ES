@@ -987,7 +987,7 @@ translate spanish monika_clones_ee6293a8:
 translate spanish monika_clones_b58e42d6:
 
     # m 1euc "You know how you downloaded this game off the internet?"
-    m 1euc "¿Sabes cómo descargaste este juego de internet?"
+    m 1euc "¿Te acuerdas de que descargaste este juego de internet?"
 
 # game/script-topics.rpy:7883
 translate spanish monika_clones_b1610264:

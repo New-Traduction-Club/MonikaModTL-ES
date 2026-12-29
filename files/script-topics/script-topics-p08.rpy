@@ -1731,7 +1731,7 @@ translate spanish monika_nuclear_war_9c4cf239:
 translate spanish monika_nuclear_war_70e0c36e:
 
     # m "Our only comfort is that the people with the power to start such a war probably won't."
-    m "Lo único que nos consuela es que quienes pueden empezar una guerra así, probablemente no lo hagan."
+    m "Lo único que nos consuela es que quienes pueden empezar una guerra así probablemente no lo hagan."
 
 # game/script-topics.rpy:6779
 translate spanish monika_nuclear_war_8385e4a1:

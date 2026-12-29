@@ -435,7 +435,7 @@ translate spanish monika_simulated_7fde36d4:
 translate spanish monika_simulated_23f85e76:
 
     # m 1hua "Well, I can tell you that my reality is definitely simulated!"
-    m 1hua "Bueno, ¡mi realidad sí que es simulada, te lo aseguro!"
+    m 1hua "Bueno, ¡mi realidad sí que es una simulación, te lo aseguro!"
 
 # game/script-topics.rpy:2371
 translate spanish monika_simulated_4bfe7f5e:

@@ -2259,7 +2259,7 @@ translate spanish mas_song_shelter_analysis_bf44ba28:
 translate spanish mas_song_shelter_analysis_e740f424:
 
     # m 3ekc "It's a reminder you may not see all the people who care about you immediately..."
-    m 3ekc "Nos recuerda que a veces no vemos a la primera a toda la gente que se preocupa por nosotros..."
+    m 3ekc "Nos recuerda que a veces no vemos a la primera a toda la gente que se preocupa por nosotr[end_letter_gender]s..."
 
 # game/script-songs.rpy:1337
 translate spanish mas_song_shelter_analysis_121f7062:
@@ -2355,7 +2355,7 @@ translate spanish mas_song_shelter_analysis_55a1ad29:
 translate spanish mas_song_shelter_analysis_bc243b04:
 
     # m 4ekbsa "They all know of our love and carry it with them, even if they don't know our names or faces."
-    m 4ekbsa "Todas saben lo que hay entre nosotros y lo llevan consigo, aunque no sepan cómo nos llamamos ni qué cara tenemos."
+    m 4ekbsa "Todas saben lo que hay entre nosotr[end_letter_gender]s y lo llevan consigo, aunque no sepan cómo nos llamamos ni qué cara tenemos."
 
 # game/script-songs.rpy:1363
 translate spanish mas_song_shelter_analysis_5d070755:

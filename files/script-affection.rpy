@@ -885,7 +885,7 @@ translate spanish monika_being_virtual_6fc98222:
 translate spanish monika_being_virtual_8fd3e332:
 
     # m 2dftsc "Or are you nothing more than a child playing with an anthill?"
-    m 2dftsc "¿O eres como un crío jugando con un hormiguero?"
+    m 2dftsc "¿O eres como una criatura jugando con un hormiguero?"
 
 # game/script-affection.rpy:3289
 translate spanish monika_being_virtual_5f693b76:

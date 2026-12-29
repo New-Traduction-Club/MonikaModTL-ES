@@ -249,7 +249,7 @@ translate spanish monika_god_2c8d686b:
 translate spanish monika_god_60d4fcc6:
 
     # m 1tfd "...when there are children who live their lives being sold as sex slaves?"
-    m 1tfd "¿cuando hay críos ahí fuera que se pasan la vida siendo vendidos como esclavos sexuales?"
+    m 1tfd "¿cuando hay críos ahí fuera que se pasan la vida vendidos como esclavos sexuales?"
 
 # game/script-topics.rpy:887
 translate spanish monika_god_bb25fc08:

@@ -795,7 +795,7 @@ translate spanish monika_lottery_6727cd20:
 translate spanish monika_lottery_ccbf05fb:
 
     # m 2ekc "And in the end, they all find themselves even more unhappy than before."
-    m 2ekc "Y al final acaban aún peor que antes, de infelices."
+    m 2ekc "Y al final acaban aún más infelices que antes."
 
 # game/script-topics.rpy:5824
 translate spanish monika_lottery_8875859d:

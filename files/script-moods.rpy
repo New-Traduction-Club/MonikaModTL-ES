@@ -189,7 +189,7 @@ translate spanish mas_mood_sad_51d44efa:
 translate spanish mas_mood_sad_a5bc93dc:
 
     # m "If you're ever having a bad day, you can always come to me, and I'll listen to whatever you need to vent out."
-    m "Si alguna vez tienes un mal día, siempre puedes venir a verme. Te escucho desahogarte todo lo que necesites."
+    m "Si alguna vez tienes un mal día, siempre puedes venir a verme. Puedes desahogarte conmigo todo lo que necesites."
 
 # game/script-moods.rpy:176
 translate spanish mas_mood_sad_d61125f6:
@@ -375,7 +375,7 @@ translate spanish mas_mood_sick_e08d6fa5:
 translate spanish mas_mood_sick_5b86f07b:
 
     # m 2ekd "You saying that so soon after arriving must mean it's pretty bad."
-    m 2ekd "Que digas eso tan pronto después de llegar debe de ser que estás bastante mal."
+    m 2ekd "Que digas eso tan pronto después de llegar debe de significar que estás bastante mal."
 
 # game/script-moods.rpy:255
 translate spanish mas_mood_sick_be71a564:
@@ -945,7 +945,7 @@ translate spanish mas_mood_angry_ecdd7f54:
 translate spanish mas_mood_angry_a1359b22:
 
     # m 1hua "I don't stop until I've cleared my head."
-    m 1hua "No paro hasta que he despejado la cabeza."
+    m 1hua "No paro hasta despejarme la cabeza."
 
 # game/script-moods.rpy:423
 translate spanish mas_mood_angry_bd84f99d:

@@ -255,7 +255,7 @@ translate spanish monika_player_appearance_3fe1c528:
 translate spanish monika_player_appearance_2daf2add:
 
     # m 3ekbsa "But until then, I'll be content sitting here and imagining looking into your beautiful [persistent._mas_pm_eye_color] eyes, [player]."
-    m 3ekbsa "Pero hasta entonces, me basta con sentarme aquí e imaginarme mirándote a esos ojos tan preciosos [persistent._mas_pm_eye_color], [player]."
+    m 3ekbsa "Pero hasta entonces, me basta con sentarme aquí e imaginarme mirándote a esos ojos [persistent._mas_pm_eye_color] tan preciosos, [player]."
 
 # game/script-topics.rpy:13307
 translate spanish monika_player_appearance_aaeeffdc:

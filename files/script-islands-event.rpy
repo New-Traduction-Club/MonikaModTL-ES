@@ -135,7 +135,7 @@ translate spanish mas_island_upsidedownisland_a8b836db:
 translate spanish mas_island_upsidedownisland_0189d25b:
 
     # m "I guess you're wondering why that island is upside down, right?"
-    m "Supongo que te preguntarás por qué esa isla está al revés, ¿no?"
+    m "Supongo que te preguntarás por qué esa isla está boca abajo, ¿no?"
 
 # game/script-islands-event.rpy:2325
 translate spanish mas_island_upsidedownisland_b1c70fe4:
@@ -225,7 +225,7 @@ translate spanish mas_island_cherry_blossom1_83425a17:
 translate spanish mas_island_cherry_blossom1_a6c99ff7:
 
     # m "I chose it because it's lovely and pleasing to look at."
-    m "Lo elegí porque es precioso y transmite mucha paz mirarlo."
+    m "Lo elegí porque es precioso y da mucha paz mirarlo."
 
 # game/script-islands-event.rpy:2371
 translate spanish mas_island_cherry_blossom1_4e66d75f:
@@ -603,7 +603,7 @@ translate spanish mas_island_day3_b373632d:
 translate spanish mas_island_day3_5d6ab400:
 
     # m "I bet I could land a shot on you a few islands away."
-    m "Seguro que podría darte un bolazo desde unas islas más allá."
+    m "Seguro que podría darte un bolazo desde otra isla, a unas cuantas de distancia."
 
 # game/script-islands-event.rpy:2520
 translate spanish mas_island_day3_ebc242fe:
@@ -825,7 +825,7 @@ translate spanish mas_island_daynight2_c241877f:
 translate spanish mas_island_daynight2_b8417c9c:
 
     # m "{i}~Turn forever hand in hand~{/i}"
-    m "{i}Gira por siempre mano a mano{/i}"
+    m "{i}Gira por siempre de la mano{/i}"
 
 # game/script-islands-event.rpy:2594
 translate spanish mas_island_daynight2_a63c2e09:
@@ -1071,7 +1071,7 @@ translate spanish mas_island_spooky_ambience_ddbd6d02:
 translate spanish mas_island_bloodfall_09ad6983:
 
     # m "I'm pretty proud of that waterfall there. It was already looking pretty surreal being upside-down."
-    m "Estoy bastante orgullosa de esa cascada. Ya se veía bastante surrealista estando al revés."
+    m "Estoy bastante orgullosa de esa cascada. Ya se veía bastante surrealista estando boca abajo."
 
 # game/script-islands-event.rpy:2695
 translate spanish mas_island_bloodfall_919a0b57:

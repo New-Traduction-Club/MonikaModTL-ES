@@ -309,7 +309,7 @@ translate spanish monika_otaku_323f45a9:
 translate spanish monika_otaku_6975f99c:
 
     # m "It's not like the moment you watch anime is the moment you become a 'shut-in' for the rest of your life."
-    m "Ver anime no te convierte en un encerrado en casa para toda la vida."
+    m "Ver anime no hace que te encierres en casa para toda la vida."
 
 # game/script-topics.rpy:8396
 translate spanish monika_otaku_2ebdfdf9:
