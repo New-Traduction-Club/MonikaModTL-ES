@@ -1341,7 +1341,7 @@ translate spanish monika_hemispheres_6af7ba5a:
 translate spanish monika_hemispheres_b450f6ea:
 
     # m 5ekbfa "We would walk with our hands intertwined as we share an umbrella..."
-    m 5ekbfa "Caminaríamos con las manos entrelazadas mientras compartíamos un paraguas..."
+    m 5ekbfa "Caminaríamos con las manos entrelazadas, compartiendo un paraguas..."
 
 # game/script-topics.rpy:14835
 translate spanish monika_hemispheres_640d01cf:

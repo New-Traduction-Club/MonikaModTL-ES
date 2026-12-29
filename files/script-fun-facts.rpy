@@ -1281,7 +1281,7 @@ translate spanish mas_fun_fact_immortal_jellyfish_96c34a64:
 translate spanish mas_fun_fact_immortal_jellyfish_efb28f0a:
 
     # m 3eua "The aptly named immortal jellyfish has the ability to return to its polyp state once it has reproduced."
-    m 3eua "La acertadamente llamada medusa inmortal tiene la capacidad de volver a su estado de pólipo una vez que se ha reproducido."
+    m 3eua "La medusa inmortal, que hace honor a su nombre, puede volver a su estado de pólipo después de reproducirse."
 
 # game/script-fun-facts.rpy:675
 translate spanish mas_fun_fact_immortal_jellyfish_db255e2c:
@@ -1329,7 +1329,7 @@ translate spanish mas_fun_fact_arrhichion_02e589c7:
 translate spanish mas_fun_fact_arrhichion_166120f3:
 
     # m 1rksdlc "Some people are really dedicated to their ideals to victory and to honour.{w=0.2} {nw}"
-    m 1rksdlc "Algunas personas se entregan de verdad a sus ideales de victoria y honor.{w=0.2} {nw}"
+    m 1rksdlc "Hay gente que se deja la piel por sus ideales, por ganar y por el honor.{w=0.2} {nw}"
 
 # game/script-fun-facts.rpy:697
 translate spanish mas_fun_fact_arrhichion_39d8a978:
@@ -1353,7 +1353,7 @@ translate spanish mas_fun_fact_antarctica_brain_3201c6ec:
 translate spanish mas_fun_fact_antarctica_brain_4dd8a2a7:
 
     # m 3euc "It looks like it results in reduced memory capacity and spatial thinking ability."
-    m 3euc "Parece que provoca una reducción de la capacidad de memoria y la habilidad de pensamiento espacial."
+    m 3euc "Parece que acabas con peor memoria y te cuesta más pensar en el espacio."
 
 # game/script-fun-facts.rpy:739
 translate spanish mas_fun_fact_antarctica_brain_78e9ca85:
@@ -1395,7 +1395,7 @@ translate spanish mas_fun_fact_cloud_weight_f0565174:
 translate spanish mas_fun_fact_cloud_weight_aa6cc91e:
 
     # m 1hua "I mean, they just look {i}really{/i} light and fluffy.{w=0.3} {nw}"
-    m 1hua "Quiero decir, parecen realmente ligeras y esponjosas.{w=0.3} {nw}"
+    m 1hua "Es que parecen ligerísimas y esponjosas.{w=0.3} {nw}"
 
 # game/script-fun-facts.rpy:758
 translate spanish mas_fun_fact_cloud_weight_7d9d88c1:
@@ -1533,13 +1533,13 @@ translate spanish mas_fun_fact_synesthesia_6752314c:
 translate spanish mas_fun_fact_synesthesia_db2ab4d3:
 
     # m 3eua "Some people experience a phenomenon known as {i}synesthesia{/i},{w=0.1} which is where something that stimulates one of our senses also triggers another sense simultaneously."
-    m 3eua "Algunas personas experimentan un fenómeno conocido como sinestesia,{w=0.1} en el que un estímulo de un sentido activa también otro al mismo tiempo."
+    m 3eua "Hay gente que tiene algo llamado sinestesia,{w=0.1} que es cuando un sentido se te activa y, a la vez, se te despierta otro."
 
 # game/script-fun-facts.rpy:808
 translate spanish mas_fun_fact_synesthesia_e3b6a243:
 
     # m 1hua "That's kind of a wordy explanation, ehehe...{w=0.2} Let's find an example!"
-    m 1hua "Es una explicación un poco larga, je, je, je...{w=0.2} ¡Busquemos un ejemplo!"
+    m 1hua "Menuda explicación más enrevesada, je, je, je...{w=0.2} ¡Vamos con un ejemplo!"
 
 # game/script-fun-facts.rpy:809
 translate spanish mas_fun_fact_synesthesia_520901e3:
@@ -1575,7 +1575,7 @@ translate spanish mas_fun_fact_synesthesia_80002e89:
 translate spanish mas_fun_fact_synesthesia_945f3e46:
 
     # m 1esa "Researchers aren't really sure how prevalent it is--{w=0.1}some have suggested as much as 25 percent of the population experiences it, but I seriously doubt that since I'd never heard of it until now."
-    m 1esa "Los investigadores no están muy seguros de lo frecuente que es;{w=0.1} algunos han sugerido que hasta el 25 por ciento de la población la experimenta, pero lo dudo mucho, ya que nunca había oído hablar de ella hasta ahora."
+    m 1esa "Ni los investigadores saben bien cuánta gente la tiene;{w=0.1} hay quien dice que hasta el 25 por ciento de la población, pero a mí me cuesta creerlo, porque hasta ahora ni había oído hablar de ella."
 
 # game/script-fun-facts.rpy:815
 translate spanish mas_fun_fact_synesthesia_f5afe46e:
@@ -1659,7 +1659,7 @@ translate spanish mas_fun_fact_monochrome_dreams_2020e526:
 translate spanish mas_fun_fact_monochrome_dreams_e5aa39a0:
 
     # m 1esd "It just goes to show that the content you absorb can have all kinds of effects on your mind, even if it's trivial."
-    m 1esd "Simplemente demuestra que el contenido que absorbes puede tener todo tipo de efectos en tu mente, incluso si es trivial."
+    m 1esd "Vamos, que lo que consumes te acaba afectando a la cabeza de mil maneras, aunque parezca una tontería."
 
 # game/script-fun-facts.rpy:857
 translate spanish mas_fun_fact_monochrome_dreams_c04ac450:

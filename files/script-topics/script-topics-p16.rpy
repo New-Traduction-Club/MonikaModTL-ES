@@ -735,7 +735,7 @@ translate spanish monika_players_friends_feels_lonely_ask_2a9448e1:
 translate spanish monika_players_friends_feels_lonely_ask_3b33c92d:
 
     # m 1eka "But you'd be surprised at how many people would be willing to make you a part of their lives if you just try."
-    m 1eka "Pero te sorprendería ver cuántas personas estarían dispuestas a hacerte parte de sus vidas si simplemente lo intentas."
+    m 1eka "Pero te sorprendería ver cuántas personas estarían dispuestas a incluirte en sus vidas si simplemente lo intentas."
 
 # game/script-topics.rpy:11902
 translate spanish monika_players_friends_feels_lonely_ask_6a15b739:

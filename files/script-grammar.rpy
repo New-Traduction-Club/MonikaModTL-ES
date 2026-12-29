@@ -231,7 +231,7 @@ translate spanish monika_gtod_tip003_556b6161:
 translate spanish monika_gtod_tip003_3d85a4fa:
 
     # m 3eua "As you will see, conjunctions are great for combining ideas, and at the same time, they make your writing sound fluid and more similar to how we actually talk."
-    m 3eua "Como verás, las conjunciones son geniales para combinar ideas, y al mismo tiempo, hacen que tu escritura suene fluida y más similar a como hablamos realmente."
+    m 3eua "Como verás, las conjunciones vienen de maravilla para unir ideas y, de paso, hacen que escribas con mucha más soltura, casi como hablas."
 
 # game/script-grammar.rpy:173
 translate spanish monika_gtod_tip003_fbcbfc8b:
@@ -261,7 +261,7 @@ translate spanish monika_gtod_tip003_4eaeaac2:
 translate spanish monika_gtod_tip003_9702fc83:
 
     # m 1hksdla "Their names may sound a little daunting, but I promise they'll make more sense as we go through them. I'll give you examples as we go along."
-    m 1hksdla "Sus nombres pueden sonar un poco intimidantes, pero prometo que tendrán más sentido a medida que las veamos. Te daré ejemplos sobre la marcha."
+    m 1hksdla "Los nombres imponen un poco, lo sé, pero te prometo que se entienden mucho mejor viéndolas una a una. Y te iré poniendo ejemplos sobre la marcha."
 
 # game/script-grammar.rpy:178
 translate spanish monika_gtod_tip003_6f3539a7:
@@ -357,7 +357,7 @@ translate spanish monika_gtod_tip003_7566f426:
 translate spanish monika_gtod_tip004_f547decc:
 
     # m 1eua "Today we will talk about a rarely used and commonly misunderstood punctuation mark..."
-    m 1eua "Hoy hablaremos de un signo de puntuación poco utilizado y a menudo malentendido..."
+    m 1eua "Hoy toca un signo de puntuación que se usa poco y que casi nadie entiende bien..."
 
 # game/script-grammar.rpy:215
 translate spanish monika_gtod_tip004_043797a9:
@@ -393,7 +393,7 @@ translate spanish monika_gtod_tip004_c3ec5b77:
 translate spanish monika_gtod_tip004_41a0edd1:
 
     # m 1euc "Some people think you can use a semicolon as a substitute for a colon, while others treat it as a period..."
-    m 1euc "Algunas personas piensan que pueden usar el punto y coma como sustituto de los dos puntos, mientras que otras lo tratan como un punto..."
+    m 1euc "Hay quien usa el punto y coma como si fueran dos puntos, y quien lo trata como un punto sin más..."
 
 # game/script-grammar.rpy:221
 translate spanish monika_gtod_tip004_30fe1720:
@@ -507,7 +507,7 @@ translate spanish monika_gtod_tip005_c1706c03:
 translate spanish monika_gtod_tip005_089c18e9:
 
     # m 1eud "There's also nothing that says that the object has to come last, but I'll discuss that in more detail another time."
-    m 1eud "Tampoco hay nada que diga que el objeto tiene que ir al final, pero hablaré de eso con más detalle en otra ocasión."
+    m 1eud "Y ojo, que el objeto no tiene por qué ir al final, pero eso ya te lo contaré otro día con calma."
 
 # game/script-grammar.rpy:261
 translate spanish monika_gtod_tip005_701c3d0d:
@@ -645,7 +645,7 @@ translate spanish monika_gtod_tip007_6a6aa8a8:
 translate spanish monika_gtod_tip007_bde71521:
 
     # m 3eub "It turns out that it's pretty easy to figure out when to use one or the other!"
-    m 3eub "¡Resulta que es bastante fácil averiguar cuándo usar uno u otro!"
+    m 3eub "¡Pues resulta que distinguirlos es facilísimo!"
 
 # game/script-grammar.rpy:326
 translate spanish monika_gtod_tip007_f12d9e50:
@@ -813,7 +813,7 @@ translate spanish monika_gtod_tip008_564ab8cf:
 translate spanish monika_gtod_tip009_84efe7ba:
 
     # m 1eua "Today we're going to talk about apostrophes. Pretty straightforward, right?"
-    m 1eua "Hoy vamos a hablar de los apóstrofos. Bastante sencillo, ¿verdad?"
+    m 1eua "Hoy tocan los apóstrofos. Pan comido, ¿verdad?"
 
 # game/script-grammar.rpy:402
 translate spanish monika_gtod_tip009_395010cd:
@@ -897,7 +897,7 @@ translate spanish monika_gtod_tip009_41c5aee5:
 translate spanish monika_gtod_tip009_a564d647:
 
     # m 1eua "If you're wondering, a contraction is simply a shortened version of a word or words, with an apostrophe indicating where letters have been left out to make the contraction."
-    m 1eua "Si te lo preguntas, una contracción es simplemente una versión abreviada de una palabra o palabras, con un apóstrofo indicando dónde se han omitido letras para hacer la contracción."
+    m 1eua "Por si te lo preguntas: una contracción no es más que una palabra, o varias, acortadas, y el apóstrofo marca justo dónde se han quitado letras."
 
 # game/script-grammar.rpy:416
 translate spanish monika_gtod_tip009_50e7b768:

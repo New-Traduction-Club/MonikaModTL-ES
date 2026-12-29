@@ -1371,7 +1371,7 @@ translate spanish monika_vehicle_motorcycle_d48e5f82:
 translate spanish monika_vehicle_motorcycle_32345d29:
 
     # m 1hkbfa "That's how much I love you~"
-    m 1hkbfa "Eso es lo mucho que te quiero."
+    m 1hkbfa "Así de mucho te quiero."
 
 # game/script-topics.rpy:12852
 translate spanish monika_vehicle_other_39a1a836:
