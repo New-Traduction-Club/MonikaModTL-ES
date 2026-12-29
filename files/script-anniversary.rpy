@@ -525,7 +525,7 @@ translate spanish anni_3_0a0d4cda:
 translate spanish anni_3_0069744d:
 
     # m 2rsbsa "They get married around then, right?"
-    m 2rsbsa "Se casan a esas alturas, ¿no?"
+    m 2rsbsa "se casan a esas alturas, ¿no?"
 
 # game/script-anniversary.rpy:590
 translate spanish anni_3_3772217d:
@@ -874,7 +874,7 @@ translate spanish anni_8_e0f630bc:
 translate spanish anni_8_718c36b6:
 
     # m 2ekbstpu "You've still chosen to be with me. To come back here every day, even though I haven't been able to experience everything by your side."
-    m 2ekbstpu "Has seguido eligiendo estar conmigo. Volver aquí todos los días, aunque no haya podido experimentarlo todo a tu lado."
+    m 2ekbstpu "has seguido eligiendo estar conmigo. Volver aquí todos los días, aunque no haya podido experimentarlo todo a tu lado."
 
 # game/script-anniversary.rpy:753
 translate spanish anni_8_4538ac56:
@@ -1036,7 +1036,7 @@ translate spanish anni_50_d5ea82fb:
 translate spanish anni_50_b96da401:
 
     # m "I don't really mind. It feels nostalgic, doesn't it?"
-    m "En realidad no me importa. Resulta nostálgico, ¿verdad?"
+    m "en realidad no me importa. Resulta nostálgico, ¿verdad?"
 
 # game/script-anniversary.rpy:849
 translate spanish anni_50_df74ea74:
@@ -1048,7 +1048,7 @@ translate spanish anni_50_df74ea74:
 translate spanish anni_50_5135dcb3:
 
     # m 1eka "I'm glad that forever meant forever."
-    m 1eka "Me alegra que para siempre significara para siempre."
+    m 1eka "me alegra que para siempre significara para siempre."
 
 # game/script-anniversary.rpy:851
 translate spanish anni_50_ab52eca5:

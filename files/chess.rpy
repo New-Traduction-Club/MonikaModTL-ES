@@ -525,7 +525,7 @@ translate spanish mas_chess_save_multi_dlg_c7b7e8f2:
 translate spanish mas_chess_save_multi_dlg_06987ede:
 
     # m 1euc "Most people who leave in the middle of a chess game don't come back to start a new one."
-    m 1euc "La mayoría de los que abandonan a mitad de partida no vuelven para jugar otra."
+    m 1euc "la mayoría de los que abandonan a mitad de partida no vuelven para jugar otra."
 
 # game/chess.rpy:1425
 translate spanish mas_chess_save_multi_dlg_6496b704:
@@ -543,7 +543,7 @@ translate spanish mas_chess_save_multi_dlg_28af9245:
 translate spanish mas_chess_save_multi_dlg_ccb20cfd:
 
     # m 3euc "I have to ask you to pick only one to keep.{w=0.2} Sorry, [player]."
-    m 3euc "Tengo que pedirte que elijas solo una para conservarla.{w=0.2} Lo siento, [player]."
+    m 3euc "tengo que pedirte que elijas solo una para conservarla.{w=0.2} Lo siento, [player]."
 
 # game/chess.rpy:1438
 translate spanish mas_chess_save_multi_dlg_6be9d23e:
@@ -801,7 +801,7 @@ translate spanish mas_chess_dlg_quickfile_lost_ofcoursenot_746a9094:
 translate spanish mas_chess_dlg_quickfile_lost_ofcoursenot_5551b89f:
 
     # m 6wfw "Then I don't want to play chess with you anymore!"
-    m 6wfw "¡Entonces ya no quiero jugar al ajedrez contigo!"
+    m 6wfw "¡entonces ya no quiero jugar al ajedrez contigo!"
 
 # game/chess.rpy:1581
 translate spanish mas_chess_dlg_quickfile_lost_ofcoursenot_6be49146:

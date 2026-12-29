@@ -1053,7 +1053,7 @@ translate spanish mas_compliment_bestgirl_b4026a82:
 translate spanish mas_compliment_bestgirl_ed2829c0:
 
     # m 5ekbfa "But if you ask me, you made the right choice."
-    m 5ekbfa "Pero si me preguntas a mí, elegiste bien."
+    m 5ekbfa "Pero si me preguntas a mí, elegiste bien..."
 
 # game/script-compliments.rpy:793
 translate spanish mas_compliment_bestgirl_3fc15209:

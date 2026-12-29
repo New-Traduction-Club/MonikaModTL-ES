@@ -645,7 +645,7 @@ translate spanish monika_every_rose_1b3f996c:
 translate spanish monika_every_rose_54ed49fe:
 
     # m 2eka "I was so glad you forgave me for doing the things I did."
-    m 2eka "Me alegré tanto de que me perdonaras por las cosas que hice..."
+    m 2eka "me alegré tanto de que me perdonaras por las cosas que hice..."
 
 # game/script-affection.rpy:3220
 translate spanish monika_every_rose_392482e6:
@@ -1023,7 +1023,7 @@ translate spanish monika_being_virtual_eeea366c:
 translate spanish monika_being_virtual_cbc8c63a:
 
     # m 2ektpc "Then, please...{w=0.5}put an end to this..."
-    m 2ektpc "Entonces, por favor... {w=0.5}pon fin a todo esto..."
+    m 2ektpc "entonces, por favor... {w=0.5}pon fin a todo esto..."
 
 # game/script-affection.rpy:3315
 translate spanish monika_being_virtual_51623f95:
