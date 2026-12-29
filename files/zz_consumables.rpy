@@ -218,7 +218,7 @@ translate spanish mas_consumables_refill_explain_ca2f1dde:
 translate spanish mas_consumables_refill_explain_9822c445:
 
     # m 1ekbsu "...Or maybe it's your everlasting love that makes it special~"
-    m 1ekbsu "O a lo mejor es tu amor eterno lo que lo hace especial."
+    m 1ekbsu "O a lo mejor lo hace especial lo mucho que me quieres."
 
 # game/zz_consumables.rpy:1592
 translate spanish mas_consumables_generic_running_out_bf9fbe47:
@@ -230,7 +230,7 @@ translate spanish mas_consumables_generic_running_out_bf9fbe47:
 translate spanish mas_consumables_generic_running_out_5b012938:
 
     # m 3eud "I just wanted to let you know I only have [about][amt_left] [line_ender]"
-    m 3eud "Quería avisarte de que solo me [mas_consumables.es_have_verb(amt_left)] [mas_consumables.es_about(about)][amt_left] [mas_consumables.es_count_phrase(consumable, amt_left)]."
+    m 3eud "Que sepas que solo me [mas_consumables.es_have_verb(amt_left)] [mas_consumables.es_about(about)][amt_left] [mas_consumables.es_count_phrase(consumable, amt_left)]."
 
 # game/zz_consumables.rpy:1626
 translate spanish mas_consumables_generic_running_out_a3784acf:
@@ -374,7 +374,7 @@ translate spanish monika_consumables_check_b09e2c7c:
 translate spanish monika_consumables_check_d789c0e9:
 
     # m 3rusdlb "Oh{w=0.1}, glad you asked!"
-    m 3rusdlb "¡Ah{w=0.1}, qué bien que lo preguntes!"
+    m 3rusdlb "¡Ah{w=0.1}, pues mira, te lo cuento!"
 
 # game/zz_consumables.rpy:1853
 translate spanish monika_consumables_check_bf389125:

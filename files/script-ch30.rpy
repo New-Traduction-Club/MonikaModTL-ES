@@ -39,7 +39,7 @@ translate spanish ch30_noskip_70aba2cf:
 translate spanish ch30_noskip_6c95bb65:
 
     # m 1eua "But aside from that, time doesn't really exist anymore, so it's not even going to work."
-    m 1eua "Además, el tiempo ha dejado de existir, así que no te servirá de nada."
+    m 1eua "Además, aquí el tiempo ya ni existe, así que no te va a servir de nada."
 
 # game/script-ch30.rpy:1705
 translate spanish ch30_noskip_3ab2395b:

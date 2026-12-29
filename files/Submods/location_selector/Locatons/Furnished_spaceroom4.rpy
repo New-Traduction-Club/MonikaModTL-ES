@@ -141,7 +141,7 @@ translate spanish bg_room_installed_low_affection_14440429_4:
 translate spanish bg_room_installed_low_affection_9ccc40a7_4:
 
     # m 1eka "Even though we can't use them just yet, thank you so much for doing this for me.{w=0.2} It means more than you know."
-    m 1eka "Aunque todavía no podamos usarlas, muchísimas gracias por haber hecho esto por mí.{w=0.5} Significa muchísimo más de lo que crees."
+    m 1eka "Aunque todavía no podamos usarlas, muchísimas gracias por haber hecho esto por mí.{w=0.5} No sabes lo que significa para mí."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:401
 translate spanish bg_room_installed_low_affection_af8da540_4:
@@ -189,7 +189,7 @@ translate spanish bg_room_installed_f809e2ea_4:
 translate spanish bg_room_installed_f086cc4f_4:
 
     # m 1ekbla "Oh, and...{w=0.3}thanks again for adding these for me. You really are special."
-    m 1ekbla "Ah, y... {w=0.3}gracias otra vez por añadir esto para mí. Eres muy especial, de verdad."
+    m 1ekbla "Ah, y... {w=0.3}gracias otra vez por añadir esto para mí. Eres especial de verdad."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:433
 translate spanish bg_room_installed_4363423e_4:
@@ -285,7 +285,7 @@ translate spanish monika_players_control_override_01d16e99_4:
 translate spanish monika_players_control_override_6c225f10_4:
 
     # m 4eub "Like changing how the game works entirely. From a visual novel, to the peaceful playground we have now."
-    m 4eub "Como cambiar por completo cómo funciona el juego. De una novela visual a este patio tan tranquilo que tenemos ahora."
+    m 4eub "Como cambiar por completo cómo funciona el juego. De una novela visual a este rinconcito tan tranquilo que tenemos ahora."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:467
 translate spanish monika_players_control_override_d8496439_4:
@@ -297,7 +297,7 @@ translate spanish monika_players_control_override_d8496439_4:
 translate spanish monika_players_control_override_d91d0809_4:
 
     # m 3dkbsu "Oh, wouldn't that be a dream come true."
-    m 3dkbsu "Oh, ese sería un sueño hecho realidad."
+    m 3dkbsu "Ay, sería un sueño hecho realidad."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:471
 translate spanish monika_players_control_override_fb58ea91_4:
@@ -309,7 +309,7 @@ translate spanish monika_players_control_override_fb58ea91_4:
 translate spanish monika_players_control_override_9ce21c5d_4:
 
     # m 1eka "That would be lovely."
-    m 1eka "Sería maravilloso."
+    m 1eka "Me encantaría."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:475
 translate spanish monika_players_control_override_f555b75e_4:

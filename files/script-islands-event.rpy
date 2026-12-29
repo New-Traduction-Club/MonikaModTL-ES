@@ -717,7 +717,7 @@ translate spanish mas_island_night2_c8f52fa0:
 translate spanish mas_island_night2_901d5eed:
 
     # m "And seeing all kinds of constellations in the sky just fills your mind with wonder."
-    m "Y ver toda clase de constelaciones en el cielo es asombroso."
+    m "Y ver todo tipo de constelaciones en el cielo impresiona muchísimo."
 
 # game/script-islands-event.rpy:2554
 translate spanish mas_island_night2_64d26fcd:
@@ -789,7 +789,7 @@ translate spanish mas_island_night3_31906a89:
 translate spanish mas_island_daynight1_1e694a08:
 
     # m "Maybe I should add more shrubs and trees."
-    m "A lo mejor debería añadir más arbustos y árboles."
+    m "A lo mejor añado más arbustos y árboles."
 
 # game/script-islands-event.rpy:2580
 translate spanish mas_island_daynight1_b64c78d4:
@@ -807,7 +807,7 @@ translate spanish mas_island_daynight1_71e05845:
 translate spanish mas_island_daynight1_f6e66dda:
 
     # m "Or maybe each island should have its own set of plants so that everything will be different and have variety."
-    m "O a lo mejor cada isla debería tener sus propias plantas, para que cada una sea distinta y haya variedad."
+    m "O a lo mejor cada isla con sus propias plantas, para que cada una sea distinta y haya variedad."
 
 # game/script-islands-event.rpy:2583
 translate spanish mas_island_daynight1_20851de6:
@@ -1005,13 +1005,13 @@ translate spanish mas_island_bookshelf2_5325f703:
 translate spanish mas_island_bookshelf2_10ccb00b:
 
     # m "I should probably bring some in here when I get the chance."
-    m "Debería traer algunos aquí en cuanto pueda."
+    m "Tengo que traer algunos aquí en cuanto pueda."
 
 # game/script-islands-event.rpy:2668
 translate spanish mas_island_bookshelf2_35af9f61:
 
     # m "I'm certain we can find other things to do meanwhile, right [player]?"
-    m "Estoy segura de que podemos encontrar otras cosas que hacer mientras tanto, ¿verdad, [player]?"
+    m "Seguro que encontramos otras cosas que hacer mientras tanto, ¿verdad, [player]?"
 
 # game/script-islands-event.rpy:2671
 translate spanish mas_island_bookshelf2_eddd17e2:
@@ -1029,7 +1029,7 @@ translate spanish mas_island_bookshelf2_bbf2806b:
 translate spanish mas_island_bookshelf2_24df9cce:
 
     # m "Maybe I should add a table underneath the Cherry Blossom tree."
-    m "A lo mejor debería poner una mesa bajo el cerezo."
+    m "A lo mejor pongo una mesa bajo el cerezo."
 
 # game/script-islands-event.rpy:2674
 translate spanish mas_island_bookshelf2_49056641:
@@ -1167,7 +1167,7 @@ translate spanish mas_island_gravestones_6a7aaef3:
 translate spanish mas_island_gravestones_582b43f8:
 
     # m "But there's a side of this holiday about remembering, isn't there?"
-    m "Pero hay un lado de esta festividad que trata de recordar, ¿no?"
+    m "Pero esta festividad también va de recordar, ¿no?"
 
 # game/script-islands-event.rpy:2723
 translate spanish mas_island_gravestones_3f5e4089:

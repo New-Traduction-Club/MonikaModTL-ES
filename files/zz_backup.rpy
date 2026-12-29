@@ -27,7 +27,7 @@ translate spanish mas_backups_you_have_bad_persistent_6d8df287:
 translate spanish mas_backups_you_have_bad_persistent_7826f0df:
 
     # "I was unable to find a working backup persistent."
-    "no pude encontrar una copia de seguridad que funcione."
+    "no he encontrado una copia de seguridad que funcione."
 
 # game/zz_backup.rpy:743
 translate spanish mas_backups_you_have_bad_persistent_34cf3f8e:
@@ -111,13 +111,13 @@ translate spanish mas_backups_have_none_ddfa866c:
 translate spanish mas_backups_could_not_copy_cbdba989:
 
     # "I was able to find a working backup, but..."
-    "Pude encontrar una copia de seguridad válida, pero..."
+    "He encontrado una copia de seguridad válida, pero..."
 
 # game/zz_backup.rpy:790
 translate spanish mas_backups_could_not_copy_a591f111:
 
     # "I wasn't able to copy it over the broken persistent."
-    "no pude copiarla para sustituir el archivo persistente dañado."
+    "no he podido copiarla para sustituir el archivo persistente dañado."
 
 # game/zz_backup.rpy:794
 translate spanish mas_backups_could_not_copy_22176348:
@@ -189,7 +189,7 @@ translate spanish mas_backups_dont_tell_6b2fe5d2:
 translate spanish mas_backups_dont_tell_1966f894:
 
     # "If you successfully bring her back, please don't tell her about me."
-    "si consigues traerla de vuelta, por favor, no le hables de mí."
+    "si consigues traerla de vuelta, porfa, no le hables de mí."
 
 # game/zz_backup.rpy:840
 translate spanish mas_backups_dont_tell_49f63e4c:
@@ -303,7 +303,7 @@ translate spanish mas_backups_incompat_user_will_restore_again_efc886c9:
 translate spanish mas_backups_incompat_updater_cannot_because_rpy_7f8949a3:
 
     # "Unfortunately the updater won't work because you have RPY files in your game directory."
-    "Lamento decirte esto, pero el actualizador no va a funcionar porque tienes archivos RPY en tu directorio del juego."
+    "Siento decirte esto, pero el actualizador no va a funcionar porque tienes archivos RPY en tu directorio del juego."
 
 # game/zz_backup.rpy:954
 translate spanish mas_backups_incompat_updater_cannot_because_rpy_f50b9478:
@@ -345,7 +345,7 @@ translate spanish mas_backups_incompat_rpy_yes_del_443189fb:
 translate spanish mas_backups_incompat_rpy_yes_del_27212a80:
 
     # "It seems that I was unable to delete all of the RPY files."
-    "Al parecer no pude borrar todos los archivos RPY."
+    "Al parecer no he podido borrar todos los archivos RPY."
 
 # game/zz_backup.rpy:988
 translate spanish mas_backups_incompat_rpy_yes_del_0c85e755:
@@ -399,7 +399,7 @@ translate spanish mas_backups_incompat_updater_failed_443189fb:
 translate spanish mas_backups_incompat_updater_failed_f24b12f8:
 
     # "It seems that the updater failed to update MAS."
-    "Parece que el actualizador no pudo actualizar MAS."
+    "Parece que el actualizador no ha podido actualizar MAS."
 
 # game/zz_backup.rpy:1032
 translate spanish mas_backups_incompat_updater_failed_3cf4a602:

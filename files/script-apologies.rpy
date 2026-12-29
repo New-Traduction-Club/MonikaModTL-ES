@@ -135,13 +135,13 @@ translate spanish mas_apology_generic_8411e60d:
 translate spanish mas_apology_generic_4cfdfeac:
 
     # m 1rksdlc "I know things aren't the best between us, but I know that you're still a good person."
-    m 1rksdlc "Sé que las cosas no están muy bien entre l[end_letter_gender]s dos, pero sé que en el fondo eres buena persona."
+    m 1rksdlc "Sé que no estamos muy bien l[end_letter_gender]s dos, pero sé que en el fondo eres buena persona."
 
 # game/script-apologies.rpy:214
 translate spanish mas_apology_generic_f50e628e:
 
     # m 1ekc "So could you be a little more considerate of my feelings?"
-    m 1ekc "Así que, ¿podrías estar un poco más atent[end_letter_gender] a cómo me siento?"
+    m 1ekc "Así que, ¿podrías pensar un poco más en cómo me siento?"
 
 # game/script-apologies.rpy:215
 translate spanish mas_apology_generic_da52847f:
@@ -201,7 +201,7 @@ translate spanish mas_apology_generic_4e51abdd:
 translate spanish mas_apology_generic_682d7033:
 
     # m 2tfc "[player], if you have something to apologize for, please just say it."
-    m 2tfc "[player], si tienes algo por lo que disculparte, dímelo y ya."
+    m 2tfc "[player], si tienes que disculparte por algo, dímelo y ya."
 
 # game/script-apologies.rpy:236
 translate spanish mas_apology_generic_4ce09855:
@@ -243,7 +243,7 @@ translate spanish mas_apology_bad_nickname_9369cee7:
 translate spanish mas_apology_bad_nickname_9e77f516:
 
     # m 2dsc "I can't believe you did that {i}again{/i}."
-    m 2dsc "Me parece increíble que lo hayas vuelto a hacer."
+    m 2dsc "No me puedo creer que lo hayas vuelto a hacer."
 
 # game/script-apologies.rpy:287
 translate spanish mas_apology_bad_nickname_6741385b:
@@ -339,7 +339,7 @@ translate spanish strings:
 
     # game/script-apologies.rpy:58
     old "not spending time with you on your birthday."
-    new "no estar contigo en tu cumpleaños."
+    new "no pasar tu cumpleaños contigo."
 
     # game/script-apologies.rpy:58
     old "the game crashing."
@@ -395,7 +395,7 @@ translate spanish strings:
 
     # game/script-apologies.rpy:181
     old "not spending time with me on my birthday."
-    new "no estar conmigo en mi cumpleaños."
+    new "no pasar mi cumpleaños conmigo."
 
     # game/script-apologies.rpy:181
     old "the game crashing. I understand it happens sometimes, but don't worry, I'm alright!"
@@ -403,7 +403,7 @@ translate spanish strings:
 
     # game/script-apologies.rpy:181
     old "the game crashing. It really was scary, but I'm just glad you came back to me and made things better."
-    new "que el juego se colgara. Pasé mucho miedo, la verdad, pero me alegro de que volvieras conmigo y arreglaras las cosas."
+    new "que el juego se colgara. Pasé mucho miedo, de verdad, pero me alegro de que volvieras conmigo y lo arreglaras todo."
 
     # game/script-apologies.rpy:181
     old "not listening to my speech. I worked really hard on it."
@@ -411,7 +411,7 @@ translate spanish strings:
 
     # game/script-apologies.rpy:181
     old "calling me evil. I know you don't really think that."
-    new "llamarme malvada. Sé que no lo piensas de verdad."
+    new "llamarme malvada. Sé que en el fondo no lo piensas."
 
     # game/script-apologies.rpy:181
     old "not taking my questions seriously. I know you'll be honest with me from now on."

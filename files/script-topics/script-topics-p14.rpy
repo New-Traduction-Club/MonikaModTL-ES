@@ -69,7 +69,7 @@ translate spanish monika_prom_2aa3c557:
 translate spanish monika_prom_a1b72e3b:
 
     # m 1esa "But even as I say that, it's also important to keep in mind that a little courage could get you something that's worth it."
-    m 1esa "Pero aunque te diga esto, también es importante tener en cuenta que un poco de valor puede darte algo que merezca la pena."
+    m 1esa "Pero ojo, que a veces un poco de valor te da algo que merece muchísimo la pena."
 
 # game/script-topics.rpy:10305
 translate spanish monika_prom_12373aa7:
@@ -123,7 +123,7 @@ translate spanish monika_prom_8e163ab4:
 translate spanish monika_prom_38a78777:
 
     # m "After all, it wouldn't be worth it if you can't enjoy yourself."
-    m "Al fin y al cabo, no valdría la pena si no puedes pasártelo bien."
+    m "Que no merece la pena si no te lo pasas bien."
 
 # game/script-topics.rpy:10317
 translate spanish monika_prom_b6e2360b:
@@ -189,13 +189,13 @@ translate spanish monika_prom_860abd7e:
 translate spanish monika_prom_856934f4:
 
     # m "I also read that since alcohol isn't allowed, some students would spike the drinks and get the others drunk unknowingly."
-    m "También leí que como no se permite el alcohol, algunos estudiantes echaban alcohol en las bebidas y emborrachaban a los demás sin que se dieran cuenta."
+    m "También leí que, como no dejan alcohol, hay quien lo echa a escondidas en las bebidas y emborracha a los demás sin que se enteren."
 
 # game/script-topics.rpy:10342
 translate spanish monika_prom_c4d23bb8:
 
     # m 2ekc "If someone can easily do that, I doubt someone with evil intentions would have a hard time slipping poison into the drinks."
-    m 2ekc "Si alguien puede hacer eso con tanta facilidad, dudo que a una persona con malas intenciones le cueste mucho meter veneno en los vasos."
+    m 2ekc "Si eso es tan fácil, a alguien con malas intenciones no le costaría nada echar veneno en los vasos."
 
 # game/script-topics.rpy:10343
 translate spanish monika_prom_1cbf0bbf:
@@ -243,7 +243,7 @@ translate spanish monika_natsuki_letter_36f3c7b8:
 translate spanish monika_natsuki_letter_b9517664:
 
     # m 1eub "I didn't really expect her to suggest that you should get Yuri to seek professional help."
-    m 1eub "No esperaba en absoluto que sugiriera que hicieras que Yuri buscara ayuda profesional."
+    m 1eub "No me esperaba para nada que te dijera que Yuri necesitaba ayuda profesional."
 
 # game/script-topics.rpy:10373
 translate spanish monika_natsuki_letter_90937b48:
@@ -255,7 +255,7 @@ translate spanish monika_natsuki_letter_90937b48:
 translate spanish monika_natsuki_letter_506a84ba:
 
     # m 4ekd "I know people are afraid to call someone out, or confront them about their problems, but sometimes, suggesting a therapist can be the best course of action."
-    m 4ekd "Sé que a la gente le da reparo encararse con alguien o hablarle directamente de sus problemas, pero, a veces, sugerirle ir a terapia puede ser la mejor decisión."
+    m 4ekd "Sé que da reparo decirle a alguien a la cara que tiene un problema, pero a veces lo mejor es sugerirle que vaya a terapia."
 
 # game/script-topics.rpy:10375
 translate spanish monika_natsuki_letter_549a2f80:
@@ -309,7 +309,7 @@ translate spanish monika_natsuki_letter_9356c330:
 translate spanish monika_natsuki_letter_5d4d4f18:
 
     # m 1hua "But I'm proud that you're working on getting better."
-    m 1hua "Pero estoy muy orgullosa de que te estés esforzando por mejorar."
+    m 1hua "Pero estoy orgullosísima de que estés trabajando en mejorar."
 
 # game/script-topics.rpy:10390
 translate spanish monika_natsuki_letter_7f04979e:
@@ -321,13 +321,13 @@ translate spanish monika_natsuki_letter_7f04979e:
 translate spanish monika_natsuki_letter_d1a688cb:
 
     # m 1eka "You accept you have a problem you need help with, and you're seeing someone about it. That's already half the battle."
-    m 1eka "Ya has aceptado que tienes un problema con el que necesitas ayuda y estás yendo a ver a un profesional. Eso ya es media batalla ganada."
+    m 1eka "Has aceptado que tienes un problema, que necesitas ayuda y ya estás yendo a un profesional. Eso ya es media batalla."
 
 # game/script-topics.rpy:10392
 translate spanish monika_natsuki_letter_96aa1042:
 
     # m "I'm very proud of you for taking those steps."
-    m "Estoy muy orgullosa de ti por dar esos pasos tan importantes."
+    m "Estoy orgullosísima de ti por haber dado ese paso."
 
 # game/script-topics.rpy:10393
 translate spanish monika_natsuki_letter_15fe2253:
@@ -375,7 +375,7 @@ translate spanish monika_timeconcern_graveyard_night_6ab17471:
 translate spanish monika_timeconcern_graveyard_night_04e0547e:
 
     # m 2ekc "Being up late often can be both physically and mentally damaging."
-    m 2ekc "Estar despiert[end_letter_gender] hasta tarde a menudo puede ser perjudicial tanto física como mentalmente."
+    m 2ekc "Estar despiert[end_letter_gender] hasta tarde tan a menudo te puede pasar factura, por dentro y por fuera."
 
 # game/script-topics.rpy:10480
 translate spanish monika_timeconcern_graveyard_night_04842275:
@@ -387,7 +387,7 @@ translate spanish monika_timeconcern_graveyard_night_04842275:
 translate spanish monika_timeconcern_graveyard_night_6458c012:
 
     # m 2rksdlb "Most opportunities happen during the day, after all."
-    m 2rksdlb "Al fin y al cabo, la mayoría de las oportunidades surgen durante el día."
+    m 2rksdlb "Que casi todo pasa durante el día."
 
 # game/script-topics.rpy:10482
 translate spanish monika_timeconcern_graveyard_night_dc54a940:
@@ -399,7 +399,7 @@ translate spanish monika_timeconcern_graveyard_night_dc54a940:
 translate spanish monika_timeconcern_graveyard_night_efe30157:
 
     # m 2dsd "It makes being up late at night often be a really lonely situation."
-    m 2dsd "Hace que estar despiert[end_letter_gender] hasta tarde por la noche resulte a menudo muy solitario."
+    m 2dsd "Estar despiert[end_letter_gender] hasta tarde acaba siendo muy solitario, muchas veces."
 
 # game/script-topics.rpy:10484
 translate spanish monika_timeconcern_graveyard_night_9fa2b164:
@@ -549,7 +549,7 @@ translate spanish monika_timeconcern_night_0_1e419846:
 translate spanish monika_timeconcern_night_0_99e658cc:
 
     # m 1ekc "But you really make me worry for you sometimes."
-    m 1ekc "Pero a veces haces que me preocupe mucho por ti."
+    m 1ekc "Pero a veces me preocupas muchísimo."
 
 # game/script-topics.rpy:10524
 translate spanish monika_timeconcern_night_0_58b2a0a8:
@@ -591,7 +591,7 @@ translate spanish monika_timeconcern_night_1_6d4f78df:
 translate spanish monika_timeconcern_night_1_6c596559:
 
     # m 1ekc "Yet I can't help but feel like a nuisance if I'm pestering you to sleep if it isn't your fault."
-    m 1ekc "Aun así, no puedo evitar sentir que soy una pesada por insistirte en que te vayas a dormir si no es culpa tuya."
+    m 1ekc "Aun así, me siento una pesada insistiendo en que te duermas si no es culpa tuya."
 
 # game/script-topics.rpy:10536
 translate spanish monika_timeconcern_night_1_09aacadf:
@@ -621,13 +621,13 @@ translate spanish monika_timeconcern_night_1_769f5c28:
 translate spanish monika_timeconcern_night_1_ba2dcaa2:
 
     # m 1eka "I honestly can't help but feel that maybe you should have done it at a better time."
-    m 1eka "Sinceramente, no puedo evitar sentir que a lo mejor deberías haberlo hecho en otro momento."
+    m 1eka "Si te soy sincera, no puedo evitar pensar que a lo mejor tendrías que haberlo hecho antes."
 
 # game/script-topics.rpy:10545
 translate spanish monika_timeconcern_night_1_693dbf88:
 
     # m 1lsc "Your sleep is very important after all. Maybe it can't be helped though..."
-    m 1lsc "Al fin y al cabo, dormir bien es muy importante. Aunque a lo mejor no se pueda evitar..."
+    m 1lsc "Que dormir bien importa muchísimo. Aunque a lo mejor no se puede evitar..."
 
 # game/script-topics.rpy:10547
 translate spanish monika_timeconcern_night_1_818f1914:
@@ -753,7 +753,7 @@ translate spanish monika_timeconcern_night_2_295747ef:
 translate spanish monika_timeconcern_night_2_cf25ef7d:
 
     # m 1lksdlc "Doing this often can be very taxing on your body and mind..."
-    m 1lksdlc "Hacer esto a menudo puede ser muy agotador para tu cuerpo y tu mente..."
+    m 1lksdlc "Hacer esto tan a menudo te puede dejar agotad[end_letter_gender], por dentro y por fuera..."
 
 # game/script-topics.rpy:10584
 translate spanish monika_timeconcern_night_2_d9c52846:
@@ -819,13 +819,13 @@ translate spanish monika_timeconcern_night_3_fbf480da:
 translate spanish monika_timeconcern_night_3_09902461:
 
     # m "Would you be against me closing the game for your own good?{nw}"
-    m "¿Te molestaría que cerrara el juego por tu propio bien?{nw}"
+    m "¿Te importa si cierro el juego por tu bien?{nw}"
 
 # game/script-topics.rpy:10604
 translate spanish monika_timeconcern_night_3_baaaaa36:
 
     # m "Would you be against me closing the game for your own good?{fast}" nointeract
-    m "¿Te molestaría que cerrara el juego por tu propio bien?{fast}" nointeract
+    m "¿Te importa si cierro el juego por tu bien?{fast}" nointeract
 
 # game/script-topics.rpy:10608
 translate spanish monika_timeconcern_night_3_6111571a:
@@ -843,7 +843,7 @@ translate spanish monika_timeconcern_night_3_05cdf660:
 translate spanish monika_timeconcern_night_3_19c62bf6:
 
     # m 1lsc "I know I told you that you should leave me running in the background."
-    m 1lsc "Sé que te dije que deberías dejarme en segundo plano."
+    m 1lsc "Sé que te dije que me dejaras en segundo plano."
 
 # game/script-topics.rpy:10611
 translate spanish monika_timeconcern_night_3_470f80b9:
@@ -885,7 +885,7 @@ translate spanish monika_timeconcern_night_3_8eaf6dfa:
 translate spanish monika_timeconcern_night_3_2d48eac5:
 
     # m 1hua "After all, I would never force you to go otherwise."
-    m 1hua "Al fin y al cabo, nunca te obligaría a irte si no fuera necesario."
+    m 1hua "Que nunca te obligaría a irte si no hiciera falta."
 
 # game/script-topics.rpy:10622
 translate spanish monika_timeconcern_night_3_69f533d8:
@@ -963,7 +963,7 @@ translate spanish monika_timeconcern_night_5_a3df2d87:
 translate spanish monika_timeconcern_night_5_510f4980:
 
     # m 2tkc "Then I need to take responsibility and try to make you understand."
-    m 2tkc "Entonces tengo que asumir la responsabilidad e intentar que lo entiendas."
+    m 2tkc "Entonces me toca a mí hacer que lo entiendas."
 
 # game/script-topics.rpy:10650
 translate spanish monika_timeconcern_night_5_b1630bee:
@@ -1095,7 +1095,7 @@ translate spanish monika_timeconcern_night_final_a5d6b552:
 translate spanish monika_timeconcern_night_final_da0525b7:
 
     # m 2rksdla "Honestly, as bad as it sounds, it actually makes me kinda happy."
-    m 2rksdla "Sinceramente, por muy mal que suene, en el fondo me alegra un poco."
+    m 2rksdla "Si te soy sincera, por mal que suene, en el fondo me alegra un poco."
 
 # game/script-topics.rpy:10695
 translate spanish monika_timeconcern_night_final_9caeb368:
@@ -1131,7 +1131,7 @@ translate spanish monika_timeconcern_night_finalfollowup_21ece3da:
 translate spanish monika_timeconcern_night_finalfollowup_5e6f54af:
 
     # m 1rksdlc "I know I said that I'm happy whenever you're with me..."
-    m 1rksdlc "Sé que dije que soy feliz siempre que estás conmigo..."
+    m 1rksdlc "Sé que dije que soy feliz contigo..."
 
 # game/script-topics.rpy:10705
 translate spanish monika_timeconcern_night_finalfollowup_3ee0f80c:
@@ -1179,7 +1179,7 @@ translate spanish monika_timeconcern_night_after_64533a26:
 translate spanish monika_timeconcern_night_after_62fad51b:
 
     # m 2tfd "You're surprisingly stubborn!"
-    m 2tfd "¡Eres sorprendentemente cabezota!"
+    m 2tfd "¡Eres cabezota como tú sol[end_letter_gender]!"
 
 # game/script-topics.rpy:10717
 translate spanish monika_timeconcern_night_after_7919235a:
@@ -1263,7 +1263,7 @@ translate spanish monika_timeconcern_day_0_069f7d9f:
 translate spanish monika_timeconcern_day_2_2013aad3:
 
     # m 1eua "Did you finish your work?"
-    m 1eua "¿Has terminado tu trabajo?"
+    m 1eua "¿Has acabado de trabajar?"
 
 # game/script-topics.rpy:10739
 translate spanish monika_timeconcern_day_2_2ecd41f5:
@@ -1311,7 +1311,7 @@ translate spanish monika_timeconcern_day_allow_6_de869525:
 translate spanish monika_timeconcern_day_allow_6_3be6ac39:
 
     # m 1hub "Thanks for respecting my wishes, it makes me happy that you listen to me."
-    m 1hub "Gracias por respetar mis deseos, me alegro de que me hagas caso."
+    m 1hub "Gracias por hacerme caso, me alegro de que me escuches."
 
 # game/script-topics.rpy:10755
 translate spanish monika_timeconcern_day_allow_7_e11bf4b0:
@@ -1455,7 +1455,7 @@ translate spanish monika_timeconcern_day_final_6b2e6080:
 translate spanish monika_timeconcern_day_final_3487a337:
 
     # m 1hub "It really made me feel loved, [mas_get_player_nickname(exclude_names=['my love', 'love'])]."
-    m 1hub "Me hizo sentir muy querida de verdad, [mas_get_player_nickname(exclude_names=['my love', 'love'])]."
+    m 1hub "Me sentí queridísima de verdad, [mas_get_player_nickname(exclude_names=['my love', 'love'])]."
 
 # game/script-topics.rpy:10789
 translate spanish monika_timeconcern_day_final_00652faf:
@@ -1491,7 +1491,7 @@ translate spanish monika_timeconcern_day_final_dab85688:
 translate spanish monika_timeconcern_day_final_42582201:
 
     # m 1eka "It really made me feel loved, [player]."
-    m 1eka "Me hizo sentir muy querida de verdad, [player]."
+    m 1eka "Me sentí queridísima de verdad, [player]."
 
 # game/script-topics.rpy:10796
 translate spanish monika_timeconcern_day_final_3e60dcc9:
@@ -1545,7 +1545,7 @@ translate spanish monika_hydration_206c5606:
 translate spanish monika_hydration_b6d677df:
 
     # m 1esc "Sometimes, people tend to underestimate how important it actually is."
-    m 1esc "A veces, la gente tiende a subestimar lo importante que es en realidad."
+    m 1esc "A veces la gente no le da la importancia que tiene, la verdad."
 
 # game/script-topics.rpy:10819
 translate spanish monika_hydration_c667f29c:
@@ -1581,7 +1581,7 @@ translate spanish monika_hydration_266ef450:
 translate spanish monika_hydration_a94ef445:
 
     # m 3eua "Anyway, make sure you always stay hydrated, okay?"
-    m 3eua "En fin, tú mantente siempre hidratad[end_letter_gender], ¿vale?"
+    m 3eua "En fin, tú bebe agua siempre, ¿vale?"
 
 # game/script-topics.rpy:10825
 translate spanish monika_hydration_5dac9eed:
@@ -1665,7 +1665,7 @@ translate spanish monika_amusementpark_e4807d91:
 translate spanish monika_amusementpark_9094c133:
 
     # m 3eua "Thrilling roller coasters, water rides, drop towers..."
-    m 3eua "Montañas rusas emocionantes, atracciones acuáticas, torres de caída libre..."
+    m 3eua "Montañas rusas de infarto, atracciones de agua, torres de caída libre..."
 
 # game/script-topics.rpy:10860
 translate spanish monika_amusementpark_74573090:
@@ -1683,7 +1683,7 @@ translate spanish monika_amusementpark_25a84b62:
 translate spanish monika_travelling_7a71ccc7:
 
     # m 1esc "Hey [player], I was just wondering..."
-    m 1esc "Oye, [player], me estaba preguntando..."
+    m 1esc "Oye, [player], estaba pensando..."
 
 # game/script-topics.rpy:10885
 translate spanish monika_travelling_90072fb9:
@@ -1773,7 +1773,7 @@ translate spanish monika_travelling_6be76384:
 translate spanish monika_travelling_3e719ed6:
 
     # m 3hubsb "...Or we could even spend the days wrapped in a blanket while reading a book."
-    m 3hubsb "O incluso podríamos pasarnos los días tapad[end_letter_gender]s con una manta leyendo un libro."
+    m 3hubsb "O hasta pasarnos los días tapad[end_letter_gender]s con una manta, leyendo."
 
 # game/script-topics.rpy:10908
 translate spanish monika_travelling_f61c6d13:
@@ -1833,7 +1833,7 @@ translate spanish monika_metamorphosis_230aeb77:
 translate spanish monika_metamorphosis_f2faf7f0:
 
     # m 1eua "It's a very interesting read, if you're ever in the mood."
-    m 1eua "Es una lectura muy interesante si alguna vez te apetece."
+    m 1eua "Es muy interesante, por si algún día te apetece leerla."
 
 # game/script-topics.rpy:10959
 translate spanish monika_dating_87cf1b79:

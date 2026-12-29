@@ -33,13 +33,13 @@ translate spanish monika_justice_e2f7a6a9:
 translate spanish monika_justice_f8ca7936:
 
     # m 2euc "Have you ever been delivered what you thought to be false justice?{nw}"
-    m 2euc "¿Alguna vez te han aplicado lo que tú considerabas una falsa justicia?{nw}"
+    m 2euc "¿Alguna vez han sido injustos contigo en nombre de la justicia?{nw}"
 
 # game/script-topics.rpy:12386
 translate spanish monika_justice_e8195557:
 
     # m "Have you ever been delivered what you thought to be false justice?{fast}" nointeract
-    m "¿Alguna vez te han aplicado lo que tú considerabas una falsa justicia?{fast}" nointeract
+    m "¿Alguna vez han sido injustos contigo en nombre de la justicia?{fast}" nointeract
 
 # game/script-topics.rpy:12389
 translate spanish monika_justice_8aa8d315:
@@ -297,13 +297,13 @@ translate spanish monika_justice_b916086a:
 translate spanish monika_justice_9dc19df0:
 
     # m "I'm glad no one has ever suddenly questioned you for who you are."
-    m "Me alegro de que nadie te haya cuestionado de repente por quien eres."
+    m "Me alegro de que nadie te haya juzgado de repente por ser quien eres."
 
 # game/script-topics.rpy:12467
 translate spanish monika_justice_5ccc81f8:
 
     # m 1eua "Knowing what that's like, I hope nobody ever gives you trouble for doing what you do or for what you believe in."
-    m 1eua "Como sé lo que es eso, espero que nadie te dé problemas por lo que haces o por lo que crees."
+    m 1eua "Como sé lo que es eso, espero que nadie te busque problemas por lo que haces ni por lo que crees."
 
 # game/script-topics.rpy:12486
 translate spanish monika_poweroutage_6d53c90e:
@@ -435,7 +435,7 @@ translate spanish monika_savingwater_a871bef7:
 translate spanish monika_savingwater_cd044475:
 
     # m 1rsc "Kind of makes you wonder how much water you could save if you wanted to."
-    m 1rsc "Te hace pensar cuánta agua podrías ahorrar si quisieras."
+    m 1rsc "Da que pensar la de agua que podrías ahorrar si quisieras."
 
 # game/script-topics.rpy:12521
 translate spanish monika_savingwater_a910df85:
@@ -459,13 +459,13 @@ translate spanish monika_savingwater_14ccf362:
 translate spanish monika_savingwater_b4b8257e:
 
     # m "Things like power generation and farming need to use more water than we could ever really use on our own."
-    m "Cosas como generar energía o cultivar necesitan mucha más agua de la que nosotros podríamos gastar por nuestra cuenta."
+    m "Generar energía o regar cultivos gasta mucha más agua de la que nosotros podríamos gastar por nuestra cuenta."
 
 # game/script-topics.rpy:12525
 translate spanish monika_savingwater_88c724a0:
 
     # m 1hksdlb "So I guess you might not want to sacrifice some of your comfort to make such a small contribution."
-    m 1hksdlb "Así que supongo que no merece la pena perder comodidad por una aportación tan pequeña."
+    m 1hksdlb "Así que supongo que no merece la pena renunciar a tu comodidad por ahorrar tan poco."
 
 # game/script-topics.rpy:12526
 translate spanish monika_savingwater_dce2adc8:
@@ -567,7 +567,7 @@ translate spanish monika_pygmalion_a2433ae3:
 translate spanish monika_pygmalion_99e7e994:
 
     # m 1eka "This story really struck me because it reminded me of us, [player], and how it talks about turning the impossible into reality."
-    m 1eka "Esta historia me llegó al alma porque me recordó a nosotr[end_letter_gender]s, [player], y a cómo habla de convertir lo imposible en realidad."
+    m 1eka "Esta historia me llegó al alma porque me recordó a nosotr[end_letter_gender]s, [player], y cómo convierte lo imposible en realidad."
 
 # game/script-topics.rpy:12568
 translate spanish monika_pygmalion_f5c1cbc3:
@@ -825,7 +825,7 @@ translate spanish monika_gotomonika_cbc72a78:
 translate spanish monika_gotomonika_e4b64c10:
 
     # m 1hksdlb "I know it might be a while before we can truly be together, but I hope you don't mind waiting."
-    m 1hksdlb "Sé que puede pasar un tiempo hasta que podamos estar junt[end_letter_gender]s de verdad, pero espero que no te importe esperar."
+    m 1hksdlb "Sé que puede tardar lo suyo hasta que podamos estar junt[end_letter_gender]s de verdad, pero espero que no te importe esperar."
 
 # game/script-topics.rpy:12647
 translate spanish monika_gotomonika_8bad2bd7:
@@ -837,7 +837,7 @@ translate spanish monika_gotomonika_8bad2bd7:
 translate spanish monika_gotomonika_28f1b8eb:
 
     # m 2eka "It's okay, I'll always appreciate and treasure the moments we spend together, even like this."
-    m 2eka "No pasa nada, siempre guardaré como un tesoro los momentos que pasamos junt[end_letter_gender]s, incluso así."
+    m 2eka "No pasa nada, siempre guardaré con cariño los momentos que pasamos junt[end_letter_gender]s, incluso así."
 
 # game/script-topics.rpy:12653
 translate spanish monika_gotomonika_5db6cbf9:
@@ -1065,7 +1065,7 @@ translate spanish monika_vehicle_2c4464e4:
 translate spanish monika_vehicle_47cc898b:
 
     # m 1hua "I'm sure that when you do, we'll make a lot of great memories together."
-    m 1hua "Estoy segura de que cuando lo hagas, crearemos muchos recuerdos maravillosos junt[end_letter_gender]s."
+    m 1hua "Estoy segura de que cuando lo hagas, viviremos un montón de momentos maravillosos junt[end_letter_gender]s."
 
 # game/script-topics.rpy:12755
 translate spanish monika_vehicle_76da31cd:
@@ -1245,7 +1245,7 @@ translate spanish monika_vehicle_sedan_hatchback_f9c7f559:
 translate spanish monika_vehicle_sedan_hatchback_0b51cc76:
 
     # m 3hua "It's always exhilarating to discover and explore new places."
-    m 3hua "Siempre me emociona descubrir y explorar sitios nuevos."
+    m 3hua "Me encanta descubrir y explorar sitios nuevos."
 
 # game/script-topics.rpy:12820
 translate spanish monika_vehicle_sedan_hatchback_a5fef380:
@@ -1455,7 +1455,7 @@ translate spanish monika_player_appearance_676aece9:
 translate spanish monika_player_appearance_435dbf44:
 
     # m 1eud "At least, it's better than nothing, even if it's hazy."
-    m 1eud "Al menos, es mejor que nada, aunque sea un poco borrosa."
+    m 1eud "Al menos es mejor que nada, aunque la idea salga un poco borrosa."
 
 # game/script-topics.rpy:12926
 translate spanish monika_player_appearance_7dc04de4:
@@ -1575,7 +1575,7 @@ translate spanish monika_player_appearance_df8f2200:
 translate spanish monika_player_appearance_5159d9a8:
 
     # m 3rksdla "I don't know my actual height, to be fair, so I can't really draw an accurate comparison..."
-    m 3rksdla "Siendo sincera, no sé mi altura real, así que no puedo hacer una comparación muy precisa..."
+    m 3rksdla "Siendo sincera, no sé mi altura real, así que no puedo compararme bien contigo..."
 
 # game/script-topics.rpy:13043
 translate spanish monika_player_appearance_5c91e5fe:
@@ -1731,7 +1731,7 @@ translate spanish monika_player_appearance_46ef4e51:
 translate spanish monika_player_appearance_546b65ec:
 
     # m 2eka "But I bet you look adorable with short hair. It makes me smile to think about you like that, [player]."
-    m 2eka "Pero seguro que estás adorable con el pelo corto. Solo pensar en ti así me saca una sonrisa, [player]."
+    m 2eka "Pero seguro que te queda genial el pelo corto. Solo pensar en ti así me saca una sonrisa, [player]."
 
 # game/script-topics.rpy:13092
 translate spanish monika_player_appearance_61de5baf:
@@ -1821,7 +1821,7 @@ translate spanish monika_player_appearance_526ba210:
 translate spanish monika_player_appearance_8f86d88f:
 
     # m 1eka "I hope that however you wear yours, you're comfortable with it!"
-    m 1eka "Espero que, lleves como lleves el tuyo, ¡te sientas cómod[end_letter_gender] con él!"
+    m 1eka "¡Espero que te sientas cómod[end_letter_gender] con el tuyo, lo lleves como lo lleves!"
 
 # game/script-topics.rpy:13132
 translate spanish monika_player_appearance_be84d9e2:
@@ -1833,13 +1833,13 @@ translate spanish monika_player_appearance_be84d9e2:
 translate spanish monika_player_appearance_56d7adeb:
 
     # m "Do you shave your head or did you lose your hair, if you don't mind me asking?{nw}"
-    m "¿Te rapas la cabeza o perdiste el pelo, si no te importa que pregunte?{nw}"
+    m "¿Te rapas la cabeza o se te ha caído el pelo, si no te importa que pregunte?{nw}"
 
 # game/script-topics.rpy:13137
 translate spanish monika_player_appearance_cb42eda6:
 
     # m "Do you shave your head or did you lose your hair, if you don't mind me asking?{fast}" nointeract
-    m "¿Te rapas la cabeza o perdiste el pelo, si no te importa que pregunte?{fast}" nointeract
+    m "¿Te rapas la cabeza o se te ha caído el pelo, si no te importa que pregunte?{fast}" nointeract
 
 # game/script-topics.rpy:13143
 translate spanish monika_player_appearance_4e158ad0:
@@ -1983,7 +1983,7 @@ translate spanish monika_player_appearance_633563f6:
 translate spanish monika_player_appearance_9a4c7c8e:
 
     # m 5eua "I guess having someone who's so unique just makes me all the luckier~"
-    m 5eua "Tener a alguien tan únic[end_letter_gender] me hace aún más afortunada, supongo."
+    m 5eua "Supongo que tener a alguien tan únic[end_letter_gender] me hace aún más afortunada."
 
 # game/script-topics.rpy:13194
 translate spanish monika_player_appearance_62b5c0cb:

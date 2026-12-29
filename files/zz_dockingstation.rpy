@@ -9,7 +9,7 @@ translate spanish mas_dockstat_ready_to_go_71510bb3:
 translate spanish mas_dockstat_first_time_goers_a2d4a9c4:
 
     # m 3eua "I'm now in the file 'monika' in your characters folder."
-    m 3eua "Ahora estoy en el archivo 'monika' en tu carpeta 'characters'."
+    m 3eua "Ahora estoy en el archivo 'monika', dentro de la carpeta 'characters'."
 
 # game/zz_dockingstation.rpy:2137
 translate spanish mas_dockstat_first_time_goers_f4796900:

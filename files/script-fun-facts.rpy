@@ -33,7 +33,7 @@ translate spanish monika_fun_facts_open_2c2ba7ef:
 translate spanish monika_fun_facts_open_95d3cd39:
 
     # m 3hua "That last one was pretty interesting after all!"
-    m 3hua "¡Al final el último ha sido bastante interesante!"
+    m 3hua "¡Al final el último ha estado muy bien!"
 
 # game/script-fun-facts.rpy:61
 translate spanish monika_fun_facts_open_ed9de592:
@@ -51,7 +51,7 @@ translate spanish monika_fun_facts_open_2b425f83:
 translate spanish mas_fun_facts_end_1aefd06b:
 
     # m 3hub "I hope you enjoyed another session of 'Learning with Monika!'"
-    m 3hub "Espero que te haya gustado otra sesión de '¡Aprendiendo con Monika!'"
+    m 3hub "Ojalá te haya gustado otra sesión de '¡Aprendiendo con Monika!'"
 
 # game/script-fun-facts.rpy:84
 translate spanish mas_bad_facts_end_6372fe94:
@@ -93,7 +93,7 @@ translate spanish mas_fun_fact_librocubiculartist_a17c1253:
 translate spanish mas_fun_fact_librocubiculartist_8937dc27:
 
     # m 3euc "You'd probably have to explain what it means, but that kind of defeats the point of using the word."
-    m 3euc "Seguramente tendrías que explicarla, y eso le quita un poco la gracia a usarla."
+    m 3euc "Seguro que tendrías que explicarla, y eso le quita un poco la gracia a usarla."
 
 # game/script-fun-facts.rpy:106
 translate spanish mas_fun_fact_librocubiculartist_25dddae0:
@@ -153,13 +153,13 @@ translate spanish mas_fun_fact_menu_currency_09a6d614:
 translate spanish mas_fun_fact_love_you_05c00182:
 
     # m 1dkc "Hmm, I'm not sure if I should tell you {i}this{/i} fact."
-    m 1dkc "Mmm, no sé si debería contarte este."
+    m 1dkc "Mmm, no sé si contarte este."
 
 # game/script-fun-facts.rpy:144
 translate spanish mas_fun_fact_love_you_971fd7d2:
 
     # m 1ekc "It's not for the faint of heart after all."
-    m 1ekc "Al fin y al cabo, no es apto para cardíacos."
+    m 1ekc "Es que no es apto para cardíacos."
 
 # game/script-fun-facts.rpy:145
 translate spanish mas_fun_fact_love_you_3076ca25:
@@ -195,7 +195,7 @@ translate spanish mas_fun_fact_love_you_0e7f0faa:
 translate spanish mas_fun_fact_morpheus_cfcdcbbf:
 
     # m 3wub "Oh! A language based fact. I always like these."
-    m 3wub "¡Ah! Un dato sobre idiomas. Siempre me gustan estos."
+    m 3wub "¡Ah! Un dato de idiomas. Estos me encantan."
 
 # game/script-fun-facts.rpy:165
 translate spanish mas_fun_fact_morpheus_763d23c8:
@@ -603,7 +603,7 @@ translate spanish mas_fun_fact_strength_9e9e2b4d:
 translate spanish mas_fun_fact_reindeer_eyes_8a6d8171:
 
     # m 3eua "Ready for this one?"
-    m 3eua "¿List[end_letter_gender] para este?"
+    m 3eua "¿Te cuento este?"
 
 # game/script-fun-facts.rpy:358
 translate spanish mas_fun_fact_reindeer_eyes_d917b5ab:
@@ -747,7 +747,7 @@ translate spanish mas_fun_fact_pens_d729f4c0:
 translate spanish mas_fun_fact_pens_523bd9ea:
 
     # m 3eud "They were the primary writing tool for a very long time, starting as early at the 6th century."
-    m 3eud "Fueron la herramienta de escritura principal durante mucho tiempo, desde al menos el siglo VI."
+    m 3eud "Fueron lo principal para escribir durante mucho tiempo, desde al menos el siglo VI."
 
 # game/script-fun-facts.rpy:410
 translate spanish mas_fun_fact_pens_983d1bad:
@@ -849,7 +849,7 @@ translate spanish mas_fun_fact_binky_5981bbe6:
 translate spanish mas_fun_fact_binky_7f0e9c3b:
 
     # m 1rksdla "Well, although you make me so happy that I can't help but be filled with energy."
-    m 1rksdla "Bueno, contigo también soy tan feliz que me lleno de energía."
+    m 1rksdla "Bueno, estar contigo también me llena de energía de lo feliz que me hace."
 
 # game/script-fun-facts.rpy:455
 translate spanish mas_fun_fact_binky_fc483830:
@@ -915,7 +915,7 @@ translate spanish mas_fun_fact_windows_games_2e3bdf0e:
 translate spanish mas_fun_fact_mental_word_processing_39b986f6:
 
     # m 1hua "Ready for an interesting one, [player]?"
-    m 1hua "¿List[end_letter_gender] para uno interesante, [player]?"
+    m 1hua "¿Te cuento uno interesante, [player]?"
 
 # game/script-fun-facts.rpy:494
 translate spanish mas_fun_fact_mental_word_processing_16a9de03:
@@ -1011,7 +1011,7 @@ translate spanish mas_fun_fact_low_rates_99687c5e:
 translate spanish mas_fun_fact_low_rates_128d433c:
 
     # m 3eub "Life expectancy, average income, and standards of living is the highest for most of the global population too!"
-    m 3eub "¡Y la esperanza de vida, los ingresos medios y el nivel de vida de la mayoría de la gente también están en lo más alto!"
+    m 3eub "¡Y la esperanza de vida, los ingresos medios y el nivel de vida de la mayoría de la gente también son los más altos que ha habido!"
 
 # game/script-fun-facts.rpy:538
 translate spanish mas_fun_fact_low_rates_9e722f66:
@@ -1365,7 +1365,7 @@ translate spanish mas_fun_fact_antarctica_brain_78e9ca85:
 translate spanish mas_fun_fact_antarctica_brain_f5101612:
 
     # m 1eud "I think this serves as a cautionary tale for us, [player]."
-    m 1eud "Creo que esto nos sirve de advertencia, [player]."
+    m 1eud "Creo que esto nos vale como aviso, [player]."
 
 # game/script-fun-facts.rpy:741
 translate spanish mas_fun_fact_antarctica_brain_caf38dbb:
@@ -1377,7 +1377,7 @@ translate spanish mas_fun_fact_antarctica_brain_caf38dbb:
 translate spanish mas_fun_fact_antarctica_brain_9b0c0bd2:
 
     # m 3eka "I love being with you [player], and I hope we can keep talking like this long into the future. {w=0.2}[dlg_line]"
-    m 3eka "Me encanta estar contigo, [player], y espero que podamos seguir hablando así durante mucho tiempo. {w=0.2}[dlg_line]"
+    m 3eka "Me encanta estar contigo, [player], y espero que sigamos hablando así mucho tiempo más. {w=0.2}[dlg_line]"
 
 # game/script-fun-facts.rpy:755
 translate spanish mas_fun_fact_cloud_weight_4041bf98:
@@ -1401,7 +1401,7 @@ translate spanish mas_fun_fact_cloud_weight_aa6cc91e:
 translate spanish mas_fun_fact_cloud_weight_7d9d88c1:
 
     # extend 1eua "It's hard to imagine that something so heavy can just float in the air like that."
-    extend 1eua "Es difícil imaginar que algo tan pesado pueda flotar en el aire sin más."
+    extend 1eua "Cuesta imaginar que algo tan pesado pueda flotar en el aire sin más."
 
 # game/script-fun-facts.rpy:759
 translate spanish mas_fun_fact_cloud_weight_0fd4ffd3:
@@ -1419,13 +1419,13 @@ translate spanish mas_fun_fact_cloud_weight_7e1d025d:
 translate spanish mas_fun_fact_coffee_origin_dbf7569a:
 
     # m 1eua "Oh, here's one that's particularly interesting to me..."
-    m 1eua "Ah, aquí hay uno que me resulta de lo más interesante..."
+    m 1eua "Ah, este me interesa un montón..."
 
 # game/script-fun-facts.rpy:776
 translate spanish mas_fun_fact_coffee_origin_e8cdf042:
 
     # m 1eud "The last time I had a cup of coffee, I got a little curious about its origins..."
-    m 1eud "La última vez que tomé café, me dio por preguntarme de dónde viene..."
+    m 1eud "La última vez que me tomé un café, me dio por preguntarme de dónde viene..."
 
 # game/script-fun-facts.rpy:777
 translate spanish mas_fun_fact_coffee_origin_8b69e059:
@@ -1545,7 +1545,7 @@ translate spanish mas_fun_fact_synesthesia_e3b6a243:
 translate spanish mas_fun_fact_synesthesia_520901e3:
 
     # m 1eua "It says here that a common form of synesthesia is {i}grapheme–color synesthesia{/i},{w=0.1} which is where people 'experience' letters and numbers as colors."
-    m 1eua "Aquí pone que una forma común es la sinestesia grafema-color,{w=0.1} en la que la gente percibe letras y números como colores."
+    m 1eua "Aquí pone que una forma común es la sinestesia grafema-color,{w=0.1} en la que la gente ve letras y números como colores."
 
 # game/script-fun-facts.rpy:810
 translate spanish mas_fun_fact_synesthesia_bfecc514:
@@ -1587,7 +1587,7 @@ translate spanish mas_fun_fact_synesthesia_f5afe46e:
 translate spanish mas_fun_fact_synesthesia_8583ed5f:
 
     # m 1eua "Experiencing synesthesia sounds like it'd be pretty neat,{w=0.2} don't you think so [player]?"
-    m 1eua "Tiene que ser genial vivir la sinestesia,{w=0.2} ¿no crees, [player]?"
+    m 1eua "Tiene que ser genial tener sinestesia,{w=0.2} ¿no crees, [player]?"
 
 # game/script-fun-facts.rpy:831
 translate spanish mas_fun_fact_dream_faces_f6869bca:
@@ -1599,7 +1599,7 @@ translate spanish mas_fun_fact_dream_faces_f6869bca:
 translate spanish mas_fun_fact_dream_faces_babc9a78:
 
     # m 1eua "Supposedly, our minds don't invent new faces when we dream.{w=0.2} Every person you've met in your dreams is someone you've seen in real life at some point."
-    m 1eua "Dicen que la mente no se inventa caras al soñar.{w=0.2} Todas las personas que ves en sueños son gente que has visto alguna vez en la vida real."
+    m 1eua "Dicen que la mente no se inventa caras al soñar.{w=0.2} Toda la gente que ves en sueños la has visto alguna vez en la vida real."
 
 # game/script-fun-facts.rpy:833
 translate spanish mas_fun_fact_dream_faces_72acca38:
@@ -1647,7 +1647,7 @@ translate spanish mas_fun_fact_monochrome_dreams_e958e0b0:
 translate spanish mas_fun_fact_monochrome_dreams_161d841b:
 
     # m 3eud "...But I think that's kinda weird, because people still saw everything in color.{w=0.3} {nw}"
-    m 3eud "Pero creo que es un poco raro, porque la gente seguía viendo todo en color.{w=0.3} {nw}"
+    m 3eud "Pero a mí me suena raro, porque la gente seguía viendo todo en color.{w=0.3} {nw}"
 
 # game/script-fun-facts.rpy:855
 translate spanish mas_fun_fact_monochrome_dreams_2020e526:
@@ -1665,7 +1665,7 @@ translate spanish mas_fun_fact_monochrome_dreams_e5aa39a0:
 translate spanish mas_fun_fact_monochrome_dreams_c04ac450:
 
     # m 3eua "I think if there's a lesson to be learned here, it's that we should be very careful about the kind of media we consume, okay [player]?"
-    m 3eua "Si hay una lección en esto, es que hay que tener mucho cuidado con lo que consumimos, ¿vale, [player]?"
+    m 3eua "Si de esto se aprende algo, es que hay que tener mucho cuidado con lo que consumimos, ¿vale, [player]?"
 
 # game/script-fun-facts.rpy:872
 translate spanish mas_fun_fact_round_earth_a6309de3:
@@ -1689,7 +1689,7 @@ translate spanish mas_fun_fact_round_earth_b4861dcd:
 translate spanish mas_fun_fact_round_earth_17122ba3:
 
     # m 3hua "Right! Pretty much everyone agrees on that nowadays."
-    m 3hua "¡Exacto! Hoy en día casi todo el mundo está de acuerdo."
+    m 3hua "¡Exacto! Hoy ya casi nadie lo discute."
 
 # game/script-fun-facts.rpy:882
 translate spanish mas_fun_fact_round_earth_32f61b70:
@@ -1713,7 +1713,7 @@ translate spanish mas_fun_fact_round_earth_fc7a515c:
 translate spanish mas_fun_fact_round_earth_3dfd6c5a:
 
     # m 3esa "He knew that because different stars could be seen from different parts of the world, which wouldn't happen if the Earth was just a flat surface."
-    m 3esa "Lo dedujo porque se veían estrellas distintas desde distintas partes del mundo, cosa que no pasaría si la Tierra fuera una superficie plana sin más."
+    m 3esa "Lo dedujo porque desde cada parte del mundo se veían estrellas distintas, y eso no pasaría si la Tierra fuera una superficie plana sin más."
 
 # game/script-fun-facts.rpy:887
 translate spanish mas_fun_fact_round_earth_a5f772d4:
@@ -1767,13 +1767,13 @@ translate spanish mas_fun_fact_round_earth_fff48a31:
 translate spanish mas_fun_fact_round_earth_1b89d6b5:
 
     # m 3eua "And like we discussed before, it's also known that the sun isn't the center of the universe{nw}"
-    m 3eua "Y como comentamos antes, también se sabe que el Sol no es el centro del universo{nw}"
+    m 3eua "Y como comentamos antes, el Sol tampoco es el centro del universo{nw}"
 
 # game/script-fun-facts.rpy:900
 translate spanish mas_fun_fact_round_earth_d2907a59:
 
     # m 3eua "And now, it's even known that the sun isn't at the center of the universe{nw}"
-    m 3eua "Y ahora, incluso se sabe que el Sol no está en el centro del universo{nw}"
+    m 3eua "Y ahora ya sabemos incluso que el Sol no está en el centro del universo{nw}"
 
 # game/script-fun-facts.rpy:902
 translate spanish mas_fun_fact_round_earth_5b13c4b5:
@@ -1821,7 +1821,7 @@ translate spanish mas_fun_fact_maplesyrup_24183ad4:
 translate spanish mas_fun_fact_maplesyrup_394c3f47:
 
     # m 3eua "You can most easily tell the specific type of maple tree from the shape of the leaves..."
-    m 3eua "Por la forma de las hojas se distingue fácilmente cada tipo de arce..."
+    m 3eua "Por la forma de las hojas distingues cada tipo de arce sin problema..."
 
 # game/script-fun-facts.rpy:922
 translate spanish mas_fun_fact_maplesyrup_4e9c05e2:
@@ -1875,7 +1875,7 @@ translate spanish mas_fun_fact_maplesyrup_e0762ad7:
 translate spanish mas_fun_fact_maplesyrup_9c83407d:
 
     # m 3euu "Sounds like a fun thing we could try together, huh [player]?"
-    m 3euu "Tiene pinta de ser divertido de probar junt[end_letter_gender]s, ¿eh, [player]?"
+    m 3euu "Tiene pinta de que nos lo pasaríamos bien probándolo junt[end_letter_gender]s, ¿eh, [player]?"
 
 # game/script-fun-facts.rpy:934
 translate spanish mas_fun_fact_maplesyrup_defb5d0b:
@@ -1899,7 +1899,7 @@ translate spanish mas_fun_fact_maplesyrup_f534405d:
 translate spanish mas_fun_fact_maplesyrup_2c90dd7e:
 
     # m 1eua "Sure seems like that would be extremely sweet..."
-    m 1eua "Seguro que eso estaría dulcísimo..."
+    m 1eua "Seguro que eso sabe dulcísimo..."
 
 # game/script-fun-facts.rpy:940
 translate spanish mas_fun_fact_maplesyrup_43eed8b5:
@@ -1915,7 +1915,7 @@ translate spanish strings:
 
     # game/script-fun-facts.rpy:723
     old "But make sure you keep up with your "
-    new "Pero no pierdas el contacto con "
+    new "Pero sigue hablando también con "
 
     # game/script-fun-facts.rpy:726
     old "family and friends too, okay?"

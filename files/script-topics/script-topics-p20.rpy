@@ -21,7 +21,7 @@ translate spanish monika_sleigh_fde296c3:
 translate spanish monika_sleigh_6f20934e:
 
     # m 1rkbfb "I wouldn't be able to contain myself. My heart would burst!"
-    m 1rkbfb "No podría contenerme, ¡me estallaría el corazón!"
+    m 1rkbfb "¡No podría contenerme, me estallaría el corazón!"
 
 # game/script-topics.rpy:15094
 translate spanish monika_sleigh_51cd3203:
@@ -63,7 +63,7 @@ translate spanish monika_sleigh_b50903d4:
 translate spanish monika_sleigh_1e28e577:
 
     # m 5hubfa "An experience like that with you would be so breathtaking~"
-    m 5hubfa "Una experiencia así contigo sería para quedarse sin aliento."
+    m 5hubfa "Contigo sería de quedarme sin aliento."
 
 # game/script-topics.rpy:15125
 translate spanish monika_failure_7b6cbc0f:
@@ -87,7 +87,7 @@ translate spanish monika_failure_95d2407b:
 translate spanish monika_failure_3316c170:
 
     # m 2rksdla "But it's not actually a bad thing."
-    m 2rksdla "Pero en realidad no es algo malo."
+    m 2rksdla "Pero no tiene nada de malo."
 
 # game/script-topics.rpy:15129
 translate spanish monika_failure_999b40dc:
@@ -225,7 +225,7 @@ translate spanish monika_enjoyingspring_524e8065:
 translate spanish monika_enjoyingspring_d7bd6756:
 
     # m 3eua "Those ones in particular are mostly white with a slight tinge of pink."
-    m 3eua "Esos en concreto son sobre todo blancos con un ligero toque rosado."
+    m 3eua "Esos son casi blancos, con un ligero toque rosado."
 
 # game/script-topics.rpy:15163
 translate spanish monika_enjoyingspring_02103a89:
@@ -327,7 +327,7 @@ translate spanish monika_vr_64de4237:
 translate spanish monika_vr_804d1266:
 
     # m 3eua "It also has practical uses like training people in simulated environments as well as rehabilitation."
-    m 3eua "También tiene usos prácticos, como la formación en entornos simulados o incluso la rehabilitación."
+    m 3eua "También sirve para cosas prácticas, como entrenar a gente en entornos simulados o para rehabilitación."
 
 # game/script-topics.rpy:15203
 translate spanish monika_vr_070fde35:
@@ -483,7 +483,7 @@ translate spanish monika_life_skills_2436606d:
 translate spanish monika_life_skills_7452937b:
 
     # m 3euc "I've been reflecting on what I got out of high school."
-    m 3euc "He estado reflexionando sobre lo que aprendí en el instituto."
+    m 3euc "He estado dándole vueltas a lo que me dejó el instituto."
 
 # game/script-topics.rpy:15256
 translate spanish monika_life_skills_2474b3a2:
@@ -825,7 +825,7 @@ translate spanish monika_brave_new_world_5af00117:
 translate spanish monika_brave_new_world_cbb06e33:
 
     # m 3euc "For example, people destined for manual labor would be designed to have limited cognitive capabilities."
-    m 3euc "A quien estuviera destinado a trabajos manuales, por ejemplo, lo diseñarían con la capacidad mental justa."
+    m 3euc "A quien estuviera destinado a trabajos manuales, por ejemplo, le dejarían la capacidad mental limitada."
 
 # game/script-topics.rpy:15351
 translate spanish monika_brave_new_world_9ad4f863:
@@ -927,7 +927,7 @@ translate spanish monika_brave_new_world_c61f257d:
 translate spanish monika_brave_new_world_8847ab0d:
 
     # m 2rkc "Sometimes, I wish I could live happily in a world like that."
-    m 2rkc "A veces, desearía poder vivir feliz en un mundo así."
+    m 2rkc "A veces ojalá pudiera vivir feliz en un mundo así."
 
 # game/script-topics.rpy:15373
 translate spanish monika_brave_new_world_d41f4d40:
@@ -951,7 +951,7 @@ translate spanish monika_brave_new_world_0a3046b6:
 translate spanish monika_brave_new_world_c33ccbe0:
 
     # m 3esc "An unchallenging world, limited in humanity and emotion..."
-    m 3esc "Un mundo sin desafíos, limitado en humanidad y en emociones..."
+    m 3esc "Un mundo sin retos, sin humanidad ni emociones de verdad..."
 
 # game/script-topics.rpy:15381
 translate spanish monika_brave_new_world_b58e15b6:
@@ -987,7 +987,7 @@ translate spanish monika_catch22_d0462330:
 translate spanish monika_catch22_6c46e1bd:
 
     # m 3eud "It's a satirical novel by Joseph Heller that makes fun of military bureaucracy in the Pianosa airbase, located in Italy."
-    m 3eud "Es una novela satírica de Joseph Heller que se burla de la burocracia militar en la base aérea de Pianosa, situada en Italia."
+    m 3eud "Es una novela satírica de Joseph Heller que se burla de la burocracia militar en la base aérea de Pianosa, en Italia."
 
 # game/script-topics.rpy:15408
 translate spanish monika_catch22_497284f5:
@@ -1023,7 +1023,7 @@ translate spanish monika_catch22_7cbf043c:
 translate spanish monika_catch22_b2970fc1:
 
     # m 3euc "But the doctor wouldn't be able to fulfill the request...{w=0.5}{nw}"
-    m 3euc "Pero el médico no podría cumplir la petición... {w=0.5}{nw}"
+    m 3euc "Pero el médico no podría hacer lo que le pide... {w=0.5}{nw}"
 
 # game/script-topics.rpy:15414
 translate spanish monika_catch22_e3bc802c:
@@ -1239,7 +1239,7 @@ translate spanish monika_we_e794e37b:
 translate spanish monika_we_de6e8a03:
 
     # m 3eksdlc "Equally repulsed and intrigued by her advances, D-503 ultimately can't figure out what motivates I-330 to act so boldly."
-    m 3eksdlc "Dividido entre el rechazo y la curiosidad por sus insinuaciones, D-503 al final no consigue entender qué motiva a I-330 a actuar con tanto atrevimiento."
+    m 3eksdlc "Entre el rechazo y la curiosidad por sus insinuaciones, D-503 no entiende qué empuja a I-330 a actuar con tanto atrevimiento."
 
 # game/script-topics.rpy:15469
 translate spanish monika_we_08a018fa:
@@ -1275,7 +1275,7 @@ translate spanish monika_we_c83c81ca:
 translate spanish monika_we_78bbae45:
 
     # m 1eksdlc "Despite his acknowledgment of the deterioration of his relationship with O-90, as well as with his friend R-13, he is unable to stop loving I-330."
-    m 1eksdlc "Aunque ve que su relación con O-90 se está deteriorando, y también la que tiene con su amigo R-13, no puede dejar de amar a I-330."
+    m 1eksdlc "Aunque ve que lo suyo con O-90 se está yendo a pique, y también su amistad con R-13, no puede dejar de amar a I-330."
 
 # game/script-topics.rpy:15475
 translate spanish monika_we_865efca5:
@@ -1425,7 +1425,7 @@ translate spanish monika_dystopias_f0d00ba7:
 translate spanish monika_dystopias_1a81f8eb:
 
     # m 3ekd "Since they are cautionary tales, you can't leave the reader with a sense that everything turned out fine in the end."
-    m 3ekd "Como son avisos, no puedes dejar al lector pensando que al final todo salió bien."
+    m 3ekd "Como son historias para avisarnos, no puedes dejar al lector pensando que al final todo salió bien."
 
 # game/script-topics.rpy:15525
 translate spanish monika_dystopias_4dd60482:
@@ -1611,7 +1611,7 @@ translate spanish monika_social_contagion_5839a2bc:
 translate spanish monika_social_contagion_4452d143:
 
     # m 2dsc "...It can be a bit disheartening."
-    m 2dsc "Puede ser un poco desalentador."
+    m 2dsc "Es un poco deprimente, la verdad."
 
 # game/script-topics.rpy:15581
 translate spanish monika_social_contagion_d379e41d:
@@ -1683,7 +1683,7 @@ translate spanish monika_scamming_07850b95:
 translate spanish monika_scamming_2e2bf307:
 
     # m 4efc "People who do it take advantage of the good will of their victims and exploit natural human reaction."
-    m 4efc "Los estafadores se aprovechan de la buena fe de la gente y de cómo reaccionamos, que es lo normal."
+    m 4efc "Los estafadores se aprovechan de la buena fe de la gente y de reacciones que tenemos todos."
 
 # game/script-topics.rpy:15612
 translate spanish monika_scamming_a4438024:
@@ -1791,7 +1791,7 @@ translate spanish monika_auroras_273d3a0d:
 translate spanish monika_auroras_d8c5e3cc:
 
     # m 3eud "In the Northern Hemisphere, they're called the aurora borealis, while in the Southern Hemisphere, the aurora australis."
-    m 3eud "En el hemisferio norte se llaman auroras boreales, mientras que en el hemisferio sur se llaman auroras australes."
+    m 3eud "En el hemisferio norte son auroras boreales y en el sur, australes."
 
 # game/script-topics.rpy:15645
 translate spanish monika_auroras_f955c520:
@@ -1953,7 +1953,7 @@ translate spanish monika_boardgames_history_f339fb61:
 translate spanish monika_boardgames_history_2a556567:
 
     # extend 1eka "trying to look for what kind of games I'd enjoy playing with you."
-    extend 1eka "intentando buscar a qué tipo de juegos me gustaría jugar contigo."
+    extend 1eka "a ver a qué juegos me gustaría jugar contigo."
 
 # game/script-topics.rpy:15724
 translate spanish monika_boardgames_history_0ace3ec5:

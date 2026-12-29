@@ -226,7 +226,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:2100
     old "I don't think I've had enough just yet, [mas_get_player_nickname()]~"
-    new "Creo que todavía no he tenido suficiente, [mas_get_player_nickname()]."
+    new "Creo que todavía quiero más, [mas_get_player_nickname()]."
 
     # game/script-topics.rpy:2100
     old "That was really nice...{w=0.2}but I want a little more~"
@@ -546,7 +546,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "You are my sunshine after all."
-    new "Al final, eres mi rayo de sol."
+    new "Al fin y al cabo, eres mi rayo de sol."
 
     # game/script-topics.rpy:4058
     old "You're all I truly care about!"
@@ -586,7 +586,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "We'll always have each other."
-    new "Siempre nos tendremos."
+    new "Pase lo que pase, nos tendremos."
 
     # game/script-topics.rpy:4058
     old "We'll never be lonely again!"
@@ -626,7 +626,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "You make my life feel so complete!"
-    new "¡Contigo mi vida está completa!"
+    new "¡Contigo siento que no me falta nada!"
 
     # game/script-topics.rpy:4058
     old "You've saved me in so many ways, how could I not fall for you?"
@@ -706,7 +706,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4148
     old "No way, [mas_get_player_nickname()]. "
-    new "De ninguna manera, [mas_get_player_nickname()]. "
+    new "Ni de broma, [mas_get_player_nickname()]. "
 
     # game/script-topics.rpy:4148
     old "That's impossible...{w=0.3}"
@@ -1166,7 +1166,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:7400
     old "us having a late night on the couch together..."
-    new "nosotr[end_letter_gender]s pasando la noche junt[end_letter_gender]s en el sofá..."
+    new "nosotr[end_letter_gender]s trasnochando junt[end_letter_gender]s en el sofá..."
 
     # game/script-topics.rpy:7400
     old "you holding my hand while we take a stroll outside on a sunny day..."
@@ -1186,7 +1186,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:7434
     old "me gently playing with your hair while your head rests in my lap..."
-    new "acariciarte el pelo despacio con tu cabeza en mi regazo..."
+    new "acariciarte el pelo despacio con la cabeza apoyada en mi regazo..."
 
     # game/script-topics.rpy:7598
     old "Owning pets"
@@ -1802,7 +1802,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:12896
     old "[player]'s appearance"
-    new "La apariencia de [player]"
+    new "El aspecto de [player]"
 
     # game/script-topics.rpy:12943
     old "I have blue eyes."
@@ -1838,7 +1838,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:12954
     old "What color are your eyes?"
-    new "¿De qué color son tus ojos?"
+    new "¿De qué color tienes los ojos?"
 
     # game/script-topics.rpy:12967
     old "Centimeters."
@@ -1942,7 +1942,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:13450
     old "What color is your [x_side_eye] eye?"
-    new "¿De qué color es tu ojo [x_side_eye]?"
+    new "¿De qué color tienes el ojo [x_side_eye]?"
 
     # game/script-topics.rpy:13458
     old "around five-foot-five"
@@ -1990,7 +1990,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:13792
     old "I'm kidding."
-    new "Estoy bromeando."
+    new "Es broma."
 
     # game/script-topics.rpy:13880
     old "Love at first sight"
@@ -2010,7 +2010,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:14069
     old "How do I add my own music?"
-    new "¿Cómo añado mi propia música?"
+    new "¿Cómo pongo mi música?"
 
     # game/script-topics.rpy:14108
     old "Can you check for new music?"

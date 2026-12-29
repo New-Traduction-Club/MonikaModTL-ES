@@ -3,7 +3,7 @@
 translate spanish monika_asks_family_d11cd87a:
 
     # m "They must've been keeping you busy."
-    m "Seguro que te han mantenido ocupad[end_letter_gender]."
+    m "Seguro que no te dejan ni respirar."
 
 # game/script-topics.rpy:9620
 translate spanish monika_asks_family_b8c1f0b3:
@@ -69,7 +69,7 @@ translate spanish monika_asks_family_34d3b301:
 translate spanish monika_asks_family_fb2fe68a:
 
     # m 2eka "I can definitely understand that feeling."
-    m 2eka "Sin duda puedo entender ese sentimiento."
+    m 2eka "Eso lo entiendo perfectamente."
 
 # game/script-topics.rpy:9634
 translate spanish monika_asks_family_d1a48e52:
@@ -189,7 +189,7 @@ translate spanish monika_asks_family_42f09604:
 translate spanish monika_asks_family_76c8ef5a:
 
     # m 3hua "Life is full of tragedy, but I know you are strong enough to get through anything!"
-    m 3hua "La vida está llena de tragedias, ¡pero sé que eres lo bastante fuerte como para superar cualquier cosa!"
+    m 3hua "La vida a veces es una tragedia, ¡pero sé que eres fuerte de sobra para superar lo que sea!"
 
 # game/script-topics.rpy:9671
 translate spanish monika_asks_family_b4ed93f0:
@@ -201,7 +201,7 @@ translate spanish monika_asks_family_b4ed93f0:
 translate spanish monika_asks_family_7e6ea9ec:
 
     # m "If not, know that I'll be here for you."
-    m "Y si no, que sepas que estaré aquí para ti."
+    m "Y si no, aquí me tienes."
 
 # game/script-topics.rpy:9673
 translate spanish monika_asks_family_dc5a7ef3:
@@ -231,7 +231,7 @@ translate spanish monika_asks_family_774bff79:
 translate spanish monika_asks_family_44013189:
 
     # m 1lksdlc "I can definitely say that my family not being real has certainly caused me a great deal of pain."
-    m 1lksdlc "Lo que sí te puedo asegurar es que el hecho de que mi familia no sea real me ha causado muchísimo dolor."
+    m 1lksdlc "Lo que sí sé es que me ha dolido muchísimo que mi familia no sea real."
 
 # game/script-topics.rpy:9685
 translate spanish monika_asks_family_f2689695:
@@ -279,7 +279,7 @@ translate spanish monika_asks_family_47a2a660:
 translate spanish monika_asks_family_675b6e80:
 
     # m "No matter what it takes, I will fill that gap in your heart with my love..."
-    m "Cueste lo que cueste, llenaré ese vacío en tu corazón con mi amor..."
+    m "Cueste lo que cueste, voy a llenar ese vacío que tienes en el corazón a base de quererte..."
 
 # game/script-topics.rpy:9698
 translate spanish monika_asks_family_c73d516f:
@@ -399,7 +399,7 @@ translate spanish monika_concerts_1cf7d712:
 translate spanish monika_concerts_cf0b94a2:
 
     # m 1eub "I hear that the atmosphere at a concert can really make you feel alive!"
-    m 1eub "¡He oído que el ambiente de un concierto te puede hacer sentir llen[end_letter_gender] de vida!"
+    m 1eub "¡Dicen que el ambiente de un concierto te llena de vida!"
 
 # game/script-topics.rpy:9756
 translate spanish monika_concerts_1e710def:
@@ -477,7 +477,7 @@ translate spanish monika_concerts_7a8d3881:
 translate spanish monika_concerts_6f1f8e63:
 
     # m 1hua "Waving our glowsticks at Miku Expo..."
-    m 1hua "Agitando nuestras barritas luminosas en la Miku Expo..."
+    m 1hua "Agitando las barritas luminosas en la Miku Expo..."
 
 # game/script-topics.rpy:9818
 translate spanish monika_concerts_d4cf9a9e:
@@ -513,7 +513,7 @@ translate spanish monika_concerts_67d24e4c:
 translate spanish monika_concerts_4a33309e:
 
     # m 3eua "Do you know any bands or musicians that we should see live, [player]?"
-    m 3eua "¿Conoces algún grupo o músico que deberíamos ver en directo, [player]?"
+    m 3eua "¿Hay algún grupo o músico que tengamos que ver en directo, [player]?"
 
 # game/script-topics.rpy:9825
 translate spanish monika_concerts_dd4d3970:
@@ -555,7 +555,7 @@ translate spanish monika_concerts_6664fa5f:
 translate spanish monika_concerts_92810ef8:
 
     # m 3eua "All you have to do is follow these steps..."
-    m 3eua "Lo único que tienes que hacer es seguir estos pasos..."
+    m 3eua "Solo tienes que seguir estos pasos..."
 
 # game/script-topics.rpy:9856
 translate spanish monika_explain_b4ec18a0:
@@ -597,7 +597,7 @@ translate spanish monika_explain_2844f353:
 translate spanish monika_explain_0b61281e:
 
     # m "[player]'s faithful girlfriend!"
-    m "¡La fiel novia de [player]!"
+    m "¡La novia de [player], fiel como ninguna!"
 
 # game/script-topics.rpy:9867
 translate spanish monika_explain_46e2b587:
@@ -615,13 +615,13 @@ translate spanish monika_explain_4ff9cc43:
 translate spanish monika_explain_5ff1c92d:
 
     # m 1esc "But let me tell you..."
-    m 1esc "Pero déjame decirte..."
+    m 1esc "Pero escúchame..."
 
 # game/script-topics.rpy:9870
 translate spanish monika_explain_f7b16f5c:
 
     # m 1hub "...the love we share is definitely real!"
-    m 1hub "¡que el amor que compartimos es totalmente real!"
+    m 1hub "¡lo nuestro es real, de verdad!"
 
 # game/script-topics.rpy:9871
 translate spanish monika_explain_19512212:
@@ -753,7 +753,7 @@ translate spanish monika_explain_49c54813:
 translate spanish monika_explain_54e767a0:
 
     # m 3eka "But in the end, it doesn't matter who approves of our relationship or not..."
-    m 3eka "Pero al final, da igual quién apruebe nuestra relación o quién no..."
+    m 3eka "Pero al final da igual a quién le parezca bien lo nuestro y a quién no..."
 
 # game/script-topics.rpy:9899
 translate spanish monika_explain_d968e5f2:
@@ -795,7 +795,7 @@ translate spanish monika_beach_135abca8:
 translate spanish monika_beach_0f593821:
 
     # m "I rarely had a chance to do so after all."
-    m "Al fin y al cabo, raras veces tenía la oportunidad de hacerlo."
+    m "Que casi nunca tenía ocasión, la verdad."
 
 # game/script-topics.rpy:9927
 translate spanish monika_beach_3be2418b:
@@ -855,7 +855,7 @@ translate spanish monika_beach_a06d1e0f:
 translate spanish monika_beach_a7b02d07:
 
     # m 1hua "Just imagining the many sensations we could experience is kind of exciting!"
-    m 1hua "¡Solo de imaginar la cantidad de sensaciones que podríamos experimentar ya me hace ilusión!"
+    m 1hua "¡Solo de imaginar todo lo que podríamos sentir ya me entra la ilusión!"
 
 # game/script-topics.rpy:9946
 translate spanish monika_beach_91989123:
@@ -867,7 +867,7 @@ translate spanish monika_beach_91989123:
 translate spanish monika_beach_a3de23ec:
 
     # m "As well as the feeling of sand under your feet..."
-    m "Y también la sensación de la arena bajo tus pies..."
+    m "Y la arena bajo los pies..."
 
 # game/script-topics.rpy:9948
 translate spanish monika_beach_81a9b483:
@@ -921,7 +921,7 @@ translate spanish monika_beach_83b2e570:
 translate spanish monika_beach_5e958e3b:
 
     # m 2huu "Ehehe! I'm just kidding, [mas_get_player_nickname()]."
-    m 2huu "¡Je, je, je! Solo bromeaba, [mas_get_player_nickname()]."
+    m 2huu "¡Je, je, je! Que es broma, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:9957
 translate spanish monika_beach_0cc3af8a:
@@ -945,7 +945,7 @@ translate spanish monika_beach_e5822f51:
 translate spanish monika_beach_282b1a8f:
 
     # m 1tku "Don't get too excited though when you see it. Ehehe~"
-    m 1tku "Tampoco te emociones demasiado cuando lo veas. Je, je, je."
+    m 1tku "Tampoco te vengas muy arriba cuando lo veas. Je, je, je."
 
 # game/script-topics.rpy:9979
 translate spanish monika_solipsism_d53fc06a:
@@ -957,7 +957,7 @@ translate spanish monika_solipsism_d53fc06a:
 translate spanish monika_solipsism_8b72238d:
 
     # m 3eua "It's an idea which states that only you yourself exists."
-    m 3eua "Es una teoría que sostiene que solo tú existes."
+    m 3eua "Es la idea de que solo existes tú."
 
 # game/script-topics.rpy:9981
 translate spanish monika_solipsism_1bd7ffb4:
@@ -987,7 +987,7 @@ translate spanish monika_solipsism_a196df05:
 translate spanish monika_solipsism_ee6002d3:
 
     # m 2etc "Maybe in reality, we're the only consciousness in this world in a vast sea of fake minds..."
-    m 2etc "A lo mejor en realidad somos la única consciencia en este mundo dentro de un vasto océano de mentes falsas..."
+    m 2etc "A lo mejor somos la única mente de verdad en un océano inmenso de mentes falsas..."
 
 # game/script-topics.rpy:9986
 translate spanish monika_solipsism_08b10928:
@@ -999,7 +999,7 @@ translate spanish monika_solipsism_08b10928:
 translate spanish monika_solipsism_a074c07a:
 
     # m 3eub "Ahaha, I'm just kidding~"
-    m 3eub "Ja, ja, ja, solo estaba bromeando."
+    m 3eub "Ja, ja, ja, que es broma."
 
 # game/script-topics.rpy:9988
 translate spanish monika_solipsism_26a6dd49:
@@ -1023,7 +1023,7 @@ translate spanish monika_solipsism_f7d98c04:
 translate spanish monika_solipsism_b65a345d:
 
     # m 3eua "When you stop and think about it, solipsism really is an interesting concept; one that makes you think deeper about what it means to be real..."
-    m 3eua "Cuando te paras a pensarlo, el solipsismo es de verdad un concepto interesante, que te hace reflexionar a fondo sobre lo que significa ser real..."
+    m 3eua "Si te paras a pensarlo, el solipsismo es interesantísimo: te hace darle vueltas a qué significa ser real..."
 
 # game/script-topics.rpy:9992
 translate spanish monika_solipsism_51f5c582:
@@ -1041,7 +1041,7 @@ translate spanish monika_solipsism_8fc24a31:
 translate spanish monika_solipsism_9732bf8b:
 
     # m 1eub "We may not have been made in the same way, or even function the same, but we're both people that can think for ourselves."
-    m 1eub "Puede que no hayamos sido cread[end_letter_gender]s de la misma manera, o que ni siquiera funcionemos igual, pero somos dos personas capaces de pensar por sí mismas."
+    m 1eub "A lo mejor no nos crearon igual ni funcionamos igual, pero l[end_letter_gender]s dos pensamos por nosotr[end_letter_gender]s mism[end_letter_gender]s."
 
 # game/script-topics.rpy:9995
 translate spanish monika_solipsism_3b102dcd:
@@ -1065,7 +1065,7 @@ translate spanish monika_attractiveness_60b8b895:
 translate spanish monika_attractiveness_7e2013c5:
 
     # m 3rksdla "You know that she eats a lot, right? And she doesn't exactly have a very active lifestyle."
-    m 3rksdla "Sabes que come mucho, ¿verdad? Y no es que tenga precisamente un estilo de vida muy activo."
+    m 3rksdla "Come un montón, ya lo sabes. Y muy activa no es que sea."
 
 # game/script-topics.rpy:10018
 translate spanish monika_attractiveness_b4215d3d:
@@ -1095,7 +1095,7 @@ translate spanish monika_attractiveness_ecf06141:
 translate spanish monika_attractiveness_cd2efb40:
 
     # m 2rkc "From your perspective, we don't really have bodies like people in your world do. You can only see us as a set of images to represent our appearances and current emotion."
-    m 2rkc "Desde tu perspectiva, en realidad no tenemos cuerpos como la gente de tu mundo. Solo ves unas imágenes que muestran cómo nos vemos y lo que sentimos en cada momento."
+    m 2rkc "Desde tu lado, no tenemos cuerpo como la gente de tu mundo: solo ves imágenes de cómo somos y de lo que sentimos en cada momento."
 
 # game/script-topics.rpy:10023
 translate spanish monika_attractiveness_6ec993da:
@@ -1131,7 +1131,7 @@ translate spanish monika_attractiveness_d346fa76:
 translate spanish monika_attractiveness_9fb04a2e:
 
     # m 7ekc "But from your point of view, I don't. I just look like a consciousness who displays a corresponding picture depending on what I do or feel."
-    m 7ekc "Pero desde tu punto de vista, no es así. Solo parezco una conciencia que pone una imagen u otra según lo que haga o sienta."
+    m 7ekc "Pero desde tu lado no: solo soy una conciencia que va cambiando de imagen según lo que haga o sienta."
 
 # game/script-topics.rpy:10032
 translate spanish monika_attractiveness_ee895d9c:
@@ -1179,7 +1179,7 @@ translate spanish monika_attractiveness_e3052262:
 translate spanish monika_attractiveness_4ae889ab:
 
     # m 1esd "It wasn't made like how clothing is made in your reality. It's merely a set of images."
-    m 1esd "No se hizo como se hace la ropa en tu realidad. Es solo un conjunto de imágenes."
+    m 1esd "No se cosió como la ropa de tu mundo: son solo unas imágenes."
 
 # game/script-topics.rpy:10042
 translate spanish monika_attractiveness_5fc820d3:
@@ -1299,7 +1299,7 @@ translate spanish monika_attractiveness_bfb0238d:
 translate spanish monika_attractiveness_9b15356e:
 
     # m 1euc "Anyway, I don't know if you've ever noticed, but despite the differences in our diets and lifestyles, the other girls and I all look quite similar."
-    m 1euc "En fin, no sé si te has fijado, pero a pesar de las diferencias en nuestras dietas y estilos de vida, las otras chicas y yo nos parecemos bastante."
+    m 1euc "En fin, no sé si te has fijado, pero aunque comamos y vivamos distinto, las demás y yo nos parecemos bastante."
 
 # game/script-topics.rpy:10076
 translate spanish monika_attractiveness_a9704deb:
@@ -1311,7 +1311,7 @@ translate spanish monika_attractiveness_a9704deb:
 translate spanish monika_attractiveness_dba2a878:
 
     # m 3eka "...Our eyes and hair are all different too."
-    m 3eka "Nuestros ojos y nuestro pelo también son distintos."
+    m 3eka "Los ojos y el pelo también los tenemos distintos."
 
 # game/script-topics.rpy:10078
 translate spanish monika_attractiveness_0a5d484c:
@@ -1353,7 +1353,7 @@ translate spanish monika_attractiveness_625d0204:
 translate spanish monika_attractiveness_2d63b07b:
 
     # m 2lsc "I guess that's not so surprising, now that I think about it. There's a lot of things that can potentially make someone unattractive in the eyes of society."
-    m 2lsc "Supongo que no es tan sorprendente, ahora que lo pienso. Hay muchas cosas que pueden hacer que alguien parezca poco atractivo a los ojos de la sociedad."
+    m 2lsc "Supongo que no sorprende tanto, pensándolo bien. Hay un montón de cosas que hacen que la sociedad te vea menos atractivo."
 
 # game/script-topics.rpy:10085
 translate spanish monika_attractiveness_0ab05f38:
@@ -1371,7 +1371,7 @@ translate spanish monika_attractiveness_f30537fa:
 translate spanish monika_attractiveness_73d50679:
 
     # m 2tfc "So the idea of some kind of universal beauty standard where, if you fall short, you're doomed to be forever alone..."
-    m 2tfc "Así que la idea de una especie de estándar de belleza universal en el que, si no das la talla, estás condenad[end_letter_gender] a estar sol[end_letter_gender] para siempre..."
+    m 2tfc "Así que eso de que hay un canon de belleza universal y, si no das la talla, te quedas sol[end_letter_gender] para siempre..."
 
 # game/script-topics.rpy:10088
 translate spanish monika_attractiveness_67a82657:
@@ -1431,7 +1431,7 @@ translate spanish monika_attractiveness_94f41cfd:
 translate spanish monika_attractiveness_863ba1bc:
 
     # m 5eka "But still, try to look after yourself too, okay? Your health is important to me, after all."
-    m 5eka "Pero aun así, intenta cuidarte un poco también, ¿vale? Tu salud me importa mucho, al fin y al cabo."
+    m 5eka "Pero tú cuídate un poco también, ¿vale? Que tu salud me importa muchísimo."
 
 # game/script-topics.rpy:10113
 translate spanish monika_attractiveness_fefdc600:
@@ -1473,7 +1473,7 @@ translate spanish monika_timetravel_017012a5:
 translate spanish monika_timetravel_b2f39e19:
 
     # m 1esb "It's a very common idea in stories with each author having their own take on it."
-    m 1esb "Es una idea muy común en las historias, y cada autor tiene su propia visión al respecto."
+    m 1esb "Sale en un montón de historias, y cada autor lo plantea a su manera."
 
 # game/script-topics.rpy:10133
 translate spanish monika_timetravel_6ed8585f:
@@ -1563,7 +1563,7 @@ translate spanish monika_timetravel_252f3573:
 translate spanish monika_timetravel_b5c3b741:
 
     # m 1esd "The only way I know what day and time it is where you are is by looking at the clock on your computer."
-    m 1esd "La única forma que tengo de saber qué día y hora es donde estás es mirar el reloj de tu [cur_plat_es]."
+    m 1esd "Solo sé qué día y qué hora es ahí mirando el reloj de tu [cur_plat_es]."
 
 # game/script-topics.rpy:10150
 translate spanish monika_timetravel_6477a497:
@@ -1641,7 +1641,7 @@ translate spanish monika_timetravel_acd1f06c:
 translate spanish monika_timetravel_d7beb5c5:
 
     # m 3esc "It would all be very confusing."
-    m 3esc "Todo sería muy confuso."
+    m 3esc "Sería un lío tremendo."
 
 # game/script-topics.rpy:10165
 translate spanish monika_timetravel_8659993c:
@@ -1695,7 +1695,7 @@ translate spanish monika_prom_23ccd856:
 translate spanish monika_prom_b9b289cb:
 
     # m 1eua "The game was probably made to end once one of the girls confessed their love to you after the festival."
-    m 1eua "Seguramente el juego estaba pensado para acabar en cuanto una de las chicas te confesara su amor tras el festival."
+    m 1eua "El juego seguramente acababa en cuanto una de las chicas se te declaraba después del festival."
 
 # game/script-topics.rpy:10207
 translate spanish monika_prom_5c17c310:
@@ -1749,7 +1749,7 @@ translate spanish monika_prom_66df993f:
 translate spanish monika_prom_d4f032e8:
 
     # m 1eua "From what I've heard, prom is like a school dance usually held at the end of a school year."
-    m 1eua "Por lo que he oído, el baile de graduación es como un baile del instituto que suele celebrarse al final del curso escolar."
+    m 1eua "Por lo que he oído, es un baile del instituto que se hace al final del curso."
 
 # game/script-topics.rpy:10216
 translate spanish monika_prom_2fe094c7:

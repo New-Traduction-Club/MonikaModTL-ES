@@ -777,7 +777,7 @@ translate spanish mas_song_im_glad_youre_evil_too_38d4c9fc:
 translate spanish mas_song_im_glad_youre_evil_too_fe20a4aa:
 
     # m 3tubfb "Maybe I'll be able to convince you otherwise someday~"
-    m 3tubfb "Quizá algún día te convenza de que no lo soy."
+    m 3tubfb "A lo mejor algún día consigo convencerte de que no."
 
 # game/script-songs.rpy:805
 translate spanish mas_song_im_glad_youre_evil_too_4554a19e:
@@ -921,7 +921,7 @@ translate spanish mas_song_yozurina_e6f58bcb:
 translate spanish mas_song_yozurina_5b7f8962:
 
     # m 3rkbsa "Vocaloid songs sure have a tendency for that if you can get behind them."
-    m 3rkbsa "Las canciones de Vocaloid tienen esa manía, si te metes en ellas."
+    m 3rkbsa "Las canciones de Vocaloid tienen esa manía, cuando te metes de lleno en ellas."
 
 # game/script-songs.rpy:861
 translate spanish mas_song_yozurina_e02540e6:
@@ -1329,7 +1329,7 @@ translate spanish mas_song_hero_7ceb6677:
 translate spanish mas_song_hero_ef6eeeba:
 
     # m 7eka "I really hope you paid attention to those lyrics."
-    m 7eka "Espero de verdad que te hayas fijado en la letra."
+    m 7eka "Espero que te hayas fijado bien en la letra."
 
 # game/script-songs.rpy:1020
 translate spanish mas_song_hero_5cc6e7c5:
@@ -1665,7 +1665,7 @@ translate spanish mas_song_my_silver_lining_16d4c1a6:
 translate spanish mas_song_my_silver_lining_b92080dd:
 
     # m 3lksdlc "Back then, I was always pushing myself so hard to stay on top... {w=0.2}I never really had time to sit back and think about things."
-    m 3lksdlc "En aquella época siempre me exigía muchísimo para estar siempre arriba... {w=0.2}Nunca tenía tiempo de pararme a pensar en las cosas."
+    m 3lksdlc "En aquella época siempre me exigía muchísimo para estar arriba del todo... {w=0.2}Nunca tenía tiempo de pararme a pensar en las cosas."
 
 # game/script-songs.rpy:1134
 translate spanish mas_song_my_silver_lining_68897845:
@@ -1701,7 +1701,7 @@ translate spanish mas_song_my_silver_lining_4c11c3e2:
 translate spanish mas_song_my_silver_lining_c57bb898:
 
     # m 1rtc "There's actually a lot more I'd like to say about this song..."
-    m 1rtc "En realidad tengo mucho más que contarte de esta canción..."
+    m 1rtc "Aún tengo mucho más que contarte de esta canción..."
 
 # game/script-songs.rpy:1143
 translate spanish mas_song_my_silver_lining_39f0e7fc:
@@ -1935,7 +1935,7 @@ translate spanish mas_song_my_silver_lining_analysis_d8436770:
 translate spanish mas_song_my_silver_lining_analysis_c8daffb0:
 
     # m 2eud "But just so you know, I don't believe our lives really are meaningless..."
-    m 2eud "Pero que sepas que yo no creo que nuestras vidas carezcan de sentido..."
+    m 2eud "Pero que sepas que, para mí, nuestras vidas sí tienen sentido..."
 
 # game/script-songs.rpy:1213
 translate spanish mas_song_my_silver_lining_analysis_a27ece7c:
@@ -2121,7 +2121,7 @@ translate spanish mas_song_shelter_199fa5b4:
 translate spanish mas_song_shelter_fac7f895:
 
     # m 3rksdla "I actually have more I'd like to say about this song, but only if you have the time of course..."
-    m 3rksdla "En realidad aún tengo más que contarte de esta canción, pero solo si tienes un rato, claro..."
+    m 3rksdla "Aún tengo más que contarte de esta canción, pero solo si tienes un rato, claro..."
 
 # game/script-songs.rpy:1285
 translate spanish mas_song_shelter_f58b2329:
@@ -2175,7 +2175,7 @@ translate spanish mas_song_shelter_analysis_dfcb1a09:
 translate spanish mas_song_shelter_analysis_25e2a537:
 
     # m 3rtc "Maybe it'd be more accurate to call it an animation project?"
-    m 3rtc "A lo mejor sería más exacto llamarlo proyecto de animación, ¿no?"
+    m 3rtc "A lo mejor habría que llamarlo proyecto de animación, ¿no?"
 
 # game/script-songs.rpy:1323
 translate spanish mas_song_shelter_analysis_81578f48:
@@ -2205,7 +2205,7 @@ translate spanish mas_song_shelter_analysis_0fba6598:
 translate spanish mas_song_shelter_analysis_fd691c38:
 
     # extend 3wud "until she finds out why she's trapped in there in the first place!"
-    extend 3wud "¡hasta que descubre por qué estaba atrapada ahí en realidad!"
+    extend 3wud "¡hasta que descubre por qué estaba atrapada ahí!"
 
 # game/script-songs.rpy:1328
 translate spanish mas_song_shelter_analysis_9b538c0b:
@@ -2361,7 +2361,7 @@ translate spanish mas_song_shelter_analysis_bc243b04:
 translate spanish mas_song_shelter_analysis_5d070755:
 
     # m 2ekbsa "I know because I care about them too, if only because I'm aware of the bond they share."
-    m 2ekbsa "Lo sé porque yo también las quiero, aunque solo sea porque sé el vínculo que comparten."
+    m 2ekbsa "Lo sé porque yo también las quiero, aunque solo sea porque sé lo unidas que están."
 
 # game/script-songs.rpy:1364
 translate spanish mas_song_shelter_analysis_ab82d625:
@@ -2961,13 +2961,13 @@ translate spanish mas_song_wonderwall_e519f04a:
 translate spanish mas_song_wonderwall_a2b8cedd:
 
     # m 1eua "...Would you like to talk about it now?{nw}"
-    m 1eua "¿Quieres que hablemos de ello ahora?{nw}"
+    m 1eua "¿Quieres que hablemos de eso ahora?{nw}"
 
 # game/script-songs.rpy:1620
 translate spanish mas_song_wonderwall_17055a3e:
 
     # m "...Would you like to talk about it now?{fast}" nointeract
-    m "¿Quieres que hablemos de ello ahora?{fast}" nointeract
+    m "¿Quieres que hablemos de eso ahora?{fast}" nointeract
 
 # game/script-songs.rpy:1623
 translate spanish mas_song_wonderwall_f754122b:
@@ -3003,7 +3003,7 @@ translate spanish mas_song_wonderwall_analysis_5f789b0b:
 translate spanish mas_song_wonderwall_analysis_81136b5b:
 
     # m 1eud "The song has been hailed as a classic and is one of the most popular songs ever made...{w=0.3} {nw}"
-    m 1eud "La canción está considerada un clásico y es de las canciones más populares de la historia... {w=0.3}{nw}"
+    m 1eud "La canción es todo un clásico y de las más populares de la historia... {w=0.3}{nw}"
 
 # game/script-songs.rpy:1654
 translate spanish mas_song_wonderwall_analysis_4c0a9ac5:
@@ -3033,7 +3033,7 @@ translate spanish mas_song_wonderwall_analysis_81a12a21:
 translate spanish mas_song_wonderwall_analysis_5b21b3ab:
 
     # m 1esd "Another argument you could make is that it's overrated in some ways..."
-    m 1esd "También se podría decir que está un poco sobrevalorada..."
+    m 1esd "También está un poco sobrevalorada, todo hay que decirlo..."
 
 # game/script-songs.rpy:1659
 translate spanish mas_song_wonderwall_analysis_d51adc76:
@@ -3105,7 +3105,7 @@ translate spanish mas_song_wonderwall_analysis_1a1cab19:
 translate spanish mas_song_wonderwall_analysis_324dc6e7:
 
     # m 3eka "And that goes both ways... {w=0.3}You shouldn't feel pressured into liking something because others do, the same way you shouldn't dismiss something solely because it's popular."
-    m 3eka "Y eso va para los dos lados... {w=0.3}No tienes por qué sentirte presionad[end_letter_gender] a que te guste algo solo porque les guste a los demás, ni descartar algo solo porque sea popular."
+    m 3eka "Y eso vale en los dos sentidos... {w=0.3}No tienes por qué sentirte presionad[end_letter_gender] a que te guste algo solo porque les guste a los demás, ni descartar algo solo porque sea popular."
 
 # game/script-songs.rpy:1671
 translate spanish mas_song_wonderwall_analysis_e09358f0:
@@ -3807,7 +3807,7 @@ translate spanish mas_song_save_the_last_dance_for_me_analysis_b2c53bc9:
 translate spanish mas_song_save_the_last_dance_for_me_analysis_682287a2:
 
     # m 3rksdlc "Jerome had a moment of envy when he saw his brother dancing with his wife on his own wedding night, while he was forced to watch from the sidelines."
-    m 3rksdlc "Jerome sintió envidia al ver a su hermano bailar con la novia la noche de su boda, mientras él solo podía mirar desde fuera."
+    m 3rksdlc "Jerome sintió envidia al ver a su hermano bailar con la mujer de Jerome la noche de su boda, mientras él solo podía mirar desde fuera."
 
 # game/script-songs.rpy:1976
 translate spanish mas_song_save_the_last_dance_for_me_analysis_32293c6f:

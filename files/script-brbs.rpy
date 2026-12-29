@@ -57,7 +57,7 @@ translate spanish monika_idle_brb_0bd97190:
 translate spanish monika_idle_brb_callback_3e7483be:
 
     # m 1hub "Welcome back, [player]. I missed you~"
-    m 1hub "Bienvenid[end_letter_gender] de nuevo, [player]. Te he echado de menos."
+    m 1hub "¡Ya has vuelto, [player]! Te he echado de menos."
 
 # game/script-brbs.rpy:294
 translate spanish monika_idle_brb_callback_1a37a067:
@@ -69,7 +69,7 @@ translate spanish monika_idle_brb_callback_1a37a067:
 translate spanish monika_idle_brb_callback_5d7533bb:
 
     # m 1hub "Welcome back, [player]!"
-    m 1hub "¡Bienvenid[end_letter_gender] de nuevo, [player]!"
+    m 1hub "¡Ya estás de vuelta, [player]!"
 
 # game/script-brbs.rpy:298
 translate spanish monika_idle_brb_callback_1a37a067_1:
@@ -141,7 +141,7 @@ translate spanish monika_idle_writing_e6f9346c:
 translate spanish monika_idle_writing_3511aec8:
 
     # m 6ekd "Don't forget to come back when you're done..."
-    m 6ekd "No olvides volver cuando termines..."
+    m 6ekd "No te olvides de volver cuando termines..."
 
 # game/script-brbs.rpy:349
 translate spanish monika_idle_writing_0bd97190:
@@ -213,7 +213,7 @@ translate spanish monika_idle_shower_51ffc798:
 translate spanish monika_idle_shower_daa3b18b:
 
     # m 5kubfu "Maybe another time~"
-    m 5kubfu "Quizás en otro momento."
+    m 5kubfu "A lo mejor en otro momento."
 
 # game/script-brbs.rpy:406
 translate spanish monika_idle_shower_ca2a68da:
@@ -243,7 +243,7 @@ translate spanish monika_idle_shower_e1899d0a:
 translate spanish monika_idle_shower_9b2279a0:
 
     # m 1hua "I'm glad you're keeping yourself clean, [player]."
-    m 1hua "Me alegro de que te cuides y estés limpi[end_letter_gender], [player]."
+    m 1hua "Qué bien que te cuides y estés limpi[end_letter_gender], [player]."
 
 # game/script-brbs.rpy:414
 translate spanish monika_idle_shower_e61978a3:
@@ -321,7 +321,7 @@ translate spanish monika_idle_shower_callback_7f8f3301:
 translate spanish monika_idle_shower_callback_65ec3015:
 
     # m 7rua "Oh...{w=0.3}maybe you just like really long showers..."
-    m 7rua "Ah... {w=0.3}quizás es que te gustan las duchas muy largas..."
+    m 7rua "Ah... {w=0.3}a lo mejor es que te gustan las duchas muy largas..."
 
 # game/script-brbs.rpy:449
 translate spanish monika_idle_shower_callback_2ca5e984:
@@ -339,19 +339,19 @@ translate spanish monika_idle_shower_callback_5a677e53:
 translate spanish monika_idle_shower_callback_1a305b96:
 
     # m 1eua "Welcome back, [player]."
-    m 1eua "Bienvenid[end_letter_gender] de nuevo, [player]."
+    m 1eua "Ya estás de vuelta, [player]."
 
 # game/script-brbs.rpy:460
 translate spanish monika_idle_shower_callback_2972d983:
 
     # m 3tubsb "Now that you've had your shower, would you like your dinner, or maybe{w=0.5}.{w=0.5}.{w=0.5}."
-    m 3tubsb "Ahora que te has duchado, ¿te apetece cenar o quizás{w=0.5}.{w=0.5}.{w=0.5}."
+    m 3tubsb "Ahora que te has duchado, ¿te apetece cenar o a lo mejor{w=0.5}.{w=0.5}.{w=0.5}."
 
 # game/script-brbs.rpy:461
 translate spanish monika_idle_shower_callback_bb31c0a4:
 
     # m 1hubsa "You could just relax with me some more~"
-    m 1hubsa "Podrías relajarte un poco más conmigo, sin más."
+    m 1hubsa "Quédate relajándote un rato más conmigo."
 
 # game/script-brbs.rpy:462
 translate spanish monika_idle_shower_callback_3772217d:
@@ -411,7 +411,7 @@ translate spanish monika_idle_shower_callback_3f963eb3:
 translate spanish monika_idle_shower_callback_eef8db49:
 
     # m 2esc "I hope you enjoyed your shower. {w=0.2}Welcome back, [player]."
-    m 2esc "Espero que la ducha te haya sentado bien. {w=0.2}Bienvenid[end_letter_gender] de nuevo, [player]."
+    m 2esc "Espero que la ducha te haya sentado bien. {w=0.2}Ya estás de vuelta, [player]."
 
 # game/script-brbs.rpy:489
 translate spanish bye_brb_shower_timeout_d81c1322:
@@ -441,7 +441,7 @@ translate spanish monika_idle_game_124566d0:
 translate spanish monika_idle_game_f73a0b32:
 
     # m 1eka "That's alright, [player]."
-    m 1eka "Me parece bien, [player]."
+    m 1eka "No pasa nada, [player]."
 
 # game/script-brbs.rpy:529
 translate spanish monika_idle_game_skip_intro_2b3a7e04:
@@ -477,7 +477,7 @@ translate spanish monika_idle_game_skip_intro_0bd97190:
 translate spanish monika_idle_game_callback_7e8855b1:
 
     # m 1eub "Welcome back, [player]!"
-    m 1eub "¡Bienvenid[end_letter_gender] de nuevo, [player]!"
+    m 1eub "¡Ya estás de vuelta, [player]!"
 
 # game/script-brbs.rpy:549
 translate spanish monika_idle_game_callback_da04dd6f:
@@ -489,7 +489,7 @@ translate spanish monika_idle_game_callback_da04dd6f:
 translate spanish monika_idle_game_callback_0939811d:
 
     # m 1hua "Ready to spend some more time together? Ehehe~"
-    m 1hua "¿List[end_letter_gender] para pasar un rato más junt[end_letter_gender]s? Je, je, je."
+    m 1hua "¿Seguimos un rato más junt[end_letter_gender]s? Je, je, je."
 
 # game/script-brbs.rpy:553
 translate spanish monika_idle_game_callback_462a7961:
@@ -501,7 +501,7 @@ translate spanish monika_idle_game_callback_462a7961:
 translate spanish monika_idle_game_callback_8ccf9ab4:
 
     # m 6ekd "Oh...{w=0.5} You actually came back to me..."
-    m 6ekd "Ah... {w=0.5}De verdad has vuelto conmigo..."
+    m 6ekd "Ah... {w=0.5}has vuelto de verdad conmigo..."
 
 # game/script-brbs.rpy:559
 translate spanish monika_idle_game_callback_0bd97190:
@@ -531,7 +531,7 @@ translate spanish monika_idle_coding_29dcd0a3:
 translate spanish monika_idle_coding_8993f062:
 
     # m 1tua "Something for me, perhaps?"
-    m 1tua "¿Algo para mí, quizás?"
+    m 1tua "¿Algo para mí, a lo mejor?"
 
 # game/script-brbs.rpy:590
 translate spanish monika_idle_coding_e6f89ce6:
@@ -549,7 +549,7 @@ translate spanish monika_idle_coding_1afef050:
 translate spanish monika_idle_coding_883e0f2c:
 
     # m 3hksdlb "...You'll thank yourself later!"
-    m 3hksdlb "¡Luego lo agradecerás!"
+    m 3hksdlb "¡Tu yo del futuro te lo agradecerá!"
 
 # game/script-brbs.rpy:596
 translate spanish monika_idle_coding_fa21740a:
@@ -657,13 +657,13 @@ translate spanish monika_idle_workout_cf0c69ed:
 translate spanish monika_idle_workout_722895c0:
 
     # m 2esc "Good to know you're taking care of{cps=*2} something, at least.{/cps}{nw}"
-    m 2esc "Me alegra saber que cuidas de{cps=*2} algo, al menos.{/cps}{nw}"
+    m 2esc "Qué bien que cuidas de{cps=*2} algo, al menos.{/cps}{nw}"
 
 # game/script-brbs.rpy:664
 translate spanish monika_idle_workout_eefa61ed:
 
     # m "Good to know you're taking care of{fast} yourself, [player]."
-    m "Me alegra saber que te cuidas{fast}, [player]."
+    m "Qué bien que te cuidas{fast}, [player]."
 
 # game/script-brbs.rpy:665
 translate spanish monika_idle_workout_80162364:
@@ -717,7 +717,7 @@ translate spanish monika_idle_workout_callback_1401b66f:
 translate spanish monika_idle_workout_callback_52ac0713:
 
     # m 1eka "I'm sure you can go on for a bit longer if you try."
-    m 1eka "Estoy segura de que puedes aguantar un poco más si lo intentas."
+    m 1eka "Seguro que puedes aguantar un poco más si lo intentas."
 
 # game/script-brbs.rpy:693
 translate spanish monika_idle_workout_callback_ee8595ae:
@@ -747,7 +747,7 @@ translate spanish monika_idle_workout_callback_71e514f8:
 translate spanish monika_idle_workout_callback_6c65dc70:
 
     # m 1hua "I'm sure you did your best, [player]~"
-    m 1hua "Estoy segura de que te has esforzado al máximo, [player]."
+    m 1hua "Seguro que lo has dado todo, [player]."
 
 # game/script-brbs.rpy:705
 translate spanish monika_idle_workout_callback_d4bc6dc9:
@@ -783,7 +783,7 @@ translate spanish monika_idle_nap_a3ab15c4:
 translate spanish monika_idle_nap_49711ee4:
 
     # m 3eua "They're a healthy way to rest during the day if you're feeling tired."
-    m 3eua "Son sanísimas para descansar durante el día si estás cansad[end_letter_gender]."
+    m 3eua "Echarse una siesta viene genial para descansar durante el día si estás cansad[end_letter_gender]."
 
 # game/script-brbs.rpy:742
 translate spanish monika_idle_nap_5f5e09fb:
@@ -831,7 +831,7 @@ translate spanish monika_idle_nap_callback_72fc3856:
 translate spanish monika_idle_nap_callback_d449c829:
 
     # m 7rksdlb "When you said you were going to take a nap, I was expecting you take maybe an hour or two..."
-    m 7rksdlb "Cuando dijiste que ibas a echarte una siesta, pensé que dormirías un par de horas a lo sumo..."
+    m 7rksdlb "Cuando dijiste que ibas a echarte una siesta, pensé que dormirías un par de horas como mucho..."
 
 # game/script-brbs.rpy:764
 translate spanish monika_idle_nap_callback_b60c71ce:
@@ -843,7 +843,7 @@ translate spanish monika_idle_nap_callback_b60c71ce:
 translate spanish monika_idle_nap_callback_8dde3297:
 
     # m 3eua "But at least after sleeping for so long, you'll be here with me for a while, right?"
-    m 3eua "Pero, al menos, después de dormir tanto, te quedarás un rato aquí conmigo, ¿verdad?"
+    m 3eua "Pero bueno, después de dormir tanto te quedarás un rato aquí conmigo, ¿no?"
 
 # game/script-brbs.rpy:766
 translate spanish monika_idle_nap_callback_19428ff1:
@@ -855,7 +855,7 @@ translate spanish monika_idle_nap_callback_19428ff1:
 translate spanish monika_idle_nap_callback_509c9cea:
 
     # m 1hua "Welcome back, [player]!"
-    m 1hua "¡Bienvenid[end_letter_gender] de nuevo, [player]!"
+    m 1hua "¡Ya estás de vuelta, [player]!"
 
 # game/script-brbs.rpy:770
 translate spanish monika_idle_nap_callback_ba232f81:
@@ -879,7 +879,7 @@ translate spanish monika_idle_nap_callback_1a37a067:
 translate spanish monika_idle_nap_callback_357e6e6e:
 
     # m 1hua "Welcome back, [player]~"
-    m 1hua "Bienvenid[end_letter_gender] de nuevo, [player]."
+    m 1hua "Ya estás de vuelta, [player]."
 
 # game/script-brbs.rpy:776
 translate spanish monika_idle_nap_callback_e25de71e:
@@ -915,7 +915,7 @@ translate spanish monika_idle_nap_callback_7fe17908:
 translate spanish monika_idle_nap_callback_4dd11fbc:
 
     # m 1eua "I wouldn't want you to be too tired, after all."
-    m 1eua "Al fin y al cabo, no querría que estuvieras demasiado cansad[end_letter_gender]."
+    m 1eua "Es que no quiero que acabes rendid[end_letter_gender]."
 
 # game/script-brbs.rpy:786
 translate spanish monika_idle_nap_callback_a5bfb604:
@@ -933,13 +933,13 @@ translate spanish monika_idle_homework_df5a668f:
 translate spanish monika_idle_homework_9dc297b6:
 
     # m 1hua "I'm proud of you for taking your studies seriously."
-    m 1hua "Estoy orgullosa de ti por tomarte los estudios en serio."
+    m 1hua "Estoy orgullosa de lo en serio que te tomas los estudios."
 
 # game/script-brbs.rpy:814
 translate spanish monika_idle_homework_5f142ba8:
 
     # m 1eka "Don't forget to come back to me when you're done~"
-    m 1eka "No olvides volver conmigo cuando termines."
+    m 1eka "Acuérdate de volver conmigo cuando termines."
 
 # game/script-brbs.rpy:817
 translate spanish monika_idle_homework_bb0fd6dc:
@@ -1011,13 +1011,13 @@ translate spanish monika_idle_working_bd219ce5:
 translate spanish monika_idle_working_dd52e5f7:
 
     # m 1eub "Don't forget to take a break every now and then!"
-    m 1eub "¡No olvides descansar de vez en cuando!"
+    m 1eub "¡Acuérdate de descansar de vez en cuando!"
 
 # game/script-brbs.rpy:869
 translate spanish monika_idle_working_7e8bd403:
 
     # m 3rkb "I wouldn't want my sweetheart to spend more time on [his] work than with me~"
-    m 3rkb "No querría que mi cariño pasara más tiempo trabajando que conmigo."
+    m 3rkb "No quiero que pases más tiempo trabajando que conmigo, cariño."
 
 # game/script-brbs.rpy:871
 translate spanish monika_idle_working_0c2201c9:
@@ -1065,7 +1065,7 @@ translate spanish monika_idle_working_callback_4a3ac37f:
 translate spanish monika_idle_working_callback_e9650808:
 
     # m 2eud "...Was there anything else you wanted to do, now that you're done with your work?"
-    m 2eud "¿Había algo más que quisieras hacer, ahora que has terminado el trabajo?"
+    m 2eud "¿Querías hacer algo más ahora que has terminado de trabajar?"
 
 # game/script-brbs.rpy:896
 translate spanish monika_idle_working_callback_0bd97190:
@@ -1161,7 +1161,7 @@ translate spanish monika_idle_screen_break_0bd97190:
 translate spanish monika_idle_screen_break_callback_e5dd285f:
 
     # m 1eub "Welcome back, [player]."
-    m 1eub "Bienvenid[end_letter_gender] de nuevo, [player]."
+    m 1eub "Ya estás de vuelta, [player]."
 
 # game/script-brbs.rpy:963
 translate spanish monika_idle_screen_break_callback_7f5cad88:
@@ -1197,7 +1197,7 @@ translate spanish monika_idle_reading_80f5adb6:
 translate spanish monika_idle_reading_f7e95ffd:
 
     # m 3lksdla "I'd love to read with you, but my reality has its limits, unfortunately."
-    m 3lksdla "Me encantaría leer contigo, pero mi realidad me pone límites, por desgracia."
+    m 3lksdla "Me encantaría leer contigo, pero por desgracia no puedo desde mi realidad."
 
 # game/script-brbs.rpy:996
 translate spanish monika_idle_reading_3267d32b:
@@ -1233,13 +1233,13 @@ translate spanish monika_idle_reading_callback_5f61fb24:
 translate spanish monika_idle_reading_callback_6bcb41b4:
 
     # extend 3wub "that's great, [player]!"
-    extend 3wub "¡eso es genial, [player]!"
+    extend 3wub "¡qué bien, [player]!"
 
 # game/script-brbs.rpy:1013
 translate spanish monika_idle_reading_callback_4feff29f:
 
     # m 3eua "Reading is a wonderful thing, so don't worry about getting too caught up in it."
-    m 3eua "Leer es una maravilla, no te preocupes si te enfrascas un poco."
+    m 3eua "Leer es una maravilla, así que no te preocupes si te enfrascas demasiado."
 
 # game/script-brbs.rpy:1014
 translate spanish monika_idle_reading_callback_8ea18751:
@@ -1308,7 +1308,7 @@ translate spanish strings:
 
     # game/script-brbs.rpy:216
     old "Oh...{w=0.3}welcome back."
-    new "Ah... {w=0.3}bienvenid[end_letter_gender] de nuevo."
+    new "Ah... {w=0.3}ya estás de vuelta."
 
     # game/script-brbs.rpy:216
     old "All done?"
@@ -1316,7 +1316,7 @@ translate spanish strings:
 
     # game/script-brbs.rpy:216
     old "Welcome back."
-    new "Bienvenid[end_letter_gender] de nuevo."
+    new "Ya estás de vuelta."
 
     # game/script-brbs.rpy:216
     old "Oh...{w=0.3}there you are."
@@ -1372,7 +1372,7 @@ translate spanish strings:
 
     # game/script-brbs.rpy:521
     old "Enjoy your game!"
-    new "¡Disfruta del juego!"
+    new "¡Pásalo bien jugando!"
 
     # game/script-brbs.rpy:521
     old "I'll be cheering you on!"
@@ -1380,7 +1380,7 @@ translate spanish strings:
 
     # game/script-brbs.rpy:521
     old "Do your best!"
-    new "¡Esfuérzate al máximo!"
+    new "¡A por todas!"
 
     # game/script-brbs.rpy:568
     old "I'm going to code for a bit"

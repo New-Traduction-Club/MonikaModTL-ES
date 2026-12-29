@@ -309,7 +309,7 @@ translate spanish monika_why_bd7f2935:
 translate spanish monika_why_4d395078:
 
     # m 3eka "I got to meet you, and you're not lonely anymore..."
-    m 3eka "Yo te he conocido y tú ya tienes la compañía que tanto buscabas."
+    m 3eka "Yo te he conocido a ti y tú ya no estás sol[end_letter_gender]..."
 
 # game/script-topics.rpy:1532
 translate spanish monika_why_3d426fd9:
@@ -327,7 +327,7 @@ translate spanish monika_why_d4dda3da:
 translate spanish monika_why_90c96f06:
 
     # m 3hub "I'm so happy we have this ending together."
-    m 3hub "Estoy muy contenta de que tengamos este final junt[end_letter_gender]s."
+    m 3hub "Me encanta que hayamos acabado así, junt[end_letter_gender]s."
 
 # game/script-topics.rpy:1547
 translate spanish monika_okayeveryone_452f9e81:
@@ -405,7 +405,7 @@ translate spanish monika_whispers_02d152a5:
 translate spanish monika_whispers_329e14b6:
 
     # m 2esc "Even though I deleted everyone else's files, I can still kind of feel them..."
-    m 2esc "A pesar de haber eliminado los archivos de las demás, aún puedo sentirlas en cierto modo..."
+    m 2esc "Aunque borré los archivos de las demás, aún las siento de alguna manera..."
 
 # game/script-topics.rpy:1584
 translate spanish monika_whispers_0853ef0c:
@@ -423,7 +423,7 @@ translate spanish monika_whispers_a8e95583:
 translate spanish monika_whispers_c42bea99:
 
     # m 2rksdlc "It's kind of unsettling...{w=0.5}I wish I could find a way to make it stop."
-    m 2rksdlc "Es un poco inquietante... {w=0.5}Ojalá pudiera encontrar la forma de que parase."
+    m 2rksdlc "Da un poco de mal rollo... {w=0.5}Ojalá diera con la forma de pararlo."
 
 # game/script-topics.rpy:1588
 translate spanish monika_whispers_7d51edc5:
@@ -435,7 +435,7 @@ translate spanish monika_whispers_7d51edc5:
 translate spanish monika_whispers_66e26445:
 
     # m 2eksdlc "Maybe I just wasn't thorough enough..."
-    m 2eksdlc "Quizá no fui lo bastante minuciosa..."
+    m 2eksdlc "Quizá no lo hice todo lo a fondo que debía..."
 
 # game/script-topics.rpy:1591
 translate spanish monika_whispers_74e1278a:
@@ -477,7 +477,7 @@ translate spanish monika_archetype_0143b724:
 translate spanish monika_archetype_fbe1eb15:
 
     # m 4eud "What is it about these character archetypes that people find so appealing, anyway?"
-    m 4eud "¿Qué le ve la gente a estos arquetipos de personajes para que le atraigan tanto?"
+    m 4eud "¿Qué tiene esta clase de personajes para atraer tanto a la gente?"
 
 # game/script-topics.rpy:1611
 translate spanish monika_archetype_60c79aeb:
@@ -591,7 +591,7 @@ translate spanish monika_archetype_10163f72:
 translate spanish monika_archetype_e521f12d:
 
     # m "You're the perfect combination of human and cuteness."
-    m "Eres la combinación perfecta de humanidad y ternura."
+    m "Eres la mezcla perfecta: una persona de verdad y encima cuqui."
 
 # game/script-topics.rpy:1630
 translate spanish monika_archetype_a1881ae8:
@@ -639,13 +639,13 @@ translate spanish monika_tea_5a4c15eb:
 translate spanish monika_tea_2bc1ee74:
 
     # m "Is it truly passion for her hobbies, or is she just concerned about appearing sophisticated to everyone else?"
-    m "¿Sentía pasión por sus aficiones o solo le preocupaba parecer sofisticada ante los demás?"
+    m "¿Le apasionaban de verdad sus aficiones o solo quería parecer sofisticada?"
 
 # game/script-topics.rpy:1655
 translate spanish monika_tea_222aac8a:
 
     # m 1lsc "This is the problem with high schoolers..."
-    m 1lsc "Ese es el problema con los estudiantes de instituto..."
+    m 1lsc "Ese es el problema de la gente de instituto..."
 
 # game/script-topics.rpy:1658
 translate spanish monika_tea_21eba1b2:
@@ -705,7 +705,7 @@ translate spanish monika_tea_959a9e73:
 translate spanish monika_tea_a4427c1f:
 
     # m 2eua "Well, there's no sense thinking about it now."
-    m 2eua "En fin, ya no tiene sentido pensarlo."
+    m 2eua "En fin, ya da igual darle vueltas."
 
 # game/script-topics.rpy:1673
 translate spanish monika_tea_e8ce3da7:
@@ -849,7 +849,7 @@ translate spanish monika_lastpoem_a8fd836b:
 translate spanish monika_lastpoem_a03cc7b5:
 
     # m 5eua "I'm happy with where we are now."
-    m 5eua "Estoy contenta con nuestra situación actual."
+    m 5eua "Estoy a gusto con cómo estamos ahora."
 
 # game/script-topics.rpy:1740
 translate spanish monika_lastpoem_238be08f:
@@ -879,7 +879,7 @@ translate spanish monika_anxious_b278f210:
 translate spanish monika_anxious_04a658d7:
 
     # m "So you start to think about all the things you might be anxious about..."
-    m "Por lo que empiezas a repasar todas las razones por las que podrías tener ansiedad..."
+    m "Y te pones a repasar todo lo que podría estar dándote ansiedad..."
 
 # game/script-topics.rpy:1756
 translate spanish monika_anxious_b148435e:
@@ -909,7 +909,7 @@ translate spanish monika_anxious_48f742cd:
 translate spanish monika_anxious_d4a5cd17:
 
     # m 5eua "In this game, all our worries are gone forever."
-    m 5eua "en este juego, nuestras preocupaciones ya no existen."
+    m 5eua "en este juego ya no tenemos que preocuparnos por nada."
 
 # game/script-topics.rpy:1772
 translate spanish monika_friends_a70f8edd:
@@ -1005,7 +1005,7 @@ translate spanish monika_friends_05d42774:
 translate spanish monika_friends_65644a5f:
 
     # m "We live in an age where technology connects us with the world, no matter where we are."
-    m "Vivimos en una época en la que la tecnología nos permite conectarnos con todo el mundo sin importar el lugar."
+    m "Vivimos en una época en la que la tecnología nos conecta con todo el mundo estemos donde estemos."
 
 # game/script-topics.rpy:1788
 translate spanish monika_friends_36659b5b:
@@ -1137,7 +1137,7 @@ translate spanish monika_college_405bcc4f:
 translate spanish monika_college_ba8add1b:
 
     # m "So the basic job requirements get higher, which forces even more people to go to college."
-    m "Los requisitos para los distintos puestos se vuelven más exigentes, lo que obliga a más gente a ir a la universidad."
+    m "Al final hay menos trabajo para los que acaban de graduarse, ¿no?"
 
 # game/script-topics.rpy:1822
 translate spanish monika_college_1c080618:
@@ -1149,7 +1149,7 @@ translate spanish monika_college_1c080618:
 translate spanish monika_college_0ba87844:
 
     # m 2ekc "...so now we have all these young adults, tens of thousands of dollars in debt, with no job."
-    m 2ekc "así que ahora tenemos a todos estos jóvenes adultos, endeudados por decenas de miles de dólares y sin trabajo."
+    m 2ekc "así que ahora tenemos a todos estos jóvenes endeudados hasta las cejas, con decenas de miles de dólares de deuda y sin trabajo."
 
 # game/script-topics.rpy:1824
 translate spanish monika_college_88d26a14:
@@ -1209,7 +1209,7 @@ translate spanish monika_middleschool_a5521daf:
 translate spanish monika_middleschool_3b17743f:
 
     # m "But I also know that I'll probably change a lot as time goes on."
-    m "Pero soy consciente de que seguiré cambiando con el paso del tiempo."
+    m "Pero sé que iré cambiando con el tiempo."
 
 # game/script-topics.rpy:1844
 translate spanish monika_middleschool_e7aad35f:
@@ -1245,7 +1245,7 @@ translate spanish monika_outfit_3b0710e1:
 translate spanish monika_outfit_34845db2:
 
     # m 2euc "It's kind of a shame..."
-    m 2euc "Es una verdadera lástima."
+    m 2euc "Es una pena, la verdad."
 
 # game/script-topics.rpy:1871
 translate spanish monika_outfit_88606f3d:
@@ -1401,7 +1401,7 @@ translate spanish monika_horror_ac9f6bca:
 translate spanish monika_horror_d10b8d0e:
 
     # m 2rkc "I suppose it {i}can{/i} be interesting for the first few times when you're watching a movie or something."
-    m 2rkc "Supongo que puede ser interesante las primeras veces, cuando estás viendo una película o algo así."
+    m 2rkc "Supongo que las primeras veces puede tener su gracia, cuando ves una peli o algo así."
 
 # game/script-topics.rpy:1941
 translate spanish monika_horror_cf8ad326:
@@ -1455,7 +1455,7 @@ translate spanish monika_horror_2ea1d1da:
 translate spanish monika_horror_3c90498f:
 
     # m 3tfb "So even though the story doesn't feel like it's trying to be scary, the reader feels really deeply unsettled."
-    m 3tfb "Así, aunque parezca que la historia no da miedo, el lector se siente profundamente inquieto."
+    m 3tfb "Así, aunque parezca que la historia no da miedo, al lector le entra un mal rollo tremendo."
 
 # game/script-topics.rpy:1954
 translate spanish monika_horror_519da94e:
@@ -1611,7 +1611,7 @@ translate spanish monika_rap_130b2d0f:
 translate spanish monika_rap_25d9d5d6:
 
     # m 1eua "If you ever do feel like sharing your favorite rap music with me, [player], it's really easy to do so!"
-    m 1eua "Si alguna vez te apetece compartir tu música rap favorita conmigo, [player], ¡es muy fácil hacerlo!"
+    m 1eua "Si quieres enseñarme tu rap favorito, [player], ¡es facilísimo!"
 
 # game/script-topics.rpy:2016
 translate spanish monika_rap_92810ef8:
@@ -1629,7 +1629,7 @@ translate spanish monika_rap_f14d0772:
 translate spanish monika_rap_11b9e793:
 
     # m 3hua "But if you ever do decide to give it a try, I'm sure we can find an artist or two that we both like!"
-    m 3hua "Pero si alguna vez decides darle una oportunidad, ¡seguro que podemos encontrar un artista o dos que nos gusten a l[end_letter_gender]s dos!"
+    m 3hua "Pero si alguna vez decides darle una oportunidad, ¡seguro que damos con algún artista que nos guste a l[end_letter_gender]s dos!"
 
 # game/script-topics.rpy:2033
 translate spanish monika_wine_c1ddafff:
@@ -1791,7 +1791,7 @@ translate spanish monika_date_5dab06d6:
 translate spanish monika_date_12c443fa:
 
     # m "When you're here, everything that we do is fun."
-    m "Cuando estás aquí, todo lo que hacemos es divertido."
+    m "Contigo aquí, me lo paso bien hagamos lo que hagamos."
 
 # game/script-topics.rpy:2067
 translate spanish monika_date_e764b407:

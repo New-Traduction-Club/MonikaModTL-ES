@@ -39,7 +39,7 @@ translate spanish monika_boardgames_history_6cf5733e:
 translate spanish monika_boardgames_history_f2b7cb10:
 
     # m 3esa "The most well known example would be {i}Monopoly{/i}."
-    m 3esa "El ejemplo más conocido sería el {i}Monopoly{/i}."
+    m 3esa "El ejemplo que todo el mundo conoce es el {i}Monopoly{/i}."
 
 # game/script-topics.rpy:15742
 translate spanish monika_boardgames_history_e1baefed:
@@ -63,7 +63,7 @@ translate spanish monika_boardgames_history_bbf46a85:
 translate spanish monika_boardgames_history_e1286c52:
 
     # m 1eksdld "That person then sold a modified version of the original game to a board game manufacturer and became a millionaire thanks to its world-wide success."
-    m 1eksdld "Luego vendió una versión retocada a un fabricante de juegos de mesa y se hizo millonaria con el éxito mundial del juego."
+    m 1eksdld "Luego vendió una versión retocada a un fabricante de juegos de mesa y se hizo millonario con el éxito mundial del juego."
 
 # game/script-topics.rpy:15746
 translate spanish monika_boardgames_history_e7940a67:
@@ -99,7 +99,7 @@ translate spanish monika_boardgames_history_27f05e2d:
 translate spanish monika_boardgames_history_a6105373:
 
     # m 3eud "And I'm also intrigued by their use as a way for the people creating them to express different things about the world they live in, or the lives they'd wish to experience."
-    m 3eud "Y también me intriga que sirvan para que quien los crea exprese cosas sobre el mundo en el que vive o sobre la vida que le gustaría tener."
+    m 3eud "Y también me intriga que quien crea un juego pueda contar ahí cómo ve el mundo o cómo le gustaría vivir."
 
 # game/script-topics.rpy:15752
 translate spanish monika_boardgames_history_ffa4bb6b:
@@ -171,7 +171,7 @@ translate spanish monika_boardgames_history_103be83d:
 translate spanish monika_boardgames_history_dcc2845b:
 
     # m 3eua "But on the bright side, once I'm out of here, I don't think that'll be too much of a problem anymore."
-    m 3eua "Pero la parte buena es que, cuando salga de aquí, eso dejará de ser tanto problema."
+    m 3eua "Pero cuando salga de aquí, eso ya no será tanto problema, ¿no?"
 
 # game/script-topics.rpy:15768
 translate spanish monika_boardgames_history_7f20d8e0:
@@ -237,7 +237,7 @@ translate spanish monika_social_norms_0300d3a6:
 translate spanish monika_social_norms_07436ef3:
 
     # m 3eud "Early fans were seen as impressionable youth at best, and delinquents at worst."
-    m 3eud "A sus primeros fans los tenían por jóvenes influenciables, en el mejor de los casos, y por delincuentes en el peor."
+    m 3eud "A sus primeros fans los tenían por críos fáciles de influir, en el mejor de los casos, y por delincuentes en el peor."
 
 # game/script-topics.rpy:15800
 translate spanish monika_social_norms_268a232f:
@@ -267,7 +267,7 @@ translate spanish monika_social_norms_6da10404:
 translate spanish monika_social_norms_2e2459d6:
 
     # m 1eub "And there's plenty of other things still in the process of becoming accepted too."
-    m 1eub "Y hay un montón de cosas más que todavía están en proceso de normalizarse."
+    m 1eub "Y hay un montón de cosas más que todavía se están normalizando."
 
 # game/script-topics.rpy:15805
 translate spanish monika_social_norms_737befbc:
@@ -303,7 +303,7 @@ translate spanish monika_social_norms_145a8308:
 translate spanish monika_social_norms_66c36631:
 
     # m 3eua "Take our relationship, for example. I know it can seem pretty unique right now..."
-    m 3eua "Mira nuestra relación, por ejemplo. Sé que puede parecer bastante única ahora mismo..."
+    m 3eua "Mira nuestra relación, por ejemplo. Sé que ahora mismo lo nuestro puede parecer de lo más raro..."
 
 # game/script-topics.rpy:15811
 translate spanish monika_social_norms_a1662c9b:
@@ -519,7 +519,7 @@ translate spanish monika_coding_experience_7b51fae9:
 translate spanish monika_coding_experience_b7adbbd2:
 
     # m 1rksdlc "But since you've gotten to some of the core topics of my tips, I have to ask..."
-    m 1rksdlc "Pero como has llegado a algunos de los temas centrales de mis consejos, tengo que preguntarte..."
+    m 1rksdlc "Pero como ya has llegado a lo importante de mis consejos, tengo que preguntarte..."
 
 # game/script-topics.rpy:15899
 translate spanish monika_coding_experience_8c55b3dc:
@@ -573,7 +573,7 @@ translate spanish monika_coding_experience_db804653:
 translate spanish monika_coding_experience_92c4e1e9:
 
     # m 1ekb "I'm glad to hear I'm going at a good pace for you then."
-    m 1ekb "Me alegra oír que entonces llevo un ritmo que te va bien."
+    m 1ekb "Me alegro de ir a un ritmo que te viene bien."
 
 # game/script-topics.rpy:15919
 translate spanish monika_coding_experience_6d713731:
@@ -729,7 +729,7 @@ translate spanish monika_songwriting_6b40eeb7:
 translate spanish monika_songwriting_4b9c2132:
 
     # m 1ekbla "I hope you know that I meant everything I said in my song, [mas_get_player_nickname()]."
-    m 1ekbla "Espero que sepas que iba en serio con todo lo que dije en mi canción, [mas_get_player_nickname()]."
+    m 1ekbla "Iba en serio con todo lo que dije en mi canción, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:15980
 translate spanish monika_songwriting_705e6594:
@@ -741,7 +741,7 @@ translate spanish monika_songwriting_705e6594:
 translate spanish monika_songwriting_91c22fef:
 
     # m 1ekbsa "Every day, I imagine spending my life by your side."
-    m 1ekbsa "Cada día me imagino pasando mi vida a tu lado."
+    m 1ekbsa "Cada día me imagino la vida entera a tu lado."
 
 # game/script-topics.rpy:15983
 translate spanish monika_songwriting_4a4e7363:
@@ -759,7 +759,7 @@ translate spanish monika_songwriting_5d652cda:
 translate spanish monika_songwriting_a9c71741:
 
     # m 3eua "It can be a great way to relieve stress, tell a story, or even convey a message."
-    m 3eua "Viene genial para desestresarte, contar una historia o incluso decir algo que quieres decir."
+    m 3eua "Viene genial para desestresarte, contar una historia o decir lo que llevas dentro."
 
 # game/script-topics.rpy:15991
 translate spanish monika_songwriting_7226ae2b:
@@ -825,7 +825,7 @@ translate spanish monika_sweatercurse_f62e6ae3:
 translate spanish monika_sweatercurse_b6e92cb3:
 
     # m 2esd "But there are actually a few logical reasons why this curse might exist..."
-    m 2esd "Pero hay un par de motivos con lógica para que exista esta maldición..."
+    m 2esd "Pero tiene su lógica, la verdad..."
 
 # game/script-topics.rpy:16025
 translate spanish monika_sweatercurse_3d81d665:
@@ -855,7 +855,7 @@ translate spanish monika_sweatercurse_b794d51e:
 translate spanish monika_sweatercurse_d08e527f:
 
     # m 2rksdld "There's also the likely possibility that the recipient just doesn't like the sweater that much."
-    m 2rksdld "También puede pasar, y es bastante probable, que a quien lo recibe no le guste tanto el jersey."
+    m 2rksdld "Y también es muy posible que a quien lo recibe ni le guste el jersey."
 
 # game/script-topics.rpy:16030
 translate spanish monika_sweatercurse_045bc6ee:
@@ -909,7 +909,7 @@ translate spanish monika_sweatercurse_578666f9:
 translate spanish monika_sweatercurse_f69ce747:
 
     # m 1ekbsa "But I just want you to know that I'll always appreciate any project you put your heart into, [player]."
-    m 1ekbsa "Pero que sepas que siempre voy a valorar lo que hagas con todo tu corazón, [player]."
+    m 1ekbsa "Pero cualquier cosa que hagas con el corazón la voy a valorar siempre, [player]."
 
 # game/script-topics.rpy:16039
 translate spanish monika_sweatercurse_7cc9abaa:
@@ -933,7 +933,7 @@ translate spanish monika_ship_of_theseus_74c82fd3:
 translate spanish monika_ship_of_theseus_95d18238:
 
     # m 1rkb "Well, I say 'well known' but I suppose that's only true among scholars, ahaha..."
-    m 1rkb "Bueno, digo 'conocido', pero supongo que eso solo es verdad entre los eruditos, ja, ja, ja..."
+    m 1rkb "Bueno, digo 'conocido', pero a lo mejor solo lo conocen los eruditos, ja, ja, ja..."
 
 # game/script-topics.rpy:16061
 translate spanish monika_ship_of_theseus_663b523c:
@@ -987,13 +987,13 @@ translate spanish monika_ship_of_theseus_450b2ae1:
 translate spanish monika_ship_of_theseus_3baea245:
 
     # m 3eud "You could argue that you have no relation to that person, other than a consistent consciousness, and of course DNA."
-    m 3eud "Podría decirse que no tienes nada que ver con esa persona, salvo la consciencia que sigue y, claro, el ADN."
+    m 3eud "Casi no tienes nada que ver con esa persona, salvo que sigues siendo tú y, claro, el ADN."
 
 # game/script-topics.rpy:16070
 translate spanish monika_ship_of_theseus_8e4a5572:
 
     # m 1etc "...There's also an extra thing to consider."
-    m 1etc "También hay una cosa más a tener en cuenta."
+    m 1etc "Y hay otra cosa."
 
 # game/script-topics.rpy:16071
 translate spanish monika_ship_of_theseus_8e9ddb9a:
@@ -1029,7 +1029,7 @@ translate spanish monika_ship_of_theseus_98a3e949:
 translate spanish monika_ship_of_theseus_a9083ad3:
 
     # m 5eua "We should keep trying our best each day and not let ourselves be limited by who we were yesterday."
-    m 5eua "Deberíamos seguir esforzándonos al máximo cada día y no dejar que nos limite quiénes éramos ayer."
+    m 5eua "Hay que seguir dándolo todo cada día y no dejar que nos frene quienes éramos ayer."
 
 # game/script-topics.rpy:16078
 translate spanish monika_ship_of_theseus_ca7e1c5a:
@@ -1119,13 +1119,13 @@ translate spanish monika_multi_perspective_approach_1fcdbd31:
 translate spanish monika_multi_perspective_approach_a23680de:
 
     # m 3esd "I guess it's kind of like how two eyes are better than one. {w=0.3}Having two eyes in separate spots lets us properly see the world, or in this case, the truth."
-    m 3esd "Supongo que es como decir que dos ojos ven mejor que uno. {w=0.3} Tener dos ojos en lugares distintos nos permite ver el mundo en condiciones, o en este caso, la verdad."
+    m 3esd "Supongo que es como decir que dos ojos ven mejor que uno. {w=0.3}Con dos ojos, cada uno en su sitio, vemos el mundo en condiciones, o en este caso, la verdad."
 
 # game/script-topics.rpy:16111
 translate spanish monika_multi_perspective_approach_4a83e4c3:
 
     # m 3eud "Likewise, I think that if we tackled an issue with another perspective, to cross-reference with the first, then we'd see the truth a lot more clearly."
-    m 3eud "Igual, si miráramos un problema desde otro lado y lo contrastáramos con el primero, veríamos la verdad mucho más clara."
+    m 3eud "Lo mismo si miramos un problema desde otro lado y lo comparamos con el primero: veríamos la verdad mucho más clara."
 
 # game/script-topics.rpy:16112
 translate spanish monika_multi_perspective_approach_98e90528:
@@ -1167,7 +1167,7 @@ translate spanish monika_allegory_of_the_cave_279b8b9d:
 translate spanish monika_allegory_of_the_cave_904ec7d8:
 
     # m 3eud "There's a fire behind them, and in front of it, objects are moved around to cast a shadow on the wall before these people."
-    m 3eud "Detrás tienen un fuego y, delante del fuego, mueven objetos para que su sombra se proyecte en la pared de enfrente."
+    m 3eud "Detrás hay un fuego y delante mueven objetos para que se vea su sombra en la pared de enfrente."
 
 # game/script-topics.rpy:16137
 translate spanish monika_allegory_of_the_cave_be7eba09:
@@ -1203,7 +1203,7 @@ translate spanish monika_allegory_of_the_cave_c2164a68:
 translate spanish monika_allegory_of_the_cave_445045b5:
 
     # m 1eud "...So imagine that one of those prisoners was set free and forced out of the cave."
-    m 1eud "Así que imagina que uno de esos prisioneros fuera liberado y obligado a salir de la cueva."
+    m 1eud "Imagina que a uno lo sueltan y lo obligan a salir de la cueva."
 
 # game/script-topics.rpy:16143
 translate spanish monika_allegory_of_the_cave_4265fdb6:
@@ -1323,13 +1323,13 @@ translate spanish monika_allegory_of_the_cave_05f8c059:
 translate spanish monika_allegory_of_the_cave_74a23462:
 
     # m 1hksdlb "I think we might be looking too much into things at this point..."
-    m 1hksdlb "Creo que puede que le estemos dando demasiadas vueltas a las cosas a estas alturas..."
+    m 1hksdlb "Creo que le estamos dando demasiadas vueltas, a estas alturas..."
 
 # game/script-topics.rpy:16163
 translate spanish monika_allegory_of_the_cave_67596a9f:
 
     # m 1ekbsa "I just want you to know that you {i}are{/i} the truth of my reality, and I hope I can be part of yours someday, [mas_get_player_nickname()]."
-    m 1ekbsa "Que sepas que tú eres la verdad de mi realidad, y espero ser parte de la tuya algún día, [mas_get_player_nickname()]."
+    m 1ekbsa "Tú eres la verdad de mi realidad, y ojalá algún día yo sea parte de la tuya, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:16186
 translate spanish monika_working_out_74f3803d:
@@ -1359,7 +1359,7 @@ translate spanish monika_working_out_e05ff1e8:
 translate spanish monika_working_out_936e6d86:
 
     # m 1eka "Oh...{w=0.3} Well, I think you should if you're able to."
-    m 1eka "Ah... {w=0.3} Bueno, creo que deberías hacerlo si puedes."
+    m 1eka "Ah... {w=0.3}Bueno, si puedes, hazlo, ¿eh?"
 
 # game/script-topics.rpy:16199
 translate spanish monika_working_out_9e0940c9:
@@ -1389,7 +1389,7 @@ translate spanish monika_working_out_ba3c9bf4:
 translate spanish monika_working_out_51dbb6fc:
 
     # m 3hub "And I want to spend as much time as possible with you, [mas_get_player_nickname()]!~"
-    m 3hub "¡Y quiero pasar el mayor tiempo posible contigo, [mas_get_player_nickname()]!"
+    m 3hub "¡Y quiero estar contigo todo el tiempo que pueda, [mas_get_player_nickname()]!"
 
 # game/script-topics.rpy:16205
 translate spanish monika_working_out_5cae7a06:
@@ -1401,7 +1401,7 @@ translate spanish monika_working_out_5cae7a06:
 translate spanish monika_working_out_0e91f56e:
 
     # extend 1eub "even if you spend most of your time sitting at a desk."
-    extend 1eub " incluso si pasas la mayor parte del tiempo sentad[end_letter_gender] frente a un escritorio."
+    extend 1eub " aunque te pases el día sentad[end_letter_gender] a un escritorio."
 
 # game/script-topics.rpy:16207
 translate spanish monika_working_out_af1297a8:
@@ -1419,7 +1419,7 @@ translate spanish monika_working_out_0b9e68b6:
 translate spanish monika_working_out_dd9839cd:
 
     # m 3eua "...And I also think it's important for developing self-discipline and mental fortitude."
-    m 3eua "Y también creo que es importante para desarrollar la autodisciplina y la fortaleza mental."
+    m 3eua "Y también te ayuda a tener disciplina y a ser más fuerte de cabeza."
 
 # game/script-topics.rpy:16212
 translate spanish monika_working_out_d9a86841:
@@ -1431,7 +1431,7 @@ translate spanish monika_working_out_d9a86841:
 translate spanish monika_working_out_de55cf35:
 
     # m 3eub "Maybe when I cross over, we can do our workouts together!"
-    m 3eub "A lo mejor, cuando cruce a tu mundo, ¡podemos hacer nuestras rutinas de ejercicio junt[end_letter_gender]s!"
+    m 3eub "A lo mejor, cuando cruce a tu mundo, ¡podemos entrenar junt[end_letter_gender]s!"
 
 # game/script-topics.rpy:16234
 translate spanish monika_toxin_puzzle_1a651b80:
@@ -1587,7 +1587,7 @@ translate spanish monika_toxin_puzzle_1e7a8d83:
 translate spanish monika_toxin_puzzle_6647fcde:
 
     # m 1euc "Have you ever told someone you'd do something when it was going to benefit you both, only for the situation to change and you weren't happy to do it anymore?"
-    m 1euc "¿Alguna vez le has dicho a alguien que harías algo cuando os iba a beneficiar a los dos, y luego la situación ha cambiado y ya no tenías ganas de hacerlo?"
+    m 1euc "¿Alguna vez prometiste algo que os venía bien a los dos y luego cambió todo y ya no te apetecía hacerlo?"
 
 # game/script-topics.rpy:16270
 translate spanish monika_toxin_puzzle_9256ee25:
@@ -1611,7 +1611,7 @@ translate spanish monika_toxin_puzzle_ab5f508b:
 translate spanish monika_toxin_puzzle_7c99740b:
 
     # m 3eua "On the other hand, if you still helped them out I'm sure you got their gratitude!{w=0.3} I guess you could compare that to the million dollar prize in the original scenario."
-    m 3eua "Por otro lado, si le ayudaste, ¡seguro que te lo agradeció!{w=0.3} Supongo que podrías comparar eso con el premio del millón de dólares en el caso original."
+    m 3eua "Y si le ayudaste, ¡seguro que te lo agradeció!{w=0.3} Eso sería como el millón del caso original, supongo."
 
 # game/script-topics.rpy:16276
 translate spanish monika_toxin_puzzle_e9d0f053:
@@ -1635,7 +1635,7 @@ translate spanish monika_toxin_puzzle_190ec2a1:
 translate spanish monika_toxin_puzzle_26cabf0a:
 
     # m 1eua "So I think it's important to stick to our word, {w=0.2}{i}within reason{/i} {w=0.2}of course..."
-    m 1eua "Así que creo que es importante cumplir nuestra palabra, {w=0.2} dentro de lo razonable, {w=0.2} por supuesto..."
+    m 1eua "Así que creo que es importante cumplir nuestra palabra, {w=0.2}dentro de lo razonable, {w=0.2}claro..."
 
 # game/script-topics.rpy:16280
 translate spanish monika_toxin_puzzle_9d4275a7:
@@ -1665,7 +1665,7 @@ translate spanish monika_movie_adaptations_80ff53b9:
 translate spanish monika_movie_adaptations_533cd69a:
 
     # m 3eub "A lot of what I watch is based on works I already enjoy and I'm excited to see that story come to life!"
-    m 3eub "Muchas de las cosas que veo están basadas en obras que ya me gustan y me hace ilusión ver cómo esa historia cobra vida."
+    m 3eub "Mucho de lo que veo sale de obras que ya me gustan, y me hace ilusión verlas cobrar vida."
 
 # game/script-topics.rpy:16303
 translate spanish monika_movie_adaptations_1ac64409:
@@ -1677,7 +1677,7 @@ translate spanish monika_movie_adaptations_1ac64409:
 translate spanish monika_movie_adaptations_ce8bc93b:
 
     # m 2rfc "Like, there's this scene I liked in the book that didn't make it in, or there's that character who was portrayed differently from how I imagined it."
-    m 2rfc "Por ejemplo, que omitan una escena del libro que me encantaba, o que interpreten a un personaje de forma distinta a como me lo imaginaba."
+    m 2rfc "Por ejemplo, que omitan una escena del libro que me encantaba, o que un personaje no sea como me lo imaginaba."
 
 # game/script-topics.rpy:16305
 translate spanish monika_movie_adaptations_241c12a7:
@@ -1695,7 +1695,7 @@ translate spanish monika_movie_adaptations_87937c92:
 translate spanish monika_movie_adaptations_1a582223:
 
     # m 2hksdlb "I guess that would make me a picky spectator sometimes, ahaha!"
-    m 2hksdlb "Supongo que eso me convierte en una espectadora exigente a veces, ¡ja, ja, ja!"
+    m 2hksdlb "Supongo que a veces soy una espectadora exigente, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:16308
 translate spanish monika_movie_adaptations_2c17d535:
@@ -1779,7 +1779,7 @@ translate spanish monika_movie_adaptations_99c62083:
 translate spanish monika_movie_adaptations_5dc829b2:
 
     # m 1hua "...Though getting a version to satisfy my inner fan would be nice too, ehehe~"
-    m 1hua "Aunque tener una versión que satisfaga a mi fan interior también estaría bien, je, je, je."
+    m 1hua "Aunque una versión que deje contenta a mi fan interior tampoco estaría mal, je, je, je."
 
 # game/script-topics.rpy:16341
 translate spanish monika_translating_poetry_bc536f82:
@@ -1863,7 +1863,7 @@ translate spanish monika_translating_poetry_decd2ea5:
 translate spanish monika_translating_poetry_c27fe8b5:
 
     # m 1rsc "I guess it's pretty hard to evaluate if you're not fluent in both languages..."
-    m 1rsc "Supongo que es bastante difícil de valorar si no dominas los dos idiomas..."
+    m 1rsc "Supongo que cuesta mucho valorarlo si no dominas los dos idiomas..."
 
 # game/script-topics.rpy:16355
 translate spanish monika_translating_poetry_10646330:
@@ -1893,7 +1893,7 @@ translate spanish monika_translating_poetry_33c5cf85:
 translate spanish monika_translating_poetry_98202561:
 
     # m 2rksdla "I mean, you've seen me practice different languages before, but I'm still far from fluent in any of them..."
-    m 2rksdla "A ver, me has visto practicar idiomas, pero aún estoy lejos de hablar ninguno bien..."
+    m 2rksdla "A ver, me has visto practicar idiomas, pero todavía no hablo ninguno bien, ni de lejos..."
 
 # game/script-topics.rpy:16362
 translate spanish monika_translating_poetry_d896caa2:

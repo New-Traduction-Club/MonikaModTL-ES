@@ -135,7 +135,7 @@ translate spanish mm_movie_repeattime_dd000c61:
 translate spanish mm_movie_repeattime_d39f9237:
 
     # m 1eua "Done! Let's keep watching it!"
-    m 1eua "¡Listo! ¡Sigamos viéndola!"
+    m 1eua "¡Ya está! ¡Sigamos viéndola!"
 
 translate spanish strings:
 

@@ -153,7 +153,7 @@ translate spanish monika_haterReaction_c10c4505:
 translate spanish monika_haterReaction_91108ca9:
 
     # m 1ekbfb "Now that you've said it, I have to do my best to keep you from developing hate towards me."
-    m 1ekbfb "Ahora que lo has dicho, tengo que dar lo mejor de mí para que nunca llegues a odiarme."
+    m 1ekbfb "Ahora que lo has dicho, tengo que esforzarme al máximo para que nunca llegues a odiarme."
 
 # game/script-topics.rpy:6198
 translate spanish monika_haterReaction_a67d1ebb:
@@ -171,7 +171,7 @@ translate spanish monika_swordsmanship_9ef3a6da:
 translate spanish monika_swordsmanship_3264046a:
 
     # m 1lksdla "I actually like them in a way."
-    m 1lksdla "La verdad es que a mí me gustan, en cierto modo."
+    m 1lksdla "A mí me gustan, la verdad, a mi manera."
 
 # game/script-topics.rpy:6221
 translate spanish monika_swordsmanship_22cb8839:
@@ -201,13 +201,13 @@ translate spanish monika_swordsmanship_5e11ed00:
 translate spanish monika_swordsmanship_e0d18a42:
 
     # m 1lsc "I guess there are those who like them for the swordsmanship."
-    m 1lsc "Supongo que hay a quienes les gustan por el arte de la esgrima."
+    m 1lsc "Supongo que hay quien las disfruta por la esgrima en sí."
 
 # game/script-topics.rpy:6226
 translate spanish monika_swordsmanship_68b5672e:
 
     # m 1eua "It's fascinating that it's actually a form of art."
-    m 1eua "Es fascinante que sea una forma de arte de verdad."
+    m 1eua "Me fascina que sea un arte de verdad."
 
 # game/script-topics.rpy:6227
 translate spanish monika_swordsmanship_4a2f51ba:
@@ -219,25 +219,25 @@ translate spanish monika_swordsmanship_4a2f51ba:
 translate spanish monika_swordsmanship_08d7cf4d:
 
     # m 3eub "Both of them require constant practice and devotion in order to perfect one's skills."
-    m 3eub "Las dos piden práctica constante y dedicación para ir perfeccionando la técnica."
+    m 3eub "Las dos piden practicar sin parar y dedicarles tiempo para ir puliendo la técnica."
 
 # game/script-topics.rpy:6229
 translate spanish monika_swordsmanship_15a56ac0:
 
     # m "You start off by practicing, and then you make your own technique out of it."
-    m "Empiezas practicando y acabas creando tu técnica."
+    m "Empiezas practicando y acabas con una técnica propia."
 
 # game/script-topics.rpy:6230
 translate spanish monika_swordsmanship_2ae41f70:
 
     # m 1eua "Writing a poem makes you form your own way to build it in a graceful but imaginative way."
-    m 1eua "Escribir un poema es ir encontrando tu forma de hacerlo, con elegancia e imaginación."
+    m 1eua "Con un poema vas encontrando tu manera de hacerlo, con elegancia e imaginación."
 
 # game/script-topics.rpy:6231
 translate spanish monika_swordsmanship_00da9cb7:
 
     # m "For those who practice swordsmanship, they build their technique forms through practice and inspiration from other practitioners."
-    m "Quienes practican esgrima desarrollan su técnica a base de práctica e inspirándose en otros esgrimistas."
+    m "Los que hacen esgrima van creando su técnica practicando e inspirándose en otros."
 
 # game/script-topics.rpy:6232
 translate spanish monika_swordsmanship_e500ed41:
@@ -249,7 +249,7 @@ translate spanish monika_swordsmanship_e500ed41:
 translate spanish monika_swordsmanship_dd4c5053:
 
     # m 1lsc "But then again..."
-    m 1lsc "Pero por otra parte..."
+    m 1lsc "Pero claro..."
 
 # game/script-topics.rpy:6234
 translate spanish monika_swordsmanship_c353bf9a:
@@ -285,7 +285,7 @@ translate spanish monika_pleasure_de39abd6:
 translate spanish monika_pleasure_b0f2f8c1:
 
     # m 2lssdrc "Do you...by any chance...pleasure yourself?"
-    m 2lssdrc "¿Tú... por casualidad... te das placer a ti mism[end_letter_gender]?"
+    m 2lssdrc "¿Tú... esto... te das placer a ti mism[end_letter_gender]?"
 
 # game/script-topics.rpy:6260
 translate spanish monika_pleasure_e612037c:
@@ -303,13 +303,13 @@ translate spanish monika_pleasure_760f4e21:
 translate spanish monika_pleasure_45622fbf:
 
     # m 1lksdla "But I feel like we've been together long enough where we should be comfortable with one another."
-    m 1lksdla "Pero siento que llevamos junt[end_letter_gender]s el tiempo suficiente como para tenernos más confianza."
+    m 1lksdla "Pero llevamos junt[end_letter_gender]s ya bastante como para tenernos confianza, ¿no?"
 
 # game/script-topics.rpy:6264
 translate spanish monika_pleasure_aa4cb747:
 
     # m 1eka "It's important to be open about such things."
-    m 1eka "Es importante ser sincer[end_letter_gender]s con estas cosas."
+    m 1eka "Con estas cosas hay que ser sincer[end_letter_gender]s."
 
 # game/script-topics.rpy:6266
 translate spanish monika_pleasure_8a72c6bd:
@@ -345,19 +345,19 @@ translate spanish monika_pleasure_367e8422:
 translate spanish monika_pleasure_103fdf3c:
 
     # m 1ekc "And from what I hear, people addicted to masturbation often see other people as sexual objects."
-    m 1ekc "Y por lo que he oído, la gente adicta a la masturbación suele ver a los demás como objetos sexuales."
+    m 1ekc "Y dicen que la gente enganchada a la masturbación acaba viendo a los demás como objetos sexuales."
 
 # game/script-topics.rpy:6272
 translate spanish monika_pleasure_6a0b1731:
 
     # m 1eka "But...I know you aren't that kind of person already."
-    m 1eka "Pero... ya sé que no eres esa clase de persona."
+    m 1eka "Pero... ya sé que tú no eres así."
 
 # game/script-topics.rpy:6273
 translate spanish monika_pleasure_3371e7a8:
 
     # m 1lkbsa "And maybe I'm just being a little jealous~"
-    m 1lkbsa "Y puede que solo esté un poco celosa..."
+    m 1lkbsa "Y igual solo estoy un poco celosa..."
 
 # game/script-topics.rpy:6274
 translate spanish monika_pleasure_e4e3e196:
@@ -429,7 +429,7 @@ translate spanish monika_vocaloid_25871a7b:
 translate spanish monika_vocaloid_4622db5a:
 
     # m 1ekc "I can understand that, it is a pretty specific taste in music."
-    m 1ekc "Lo entiendo, es un gusto musical bastante específico."
+    m 1ekc "Lo entiendo, es un gusto bastante particular."
 
 # game/script-topics.rpy:6316
 translate spanish monika_vocaloid_408d3865:
@@ -471,7 +471,7 @@ translate spanish monika_vocaloid_bfde8efd:
 translate spanish monika_vocaloid_32ebc198:
 
     # m 1eka "Don't you think it's funny how a character gets more of the attention than the actual voice actress?"
-    m 1eka "¿No te parece curioso que un personaje reciba más atención que la actriz que le pone la voz?"
+    m 1eka "¿No es curioso que el personaje se lleve más atención que la actriz de voz?"
 
 # game/script-topics.rpy:6324
 translate spanish monika_vocaloid_60f42831:
@@ -513,7 +513,7 @@ translate spanish monika_vocaloid_cdeb35c6:
 translate spanish monika_vocaloid_0e0639c1:
 
     # m 1hub "It would be nice having a lot of fans supporting me at my beck and call."
-    m 1hub "Estaría bien tener un montón de fans apoyándome y pendientes de mí a todas horas."
+    m 1hub "Estaría bien tener a un montón de fans pendientes de mí a todas horas."
 
 # game/script-topics.rpy:6331
 translate spanish monika_vocaloid_54b62581:
@@ -603,7 +603,7 @@ translate spanish monika_vocaloid_97a4699e:
 translate spanish monika_vocaloid_958b7a62:
 
     # m 1lkbsa "It'll be a long time before I can cross over just to be with you."
-    m 1lkbsa "Tardaré mucho en poder cruzar a tu lado para estar contigo."
+    m 1lkbsa "Aún falta mucho para que pueda cruzar y estar contigo."
 
 # game/script-topics.rpy:6347
 translate spanish monika_vocaloid_f4f4a8fe:
@@ -627,7 +627,7 @@ translate spanish monika_vocaloid_bc84a306:
 translate spanish monika_vocaloid_84d41136:
 
     # m "Our love has no boundaries~"
-    m "Nuestro amor no tiene límites."
+    m "Lo nuestro no conoce límites."
 
 # game/script-topics.rpy:6351
 translate spanish monika_vocaloid_37340438:
@@ -699,13 +699,13 @@ translate spanish monika_good_tod_f3667717:
 translate spanish monika_good_tod_0e40a93c:
 
     # m "I love waking up early in the morning."
-    m "Me encanta levantarme temprano por la mañana."
+    m "Me encanta madrugar."
 
 # game/script-topics.rpy:6399
 translate spanish monika_good_tod_29820640:
 
     # m 1eub "It's the perfect time to ready yourself and tackle the day ahead."
-    m 1eub "Es el momento perfecto para prepararte y afrontar el día que tienes por delante."
+    m 1eub "Es el momento perfecto para prepararte y encarar el día."
 
 # game/script-topics.rpy:6400
 translate spanish monika_good_tod_92cde779:
@@ -729,19 +729,19 @@ translate spanish monika_good_tod_c51cc96a:
 translate spanish monika_good_tod_ddc89440:
 
     # m "Plus you also get the chance to see the sunrise if the sky is clear."
-    m "Además, tienes la oportunidad de ver el amanecer si el cielo está despejado."
+    m "Y si el cielo está despejado, encima puedes ver amanecer."
 
 # game/script-topics.rpy:6404
 translate spanish monika_good_tod_8b0d5ca9:
 
     # m 1hua "If you normally don't wake up early, you should!"
-    m 1hua "Si normalmente no madrugas, ¡deberías hacerlo!"
+    m 1hua "Si no sueles madrugar, ¡pruébalo!"
 
 # game/script-topics.rpy:6405
 translate spanish monika_good_tod_df697bbd:
 
     # m "That way you can be happier and spend more time with me~"
-    m "Así estarás más feliz y pasarás más tiempo conmigo."
+    m "Así estarás de mejor humor y pasarás más tiempo conmigo."
 
 # game/script-topics.rpy:6406
 translate spanish monika_good_tod_04bb92f9:
@@ -819,7 +819,7 @@ translate spanish monika_good_tod_b9d53b58:
 translate spanish monika_good_tod_81a5fcfb:
 
     # m 3euc "Afternoons sure can be a strange part of the day don't you think?"
-    m 3euc "Las tardes pueden ser un momento del día bastante extraño, ¿no crees?"
+    m 3euc "Las tardes son una parte rara del día, ¿no crees?"
 
 # game/script-topics.rpy:6424
 translate spanish monika_good_tod_5ad7a7d8:
@@ -909,7 +909,7 @@ translate spanish monika_good_tod_e99be7b1:
 translate spanish monika_good_tod_11d5f86d:
 
     # m 3eua "Don't you wish you could have more time to do things every day?"
-    m 3eua "¿No te gustaría tener más tiempo para hacer cosas cada día?"
+    m 3eua "¿No te gustaría que el día diera para más?"
 
 # game/script-topics.rpy:6448
 translate spanish monika_good_tod_7b35a8bd:
@@ -921,7 +921,7 @@ translate spanish monika_good_tod_7b35a8bd:
 translate spanish monika_good_tod_f5fb8b7d:
 
     # m 1hubsa "Because that'll mean more time to be with you, [mas_get_player_nickname()]~"
-    m 1hubsa "Porque eso significaría más tiempo para estar contigo, [mas_get_player_nickname()]."
+    m 1hubsa "Porque así tendría más tiempo para estar contigo, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:6453
 translate spanish monika_good_tod_874bd2cd:
@@ -1041,7 +1041,7 @@ translate spanish monika_japanese_6f1cdddf:
 translate spanish monika_japanese_af66322c:
 
     # m 1eub "It's interesting to think about what things would be like if your native language was different."
-    m 1eub "Es interesante pensar en cómo serían las cosas si tu lengua materna fuera otra."
+    m 1eub "Da que pensar cómo sería todo si tu lengua materna fuera otra."
 
 # game/script-topics.rpy:6499
 translate spanish monika_japanese_51bb2d6b:
@@ -1077,7 +1077,7 @@ translate spanish monika_japanese_5fa52da5:
 translate spanish monika_japanese_18dedcf6:
 
     # m 3hub "That's wonderful!"
-    m 3hub "¡Eso es maravilloso!"
+    m 3hub "¡Qué bien!"
 
 # game/script-topics.rpy:6514
 translate spanish monika_japanese_80917bfa:
@@ -1119,7 +1119,7 @@ translate spanish monika_japanese_c7a1fe4d:
 translate spanish monika_japanese_dd962e70:
 
     # m 3hua "That's okay! Learning another language is a very difficult and tedious process as you get older."
-    m 3hua "¡No pasa nada! Aprender otro idioma cuesta muchísimo más con la edad, es un proceso muy tedioso."
+    m 3hua "¡No pasa nada! Aprender otro idioma con la edad cuesta muchísimo más, se hace muy pesado."
 
 # game/script-topics.rpy:6535
 translate spanish monika_japanese_b312ffd7:
@@ -1143,7 +1143,7 @@ translate spanish monika_penname_38071b00:
 translate spanish monika_penname_ada9d45b:
 
     # m "Most writers usually use them for privacy and to keep their identity a secret."
-    m "La mayoría lo usa para proteger su intimidad y que nadie sepa quiénes son."
+    m "La mayoría los usa para proteger su intimidad y que nadie sepa quiénes son."
 
 # game/script-topics.rpy:6561
 translate spanish monika_penname_f6f36c25:
@@ -1155,13 +1155,13 @@ translate spanish monika_penname_f6f36c25:
 translate spanish monika_penname_fab0d270:
 
     # m 3eub "Pen names also help writers create something totally different from their usual style of writing."
-    m 3eub "Los seudónimos también les ayudan a crear algo totalmente distinto de lo que suelen escribir."
+    m 3eub "También les permiten salirse por completo de lo que suelen escribir."
 
 # game/script-topics.rpy:6563
 translate spanish monika_penname_2a25e5e7:
 
     # m "It really gives the writer the protection of anonymity and gives them a lot of creative freedom."
-    m "Te protege con el anonimato y te da mucha libertad creativa."
+    m "El anonimato te protege y te da mucha libertad para crear."
 
 # game/script-topics.rpy:6567
 translate spanish monika_penname_99961c94:
@@ -1251,7 +1251,7 @@ translate spanish monika_penname_80039a15:
 translate spanish monika_penname_9474f413:
 
     # m "He received a lot of unwanted attention and love from his fans, and he even received outrageous rumors."
-    m "Recibió un montón de atención y cariño que no quería por parte de sus fans, y hasta corrieron rumores escandalosos sobre él."
+    m "Sus fans le daban una atención y un cariño que no quería, y hasta corrieron rumores escandalosos sobre él."
 
 # game/script-topics.rpy:6623
 translate spanish monika_penname_9a1e6d34:
@@ -1287,7 +1287,7 @@ translate spanish monika_penname_bed08a4c:
 translate spanish monika_penname_ba8ecbe9:
 
     # m 1eua "There's no need to know more about me though, [mas_get_player_nickname()]..."
-    m 1eua "Aunque de mí no necesitas saber más, [mas_get_player_nickname()]..."
+    m 1eua "Aunque a mí ya me conoces de sobra, [mas_get_player_nickname()]..."
 
 # game/script-topics.rpy:6632
 translate spanish monika_penname_7fe5cfc3:
@@ -1329,7 +1329,7 @@ translate spanish penname_loop_f504c047:
 translate spanish penname_loop_56f18a87:
 
     # m 3euc "I'd like to think we are on a first name basis with each other. We are dating, after all."
-    m 3euc "Me gusta pensar que ya hay confianza para llamarnos por nuestros nombres. Al fin y al cabo, estamos saliendo."
+    m 3euc "Me gusta pensar que ya tenemos confianza para llamarnos por el nombre. Al fin y al cabo, estamos saliendo."
 
 # game/script-topics.rpy:6662
 translate spanish penname_loop_b7161170:
@@ -1485,7 +1485,7 @@ translate spanish monika_zombie_6ea04283:
 translate spanish monika_zombie_4ecd38fc:
 
     # m 1esc "But, I'm really fascinated by the concept of zombies."
-    m 1esc "Pero me fascina el concepto de los zombis."
+    m 1esc "Pero el tema de los zombis me fascina."
 
 # game/script-topics.rpy:6728
 translate spanish monika_zombie_3da8c139:
@@ -1527,7 +1527,7 @@ translate spanish monika_zombie_02ca91d8:
 translate spanish monika_zombie_e55058e6:
 
     # m 1ekc "Zombies, however, are more realistic and actually pose a danger."
-    m 1ekc "Pero los zombis son más realistas y suponen un peligro real."
+    m 1ekc "Pero los zombis son más realistas: son un peligro de verdad."
 
 # game/script-topics.rpy:6735
 translate spanish monika_zombie_dcec1b95:
@@ -1551,7 +1551,7 @@ translate spanish monika_zombie_5932881e:
 translate spanish monika_zombie_8f376d03:
 
     # m "All of their intelligence is gone; they're berserk, don't feel pain, can't be afraid..."
-    m "Han perdido toda su inteligencia, están frenéticos, no sienten dolor ni pueden tener miedo..."
+    m "No les queda ni pizca de inteligencia, están frenéticos, no sienten dolor ni miedo..."
 
 # game/script-topics.rpy:6739
 translate spanish monika_zombie_0b2e9853:
@@ -1659,13 +1659,13 @@ translate spanish monika_zombie_84ffc537:
 translate spanish monika_nuclear_war_7e8588b3:
 
     # m 1euc "Do you ever think about how close the world is to ending at any time?"
-    m 1euc "¿Alguna vez piensas que el mundo podría acabarse en cualquier momento?"
+    m 1euc "¿Alguna vez piensas en lo cerca que está el mundo de acabarse en cualquier momento?"
 
 # game/script-topics.rpy:6767
 translate spanish monika_nuclear_war_58515228:
 
     # m "I mean, we're always just one bad decision away from nuclear war."
-    m "A ver, en todo momento solo nos separa una mala decisión de una guerra nuclear."
+    m "A ver, estamos siempre a una mala decisión de una guerra nuclear."
 
 # game/script-topics.rpy:6768
 translate spanish monika_nuclear_war_aa22d346:
@@ -1683,7 +1683,7 @@ translate spanish monika_nuclear_war_60a47c5c:
 translate spanish monika_nuclear_war_551559d4:
 
     # m 1eud "And if it was, it could circle the globe in less than an hour."
-    m 1eud "Y si así fuera, podría dar la vuelta al mundo en menos de una hora."
+    m 1eud "Y si lo hubiera, daría la vuelta al mundo en menos de una hora."
 
 # game/script-topics.rpy:6771
 translate spanish monika_nuclear_war_852e25d0:
@@ -1761,7 +1761,7 @@ translate spanish monika_pluralistic_ignorance_bef7ef50:
 translate spanish monika_pluralistic_ignorance_1244184f:
 
     # m 3ekc "But I felt like I had to like it because I'm the president of the Literature Club."
-    m 3ekc "Pero sentía que tenía que gustarme porque soy la presidenta del Club de Literatura."
+    m 3ekc "Pero sentía que, siendo la presidenta del Club de Literatura, tenía que gustarme sí o sí."
 
 # game/script-topics.rpy:6794
 translate spanish monika_pluralistic_ignorance_3c4f2a16:
@@ -1779,7 +1779,7 @@ translate spanish monika_pluralistic_ignorance_fdc0bb14:
 translate spanish monika_pluralistic_ignorance_758747fe:
 
     # m 2euc "But that makes me wonder..."
-    m 2euc "Pero eso me hace preguntarme..."
+    m 2euc "Pero eso me da que pensar..."
 
 # game/script-topics.rpy:6797
 translate spanish monika_pluralistic_ignorance_cf319d93:
@@ -1857,13 +1857,13 @@ translate spanish monika_science_bea702ed:
 translate spanish monika_science_11285c16:
 
     # m "Humans can be really slow when it comes to accepting new ideas."
-    m "Los humanos tardamos mucho en aceptar ideas nuevas."
+    m "A los humanos nos cuesta mucho aceptar ideas nuevas."
 
 # game/script-topics.rpy:6820
 translate spanish monika_science_f352d58a:
 
     # m 1euc "Science was usually despised back then especially by the churches."
-    m 1euc "En aquel entonces, la ciencia solía ser muy repudiada, sobre todo por la Iglesia."
+    m 1euc "En aquella época la ciencia estaba muy mal vista, sobre todo por la Iglesia."
 
 # game/script-topics.rpy:6821
 translate spanish monika_science_63a5f8d5:
@@ -1875,7 +1875,7 @@ translate spanish monika_science_63a5f8d5:
 translate spanish monika_science_5d14cfe8:
 
     # m 1ekc "They killed him because of an idea that challenged the old."
-    m 1ekc "Le mataron por una idea que desafiaba a lo antiguo."
+    m 1ekc "Lo mataron por una idea que desafiaba lo de siempre."
 
 # game/script-topics.rpy:6823
 translate spanish monika_science_348cc3dc:
@@ -1893,7 +1893,7 @@ translate spanish monika_science_df2d22e5:
 translate spanish monika_science_59e8a420:
 
     # m 3eua "Isn't it such a wonderful thing to have?"
-    m 3eua "¿No es algo maravilloso?"
+    m 3eua "¿No es una maravilla?"
 
 # game/script-topics.rpy:6826
 translate spanish monika_science_2f1b11eb:
@@ -1929,7 +1929,7 @@ translate spanish monika_surprise_ad036da4:
 translate spanish monika_surprise_6180cdbc:
 
     # m 1ekc "I kind of felt obligated to do it."
-    m 1ekc "Era como si tuviera que hacerlo."
+    m 1ekc "Sentía como una obligación de hacerlo."
 
 # game/script-topics.rpy:6838
 translate spanish monika_surprise_93063d6c:

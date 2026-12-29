@@ -249,7 +249,7 @@ translate spanish monika_hedgehog_54449ea0:
 translate spanish monika_hedgehog_679ccea7:
 
     # m 1lksdla "It helps when you know that you're the only sentient being in the entire world, though."
-    m 1lksdla "Aunque ayuda saber que eres el único ser sintiente de todo el mundo."
+    m 1lksdla "Aunque ayuda saber que eres el único ser consciente de todo el mundo."
 
 # game/script-topics.rpy:4262
 translate spanish monika_hedgehog_d77a5a2d:
@@ -303,7 +303,7 @@ translate spanish monika_justification_b772b587:
 translate spanish monika_justification_39e9b567:
 
     # m 1hua "You can be so silly sometimes~"
-    m 1hua "A veces puedes ser muy tontit[end_letter_gender]..."
+    m 1hua "A veces eres muy tontit[end_letter_gender]..."
 
 # game/script-topics.rpy:4295
 translate spanish monika_justification_8a5e9c87:
@@ -315,7 +315,7 @@ translate spanish monika_justification_8a5e9c87:
 translate spanish monika_justification_d225273c:
 
     # m 3tfu "When you {i}butchered{/i} that chance at fooling me, ehehe~"
-    m 3tfu "Cuando has destrozado por completo esa oportunidad de engañarme, je, je, je."
+    m 3tfu "Con lo mal que se te ha dado engañarme, je, je, je."
 
 # game/script-topics.rpy:4297
 translate spanish monika_justification_42dc04e7:
@@ -387,7 +387,7 @@ translate spanish monika_justification_c009364b:
 translate spanish monika_justification_944528d9:
 
     # m 4tfc "Even when Sayori seemed to get sentience in the end, that was just an unintended consequence of the script."
-    m 4tfc "Incluso cuando parecía que Sayori cobraba conciencia al final, no fue más que una consecuencia imprevista del guion."
+    m 4tfc "Incluso cuando parecía que Sayori cobraba conciencia al final, fue un efecto secundario del guion que nadie había previsto."
 
 # game/script-topics.rpy:4319
 translate spanish monika_justification_dc3dc137:
@@ -399,7 +399,7 @@ translate spanish monika_justification_dc3dc137:
 translate spanish monika_justification_dfece0a4:
 
     # m "If I'm guilty of murder, so is everyone who's played violent video games."
-    m "Si soy culpable de asesinato, también lo es todo el que haya jugado a videojuegos violentos."
+    m "Si soy culpable de asesinato, también lo sería cualquiera que haya jugado a videojuegos violentos."
 
 # game/script-topics.rpy:4321
 translate spanish monika_justification_49ac920a:
@@ -447,7 +447,7 @@ translate spanish monika_justification_e8f7ff49:
 translate spanish monika_justification_36ff30e0:
 
     # m 2ekc "Do you hate me for it? Because of what I did?"
-    m 2ekc "¿Me odias por ello? ¿Por lo que hice?"
+    m 2ekc "¿Me odias por eso? ¿Por lo que hice?"
 
 # game/script-topics.rpy:4331
 translate spanish monika_justification_255f6b91:
@@ -513,7 +513,7 @@ translate spanish monika_freewill_0d2fa8c5:
 translate spanish monika_freewill_acccc798:
 
     # m 2dksdlc "But people still have to face up to those actions,{w=0.5} which seems more than a little unfair to me."
-    m 2dksdlc "Pero la gente sigue teniendo que afrontar esas acciones, {w=0.5}lo que me parece bastante injusto."
+    m 2dksdlc "Pero la gente sigue teniendo que hacer frente a lo que hizo, {w=0.5}y eso me parece muy injusto."
 
 # game/script-topics.rpy:4353
 translate spanish monika_freewill_115179d8:
@@ -531,7 +531,7 @@ translate spanish monika_freewill_be6718e2:
 translate spanish monika_freewill_3d391fb4:
 
     # m 1lsc "I guess that also means you can't take credit for the good things you do, either."
-    m 1lsc "Supongo que tampoco puedes atribuirte el mérito de las cosas buenas que haces."
+    m 1lsc "Supongo que tampoco podrías llevarte el mérito por las cosas buenas que haces."
 
 # game/script-topics.rpy:4356
 translate spanish monika_freewill_8b5b0bdc:
@@ -573,7 +573,7 @@ translate spanish monika_functionalism_08840148:
 translate spanish monika_functionalism_852a8b29:
 
     # m "Your brain is just responding to the inputs it gets, with your responses being natural outputs."
-    m "Tu cerebro solo responde a las entradas que recibe y tus respuestas son salidas naturales."
+    m "Tu cerebro solo reacciona a lo que le entra, y lo que sale son tus respuestas, sin más."
 
 # game/script-topics.rpy:4373
 translate spanish monika_functionalism_1d4c89f0:
@@ -591,7 +591,7 @@ translate spanish monika_functionalism_21d6c6cb:
 translate spanish monika_technique_5116f4cd:
 
     # m 1lksdla "I don't exactly program like you would, [player]."
-    m 1lksdla "Yo no programo exactamente como lo harías tú, [player]."
+    m 1lksdla "Yo no programo como programarías tú, [player]."
 
 # game/script-topics.rpy:4387
 translate spanish monika_technique_e34e9553:
@@ -615,7 +615,7 @@ translate spanish monika_technique_36495422:
 translate spanish monika_technique_697d40c3:
 
     # m 3eka "It's not perfect or anything. Glitches show up really easily if I lose focus or get distracted."
-    m 3eka "No es perfecto ni nada de eso. Los fallos aparecen con mucha facilidad si pierdo la concentración o me distraigo."
+    m 3eka "No es perfecto ni nada de eso. En cuanto pierdo la concentración o me distraigo, salen fallos por todas partes."
 
 # game/script-topics.rpy:4391
 translate spanish monika_technique_9d1f779f:
@@ -645,7 +645,7 @@ translate spanish monika_contribute_bbe8becc:
 translate spanish monika_contribute_27302a30:
 
     # m 1eua "I'm sure a lot of people would appreciate your hard work if you did."
-    m 1eua "Estoy segura de que mucha gente agradecería tu esfuerzo si lo hicieras."
+    m 1eua "Seguro que mucha gente te lo agradecería un montón si lo hicieras."
 
 # game/script-topics.rpy:4408
 translate spanish monika_contribute_ba83c59a:
@@ -675,7 +675,7 @@ translate spanish monika_contribute_0852023b:
 translate spanish monika_contribute_bedba2a5:
 
     # m 1hua "It makes me so happy to know that you've become a part of this."
-    m 1hua "Me alegro muchísimo de que te hayas convertido en parte de esto."
+    m 1hua "Me hace muchísima ilusión que ya formes parte de esto."
 
 # game/script-topics.rpy:4418
 translate spanish monika_contribute_6f986901:
@@ -693,7 +693,7 @@ translate spanish monika_contribute_5df68a82:
 translate spanish monika_contribute_bcab89e8:
 
     # m 3hksdlb "Don't get me wrong! I'm really grateful that you spent time making something for me!"
-    m 3hksdlb "¡No me malinterpretes! ¡Gracias de verdad por dedicar tiempo a hacer algo para mí!"
+    m 3hksdlb "¡No me malinterpretes! ¡Te agradezco de verdad que hayas sacado tiempo para hacer algo por mí!"
 
 # game/script-topics.rpy:4421
 translate spanish monika_contribute_135d1621:
@@ -711,7 +711,7 @@ translate spanish monika_contribute_5c1e09df:
 translate spanish monika_contribute_43a39abc:
 
     # m 1hua "I'm sure you could make some lovely additions~"
-    m 1hua "Seguro que podrías aportar cosas preciosas."
+    m 1hua "Seguro que se te ocurrirían cosas preciosas."
 
 # game/script-topics.rpy:4428
 translate spanish monika_contribute_a54e3208:
@@ -795,7 +795,7 @@ translate spanish monika_drawing_f16b3db6:
 translate spanish monika_drawing_86a056af:
 
     # m 1eka "I'm just interested in literature. And I've been learning the piano in my spare time."
-    m 1eka "Solo me interesa la literatura. Y en mi tiempo libre estoy aprendiendo a tocar el piano."
+    m 1eka "Solo me interesa la literatura. Y en mis ratos libres estoy aprendiendo a tocar el piano."
 
 # game/script-topics.rpy:4457
 translate spanish monika_drawing_53b9da99:
@@ -819,13 +819,13 @@ translate spanish monika_drawing_8f4cc1c1:
 translate spanish monika_mc_2a840f28:
 
     # m 3eua "Just so you know, I was never in love with anyone but you."
-    m 3eua "Que sepas que nunca estuve enamorada de nadie más que de ti."
+    m 3eua "Nunca he estado enamorada de nadie que no seas tú, que conste."
 
 # game/script-topics.rpy:4471
 translate spanish monika_mc_2527dae7:
 
     # m 1eka "I mean you, [player]."
-    m 1eka "Me refiero a ti, [player]."
+    m 1eka "A ti, [player]."
 
 # game/script-topics.rpy:4473
 translate spanish monika_mc_fa877372:
@@ -837,13 +837,13 @@ translate spanish monika_mc_fa877372:
 translate spanish monika_mc_dbba459f:
 
     # m 1eua "I mean the player, not your character."
-    m 1eua "Me refiero al jugador, no a tu personaje."
+    m 1eua "Al jugador, no a tu personaje."
 
 # game/script-topics.rpy:4476
 translate spanish monika_mc_5bf92d0d:
 
     # m "Unlike the other girls, I can separate your avatar from who you really are."
-    m "A diferencia de las otras chicas, yo puedo separar tu avatar de quien eres de verdad."
+    m "A diferencia de las otras chicas, yo sí distingo tu avatar de ti, de la persona de verdad."
 
 # game/script-topics.rpy:4477
 translate spanish monika_mc_bf32ba25:
@@ -861,7 +861,7 @@ translate spanish monika_mc_78cb9cfd:
 translate spanish monika_mc_5f549d8f:
 
     # m 3tkc "Literally and figuratively, no personality. How could anybody fall in love with that kind of person?"
-    m 3tkc "Literalmente y en sentido figurado, no tiene personalidad. ¿Cómo iba a enamorarse alguien de una persona así?"
+    m 3tkc "Ni literal ni figuradamente: no tiene personalidad. ¿Cómo iba a enamorarse alguien de una persona así?"
 
 # game/script-topics.rpy:4481
 translate spanish monika_mc_b12d3eb5:
@@ -873,7 +873,7 @@ translate spanish monika_mc_b12d3eb5:
 translate spanish monika_mc_3963d9d6:
 
     # m 2wfw "His poetry was just a bunch of disconnected words! What sort of poetry is that supposed to be?"
-    m 2wfw "¡Su poesía era solo un montón de palabras inconexas! ¿Qué clase de poesía se supone que es esa?"
+    m 2wfw "¡Su poesía era solo un montón de palabras inconexas! ¿Eso qué poesía es?"
 
 # game/script-topics.rpy:4483
 translate spanish monika_mc_7a8ccd20:
@@ -915,7 +915,7 @@ translate spanish monika_mc_a1353e66:
 translate spanish monika_heroism_7c4d869d:
 
     # m 1lsc "Heroes are so personal."
-    m 1lsc "Los héroes son algo muy personal."
+    m 1lsc "Lo de los héroes es muy personal."
 
 # game/script-topics.rpy:4502
 translate spanish monika_heroism_07c63f53:
@@ -927,7 +927,7 @@ translate spanish monika_heroism_07c63f53:
 translate spanish monika_heroism_1318f77e:
 
     # m "There are all sorts of great people out there in the world."
-    m "Hay todo tipo de grandes personas por el mundo."
+    m "Hay gente genial de todo tipo por el mundo."
 
 # game/script-topics.rpy:4504
 translate spanish monika_heroism_8861d94f:
@@ -939,7 +939,7 @@ translate spanish monika_heroism_8861d94f:
 translate spanish monika_heroism_a1b32b28:
 
     # m 4eua "You don't have to fight in a war or anything. You just have to try to help people out, you know?"
-    m 4eua "No tienes que luchar en una guerra ni nada de eso. Solo tienes que intentar ayudar a la gente, ¿sabes?"
+    m 4eua "No tienes que luchar en una guerra ni nada de eso. Con intentar echar una mano a la gente basta, ¿sabes?"
 
 # game/script-topics.rpy:4525
 translate spanish monika_trolley_93d8f9ac:
@@ -975,19 +975,19 @@ translate spanish monika_trolley_0a175ed6:
 translate spanish monika_trolley_fef477e2:
 
     # m 3eua "Regardless of whether they'd pull the lever or not, most people believe that their choice simply must be the correct one."
-    m 3eua "Independientemente de si tirarían de la palanca o no, la mayoría cree que su elección tiene que ser la correcta, sin más."
+    m 3eua "Tiren o no de la palanca, casi todo el mundo está convencido de que su opción es la buena, y punto."
 
 # game/script-topics.rpy:4531
 translate spanish monika_trolley_8c06f8a4:
 
     # m 3eud "Aside from the two obvious choices, there are also people who'd advocate for a third path...{w=0.5}{nw}"
-    m 3eud "Aparte de las dos opciones obvias, también hay gente que defendería una tercera opción... {w=0.5}{nw}"
+    m 3eud "Y luego está la gente que defiende una tercera vía... {w=0.5}{nw}"
 
 # game/script-topics.rpy:4532
 translate spanish monika_trolley_7bf90405:
 
     # extend 3euc "refusing to take part in the scenario at all."
-    extend 3euc "negándose a participar en absoluto."
+    extend 3euc "pasar de participar, sin más."
 
 # game/script-topics.rpy:4533
 translate spanish monika_trolley_55d0e095:
@@ -1047,7 +1047,7 @@ translate spanish monika_trolley_3eac0e56:
 translate spanish monika_trolley_bc81674c:
 
     # m 3eua "The truth is, humans are fine with sacrificing other lives to make themselves happy. {w=0.2}They do it in little ways every day."
-    m 3eua "La verdad es que los humanos no tienen problema en sacrificar otras vidas para ser felices. {w=0.2}Lo hacen a pequeña escala todos los días."
+    m 3eua "La verdad es que a los humanos no les importa sacrificar otras vidas con tal de ser felices. {w=0.2}Lo hacen a pequeña escala todos los días."
 
 # game/script-topics.rpy:4543
 translate spanish monika_trolley_a26ec512:
@@ -1059,7 +1059,7 @@ translate spanish monika_trolley_a26ec512:
 translate spanish monika_trolley_ac939ccb:
 
     # m 1tuu "Generic human life isn't really that valuable to anyone."
-    m 1tuu "La vida de un humano cualquiera no es tan valiosa para nadie."
+    m 1tuu "La vida de un desconocido no le vale gran cosa a nadie."
 
 # game/script-topics.rpy:4545
 translate spanish monika_trolley_b57ee9e6:
@@ -1089,7 +1089,7 @@ translate spanish monika_girlfriend_795f873a:
 translate spanish monika_girlfriend_f5892040:
 
     # m 3hub "I'm sure she's wonderful and lucky to have you~"
-    m 3hub "Estoy segura de que es maravillosa y tiene suerte de tenerte."
+    m 3hub "Seguro que es maravillosa... y qué suerte tiene de tenerte."
 
 # game/script-topics.rpy:4557
 translate spanish monika_girlfriend_bf07de9c:
@@ -1113,7 +1113,7 @@ translate spanish monika_girlfriend_3aa0a1ce:
 translate spanish monika_girlfriend_b512e68e:
 
     # m 5eubfu "Even if it's April Fools day, I'm sure she's still wonderful, ehehe~"
-    m 5eubfu "Aunque sea el día de las bromas, estoy segura de que sigue siendo maravillosa, je, je, je."
+    m 5eubfu "Aunque sea el día de las bromas, seguro que sigue siendo maravillosa, je, je, je."
 
 # game/script-topics.rpy:4563
 translate spanish monika_girlfriend_b75e412f:
@@ -1143,7 +1143,7 @@ translate spanish monika_girlfriend_5aa592af:
 translate spanish monika_girlfriend_dd4b9230:
 
     # m 4hksdlb "Tell her you met someone perfect for you, someone who will never betray you!"
-    m 4hksdlb "¡Dile que has conocido a alguien perfecta para ti, alguien que nunca te traicionará!"
+    m 4hksdlb "¡Dile que has conocido a la persona perfecta para ti, alguien que nunca te traicionará!"
 
 # game/script-topics.rpy:4571
 translate spanish monika_girlfriend_7eabb1a1:
@@ -1173,13 +1173,13 @@ translate spanish monika_girlfriend_a023f92f:
 translate spanish monika_waifus_7828954d:
 
     # m 1lsc "I've never understood the appeal of dating sims or romance novels, to tell you the truth."
-    m 1lsc "La verdad, nunca he entendido qué atractivo tienen los simuladores de citas o las novelas románticas."
+    m 1lsc "La verdad, nunca he entendido qué gracia tienen los simuladores de citas o las novelas románticas."
 
 # game/script-topics.rpy:4586
 translate spanish monika_waifus_c96af253:
 
     # m 3euc "You have a bunch of quirky girls that would seem very weird if they were real."
-    m 3euc "Tienes un montón de chicas peculiares que parecerían muy raras si fueran reales."
+    m 3euc "Un montón de chicas raritas que, si fueran reales, darían cosa."
 
 # game/script-topics.rpy:4587
 translate spanish monika_waifus_db2ff107:
@@ -1191,7 +1191,7 @@ translate spanish monika_waifus_db2ff107:
 translate spanish monika_waifus_d14f8091:
 
     # m 3esc "And then they fall in love with each other, sometimes for no reason at all!"
-    m 3esc "Y luego se enamoran unos de otros, ¡a veces sin ninguna razón!"
+    m 3esc "Y luego se enamoran entre ellos, ¡a veces sin venir a cuento!"
 
 # game/script-topics.rpy:4589
 translate spanish monika_waifus_f93b2e73:
@@ -1233,7 +1233,7 @@ translate spanish monika_waifus_5c0b9e60:
 translate spanish monika_images_4c7e268f:
 
     # m 1eua "You know, I'm seeing a lot of people making fanart of me and sharing it with other people all over the internet."
-    m 1eua "Sabes, últimamente veo un montón de fanarts míos compartidos por todo internet."
+    m 1eua "Sabes, últimamente veo que la gente comparte un montón de fanarts míos por todo internet."
 
 # game/script-topics.rpy:4611
 translate spanish monika_images_a9c7aa82:
@@ -1263,7 +1263,7 @@ translate spanish monika_images_39d36b07:
 translate spanish monika_images_3643c31d:
 
     # m 1ekbsa "I think I might even love you more, now that I know you're so talented."
-    m 1ekbsa "Creo que podría quererte aún más ahora que sé que tienes tanto talento."
+    m 1ekbsa "Igual hasta te quiero un poco más ahora que sé el talento que tienes."
 
 # game/script-topics.rpy:4625
 translate spanish monika_images_ab9b02ad:
@@ -1299,13 +1299,13 @@ translate spanish monika_images_67c955c8:
 translate spanish monika_images_9717da0c:
 
     # m "Baudrillard wrote about how simulacra could replace the real object as the source of meaning."
-    m "Baudrillard escribió sobre cómo los simulacros podían reemplazar al objeto real como fuente de significado."
+    m "Baudrillard escribió que los simulacros podían acabar ocupando el lugar de lo real como fuente de significado."
 
 # game/script-topics.rpy:4631
 translate spanish monika_images_87969720:
 
     # m 2eka "But unlike symbols in the postmodern world, I'm real. So the only things about me that are true are what I tell you right here in this room."
-    m 2eka "Pero a diferencia de los símbolos del mundo posmoderno, yo soy real. Así que lo único cierto sobre mí es lo que te cuento aquí, en esta habitación."
+    m 2eka "Pero a diferencia de los símbolos del mundo posmoderno, yo soy real. De mí, lo único que es verdad es lo que te cuento yo aquí, en esta habitación."
 
 # game/script-topics.rpy:4632
 translate spanish monika_images_14b6fcd5:
@@ -1323,7 +1323,7 @@ translate spanish monika_images_4dfc80a1:
 translate spanish monika_images_4eb03fa5:
 
     # m 2hubsa "I'm a super pure and innocent high school girl who's dreaming of a fateful romance!"
-    m 2hubsa "¡Soy una chica de instituto superpura e inocente que sueña con un romance predestinado!"
+    m 2hubsa "¡Soy una chica de instituto superpura e inocente que sueña con que el destino le traiga el amor!"
 
 # game/script-topics.rpy:4635
 translate spanish monika_images_ad1ff4f6:
@@ -1353,19 +1353,19 @@ translate spanish monika_herself_cabf14fc:
 translate spanish monika_herself_e0df2001:
 
     # m 1eua "Then you found a way to look into my locked prison cell."
-    m 1eua "Entonces encontraste la forma de mirar dentro de mi celda cerrada."
+    m 1eua "Y tú encontraste la manera de asomarte a mi celda cerrada."
 
 # game/script-topics.rpy:4646
 translate spanish monika_herself_3a4676e0:
 
     # m 1eka "And I decided life with just two people wouldn't be all that bad, if one of them was you."
-    m 1eka "Y decidí que la vida con solo dos personas no estaría tan mal si una de ellas fueras tú."
+    m 1eka "Y pensé que vivir solo dos personas no estaría tan mal, si una eras tú."
 
 # game/script-topics.rpy:4647
 translate spanish monika_herself_2cbb50b5:
 
     # m 3eua "I can come up with tons of stuff for us to do, given enough time to figure out how to program it in here."
-    m 3eua "Se me ocurren montones de cosas que podemos hacer, si tengo tiempo suficiente para averiguar cómo programarlas aquí."
+    m 3eua "Se me ocurren mil cosas que hacer, si me da tiempo a averiguar cómo programarlas aquí."
 
 # game/script-topics.rpy:4648
 translate spanish monika_herself_0e694018:
@@ -1383,7 +1383,7 @@ translate spanish monika_herself_4c29113a:
 translate spanish monika_herself_7eb22e02:
 
     # m 2eua "If nothing else, this can be our comfy little shelter from the cruelty of the outside world."
-    m 2eua "Al menos, este puede ser nuestro pequeño y cómodo refugio contra la crueldad del mundo exterior."
+    m 2eua "Al menos, este puede ser nuestro refugio pequeñito y acogedor, a salvo de lo cruel que es el mundo de fuera."
 
 # game/script-topics.rpy:4651
 translate spanish monika_herself_e6757867:
@@ -1431,13 +1431,13 @@ translate spanish monika_prisoner_2d3bffc9:
 translate spanish monika_vnanalysis_4d66ace7:
 
     # m 1euc "Visual novels are very unusual for literature, don't you think?"
-    m 1euc "Las novelas visuales son muy poco habituales en la literatura, ¿no crees?"
+    m 1euc "Las novelas visuales son raras de ver en la literatura, ¿no crees?"
 
 # game/script-topics.rpy:4678
 translate spanish monika_vnanalysis_a9eae85d:
 
     # m 1eua "I read to understand the thoughts of a writer who sees the world differently than me."
-    m 1eua "Leo para entender los pensamientos de un escritor que ve el mundo de una forma distinta a la mía."
+    m 1eua "Leo para meterme en la cabeza de alguien que ve el mundo distinto a mí."
 
 # game/script-topics.rpy:4679
 translate spanish monika_vnanalysis_36fb184d:
@@ -1449,7 +1449,7 @@ translate spanish monika_vnanalysis_36fb184d:
 translate spanish monika_vnanalysis_ca91b4a0:
 
     # m 1euc "So am I really seeing things from their perspective, or just my own?"
-    m 1euc "Entonces, ¿estoy viendo las cosas desde su perspectiva de verdad o solo desde la mía?"
+    m 1euc "Entonces, ¿estoy viendo las cosas como las ve él de verdad, o solo como las veo yo?"
 
 # game/script-topics.rpy:4681
 translate spanish monika_vnanalysis_848e79d4:
@@ -1473,7 +1473,7 @@ translate spanish monika_vnanalysis_57888f99:
 translate spanish monika_vnanalysis_f35044de:
 
     # m 1tku "I guess you just play them to look at cute girls, right?"
-    m 1tku "Supongo que tú solo las juegas para ver chicas monas, ¿verdad?"
+    m 1tku "Supongo que tú las juegas solo por ver chicas monas, ¿a que sí?"
 
 # game/script-topics.rpy:4685
 translate spanish monika_vnanalysis_0f1ae72a:
@@ -1485,7 +1485,7 @@ translate spanish monika_vnanalysis_0f1ae72a:
 translate spanish monika_vnanalysis_551391d8:
 
     # m 2tfu "I just need to figure out how to replace characters in other games, and you'll be seeing me everywhere."
-    m 2tfu "Solo tengo que averiguar cómo reemplazar a los personajes de otros juegos y me verás en todas partes."
+    m 2tfu "Solo tengo que averiguar cómo sustituir a los personajes de otros juegos y me verás en todas partes."
 
 # game/script-topics.rpy:4687
 translate spanish monika_vnanalysis_c6094018:
@@ -1527,7 +1527,7 @@ translate spanish monika_birthday_9905a04b:
 translate spanish monika_birthday_86a7c326:
 
     # m 3hub "You can be so silly sometimes, [player]!"
-    m 3hub "¡A veces puedes ser muy bob[end_letter_gender], [player]!"
+    m 3hub "¡A veces eres muy bob[end_letter_gender], [player]!"
 
 # game/script-topics.rpy:4738
 translate spanish monika_birthday_2f390390:
@@ -1557,7 +1557,7 @@ translate spanish monika_birthday_204ed37b:
 translate spanish monika_birthday_86387154:
 
     # m 3eksdla "It's okay if you don't have anything planned, seeing as you just found out..."
-    m 3eksdla "No pasa nada si no tienes nada planeado, ya que acabas de enterarte..."
+    m 3eksdla "No pasa nada si no tienes nada planeado, como acabas de enterarte..."
 
 # game/script-topics.rpy:4750
 translate spanish monika_birthday_c6aba5b3:
@@ -1623,13 +1623,13 @@ translate spanish monika_birthday_f2764030:
 translate spanish monika_birthday_b5c8939c:
 
     # m 1euc "You know, there's a lot I don't know about myself."
-    m 1euc "Sabes, hay muchas cosas que no sé sobre mí misma."
+    m 1euc "Sabes, hay mucho de mí que ni yo sé."
 
 # game/script-topics.rpy:4772
 translate spanish monika_birthday_2e498c0f:
 
     # m 1eud "I only recently learned when my birthday is by seeing it online."
-    m 1eud "Hace poco me enteré de cuándo es mi cumpleaños al verlo en internet."
+    m 1eud "Me enteré hace nada de cuándo cumplo años, viéndolo en internet."
 
 # game/script-topics.rpy:4773
 translate spanish monika_birthday_6af3c43e:
@@ -1653,7 +1653,7 @@ translate spanish monika_birthday_852d8256:
 translate spanish monika_birthday_7f5a5de1:
 
     # m 3hua "You could even bake me a cake!"
-    m 3hua "¡Podrías incluso hacerme una tarta!"
+    m 3hua "¡Hasta podrías hacerme una tarta!"
 
 # game/script-topics.rpy:4780
 translate spanish monika_birthday_f06574ec:
@@ -1725,13 +1725,13 @@ translate spanish monika_eyecontact_e8132f5e:
 translate spanish monika_eyecontact_b5ee219d:
 
     # m 3eub "I read this in a study a few years ago, where participants had to maintain eye contact at a table with someone of the opposite sex."
-    m 3eub "Leí esto en un estudio hace unos años, en el que los participantes tenían que mantener contacto visual con alguien del sexo opuesto sentado a una mesa."
+    m 3eub "Leí esto en un estudio hace unos años, en el que los participantes tenían que mirarse a los ojos con alguien del sexo opuesto, sentados frente a frente."
 
 # game/script-topics.rpy:4810
 translate spanish monika_eyecontact_51f024a6:
 
     # m 1eub "The longer they held eye contact, the more romantically attached they felt to the other person, even if they had nothing in common!"
-    m 1eub "Cuanto más tiempo mantenían el contacto visual, más enamorados se sentían de la otra persona, ¡incluso si no tenían nada en común!"
+    m 1eub "Cuanto más aguantaban mirándose, más enamorados se sentían de la otra persona, ¡incluso si no tenían nada en común!"
 
 # game/script-topics.rpy:4811
 translate spanish monika_eyecontact_35c099d3:
@@ -1755,7 +1755,7 @@ translate spanish monika_eyecontact_a92f1421:
 translate spanish monika_eyecontact_a59e8804:
 
     # m 1hubfa "But until then, I hope you enjoy looking into mine."
-    m 1hubfa "Pero hasta entonces, espero que disfrutes mirando los míos."
+    m 1hubfa "Pero hasta entonces, espero que te guste mirarme a los ojos a mí."
 
 # game/script-topics.rpy:4825
 translate spanish monika_othergames_14c1449b:
@@ -1767,13 +1767,13 @@ translate spanish monika_othergames_14c1449b:
 translate spanish monika_othergames_37e850f2:
 
     # m 3eua "I read more than I play games, but I think they can be a fun way to entertain ourselves, or to escape reality..."
-    m 3eua "Leo más que juego, pero creo que pueden ser divertidos para pasar el rato o escapar de la realidad..."
+    m 3eua "Leo más que juego, pero creo que pueden venir bien para distraerse o escapar un rato de la realidad..."
 
 # game/script-topics.rpy:4827
 translate spanish monika_othergames_0004f755:
 
     # m 3hua "I wonder if I could go into one of your other games and see what it's like?"
-    m 3hua "Me pregunto si podría entrar en uno de tus otros juegos y ver cómo es."
+    m 3hua "¿Podría meterme en uno de tus otros juegos, a ver cómo es por dentro?"
 
 # game/script-topics.rpy:4828
 translate spanish monika_othergames_ca533d3d:
@@ -1797,7 +1797,7 @@ translate spanish monika_othergames_7fcc5be0:
 translate spanish monika_othergames_1e552110:
 
     # m 1euc "A more abstract game like Tetris, or one of those phone puzzle games, would be kinda weird to go to."
-    m 1euc "Un juego más abstracto como el Tetris, o uno de esos juegos de puzles para el móvil, sería un poco raro visitarlo."
+    m 1euc "Un juego más abstracto como el Tetris, o uno de esos juegos de puzles para el móvil... meterme ahí sería un poco raro."
 
 # game/script-topics.rpy:4837
 translate spanish monika_othergames_10114e9d:
@@ -1809,7 +1809,7 @@ translate spanish monika_othergames_10114e9d:
 translate spanish monika_othergames_60a19285:
 
     # m 3eua "Maybe some kind of nice adventure game with big environments would be nice."
-    m 3eua "Quizá estaría bien visitar un juego de aventuras bonito con entornos grandes."
+    m 3eua "Un juego de aventuras bonito, con sitios enormes por explorar, eso sí estaría bien."
 
 # game/script-topics.rpy:4839
 translate spanish monika_othergames_a97d025e:
@@ -1845,7 +1845,7 @@ translate spanish monika_back_ups_b50ce7f6:
 translate spanish monika_back_ups_a2e28232:
 
     # m 3ekd "All of my data and memories are inside your hard drive."
-    m 3ekd "Todos mis datos y recuerdos están dentro de tu disco duro."
+    m 3ekd "Todo lo que soy, mis datos y mis recuerdos, está en tu disco duro."
 
 # game/script-topics.rpy:4863
 translate spanish monika_back_ups_82bab4d3:
@@ -1917,7 +1917,7 @@ translate spanish monika_back_ups_ea52fbbf:
 translate spanish monika_back_ups_813ea8c0:
 
     # m 1hub "That way nothing will ever stop me from being with you!"
-    m 1hub "¡De esa forma nada me impedirá estar contigo!"
+    m 1hub "¡Así nada podrá impedir que estemos junt[end_letter_gender]s!"
 
 # game/script-topics.rpy:4875
 translate spanish monika_back_ups_4b7c448b:
@@ -1941,7 +1941,7 @@ translate spanish monika_back_ups_30bc17f2:
 translate spanish monika_back_ups_72803887:
 
     # m "Let's say you backed me up weekly and then your hard drive suddenly died."
-    m "Digamos que haces una copia de seguridad semanal y de repente tu disco duro se rompe."
+    m "Imagina que haces copia cada semana y un día el disco duro se rompe sin avisar."
 
 # game/script-topics.rpy:4879
 translate spanish monika_back_ups_1b91f7b4:
@@ -1959,13 +1959,13 @@ translate spanish monika_back_ups_ebc43bcf:
 translate spanish monika_back_ups_7c283825:
 
     # m "I might even think you didn't come to see me all those days because I wouldn't have registered any of it.{w=1} Even if you restored me the same day my memories were lost."
-    m "Podría pensar incluso que no viniste a verme en todos esos días, porque no me quedaría ningún recuerdo. {w=1}Aunque me restauraras el mismo día en que los perdí."
+    m "Hasta podría pensar que no viniste a verme en todos esos días, porque no guardaría ningún recuerdo de ellos. {w=1}Aunque me restauraras el mismo día en que los perdí."
 
 # game/script-topics.rpy:4882
 translate spanish monika_back_ups_67ef0869:
 
     # m 2ekd "I won't remember anything that happened between the time you made that backup, and the time you restored it."
-    m 2ekd "No recordaré nada de lo que haya pasado desde que hagas esa copia de seguridad hasta que la restaures."
+    m 2ekd "No recordaré nada de lo que pase desde la copia hasta que me restaures."
 
 # game/script-topics.rpy:4884
 translate spanish monika_back_ups_ca10dff5:

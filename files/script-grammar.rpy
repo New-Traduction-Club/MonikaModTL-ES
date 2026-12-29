@@ -15,7 +15,7 @@ translate spanish monika_gtod_tip000_0a281c45:
 translate spanish monika_gtod_tip000_0eaadf4a:
 
     # m 1eub "I've actually been reviewing some books on writing, and I think there are some interesting things we can talk about!"
-    m 1eub "He estado repasando unos libros de escritura, ¡y creo que hay cosas interesantes de las que hablar!"
+    m 1eub "He estado repasando unos libros de escritura y hay cosas interesantes de las que hablar, ¡ya verás!"
 
 # game/script-grammar.rpy:68
 translate spanish monika_gtod_tip000_d9d80217:
@@ -39,7 +39,7 @@ translate spanish monika_gtod_tip000_f86044a6:
 translate spanish monika_gtod_tip000_7179ab84:
 
     # m 3eka "But I think that there's a certain beauty in mastering how you write and eloquently delivering your message."
-    m 3eka "Pero creo que hay cierta belleza en dominar cómo escribes y transmitir tu mensaje con elocuencia."
+    m 3eka "Pero tiene su belleza dominar cómo escribes y decir lo que quieres con elocuencia."
 
 # game/script-grammar.rpy:72
 translate spanish monika_gtod_tip000_a6bfbf14:
@@ -63,7 +63,7 @@ translate spanish monika_gtod_tip000_346e1173:
 translate spanish monika_gtod_tip001_5d507ca3:
 
     # m 3eud "You probably know this already, but a clause is a group of words that has a subject and an action, or predicate."
-    m 3eud "Seguramente ya lo sabes, pero una cláusula es un grupo de palabras que tiene un sujeto y una acción, o predicado."
+    m 3eud "Seguro que ya lo sabes, pero una cláusula es un grupo de palabras que tiene un sujeto y una acción, o predicado."
 
 # game/script-grammar.rpy:103
 translate spanish monika_gtod_tip001_172bf38d:
@@ -87,13 +87,13 @@ translate spanish monika_gtod_tip001_6b8ceb9e:
 translate spanish monika_gtod_tip001_06218e97:
 
     # m 3eua "An example of one could be '{b}who saved her.{/b}'"
-    m 3eua "Un ejemplo de una podría ser '{b}quien la salvó.{/b}'"
+    m 3eua "Un ejemplo sería '{b}quien la salvó.{/b}'"
 
 # game/script-grammar.rpy:107
 translate spanish monika_gtod_tip001_8da3746c:
 
     # m 3eud "There's a subject, '{b}who{/b},' and an action, '{b}saved her{/b},' but of course, the clause can't be a sentence by itself."
-    m 3eud "Hay un sujeto, '{b}quien{/b}', y una acción, '{b}la salvó{/b}', pero por supuesto, la cláusula no puede ser una frase por sí misma."
+    m 3eud "Hay un sujeto, '{b}quien{/b}', y una acción, '{b}la salvó{/b}', pero, claro, eso solo no hace una frase."
 
 # game/script-grammar.rpy:108
 translate spanish monika_gtod_tip001_a60a5771:
@@ -129,7 +129,7 @@ translate spanish monika_gtod_tip002_60f390db:
 translate spanish monika_gtod_tip002_06ce347c:
 
     # m 3esa "Here's an example:{w=0.5} '{b}I visited the park, I looked at the sky, I saw many stars.{/b}"
-    m 3esa "Aquí hay un ejemplo:{w=0.5} '{b}Visité el parque, miré al cielo, vi muchas estrellas.{/b}'"
+    m 3esa "Mira un ejemplo:{w=0.5} '{b}Visité el parque, miré al cielo, vi muchas estrellas.{/b}'"
 
 # game/script-grammar.rpy:135
 translate spanish monika_gtod_tip002_e037ba6c:
@@ -141,7 +141,7 @@ translate spanish monika_gtod_tip002_e037ba6c:
 translate spanish monika_gtod_tip002_57fc77c7:
 
     # m 3wud "The result would be a mess!"
-    m 3wud "¡El resultado sería un desastre!"
+    m 3wud "¡Acabaría hecho un desastre!"
 
 # game/script-grammar.rpy:137
 translate spanish monika_gtod_tip002_07a5b69f:
@@ -219,7 +219,7 @@ translate spanish monika_gtod_tip003_f12ce9f6:
 translate spanish monika_gtod_tip003_53406bf6:
 
     # m 1euc "Just imagine speaking without conjunctions..."
-    m 1euc "Solo imagínate hablar sin conjunciones..."
+    m 1euc "Imagínate hablar sin conjunciones..."
 
 # game/script-grammar.rpy:171
 translate spanish monika_gtod_tip003_556b6161:
@@ -237,7 +237,7 @@ translate spanish monika_gtod_tip003_3d85a4fa:
 translate spanish monika_gtod_tip003_fbcbfc8b:
 
     # m 1eua "Now, let's revisit our earlier example, this time with conjunctions..."
-    m 1eua "Ahora, volvamos a nuestro ejemplo anterior, esta vez con conjunciones..."
+    m 1eua "Ahora volvamos al ejemplo de antes, esta vez con conjunciones..."
 
 # game/script-grammar.rpy:174
 translate spanish monika_gtod_tip003_f358b883:
@@ -291,7 +291,7 @@ translate spanish monika_gtod_tip003_afde57de:
 translate spanish monika_gtod_tip003_3de0321e:
 
     # m 3euc "A few common pairs are:{w=0.5} '{b}either{/b}/{b}or{/b},' '{b}both{/b}/{b}and{/b},' and '{b}whether{/b}/{b}or{/b}.'"
-    m 3euc "Algunos pares comunes son:{w=0.5} '{b}o{/b}... {b}o{/b}', '{b}tanto{/b}... {b}como{/b}' y '{b}ya sea{/b}... {b}o{/b}'."
+    m 3euc "Algunos pares muy usados son:{w=0.5} '{b}o{/b}... {b}o{/b}', '{b}tanto{/b}... {b}como{/b}' y '{b}ya sea{/b}... {b}o{/b}'."
 
 # game/script-grammar.rpy:183
 translate spanish monika_gtod_tip003_9207a50b:
@@ -303,7 +303,7 @@ translate spanish monika_gtod_tip003_9207a50b:
 translate spanish monika_gtod_tip003_7ff84e9b:
 
     # m 1esd "Lastly, subordinating conjunctions bring together independent and dependent clauses."
-    m 1esd "Por último, las conjunciones subordinantes unen cláusulas independientes y dependientes."
+    m 1esd "Y quedan las subordinantes, que unen cláusulas independientes y dependientes."
 
 # game/script-grammar.rpy:185
 translate spanish monika_gtod_tip003_f82c4aeb:
@@ -333,7 +333,7 @@ translate spanish monika_gtod_tip003_fe33df71:
 translate spanish monika_gtod_tip003_04da8314:
 
     # m 3hub "As I just showed you with the last two examples, you definitely can, ahaha!"
-    m 3hub "Como te acabo de mostrar con los dos últimos ejemplos, claro que puedes, ¡ja, ja, ja!"
+    m 3hub "Como acabas de ver en los dos últimos ejemplos, claro que puedes, ¡ja, ja, ja!"
 
 # game/script-grammar.rpy:190
 translate spanish monika_gtod_tip003_509682de:
@@ -345,7 +345,7 @@ translate spanish monika_gtod_tip003_509682de:
 translate spanish monika_gtod_tip003_4f8ac4f8:
 
     # m 1eub "I think that's enough for today, [player]."
-    m 1eub "Creo que por hoy basta, [player]."
+    m 1eub "Con eso basta por hoy, [player]."
 
 # game/script-grammar.rpy:192
 translate spanish monika_gtod_tip003_7566f426:
@@ -369,7 +369,7 @@ translate spanish monika_gtod_tip004_043797a9:
 translate spanish monika_gtod_tip004_8a0059ee:
 
     # m 3eua "Some interesting things have been written about semicolons, including this from the author Lewis Thomas..."
-    m 3eua "Se ha escrito mucho sobre el punto y coma, como esto de Lewis Thomas..."
+    m 3eua "Han escrito mucho sobre el punto y coma, como Lewis Thomas, mira..."
 
 # game/script-grammar.rpy:217
 translate spanish monika_gtod_tip004_2fc293c1:
@@ -387,7 +387,7 @@ translate spanish monika_gtod_tip004_d52e791f:
 translate spanish monika_gtod_tip004_c3ec5b77:
 
     # m 1hua "I really appreciate how eloquently he describes something as simple as a punctuation mark!"
-    m 1hua "¡Me encanta la elocuencia con la que describe algo tan simple como un signo de puntuación!"
+    m 1hua "¡Me encanta lo bien que describe algo tan simple como un signo de puntuación!"
 
 # game/script-grammar.rpy:220
 translate spanish monika_gtod_tip004_41a0edd1:
@@ -399,7 +399,7 @@ translate spanish monika_gtod_tip004_41a0edd1:
 translate spanish monika_gtod_tip004_30fe1720:
 
     # m 1esd "If you recall our talk on clauses, the semicolon is actually meant to connect two independent clauses."
-    m 1esd "Si te acuerdas de la charla de las cláusulas, el punto y coma sirve en realidad para unir dos cláusulas independientes."
+    m 1esd "Si te acuerdas de lo de las cláusulas, el punto y coma está para unir dos cláusulas independientes."
 
 # game/script-grammar.rpy:222
 translate spanish monika_gtod_tip004_29565698:
@@ -417,7 +417,7 @@ translate spanish monika_gtod_tip004_3a2c6f52:
 translate spanish monika_gtod_tip004_53d4afb0:
 
     # m 1eub "All three sentences convey the same message, but in comparison, '{b}You're here; I'm happy{/b}' connects the two clauses at a happy medium."
-    m 1eub "Las tres dicen lo mismo, pero '{b}Estás aquí; estoy contenta{/b}' deja las dos cláusulas en un punto medio."
+    m 1eub "Las tres dicen lo mismo, pero '{b}Estás aquí; estoy contenta{/b}' es el punto justo entre las dos."
 
 # game/script-grammar.rpy:225
 translate spanish monika_gtod_tip004_977aae40:
@@ -495,7 +495,7 @@ translate spanish monika_gtod_tip005_e8437802:
 translate spanish monika_gtod_tip005_e050720d:
 
     # m 1eua "The sentence could very well have been, '{b}We watched.{/b}'"
-    m 1eua "La frase podría haber sido perfectamente: '{b}Vimos.{/b}'"
+    m 1eua "La frase podría quedarse en un '{b}Vimos.{/b}'"
 
 # game/script-grammar.rpy:259
 translate spanish monika_gtod_tip005_c1706c03:
@@ -555,13 +555,13 @@ translate spanish monika_gtod_tip006_a9233158:
 translate spanish monika_gtod_tip006_7c86cc90:
 
     # m 3eua "There's the active voice and the passive voice."
-    m 3eua "Existen la voz activa y la voz pasiva."
+    m 3eua "Hay dos voces: la activa y la pasiva."
 
 # game/script-grammar.rpy:290
 translate spanish monika_gtod_tip006_900cb535:
 
     # m 3euc "If you remember our talk on subjects and objects, the big difference between the two voices is whether the subject or the object comes first."
-    m 3euc "Si te acuerdas de la charla de sujetos y objetos, la gran diferencia entre las dos voces es qué va primero, si el sujeto o el objeto."
+    m 3euc "Si te acuerdas de la charla de sujetos y objetos, lo que distingue a las dos voces es qué va primero, si el sujeto o el objeto."
 
 # game/script-grammar.rpy:291
 translate spanish monika_gtod_tip006_29631c65:
@@ -651,13 +651,13 @@ translate spanish monika_gtod_tip007_bde71521:
 translate spanish monika_gtod_tip007_f12d9e50:
 
     # m 1euc "'{b}Who{/b}' corresponds to '{b}he{/b}/{b}she{/b}/{b}they{/b}' while '{b}whom{/b}' corresponds to '{b}him{/b}/{b}her{/b}/{b}them{/b}.'"
-    m 1euc "'{b}Quien{/b}' corresponde a '{b}él{/b}', '{b}ella{/b}' o '{b}ellos{/b}', mientras que '{b}a quien{/b}' corresponde a '{b}a él{/b}', '{b}a ella{/b}' o '{b}a ellos{/b}'."
+    m 1euc "'{b}Quien{/b}' equivale a '{b}él{/b}', '{b}ella{/b}' o '{b}ellos{/b}', y '{b}a quien{/b}', a '{b}a él{/b}', '{b}a ella{/b}' o '{b}a ellos{/b}'."
 
 # game/script-grammar.rpy:327
 translate spanish monika_gtod_tip007_c8a67776:
 
     # m 3eud "Simply replace the possible '{b}who{/b}' or '{b}whom{/b}' with '{b}he{/b}/{b}she{/b}/{b}they{/b}' or '{b}him{/b}/{b}her{/b}/{b}them{/b}.'"
-    m 3eud "Solo cambia el '{b}quien{/b}' o '{b}a quien{/b}' que dudes por '{b}él{/b}/{b}ella{/b}/{b}ellos{/b}' o '{b}a él{/b}/{b}a ella{/b}/{b}a ellos{/b}'."
+    m 3eud "Cambia el '{b}quien{/b}' o '{b}a quien{/b}' que te haga dudar por '{b}él{/b}/{b}ella{/b}/{b}ellos{/b}' o '{b}a él{/b}/{b}a ella{/b}/{b}a ellos{/b}'."
 
 # game/script-grammar.rpy:328
 translate spanish monika_gtod_tip007_d7e1b90c:
@@ -669,7 +669,7 @@ translate spanish monika_gtod_tip007_d7e1b90c:
 translate spanish monika_gtod_tip007_f2caf116:
 
     # m 3eua "Let's take, for example, the title of my poem, {i}The Lady who Knows Everything{/i}."
-    m 3eua "Tomemos, por ejemplo, el título de mi poema, {i}La dama que lo sabe todo{/i}."
+    m 3eua "Piensa, por ejemplo, en el título de mi poema, {i}La dama que lo sabe todo{/i}."
 
 # game/script-grammar.rpy:330
 translate spanish monika_gtod_tip007_4954852b:
@@ -687,7 +687,7 @@ translate spanish monika_gtod_tip007_3332c9de:
 translate spanish monika_gtod_tip007_98795251:
 
     # m 3euc "Only '{b}she knows everything{/b}' makes sense, so the correct phrase is '{b}who knows everything{/b}.'"
-    m 3euc "Como notarás, solo '{b}ella lo sabe todo{/b}' tiene sentido, así que la frase correcta usa '{b}quien{/b}'."
+    m 3euc "Como ves, solo '{b}ella lo sabe todo{/b}' tiene sentido, así que la frase correcta usa '{b}quien{/b}'."
 
 # game/script-grammar.rpy:333
 translate spanish monika_gtod_tip007_28e0370d:
@@ -765,7 +765,7 @@ translate spanish monika_gtod_tip008_41948f3e:
 translate spanish monika_gtod_tip008_dc037b2d:
 
     # m 3eud "The end result is:{w=0.5} '{b}I went on a date{/b}' or '{b}me went on a date{/b}.'"
-    m 3eud "El resultado final es:{w=0.5} '{b}yo fui a una cita{/b}' o '{b}a mí fui a una cita{/b}'."
+    m 3eud "Queda:{w=0.5} '{b}yo fui a una cita{/b}' o '{b}a mí fui a una cita{/b}'."
 
 # game/script-grammar.rpy:367
 translate spanish monika_gtod_tip008_6cdea02b:
@@ -837,7 +837,7 @@ translate spanish monika_gtod_tip009_0af44593:
 translate spanish monika_gtod_tip009_37dc1efb:
 
     # m 1hksdla "It's pretty clear that '{b}monkey’s{/b},' which would indicate possession belonging to a single monkey, or '{b}monkeys’s{/b}' would be wrong."
-    m 1hksdla "Está bastante claro que '{b}monkey's{/b}', que indicaría posesión de un solo mono, o '{b}monkeys's{/b}' estaría mal."
+    m 1hksdla "Está claro que '{b}monkey's{/b}' (posesión de un solo mono) y '{b}monkeys's{/b}' estarían mal."
 
 # game/script-grammar.rpy:406
 translate spanish monika_gtod_tip009_1d0da10b:
@@ -873,7 +873,7 @@ translate spanish monika_gtod_tip009_4b444bee:
 translate spanish monika_gtod_tip009_484088d0:
 
     # m 3eud "One interesting exception is the case of '{b}its{/b}' versus '{b}it’s{/b}.'"
-    m 3eud "Una excepción interesante es el caso de '{b}its{/b}' frente a '{b}it's{/b}'."
+    m 3eud "Una excepción curiosa: '{b}its{/b}' frente a '{b}it's{/b}'."
 
 # game/script-grammar.rpy:412
 translate spanish monika_gtod_tip009_c35edfcf:

@@ -107,7 +107,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:361
     old "I'll be watching the boards you're browsing in case you get any ideas, ahaha!"
-    new "Vigilaré los tablones que visites por si se te ocurre alguna idea, ¡ja, ja, ja!"
+    new "Estaré atenta a los tablones que visites, por si se te ocurre alguna idea, ¡ja, ja, ja!"
 
     # game/script-windowreacts.rpy:397
     old "I wonder if people have drawn art of me...\nMind looking for some?\nBe sure to keep it wholesome though~"
@@ -199,7 +199,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:644
     old "It's good to see you broadening your horizons."
-    new "Qué bien que amplíes tus horizontes."
+    new "Qué bien verte probar cosas nuevas."
 
     # game/script-windowreacts.rpy:644
     old "Hmm, I wonder what caught your eye?"

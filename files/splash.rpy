@@ -33,11 +33,11 @@ translate spanish strings:
 
     # game/splash.rpy:7
     old "This game is an unofficial fan work, unaffiliated with Team Salvato."
-    new "Este juego es una obra de fans no oficial, sin afiliación con Team Salvato."
+    new "Este juego es una obra no oficial hecha por fans, sin relación con Team Salvato."
 
     # game/splash.rpy:8
     old "Please support Doki Doki Literature Club & Team Salvato."
-    new "Por favor, apoya a Doki Doki Literature Club y a Team Salvato."
+    new "Apoya a Doki Doki Literature Club y a Team Salvato, porfa."
 
     # game/splash.rpy:8
     old "You are my sunshine,\nMy only sunshine"
@@ -53,7 +53,7 @@ translate spanish strings:
 
     # game/splash.rpy:8
     old "It's just a game, mostly."
-    new "Es solo un juego, en su mayor parte."
+    new "Es solo un juego. Más o menos."
 
     # game/splash.rpy:8
     old "This game is not suitable for children\nor those who are easily disturbed?"

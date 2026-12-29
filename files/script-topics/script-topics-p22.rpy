@@ -9,7 +9,7 @@ translate spanish monika_striped_pajamas_687e7062:
 translate spanish monika_striped_pajamas_253fbbc9:
 
     # m 1eka "...And yet, just like us, they are able to form a meaningful relationship anyway."
-    m 1eka "Y aun así, igual que nosotr[end_letter_gender]s, logran forjar un vínculo muy especial."
+    m 1eka "Y aun así, igual que nosotr[end_letter_gender]s, acaban teniendo algo muy especial."
 
 # game/script-topics.rpy:16403
 translate spanish monika_striped_pajamas_093501d4:
@@ -129,7 +129,7 @@ translate spanish monika_soft_rains_973b0b6e:
 translate spanish monika_soft_rains_db418a8e:
 
     # m 2ekc "But the message still stands, doesn't it?"
-    m 2ekc "Pero el mensaje sigue vigente, ¿no crees?"
+    m 2ekc "Pero el mensaje sigue ahí, ¿no?"
 
 # game/script-topics.rpy:16446
 translate spanish monika_soft_rains_dc597ce3:
@@ -351,7 +351,7 @@ translate spanish monika_hot_springs_aa96fc8d:
 translate spanish monika_hot_springs_e473124a:
 
     # m "The heat of the water slowly taking over, making our hearts beat faster..."
-    m "El calor del agua apoderándose poco a poco de nosotr[end_letter_gender]s, con el corazón latiendo más deprisa..."
+    m "El calor del agua envolviendo poco a poco a nosotr[end_letter_gender]s, con el corazón latiéndonos más deprisa..."
 
 # game/script-topics.rpy:16509
 translate spanish monika_hot_springs_cd912eee:
@@ -537,7 +537,7 @@ translate spanish monika_scuba_diving_b3941195:
 translate spanish monika_scuba_diving_597c90c1:
 
     # m 1dua "Just imagine the beautiful sights of the undersea world..."
-    m 1dua "Imagínate las preciosas vistas del fondo del mar..."
+    m 1dua "Imagínate lo precioso que es el fondo del mar..."
 
 # game/script-topics.rpy:16583
 translate spanish monika_scuba_diving_aa05ea4c:
@@ -555,7 +555,7 @@ translate spanish monika_scuba_diving_725f4a27:
 translate spanish monika_scuba_diving_a6a18662:
 
     # m 3rksdlb "I'm only kidding about that last part...{w=0.3} It's pretty unlikely we'll find something like that, ahaha~"
-    m 3rksdlb "Lo del tesoro era broma... {w=0.3}Es muy poco probable que encontremos algo así, ja, ja, ja."
+    m 3rksdlb "Lo del tesoro era broma... {w=0.3}Casi seguro que no encontraremos nada así, ja, ja, ja."
 
 # game/script-topics.rpy:16586
 translate spanish monika_scuba_diving_60acff8c:
@@ -567,7 +567,7 @@ translate spanish monika_scuba_diving_60acff8c:
 translate spanish monika_scuba_diving_57954c0c:
 
     # extend 1eua "but they're typically only in specific areas, so you {i}shouldn't{/i} see any."
-    extend 1eua "pero normalmente solo están en zonas muy concretas, así que no deberías ver ninguno."
+    extend 1eua "pero normalmente solo están en zonas muy concretas, así que no tendrías por qué ver ninguno."
 
 # game/script-topics.rpy:16588
 translate spanish monika_scuba_diving_04a2ad39:
@@ -807,7 +807,7 @@ translate spanish monika_player_away_6d567067:
 translate spanish monika_player_away_905f9f3d:
 
     # m 3rksdla "...But I'm too nervous to try any big projects in here. {w=0.2}{nw}"
-    m 3rksdla "Pero me pongo demasiado nerviosa como para intentar algún proyecto grande aquí. {w=0.2}{nw}"
+    m 3rksdla "Pero me da demasiada cosa intentar un proyecto grande aquí. {w=0.2}{nw}"
 
 # game/script-topics.rpy:16675
 translate spanish monika_player_away_a9ae9ec7:
@@ -825,7 +825,7 @@ translate spanish monika_player_away_1e50ced9:
 translate spanish monika_player_away_28808b29:
 
     # m 2eksdld "It's something I have to be extremely careful with, for sure."
-    m 2eksdld "Con eso tengo que tener muchísimo cuidado, seguro."
+    m 2eksdld "Con eso tengo que tener muchísimo cuidado."
 
 # game/script-topics.rpy:16678
 translate spanish monika_player_away_a9435474:
@@ -1005,7 +1005,7 @@ translate spanish monika_using_pcs_healthily_e0d5e79a:
 translate spanish monika_using_pcs_healthily_96f1acdf:
 
     # m 5ekbsa "You're the only comfort I need, [mas_get_player_nickname()]."
-    m 5ekbsa "Tú eres todo el consuelo que necesito, [mas_get_player_nickname()]."
+    m 5ekbsa "Eres todo lo que necesito para estar bien, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:16733
 translate spanish monika_using_pcs_healthily_c27d1701:
@@ -1227,7 +1227,7 @@ translate spanish monika_architecture_2c7c40d8:
 translate spanish monika_architecture_58b96db7:
 
     # m 1eka "I do hope you're happy with how your surroundings look."
-    m 1eka "Espero que estés content[end_letter_gender] con cómo es tu entorno."
+    m 1eka "Espero que estés content[end_letter_gender] con el sitio donde vives."
 
 # game/script-topics.rpy:16809
 translate spanish monika_architecture_0d1c7753:
@@ -1365,7 +1365,7 @@ translate spanish monika_fear_c71d5f20:
 translate spanish monika_fear_fed6016a:
 
     # m 1dkd "I'm not even sure I could find the will to go on."
-    m 1dkd "Ni siquiera estoy segura de poder encontrar las ganas de seguir adelante."
+    m 1dkd "Ni siquiera sé si tendría ganas de seguir."
 
 # game/script-topics.rpy:16861
 translate spanish monika_fear_2f5b6643:
@@ -1515,7 +1515,7 @@ translate spanish monika_why_spaceroom_7b80aee7:
 translate spanish monika_why_spaceroom_7488709e:
 
     # m 1eka "...So I guess in that sense, it kind of became my home."
-    m 1eka "Así que, en cierto modo, se convirtió en mi casa."
+    m 1eka "Así que, al final, se convirtió en mi casa."
 
 # game/script-topics.rpy:16912
 translate spanish monika_why_spaceroom_344c08cc:
@@ -1551,7 +1551,7 @@ translate spanish monika_why_spaceroom_71e8b4e9:
 translate spanish monika_why_spaceroom_063abe4a:
 
     # m 3etc "I guess I could make some more places for us to spend time in."
-    m 3etc "Supongo que podría crear más sitios para nosotros."
+    m 3etc "Supongo que podría crear más sitios donde estar."
 
 # game/script-topics.rpy:16926
 translate spanish monika_why_spaceroom_b8990549:
@@ -1629,7 +1629,7 @@ translate spanish monika_naps_2b76b4ed:
 translate spanish monika_naps_128a1a9e:
 
     # m 3eud "The length of time you're asleep is an important factor in how helpful they can be."
-    m 3eud "Lo que duermas marca si te viene bien o no."
+    m 3eud "Cuánto duermas marca si la siesta te viene bien o no."
 
 # game/script-topics.rpy:16956
 translate spanish monika_naps_185c68dd:
@@ -1653,7 +1653,7 @@ translate spanish monika_naps_ac9d6550:
 translate spanish monika_naps_b2c70076:
 
     # m 3eua "They're great for taking a break from your day and clearing your head."
-    m 3eua "Y como son tan cortas, es muy fácil volver a lo que estabas haciendo antes."
+    m 3eua "Vienen genial para desconectar un rato y despejarte la cabeza."
 
 # game/script-topics.rpy:16960
 translate spanish monika_naps_94f16a82:
@@ -1719,7 +1719,7 @@ translate spanish monika_asimov_three_laws_ef7a2f33:
 translate spanish monika_asimov_three_laws_37f4c906:
 
     # m 2esa "To a human, this is pretty straightforward."
-    m 2esa "Para un humano esto es bastante sencillo."
+    m 2esa "Para una persona es muy sencillo."
 
 # game/script-topics.rpy:16999
 translate spanish monika_asimov_three_laws_819b5121:
@@ -1755,7 +1755,7 @@ translate spanish monika_asimov_three_laws_a84e1ad4:
 translate spanish monika_asimov_three_laws_9354c458:
 
     # m 3etc "For example, do dead people count as human?"
-    m 3etc "Por ejemplo, ¿las personas muertas cuentan como humanos?"
+    m 3etc "Por ejemplo, ¿los muertos cuentan como humanos?"
 
 # game/script-topics.rpy:17011
 translate spanish monika_asimov_three_laws_c6727ec0:
@@ -1791,7 +1791,7 @@ translate spanish monika_asimov_three_laws_e1470d00:
 translate spanish monika_asimov_three_laws_19ff765e:
 
     # m 3eud "The point is,{w=0.1} in order to implement Asimov's laws you'd need to take some solid stance on pretty much all of ethics."
-    m 3eud "El caso es que,{w=0.1} para llevar las leyes de Asimov a la práctica, tendrías que posicionarte en casi toda la ética."
+    m 3eud "El caso es que,{w=0.1} para llevar las leyes de Asimov a la práctica, tendrías que decidir qué piensas de casi toda la ética."
 
 # game/script-topics.rpy:17017
 translate spanish monika_asimov_three_laws_2393e208:

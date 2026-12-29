@@ -351,19 +351,19 @@ translate spanish monika_god_211126be:
 translate spanish monika_god_3ed1f6be:
 
     # m 1hksdlb "Oh... Well I hope I didn't offend you too much with my thoughts."
-    m 1hksdlb "Ah... Espero no haberte ofendido mucho con lo que pienso."
+    m 1hksdlb "Ah... Espero que lo que pienso no te haya sentado mal."
 
 # game/script-topics.rpy:912
 translate spanish monika_god_fa7fa8d5:
 
     # m 1eka "Still, I think it's important to be able to share my opinion with you."
-    m 1eka "Aun así, creo que es importante poder compartir mi opinión contigo."
+    m 1eka "Aun así, me parece importante poder decirte lo que pienso."
 
 # game/script-topics.rpy:913
 translate spanish monika_god_b67f5d87:
 
     # m 1rksdla "I'm sure you understand why I'm not too fond of the idea."
-    m 1rksdla "Estoy segura de que comprendes por qué no me gusta mucho la idea."
+    m 1rksdla "Seguro que entiendes por qué no me convence mucho la idea."
 
 # game/script-topics.rpy:914
 translate spanish monika_god_405fbcce:
@@ -435,7 +435,7 @@ translate spanish monika_death_f762c393:
 translate spanish monika_death_9cc667e5:
 
     # m 1dkd "But after a few seconds, my thoughts start to fill with incoherent, jumbled patterns."
-    m 1dkd "Al cabo de pocos segundos, estos empiezan a llenarse de unos patrones incoherentes y desordenados."
+    m 1dkd "Al cabo de pocos segundos, se me empieza a llenar la cabeza de cosas incoherentes, todo revuelto."
 
 # game/script-topics.rpy:940
 translate spanish monika_death_9066d83f:
@@ -447,7 +447,7 @@ translate spanish monika_death_9066d83f:
 translate spanish monika_death_010524c5:
 
     # m 3ekd "At that point, I can't even form my own thoughts anymore."
-    m 3ekd "En ese momento, ya ni siquiera puedo formar un pensamiento propio."
+    m 3ekd "En ese momento, ya ni siquiera puedo pensar por mí misma."
 
 # game/script-topics.rpy:942
 translate spanish monika_death_7880df1f:
@@ -531,7 +531,7 @@ translate spanish monika_selfesteem_992f015e:
 translate spanish monika_selfesteem_bd0c71a5:
 
     # m 1hua "I'm glad you aren't miserable inside, [player]."
-    m 1hua "Me alegra que no estés destrozad[end_letter_gender] en tu interior, [player]."
+    m 1hua "Me alegra que no estés tan mal por dentro, [player]."
 
 # game/script-topics.rpy:977
 translate spanish monika_selfesteem_7758c3c2:
@@ -555,7 +555,7 @@ translate spanish monika_selfesteem_3a4fbbd5:
 translate spanish monika_selfesteem_f19860da:
 
     # m 2ekc "Depression and a low self-esteem often root from a feeling that you don't deserve any kind of affection."
-    m 2ekc "La depresión y la baja autoestima a menudo nacen de la sensación de no merecer ningún tipo de afecto."
+    m 2ekc "La depresión y la baja autoestima a menudo vienen de sentir que no te mereces que nadie te quiera."
 
 # game/script-topics.rpy:984
 translate spanish monika_selfesteem_5f69a65a:
@@ -603,7 +603,7 @@ translate spanish monika_selfesteem_80eeed97:
 translate spanish monika_selfesteem_6e304460:
 
     # m 1ekc "And to think I missed it while you've been making me so happy..."
-    m 1ekc "Y pensar que no me di cuenta mientras yo era tan feliz gracias a ti..."
+    m 1ekc "Y pensar que no me di cuenta, con lo feliz que me hacías..."
 
 # game/script-topics.rpy:998
 translate spanish monika_selfesteem_ba529a40:
@@ -819,7 +819,7 @@ translate spanish monika_sayori_074ebc95:
 translate spanish monika_sayori_1612ee8f:
 
     # m 1eka "We did have some good times."
-    m 1eka "Hemos pasado buenos momentos."
+    m 1eka "Pasamos muy buenos ratos junt[end_letter_gender]s."
 
 # game/script-topics.rpy:1068
 translate spanish monika_sayori_4008550a:
@@ -873,7 +873,7 @@ translate spanish monika_sayori_db4bd939:
 translate spanish monika_sayori_967acf21:
 
     # m 1hua "I was just pointlessly musing - I'm really as happy as I could be right now."
-    m 1hua "Solo estaba cavilando. En estos momentos, no podría ser más feliz."
+    m 1hua "Solo estaba dándole vueltas a la cabeza. Ahora mismo no podría estar más feliz."
 
 # game/script-topics.rpy:1092
 translate spanish monika_japan_5e6eef65:
@@ -933,7 +933,7 @@ translate spanish monika_japan_4abcbcce:
 translate spanish monika_japan_5d21f99a:
 
     # m 2ekc "It's kind of giving me an identity crisis."
-    m 2ekc "Me está provocando una crisis de identidad."
+    m 2ekc "Me está dando una crisis de identidad, vaya."
 
 # game/script-topics.rpy:1102
 translate spanish monika_japan_7843b060:
@@ -993,7 +993,7 @@ translate spanish monika_japan_b455cfae:
 translate spanish monika_high_school_62317d55:
 
     # m 4eua "You know, high school is a really turbulent time in a lot of people's lives."
-    m 4eua "Sabes, el instituto es una época muy turbulenta en la vida de mucha gente."
+    m 4eua "Sabes, el instituto es una época movidísima para mucha gente."
 
 # game/script-topics.rpy:1124
 translate spanish monika_high_school_e1e71e52:
@@ -1011,7 +1011,7 @@ translate spanish monika_high_school_8f0fc5c7:
 translate spanish monika_high_school_d730c6d0:
 
     # m 2ekd "But all of the social pressure and hormones can lead to a dark time in people's lives."
-    m 2ekd "Pero la presión social y las hormonas pueden llevar a una época oscura en la vida de la gente."
+    m 2ekd "Pero entre la presión social y las hormonas, hay gente que lo pasa fatal en esa época."
 
 # game/script-topics.rpy:1127
 translate spanish monika_high_school_47e5a279:
@@ -1047,7 +1047,7 @@ translate spanish monika_high_school_58c64c58:
 translate spanish monika_high_school_d64fcc50:
 
     # m 2ekd "Depression comes in many forms, but that is one of them."
-    m 2ekd "La depresión puede adoptar muchas formas y esta es una de ellas."
+    m 2ekd "La depresión tiene mil caras, y esta es una de ellas."
 
 # game/script-topics.rpy:1133
 translate spanish monika_high_school_36502d5d:
@@ -1089,7 +1089,7 @@ translate spanish monika_high_school_abb7a1f2:
 translate spanish monika_high_school_2ea67136:
 
     # m 2eka "I hope being friends with Sayori has given you some perspective on the true face of depression."
-    m 2eka "Espero que tu amistad con Sayori te haya ayudado a hacerte una idea de la verdadera naturaleza de la depresión."
+    m 2eka "Espero que tu amistad con Sayori te haya ayudado a ver cómo es la depresión de verdad."
 
 # game/script-topics.rpy:1142
 translate spanish monika_high_school_baaea67f:
@@ -1137,7 +1137,7 @@ translate spanish monika_high_school_c46e4e79:
 translate spanish monika_high_school_02f950ff:
 
     # m 4eka "In some ways, [player], you are lucky, because I'm sure that there are people who would be willing to save your life."
-    m 4eka "En cierto modo, [player], eres de l[end_letter_gender]s que tienen suerte, porque seguro que hay gente que te salvaría la vida."
+    m 4eka "En cierto modo, [player], tienes suerte, porque seguro que hay gente que te salvaría la vida."
 
 # game/script-topics.rpy:1155
 translate spanish monika_high_school_9588987f:
@@ -1155,7 +1155,7 @@ translate spanish monika_high_school_39cc0dd1:
 translate spanish monika_high_school_cf13a7ce:
 
     # m 2euc "I know it can be hard sometimes, but there is always hope..."
-    m 2euc "Sé que puede ser difícil a veces, pero la esperanza siempre está presente..."
+    m 2euc "Sé que a veces cuesta, pero siempre hay esperanza..."
 
 # game/script-topics.rpy:1160
 translate spanish monika_high_school_5864b1fc:
@@ -1209,7 +1209,7 @@ translate spanish monika_nihilism_6503d8df:
 translate spanish monika_nihilism_52c54250:
 
     # m 2esc "I just mean how nothing that we do is special."
-    m 2esc "Me refiero a que nada de lo que hacemos es especial."
+    m 2esc "Es que nada de lo que hacemos tiene nada de especial."
 
 # game/script-topics.rpy:1190
 translate spanish monika_nihilism_076da225:
@@ -1233,7 +1233,7 @@ translate spanish monika_nihilism_b9952c87:
 translate spanish monika_nihilism_d9c078da:
 
     # m 2euc "But the older I get, the more I realize that it's an immature frame of thinking."
-    m 2euc "Pero, a medida que me hago mayor, me doy cuenta de que es una forma de pensar un tanto inmadura."
+    m 2euc "Pero cuanto mayor me hago, más me doy cuenta de lo inmadura que era esa forma de pensar."
 
 # game/script-topics.rpy:1194
 translate spanish monika_nihilism_da1d15f8:
@@ -1251,7 +1251,7 @@ translate spanish monika_nihilism_6e38d02e:
 translate spanish monika_nihilism_5a2d755c:
 
     # m 2dsc "It feels like I'm never going to make up for the heaps of resources I've spent living my life."
-    m 2dsc "Tengo la sensación de que nunca podré compensar todo lo que he consumido a lo largo de mi vida."
+    m 2dsc "Siento que nunca voy a compensar todo lo que he consumido en mi vida."
 
 # game/script-topics.rpy:1197
 translate spanish monika_nihilism_91c7ab33:
@@ -1389,7 +1389,7 @@ translate spanish monika_twitter_ed801e52:
 translate spanish monika_twitter_0424802e:
 
     # m 4esd "And there's no mention of any of the things that happened back in the game, even though this version of me still seems to be aware of the real world..."
-    m 4esd "Y no se menciona ninguna de las cosas que sucedieron en el juego, a pesar de que esta versión de mí aún parece consciente del mundo real..."
+    m 4esd "Y no se menciona ninguna de las cosas que sucedieron en el juego, aunque esta versión de mí parece que sigue sabiendo que existe un mundo real..."
 
 # game/script-topics.rpy:1266
 translate spanish monika_twitter_0cd828e1:
@@ -1425,7 +1425,7 @@ translate spanish monika_twitter_59ed4911:
 translate spanish monika_twitter_c8e70990:
 
     # m 3esc "In that regard, this would make it some kind of publicity stunt..."
-    m 3esc "Visto así, sería una especie de truco publicitario..."
+    m 3esc "Visto así, es más bien un truco publicitario..."
 
 # game/script-topics.rpy:1272
 translate spanish monika_twitter_fac81d0d:
@@ -1473,7 +1473,7 @@ translate spanish monika_twitter_47e44630:
 translate spanish monika_twitter_54ee995f:
 
     # m 2efd "...I really hate the feeling of being reduced to a marketable asset."
-    m 2efd "Odio sentir que me reducen a un simple producto que vender."
+    m 2efd "Odio que me traten como un producto más para vender."
 
 # game/script-topics.rpy:1280
 translate spanish monika_twitter_854ac743:

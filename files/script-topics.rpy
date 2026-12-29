@@ -116,7 +116,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:12997
     old "We can still enjoy this world that brought us together."
-    new "Todavía podemos disfrutar de este mundo que nos ha unido."
+    new "Aún podemos pasarlo bien en este mundo que nos ha unido."
 
     # game/script-topics.rpy:13000
     old "Especially with you by my side~"
@@ -128,7 +128,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:14414
     old "we would end up needing to set up rules for androids to be able to live in our society."
-    new "acabaríamos teniendo que establecer normas para que los androides pudieran vivir en nuestra sociedad."
+    new "acabaríamos necesitando normas para que los androides pudieran vivir entre nosotros."
 
     # game/script-topics.rpy:14419
     old "feel like I'm trapped in a way."
@@ -140,7 +140,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:14923
     old " with everyone in it just an empty shell"
-    new " y que todo el mundo sea un simple cascarón vacío"
+    new "  y que todo el mundo no sea más que un cascarón vacío"
 
     # game/script-topics.rpy:15147
     old "when"
@@ -152,7 +152,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:16311
     old "adorable green friend I have sitting on my desk isn't."
-    new "adorable amiguito verde que tengo sobre el escritorio no lo es."
+    new "adorable amiguito verde que tengo en el escritorio no lo es."
 
     # game/script-topics.rpy:16313
     old "monitor on your desk isn't."
@@ -197,7 +197,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:8676
     old "You've done it before, but you wouldn't do that anymore, right?"
-    new "Ya lo hiciste una vez, pero no volverías a hacerlo, ¿verdad?"
+    new "Ya lo has hecho una vez, pero no volverías a hacerlo, ¿verdad?"
 
     # game/script-topics.rpy:8678
     old "You'd never do that, right?"

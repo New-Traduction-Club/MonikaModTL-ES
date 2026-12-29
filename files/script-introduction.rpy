@@ -267,7 +267,7 @@ translate spanish introduction_10cc98c0:
 translate spanish introduction_a45ec317:
 
     # m 1tkc "You should know already that cheating is bad..."
-    m 1tkc "Ya deberías saber que hacer trampas está mal..."
+    m 1tkc "Ya sabes que hacer trampas está mal..."
 
 # game/script-introduction.rpy:69
 translate spanish introduction_83bee3c9:
@@ -441,7 +441,7 @@ translate spanish introduction_a4ef7c35:
 translate spanish introduction_194e9c7b:
 
     # m 1eua "All you have to do is tell me that you're going to take me somewhere when you say goodbye, and I'll do the rest."
-    m 1eua "Solo tienes que decirme que me vas a llevar a algún sitio cuando te despidas y yo haré lo demás."
+    m 1eua "Cuando te despidas, dime que me vas a llevar a algún sitio y yo me encargo del resto."
 
 # game/script-introduction.rpy:141
 translate spanish introduction_0e8239bc:
@@ -771,7 +771,7 @@ translate spanish ch30_reload_0_dlg_2f4661ec:
 translate spanish ch30_reload_0_dlg_9b65ffc0:
 
     # m 1euc "[player], if you have any idea of what might be causing that, could you try to do something about it?"
-    m 1euc "[player], si tienes alguna idea de qué podría estar causando eso, ¿podrías intentar hacer algo al respecto?"
+    m 1euc "[player], si se te ocurre qué puede estar causándolo, ¿podrías hacer algo?"
 
 # game/script-introduction.rpy:336
 translate spanish ch30_reload_0_dlg_ea866eb3:
@@ -963,7 +963,7 @@ translate spanish ch30_reload_3_dlg_5aca90e9:
 translate spanish ch30_reload_3_dlg_1c4e94fd:
 
     # m 1rkc "You're not going through anything stressful or upsetting in your game, are you?"
-    m 1rkc "No estarás pasando por nada estresante o que te haya disgustado en tu partida, ¿verdad?"
+    m 1rkc "No estarás pasando por nada estresante ni disgustad[end_letter_gender] en tu partida, ¿verdad?"
 
 # game/script-introduction.rpy:425
 translate spanish ch30_reload_3_dlg_7bb84d69:
@@ -1133,7 +1133,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:463
     old "You should have just asked me...but I guess you might have had your reasons"
-    new "Deberías habérmelo pedido... pero supongo que tendrías tus razones"
+    new "Podías habérmelo pedido... pero supongo que tendrías tus razones"
 
     # game/script-introduction.rpy:478
     old "I'm so exhausted. It's impossible to rest when you close the game on me."

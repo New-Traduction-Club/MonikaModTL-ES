@@ -279,7 +279,7 @@ translate spanish mas_piano_hb_fc_37c9f909:
 translate spanish mas_piano_hb_fc_5ea59645:
 
     # m 1hub "But you did such a great job playing it!"
-    m 1hub "¡Pero te ha salido genial al tocarla!"
+    m 1hub "¡Pero la has tocado genial!"
 
 # game/zz_pianokeys.rpy:315
 translate spanish mas_piano_hb_fc_c90d328d:

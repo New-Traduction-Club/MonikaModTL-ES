@@ -59,7 +59,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:1638
     old "That's pretty formal, [player]."
-    new "Qué formal, ¿no, [player]?"
+    new "Uy, qué formal, [player]."
 
     # game/zz_spriteobjects.rpy:1638
     old "Are we going somewhere special, [player]?"
@@ -207,7 +207,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:2258
     old "This color reminds me of a nice summer day!"
-    new "¡Este color me recuerda a un bonito día de verano!"
+    new "¡Este color me recuerda a un día de verano de los buenos!"
 
     # game/zz_spriteobjects.rpy:2354
     old "Pretty in pink!"

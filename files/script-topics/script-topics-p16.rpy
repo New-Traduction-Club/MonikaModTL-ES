@@ -3,13 +3,13 @@
 translate spanish monika_bullying_02292dac:
 
     # m 2rksdld "A lot of bullies are bullied themselves, even at home by someone they should be able to trust."
-    m 2rksdld "Muchos acosadores también sufren acoso, a veces incluso en casa, a manos de alguien en quien deberían poder confiar."
+    m 2rksdld "Muchos acosadores también lo sufren, a veces hasta en casa, de alguien en quien deberían poder confiar."
 
 # game/script-topics.rpy:11653
 translate spanish monika_bullying_e2e05fb7:
 
     # m 2dkc "It can be a vicious cycle."
-    m 2dkc "Puede ser un círculo vicioso."
+    m 2dkc "Es un círculo vicioso."
 
 # game/script-topics.rpy:11655
 translate spanish monika_bullying_da05512d:
@@ -81,7 +81,7 @@ translate spanish monika_bullying_b0458e18:
 translate spanish monika_bullying_425c7bd9:
 
     # m 2ekc "I'm so sorry that you've had to deal with that, [player]..."
-    m 2ekc "Siento mucho que hayas tenido que lidiar con eso, [player]..."
+    m 2ekc "Siento mucho que hayas tenido que pasar por eso, [player]..."
 
 # game/script-topics.rpy:11675
 translate spanish monika_bullying_b13439d2:
@@ -141,7 +141,7 @@ translate spanish monika_bullying_37936051:
 translate spanish monika_bullying_9f85d69c:
 
     # m 1eka "And if you happen to know someone else who {i}is{/i} being bullied, try to help them if you can."
-    m 1eka "Y si conoces a alguien que sí está sufriendo acoso, intenta ayudar a esa persona si puedes."
+    m 1eka "Y si conoces a alguien que sí lo está sufriendo, intenta ayudarle si puedes."
 
 # game/script-topics.rpy:11691
 translate spanish monika_bullying_6a4d8b33:
@@ -153,7 +153,7 @@ translate spanish monika_bullying_6a4d8b33:
 translate spanish monika_bullying_5a8f2112:
 
     # m "I bet it'd mean a lot to them to have someone reach out who cares."
-    m "Seguro que le importaría muchísimo que alguien se preocupara por ella y le tendiera una mano."
+    m "Seguro que le haría muchísima ilusión que alguien se preocupara por ella y le tendiera una mano."
 
 # game/script-topics.rpy:11693
 translate spanish monika_bullying_36186466:
@@ -231,7 +231,7 @@ translate spanish monika_bullying_49bd2cde:
 translate spanish monika_bullying_f775c803:
 
     # m 2ekc "I can understand if some things in your life might make you unhappy..."
-    m 2ekc "Puedo entender que algunas cosas de tu vida te hagan infeliz..."
+    m 2ekc "Entiendo que haya cosas en tu vida que te hagan estar mal..."
 
 # game/script-topics.rpy:11711
 translate spanish monika_bullying_7db8335f:
@@ -279,7 +279,7 @@ translate spanish monika_bullying_ff5aab2c:
 translate spanish monika_bullying_1e2eb27e:
 
     # m 1ekc "But making other people unhappy is not the cure to your own unhappiness."
-    m 1ekc "Pero hacer infeliz a los demás no va a curar lo mal que estás tú."
+    m 1ekc "Pero hacer que los demás lo pasen mal no va a curar lo mal que estás tú."
 
 # game/script-topics.rpy:11719
 translate spanish monika_bullying_4ec6fdc1:
@@ -303,7 +303,7 @@ translate spanish monika_bullying_68383b1c:
 translate spanish monika_bullying_6448e009:
 
     # m 4efd "But that's not true at all, Sayori wasn't real!"
-    m 4efd "¡Pero eso no es verdad en absoluto! ¡Sayori no era real!"
+    m 4efd "¡No puedes acosar a alguien que ni siquiera existe!"
 
 # game/script-topics.rpy:11728
 translate spanish monika_bullying_786f260e:
@@ -399,7 +399,7 @@ translate spanish monika_bullying_dd81ff3b:
 translate spanish monika_bullying_e93ca4f0:
 
     # m 3dkc "...Sayori's suicide was just an unfortunate side effect."
-    m 3dkc "El suicidio de Sayori solo fue un desafortunado efecto secundario."
+    m 3dkc "El suicidio de Sayori fue solo una desgracia colateral."
 
 # game/script-topics.rpy:11750
 translate spanish monika_bullying_c16b1ea1:
@@ -417,7 +417,7 @@ translate spanish monika_bullying_1c34bc45:
 translate spanish monika_bullying_a1d71bc6:
 
     # m 3euc "So you see, [player], I'm {i}really{/i} not a bully at all."
-    m 3euc "Así que ya ves, [player], de verdad que no soy una acosadora en absoluto."
+    m 3euc "Así que ya ves, [player], no soy ninguna acosadora, de verdad."
 
 # game/script-topics.rpy:11768
 translate spanish monika_procrastination_72a537e3:
@@ -561,7 +561,7 @@ translate spanish monika_players_friends_714cf381:
 translate spanish monika_players_friends_96c0d283:
 
     # m 1eua "Who wouldn't want to be friends with you?"
-    m 1eua "¿Quién no querría ser amigo tuyo?"
+    m 1eua "¿Quién no querría ser amig[end_letter_gender] tuy[end_letter_gender]?"
 
 # game/script-topics.rpy:11833
 translate spanish monika_players_friends_8de018cc:
@@ -573,7 +573,7 @@ translate spanish monika_players_friends_8de018cc:
 translate spanish monika_players_friends_00fdaca7:
 
     # m 1tsu "Provided of course, you still have time for your girlfriend, ehehe."
-    m 1tsu "Siempre y cuando, por supuesto, sigas teniendo tiempo para tu novia, je, je, je."
+    m 1tsu "Eso sí, siempre que sigas teniendo tiempo para tu novia, je, je, je."
 
 # game/script-topics.rpy:11835
 translate spanish monika_players_friends_100b2025:
@@ -615,7 +615,7 @@ translate spanish monika_players_friends_8040ed84:
 translate spanish monika_players_friends_f5cd5d8b:
 
     # m 3eud "[according_to], you can have up to 150 stable relationships, but those are just casual relationships which aren't too deep."
-    m 3eud "[according_to], puedes tener hasta ciento cincuenta relaciones estables, pero son solo relaciones superficiales, no demasiado profundas."
+    m 3eud "[according_to], puedes tener hasta ciento cincuenta relaciones estables, pero son superficiales, sin mucha profundidad."
 
 # game/script-topics.rpy:11856
 translate spanish monika_players_friends_59d32737:
@@ -639,7 +639,7 @@ translate spanish monika_players_friends_d41467cb:
 translate spanish monika_players_friends_30ab355a:
 
     # m 3eua "You don't have to worry about catering to too many people and you can still get some time to yourself."
-    m 3eua "No tienes que preocuparte por complacer a demasiada gente y todavía puedes tener algo de tiempo para ti."
+    m 3eua "No tienes que preocuparte por complacer a demasiada gente y te queda tiempo para ti."
 
 # game/script-topics.rpy:11860
 translate spanish monika_players_friends_ee267088:
@@ -765,13 +765,13 @@ translate spanish monika_players_friends_feels_lonely_ask_73cf95d7:
 translate spanish monika_players_friends_feels_lonely_ask_5d60e03a:
 
     # m 3eub "You can have really close friends online!"
-    m 3eub "¡Puedes tener amigos muy cercanos por internet!"
+    m 3eub "¡Puedes hacer amigos de verdad por internet!"
 
 # game/script-topics.rpy:11907
 translate spanish monika_players_friends_feels_lonely_ask_5bc8c182:
 
     # m 1hub "Once you get comfortable with that, maybe you could find some more in person too!"
-    m 1hub "Una vez que te sientas cómod[end_letter_gender] con eso, ¡a lo mejor podrías encontrar algunos más en persona también!"
+    m 1hub "Y cuando te sientas cómod[end_letter_gender] con eso, ¡a lo mejor haces alguno más en persona!"
 
 # game/script-topics.rpy:11912
 translate spanish monika_players_friends_feels_lonely_ask_7e5c27ce:
@@ -789,7 +789,7 @@ translate spanish monika_players_friends_feels_lonely_ask_5d9d7792:
 translate spanish monika_players_friends_feels_lonely_ask_550ae837:
 
     # m 1hksdlb "As much as I'd love to help you with anything you might need, there's only so much I can do from here."
-    m 1hksdlb "Por mucho que me encantaría ayudarte en todo lo que necesites, desde aquí solo puedo hacer hasta cierto punto."
+    m 1hksdlb "Por mucho que me encantaría ayudarte en todo lo que necesites, desde aquí puedo hacer poco."
 
 # game/script-topics.rpy:11919
 translate spanish monika_players_friends_feels_lonely_ask_f4909ffd:
@@ -825,7 +825,7 @@ translate spanish monika_players_friends_feels_lonely_ask_4321c7a6:
 translate spanish monika_players_friends_feels_lonely_ask_5a4997be:
 
     # m 3eua "It's good that you have a connection with your friends."
-    m 3eua "Qué bien que tengas esa conexión con tus amigos."
+    m 3eua "Qué bien que te lleves así con tus amigos."
 
 # game/script-topics.rpy:11929
 translate spanish monika_players_friends_feels_lonely_ask_3440e7d0:
@@ -873,7 +873,7 @@ translate spanish monika_players_friends_feels_lonely_ask_38fc907f:
 translate spanish monika_players_friends_feels_lonely_ask_d3bab3c0:
 
     # m 3ekbfa "It can be useful to know a few people sometimes."
-    m 3ekbfa "A veces puede ser útil conocer a algunas personas."
+    m 3ekbfa "A veces viene bien conocer a gente, ¿sabes?"
 
 # game/script-topics.rpy:11950
 translate spanish monika_players_friends_feels_lonely_ask_613d1303:
@@ -915,7 +915,7 @@ translate spanish monika_graduation_116ad04b:
 translate spanish monika_graduation_6bda106a:
 
     # m 4dkd "All those countless hours of studying, all the afterschool activities and clubs..."
-    m 4dkd "Todas esas incontables horas de estudio, todas las actividades extraescolares y los clubes..."
+    m 4dkd "Todas esas horas y horas de estudio, todas las actividades extraescolares y los clubes..."
 
 # game/script-topics.rpy:11978
 translate spanish monika_graduation_6a7a4eb6:
@@ -939,7 +939,7 @@ translate spanish monika_graduation_6525d368:
 translate spanish monika_graduation_bf97494d:
 
     # m 2ekc "...It kinda feels like it was all for nothing."
-    m 2ekc "A veces siento que todo eso no sirvió para nada."
+    m 2ekc "Es como si todo hubiera sido para nada."
 
 # game/script-topics.rpy:11982
 translate spanish monika_graduation_180d8057:
@@ -1005,7 +1005,7 @@ translate spanish monika_graduation_6b8bca6c:
 translate spanish monika_graduation_8840e616:
 
     # m 2eka "It's about a four minute speech, so just make sure you have enough time to listen to the whole thing."
-    m 2eka "Es un discurso de unos cuatro minutos, así que ten tiempo suficiente para escucharlo entero, ¿eh?"
+    m 2eka "Es un discurso de unos cuatro minutos, así que guárdate un rato para escucharlo entero, ¿eh?"
 
 # game/script-topics.rpy:12000
 translate spanish monika_graduation_c8007066:
@@ -1107,13 +1107,13 @@ translate spanish monika_grad_speech_call_01a93df6:
 translate spanish monika_grad_speech_call_0cd8b07b:
 
     # m 2tfc "I spent {i}so{/i} much time on it and that's all you have to say?"
-    m 2tfc "Le dediqué muchísimo tiempo y ¿eso es todo lo que tienes que decir?"
+    m 2tfc "Le dediqué muchísimo tiempo, ¿y eso es todo lo que tienes que decir?"
 
 # game/script-topics.rpy:12084
 translate spanish monika_grad_speech_call_1686ce22:
 
     # m 6lktdc "I really thought after I told you how important this was to me, you would have been more supportive and let me have my moment."
-    m 6lktdc "De verdad que pensaba que, después de decirte lo importante que era esto para mí, me apoyarías más y me dejarías disfrutar mi momento."
+    m 6lktdc "De verdad que pensaba que, después de decirte lo importante que era esto para mí, me apoyarías más y me dejarías disfrutar del momento."
 
 # game/script-topics.rpy:12085
 translate spanish monika_grad_speech_call_702bb6fa:
@@ -1185,7 +1185,7 @@ translate spanish monika_grad_speech_call_9b5c498c:
 translate spanish monika_grad_speech_call_e9e84568:
 
     # m "It really means a lot to me that you want to hear my speech again after you weren't able to listen to the whole thing before."
-    m "Me importa muchísimo que quieras volver a escuchar mi discurso después de no haber podido oírlo entero antes."
+    m "Me hace muchísima ilusión que quieras volver a escuchar mi discurso después de no haber podido oírlo entero antes."
 
 # game/script-topics.rpy:12122
 translate spanish monika_grad_speech_call_b3424014:
@@ -1239,7 +1239,7 @@ translate spanish monika_grad_speech_call_bdafe2c1_1:
 translate spanish monika_grad_speech_call_498c911a:
 
     # m 2ekbfa "Thank you so much! I worked really hard on that speech, and it means so much to me that you gave it another chance."
-    m 2ekbfa "¡Muchísimas gracias! Me esforcé muchísimo en ese discurso y me importa muchísimo que le hayas dado otra oportunidad."
+    m 2ekbfa "¡Muchísimas gracias! Me esforcé muchísimo en ese discurso y me hace muchísima ilusión que le hayas dado otra oportunidad."
 
 # game/script-topics.rpy:12148
 translate spanish monika_grad_speech_call_870b5adc:
@@ -1287,7 +1287,7 @@ translate spanish monika_grad_speech_call_01a93df6_1:
 translate spanish monika_grad_speech_call_dd9baa34:
 
     # m 6lktdc "I really thought after I told you how important this was to me,{w=1} {i}twice{/i},{w=1} you would have been more supportive and let me have my moment."
-    m 6lktdc "De verdad que pensé que, después de decirte lo importante que era esto para mí,{w=1} dos veces,{w=1} me apoyarías más y me dejarías disfrutar mi momento."
+    m 6lktdc "De verdad que pensé que, después de decirte lo importante que era esto para mí,{w=1} dos veces,{w=1} me apoyarías más y me dejarías disfrutar del momento."
 
 # game/script-topics.rpy:12172
 translate spanish monika_grad_speech_call_785604c9:
@@ -1353,7 +1353,7 @@ translate spanish monika_grad_speech_not_paying_attention_612423fb:
 translate spanish monika_grad_speech_not_paying_attention_03a38be2:
 
     # m 2esa "Whenever things calm down, I'll give my speech to you again."
-    m 2esa "Cuando las cosas se calmen, te recitaré mi discurso de nuevo."
+    m 2esa "Cuando las cosas se calmen, te volveré a recitar el discurso."
 
 # game/script-topics.rpy:12194
 translate spanish monika_grad_speech_not_paying_attention_3ae88c11:
@@ -1491,7 +1491,7 @@ translate spanish monika_grad_speech_ignored_lock_e7d55c5d:
 translate spanish monika_grad_speech_ignored_lock_ec6ecb71:
 
     # m 6lktdc "You know what, nevermind. Just...{w=0.5} nevermind.{w=1}{nw}"
-    m 6lktdc "¿Sabes qué? Déjalo. Solo... {w=0.5}déjalo estar.{w=1}{nw}"
+    m 6lktdc "¿Sabes qué? Déjalo... {w=0.5}déjalo estar.{w=1}{nw}"
 
 # game/script-topics.rpy:12237
 translate spanish monika_grad_speech_ignored_lock_0ab9ba4b:
@@ -1527,7 +1527,7 @@ translate spanish monika_grad_speech_dd46c028:
 translate spanish monika_grad_speech_186b12fa:
 
     # m "{w=0.2}Each and every one of you here today has spent the last four years working hard to achieve the futures you all wanted.{w=0.6}{nw}"
-    m "{w=0.2}Todos y cada uno de vosotros aquí presentes hoy habéis pasado los últimos cuatro años trabajando duro para lograr el futuro que queríais.{w=0.6}{nw}"
+    m "{w=0.2}Todos los que estáis hoy aquí habéis pasado los últimos cuatro años trabajando duro para lograr el futuro que queríais.{w=0.6}{nw}"
 
 # game/script-topics.rpy:12251
 translate spanish monika_grad_speech_8c5f38e4:
@@ -1641,7 +1641,7 @@ translate spanish monika_grad_speech_0a0968fd:
 translate spanish monika_grad_speech_68fa66ea:
 
     # m 4eua "{w=0.2}Each of us have our own experiences with how these four years have changed us and how we've all managed to grow as individuals.{w=0.6}{nw}"
-    m 4eua "{w=0.2}Cada uno de nosotros tiene sus propias experiencias sobre cómo nos han cambiado estos cuatro años y cómo hemos logrado crecer como personas.{w=0.6}{nw}"
+    m 4eua "{w=0.2}Cada uno ha vivido a su manera cómo nos han cambiado estos cuatro años y cómo hemos crecido como personas.{w=0.6}{nw}"
 
 # game/script-topics.rpy:12270
 translate spanish monika_grad_speech_f16628ec:
@@ -1689,7 +1689,7 @@ translate spanish monika_grad_speech_885d4372:
 translate spanish monika_grad_speech_caf58725:
 
     # m 4eua "{w=0.2}Debate club taught me a lot about dealing with people and how to properly handle heated situations.{w=0.6}{nw}"
-    m 4eua "{w=0.2}El club de debate me enseñó mucho sobre el trato con la gente y sobre cómo manejar adecuadamente las situaciones tensas.{w=0.6}{nw}"
+    m 4eua "{w=0.2}El club de debate me enseñó mucho sobre el trato con la gente y a salir bien de las situaciones tensas.{w=0.6}{nw}"
 
 # game/script-topics.rpy:12278
 translate spanish monika_grad_speech_3be5c0f6:
@@ -1779,7 +1779,7 @@ translate spanish monika_grad_speech_c31cae9e:
 translate spanish monika_grad_speech_a89633be:
 
     # m 4eka "{w=0.2}It is truly inspiring.{w=0.6}{nw}"
-    m 4eka "{w=0.2}Es una verdadera inspiración.{w=0.6}{nw}"
+    m 4eka "{w=0.2}De verdad que inspira.{w=0.6}{nw}"
 
 # game/script-topics.rpy:12293
 translate spanish monika_grad_speech_db7fdb51_4:
@@ -1887,7 +1887,7 @@ translate spanish monika_shipping_4e296d30:
 translate spanish monika_shipping_6c45b356:
 
     # m 2etc "But some of the pairings are kind of strange to me."
-    m 2etc "Pero algunos de los emparejamientos me resultan un poco extraños."
+    m 2etc "Pero hay parejas que me resultan un poco extrañas."
 
 # game/script-topics.rpy:12329
 translate spanish monika_shipping_10b44464:
@@ -1899,7 +1899,7 @@ translate spanish monika_shipping_10b44464:
 translate spanish monika_shipping_9a31b37c:
 
     # m 3hksdlb "I guess they bond a little bit when you aren't on their routes, and there's the 'opposites attract' appeal."
-    m 3hksdlb "Supongo que conectan un poco cuando no estás en sus rutas, y está el atractivo de que 'los opuestos se atraen'."
+    m 3hksdlb "Supongo que se llevan un poco mejor cuando no estás en sus rutas, y está el atractivo de que 'los opuestos se atraen'."
 
 # game/script-topics.rpy:12331
 translate spanish monika_shipping_d6c335c6:

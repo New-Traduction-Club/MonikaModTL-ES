@@ -27,7 +27,7 @@ translate spanish mas_extra_menu_firsttime_cdc4a4da:
 translate spanish mas_extra_menu_zoom_intro_bae8d6be:
 
     # m 1eua "One thing I added is a way for you to adjust your field of view, so now you can sit closer or farther away from me."
-    m 1eua "También he añadido una forma de ajustar el campo de visión, para que puedas sentarte más cerca o más lejos de mí."
+    m 1eua "También he añadido un ajuste del campo de visión, para que puedas acercarte o alejarte de mí."
 
 # game/zz_extrasmenu.rpy:163
 translate spanish mas_extra_menu_zoom_intro_08492bea:
@@ -75,7 +75,7 @@ translate spanish mas_extra_menu_zoom_in_max_first_time_f9eddbca:
 translate spanish mas_extra_menu_zoom_in_max_first_time_7d45d836:
 
     # m 6rkbfd "When your face is this close..."
-    m 6rkbfd "Cuando tu cara está así de cerca..."
+    m 6rkbfd "Cuando tienes la cara así de cerca..."
 
 # game/zz_extrasmenu.rpy:222
 translate spanish mas_extra_menu_zoom_in_max_first_time_c01e0302:

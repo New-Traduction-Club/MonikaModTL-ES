@@ -87,7 +87,7 @@ translate spanish mas_story_tyrant_f6910ede:
 translate spanish mas_story_tyrant_0516c067:
 
     # m 1hua "I hope you enjoyed this little story, [player]~"
-    m 1hua "Espero que hayas disfrutado de esta pequeña historia, [player]."
+    m 1hua "Espero que te haya gustado esta historieta, [player]."
 
 # game/script-stories.rpy:393
 translate spanish mas_story_despise_6046f153:
@@ -105,7 +105,7 @@ translate spanish mas_story_despise_8d1839f4:
 translate spanish mas_story_despise_0983f969:
 
     # m 1eua "Drawing back a few paces, he took a run and a jump, and just missed the bunch."
-    m 1eua "Retrocediendo unos pasos, cogió carrerilla, saltó y se quedó a nada de llegar al racimo."
+    m 1eua "Dio unos pasos atrás, cogió carrerilla, saltó y se quedó a nada de llegar al racimo."
 
 # game/script-stories.rpy:396
 translate spanish mas_story_despise_2ec2412f:
@@ -135,7 +135,7 @@ translate spanish mas_story_despise_77c5f182:
 translate spanish mas_story_lies_d5680b8b:
 
     # m 1euc "There was a Shepherd Boy who tended his sheep at the foot of a mountain near a dark forest."
-    m 1euc "Había un Pastorcillo que cuidaba de sus ovejas al pie de una montaña, cerca de un bosque oscuro."
+    m 1euc "Había un Pastorcillo que cuidaba las ovejas al pie de una montaña, cerca de un bosque oscuro."
 
 # game/script-stories.rpy:417
 translate spanish mas_story_lies_017145bb:
@@ -153,7 +153,7 @@ translate spanish mas_story_lies_a76d8daf:
 translate spanish mas_story_lies_8e611449:
 
     # m 1hksdrb "This pleased the boy so much that a few days after he tried the same trick, and again the villagers came to his help."
-    m 1hksdrb "Al chico le gustó tanto que, unos días después, repitió la broma y los aldeanos volvieron a acudir en su ayuda."
+    m 1hksdrb "Al chico le gustó tanto que, unos días después, repitió la broma y los aldeanos volvieron a ayudarlo."
 
 # game/script-stories.rpy:420
 translate spanish mas_story_lies_0c2b212c:
@@ -171,7 +171,7 @@ translate spanish mas_story_lies_f82316d7:
 translate spanish mas_story_lies_e5538cd3:
 
     # m 4efd "But this time the villagers, who had been fooled twice before, thought the boy was again lying, and nobody came to his aid."
-    m 4efd "Pero esta vez los aldeanos, a los que ya había engañado dos veces, pensaron que el chico mentía de nuevo y nadie acudió en su ayuda."
+    m 4efd "Pero esta vez los aldeanos, a los que ya había engañado dos veces, pensaron que el chico mentía de nuevo y nadie fue a ayudarlo."
 
 # game/script-stories.rpy:423
 translate spanish mas_story_lies_b9786280:
@@ -231,7 +231,7 @@ translate spanish mas_story_grasshoper_ebeba149:
 translate spanish mas_story_grasshoper_a144ad1d:
 
     # m 1efc "'I am helping to lay up food for the winter,' said the Ant, 'and recommend you do the same.'"
-    m 1efc "'Estoy guardando comida para el invierno', dijo la Hormiga, 'y tú deberías hacer lo mismo'."
+    m 1efc "'Estoy guardando comida para el invierno', dijo la Hormiga, 'y tú tendrías que hacer lo mismo'."
 
 # game/script-stories.rpy:449
 translate spanish mas_story_grasshoper_c52e6dcb:
@@ -255,7 +255,7 @@ translate spanish mas_story_grasshoper_ff7324d3:
 translate spanish mas_story_grasshoper_04e321d8:
 
     # m 3hua "The moral of this story is, there's a time for work and a time for play."
-    m 3hua "La moraleja de esta historia es que hay un tiempo para trabajar y un tiempo para divertirse."
+    m 3hua "La moraleja de esta historia es que hay un momento para trabajar y otro para divertirse."
 
 # game/script-stories.rpy:453
 translate spanish mas_story_grasshoper_28d07914:
@@ -291,7 +291,7 @@ translate spanish mas_story_wind_sun_7e6325f4:
 translate spanish mas_story_wind_sun_0dcd6f37:
 
     # m 3euc "So the Sun retired behind a cloud, and the Wind began to blow as hard as it could upon the traveler."
-    m 3euc "Así que el Sol se retiró detrás de una nube y el Viento empezó a soplar con todas sus fuerzas contra el viajero."
+    m 3euc "Así que el Sol se escondió tras una nube y el Viento empezó a soplar con todas sus fuerzas contra el viajero."
 
 # game/script-stories.rpy:475
 translate spanish mas_story_wind_sun_a638fa8d:
@@ -423,7 +423,7 @@ translate spanish mas_story_gray_hair_6f35d024:
 translate spanish mas_story_gray_hair_c8e3ec06:
 
     # m 3hksdlb "The Man soon found himself entirely bald."
-    m 3hksdlb "El Hombre pronto se quedó completamente calvo."
+    m 3hksdlb "El Hombre pronto se quedó calvo del todo."
 
 # game/script-stories.rpy:529
 translate spanish mas_story_gray_hair_e3a1747b:
@@ -483,13 +483,13 @@ translate spanish mas_story_fisherman_e111f328:
 translate spanish mas_story_fisherman_55ae08c5:
 
     # m 3esa "The moral of this story is, a small gain is worth more than a large promise."
-    m 3esa "La moraleja de esta historia es que una pequeña ganancia vale más que una gran promesa."
+    m 3esa "La moraleja de esta historia es que más vale una ganancia pequeña que una gran promesa."
 
 # game/script-stories.rpy:555
 translate spanish mas_story_fisherman_1b61bf73:
 
     # m 1hub "I hope you enjoyed this little story, [player]~"
-    m 1hub "Espero que hayas disfrutado de esta pequeña historia, [player]."
+    m 1hub "Espero que te haya gustado esta historieta, [player]."
 
 # game/script-stories.rpy:572
 translate spanish mas_story_ravel_4e74a4d8:
@@ -507,7 +507,7 @@ translate spanish mas_story_ravel_08aff568:
 translate spanish mas_story_ravel_a67c32ee:
 
     # m "Suddenly, he looked up to see an elderly woman before him."
-    m "De repente, levantó la vista y vio a una anciana ante él."
+    m "De repente, levantó la vista y vio a una anciana delante de él."
 
 # game/script-stories.rpy:575
 translate spanish mas_story_ravel_5a73c669:
@@ -531,7 +531,7 @@ translate spanish mas_story_ravel_161a8c60:
 translate spanish mas_story_ravel_09da9219:
 
     # m 3tku "'That's why you remember nothing: because everything is the way it was before you made any wishes.'"
-    m 3tku "'Por eso no recuerdas nada: porque todo volvió a estar como antes de que pidieras deseo alguno'."
+    m 3tku "'Por eso no recuerdas nada: porque todo volvió a estar como antes de que pidieras ningún deseo'."
 
 # game/script-stories.rpy:579
 translate spanish mas_story_ravel_91c26f2a:
@@ -555,7 +555,7 @@ translate spanish mas_story_genie_simple_db7aed49:
 translate spanish mas_story_genie_simple_c4d56969:
 
     # m 3euc "During his journeys, he met a woman that challenged the way he saw the world."
-    m 3euc "Durante sus viajes, conoció a una mujer que le hizo replantearse su forma de ver el mundo."
+    m 3euc "Érase una vez un genio que viajaba por distintos mundos para escapar del caos del suyo."
 
 # game/script-stories.rpy:599
 translate spanish mas_story_genie_simple_38e78a8a:
@@ -621,7 +621,7 @@ translate spanish mas_story_genie_simple_cfe83ea1:
 translate spanish mas_story_genie_simple_8a2f6f79:
 
     # m 1eua "Eventually, the woman asked the genie to join in her way of life."
-    m 1eua "Finalmente, la mujer le pidió al genio que viviera como ella."
+    m 1eua "Al final, la mujer le pidió al genio que viviera como ella."
 
 # game/script-stories.rpy:610
 translate spanish mas_story_genie_simple_1b2b92e3:
@@ -663,7 +663,7 @@ translate spanish mas_story_genie_simple_7906d726:
 translate spanish mas_story_genie_simple_4e8e919f:
 
     # m 3eud "It was at this moment that the genie knew he wanted to live like a human without ever using his powers again."
-    m 3eud "Entonces supo que quería vivir como un humano y no volver a usar sus poderes nunca más."
+    m 3eud "Entonces supo que quería vivir como un humano y no volver a usar sus poderes jamás."
 
 # game/script-stories.rpy:617
 translate spanish mas_story_genie_simple_a6982d1b:
@@ -681,7 +681,7 @@ translate spanish mas_story_genie_simple_b07958c6:
 translate spanish mas_story_genie_simple_7bc16ffa:
 
     # m 1dsd "Never being able to know what it's like to give it all up just to be with someone they love."
-    m 1dsd "sin saber nunca lo que es renunciar a todo por estar con quien quieres."
+    m 1dsd "sin saber nunca lo que es renunciar a todo por estar con quien querían."
 
 # game/script-stories.rpy:620
 translate spanish mas_story_genie_simple_7c91e180:
@@ -711,7 +711,7 @@ translate spanish mas_story_genie_simple_a563f7e7:
 translate spanish mas_story_genie_simple_12667c75:
 
     # m 3eka "If you already have everything, nothing is really worth having."
-    m 3eka "Si ya lo tienes todo, nada vale de verdad."
+    m 3eka "Si ya lo tienes todo, nada merece de verdad la pena."
 
 # game/script-stories.rpy:625
 translate spanish mas_story_genie_simple_ef96b4fe:
@@ -723,7 +723,7 @@ translate spanish mas_story_genie_simple_ef96b4fe:
 translate spanish mas_story_genie_simple_bbb00f93:
 
     # m 3eub "The struggle is what makes anything worthwhile."
-    m 3eub "El esfuerzo es lo que hace que las cosas merezcan la pena."
+    m 3eub "El esfuerzo es lo que da valor a las cosas."
 
 # game/script-stories.rpy:627
 translate spanish mas_story_genie_simple_24914739:
@@ -765,7 +765,7 @@ translate spanish mas_story_genie_regret_42e3831b:
 translate spanish mas_story_genie_regret_f5ab1d29:
 
     # extend 1rsc "some of them were unpleasant."
-    extend 1rsc "algunas de ellas desagradables."
+    extend 1rsc "algunas, desagradables."
 
 # game/script-stories.rpy:652
 translate spanish mas_story_genie_regret_18486d50:
@@ -795,7 +795,7 @@ translate spanish mas_story_genie_regret_39f5331b:
 translate spanish mas_story_genie_regret_61dc8208:
 
     # m 1lksdlc "Unbalance and jealousy spread as he granted more wishes, seeding wishes for revenge and greed."
-    m 1lksdlc "El desequilibrio y los celos se extendieron a medida que concedía más deseos, y nacían deseos de venganza y codicia."
+    m 1lksdlc "El desequilibrio y los celos se extendieron según concedía más deseos, y nacían deseos de venganza y codicia."
 
 # game/script-stories.rpy:657
 translate spanish mas_story_genie_regret_5b4f599e:
@@ -813,19 +813,19 @@ translate spanish mas_story_genie_regret_80917f27:
 translate spanish mas_story_genie_regret_b0f1a820:
 
     # m 2eka "As time went on however, he had met some people and made friends who taught him how to go on despite all of his acts."
-    m 2eka "Sin embargo, con el paso del tiempo hizo amigos que le enseñaron a seguir adelante a pesar de todo lo que había hecho."
+    m 2eka "Pero, con el paso del tiempo, hizo amigos que le enseñaron a seguir adelante a pesar de todo lo que había hecho."
 
 # game/script-stories.rpy:660
 translate spanish mas_story_genie_regret_c98c7c90:
 
     # m "While it was true that he was the one who granted the wishes that started the chaos...{w=0.5}{nw}"
-    m "Si bien era cierto que él fue quien concedió los deseos que iniciaron el caos...{w=0.5}{nw}"
+    m "Es verdad que fue él quien concedió los deseos que iniciaron el caos...{w=0.5}{nw}"
 
 # game/script-stories.rpy:661
 translate spanish mas_story_genie_regret_39caae18:
 
     # extend 2ekd "some were bound to happen even without him."
-    extend 2ekd " algunos estaban destinados a ocurrir incluso sin él."
+    extend 2ekd " algunos habrían pasado igual sin él."
 
 # game/script-stories.rpy:662
 translate spanish mas_story_genie_regret_04cf0f41:
@@ -903,7 +903,7 @@ translate spanish mas_story_genie_regret_70862105:
 translate spanish mas_story_genie_regret_9725c32a:
 
     # m 1eua "You've gotten to know each and every club member here, so I'd guess you don't regret missing out on anything."
-    m 1eua "Ya conoces a todas las del club, una por una, así que supongo que no sientes haberte perdido nada."
+    m 1eua "Ya conoces a todas las del club, una por una, así que supongo que no te arrepientes de haberte perdido nada."
 
 # game/script-stories.rpy:679
 translate spanish mas_story_genie_regret_e6f89ce6:
@@ -927,7 +927,7 @@ translate spanish mas_story_genie_regret_0dd0d8b6:
 translate spanish mas_story_genie_end_a42b5d3e:
 
     # m 1eua "There was once an immortal genie who had lived a long life."
-    m 1eua "Érase una vez un genio inmortal que había vivido una larga vida."
+    m 1eua "Érase una vez un genio inmortal que llevaba ya mucho vivido."
 
 # game/script-stories.rpy:700
 translate spanish mas_story_genie_end_251ac702:
@@ -939,7 +939,7 @@ translate spanish mas_story_genie_end_251ac702:
 translate spanish mas_story_genie_end_98398952:
 
     # m 3euc "Essentially, he gave everything up but his immortality to be able to live like a human."
-    m 3euc "En resumen, renunció a todo menos a su inmortalidad para poder vivir como un humano."
+    m 3euc "Al final, renunció a todo menos a su inmortalidad para poder vivir como un humano."
 
 # game/script-stories.rpy:702
 translate spanish mas_story_genie_end_1e28d821:
@@ -951,7 +951,7 @@ translate spanish mas_story_genie_end_1e28d821:
 translate spanish mas_story_genie_end_0c7a44e3:
 
     # m 1ekd "But he grew cold as years went by and he watched each one of his loved ones pass on."
-    m 1ekd "Pero se volvió frío a medida que pasaban los años y veía morir a cada uno de sus seres queridos."
+    m 1ekd "Pero se volvió frío con los años, viendo morir a todos sus seres queridos."
 
 # game/script-stories.rpy:704
 translate spanish mas_story_genie_end_f0304c29:
@@ -981,7 +981,7 @@ translate spanish mas_story_genie_end_58c9e333:
 translate spanish mas_story_genie_end_779602bf:
 
     # m 1dsd "...Everything that had led up to this moment, where he could make his own wish for the first time in a long while."
-    m 1dsd "Todo lo que lo había llevado a ese momento, en el que podía pedir un deseo para él por primera vez en mucho tiempo."
+    m 1dsd "Todo lo que lo había llevado a ese momento, en el que podía pedir su propio deseo por primera vez en mucho tiempo."
 
 # game/script-stories.rpy:709
 translate spanish mas_story_genie_end_6111571a:
@@ -1053,13 +1053,13 @@ translate spanish mas_story_genie_end_6111571a_1:
 translate spanish mas_story_genie_end_2795d982:
 
     # m 1eka "I hope you enjoyed that little story, [player]."
-    m 1eka "Espero que hayas disfrutado de esa pequeña historia, [player]."
+    m 1eka "Espero que te haya gustado esa historieta, [player]."
 
 # game/script-stories.rpy:721
 translate spanish mas_story_genie_end_fe55c3f1:
 
     # m 3eka "I guess you could say the moral is that everyone needs to have some closure."
-    m 3eka "Supongo que la moraleja es que todo el mundo necesita poder cerrar esa etapa."
+    m 3eka "Supongo que la moraleja es que todo el mundo necesita cerrar ese capítulo."
 
 # game/script-stories.rpy:722
 translate spanish mas_story_genie_end_e0fefbfd:
@@ -1089,7 +1089,7 @@ translate spanish mas_story_genie_end_4b197f88:
 translate spanish mas_story_genie_end_28f9543c:
 
     # extend 3eub "especially after living such a long life."
-    extend 3eub "sobre todo después de haber vivido una vida tan larga."
+    extend 3eub "sobre todo después de vivir tantos años."
 
 # game/script-stories.rpy:743
 translate spanish mas_story_immortal_love_f1d7824c:
@@ -1161,7 +1161,7 @@ translate spanish mas_story_immortal_love_0122d1ed:
 translate spanish mas_story_immortal_love_794793aa:
 
     # m 3eka "Speechless and stunned, the wife read the note attached to the bouquet."
-    m 3eka "Sin palabras y atónita, la mujer leyó la nota que acompañaba al ramo."
+    m 3eka "Sin palabras y atónita, la mujer leyó la nota que venía con el ramo."
 
 # game/script-stories.rpy:755
 translate spanish mas_story_immortal_love_867478e9:
@@ -1245,13 +1245,13 @@ translate spanish mas_story_mother_and_trees_a70899c1:
 translate spanish mas_story_mother_and_trees_8198f405:
 
     # m 2euc "What stood out most with her however...{w=0.3}{nw}"
-    m 2euc "Sin embargo, lo que más destacaba de ella... {w=0.3}{nw}"
+    m 2euc "Pero lo que más destacaba de ella... {w=0.3}{nw}"
 
 # game/script-stories.rpy:785
 translate spanish mas_story_mother_and_trees_655418ba:
 
     # extend 2eud "was that she often talked to their trees."
-    extend 2eud "era que a menudo hablaba con sus árboles."
+    extend 2eud "era que solía hablar con los árboles."
 
 # game/script-stories.rpy:786
 translate spanish mas_story_mother_and_trees_500f15f3:
@@ -1263,13 +1263,13 @@ translate spanish mas_story_mother_and_trees_500f15f3:
 translate spanish mas_story_mother_and_trees_617f4484:
 
     # m 3rksdlb "She even had names for each of them!"
-    m 3rksdlb "¡Incluso les había puesto nombre a cada uno!"
+    m 3rksdlb "¡Hasta les había puesto nombre a cada uno!"
 
 # game/script-stories.rpy:788
 translate spanish mas_story_mother_and_trees_005bac99:
 
     # m 3hksdlb "Sometimes, she would even ask him to dress up and pose by the trees so she could take pictures of them together."
-    m 3hksdlb "A veces, incluso le pedía que se arreglara y posara junto a los árboles para poder hacerles fotos juntos."
+    m 3hksdlb "A veces hasta le pedía que se arreglara y posara junto a los árboles para sacarles una foto a todos juntos."
 
 # game/script-stories.rpy:789
 translate spanish mas_story_mother_and_trees_446ba8d3:
@@ -1299,7 +1299,7 @@ translate spanish mas_story_mother_and_trees_a2dc5c40:
 translate spanish mas_story_mother_and_trees_d5706662:
 
     # m 2ekc "As time passed, the boy eventually had to move out and start his own life."
-    m 2ekc "Con el paso del tiempo, el chico tuvo que irse de casa y empezar su propia vida."
+    m 2ekc "Con el paso del tiempo, el chico tuvo que irse de casa y empezar a hacer su vida."
 
 # game/script-stories.rpy:794
 translate spanish mas_story_mother_and_trees_4bed8df7:
@@ -1311,7 +1311,7 @@ translate spanish mas_story_mother_and_trees_4bed8df7:
 translate spanish mas_story_mother_and_trees_c43151cf:
 
     # m 2eua "While he was busy with his life, he still made time to keep in touch with her."
-    m 2eua "Aunque estaba ocupado con su vida, sacaba tiempo para seguir en contacto con ella."
+    m 2eua "Aunque tenía su vida, sacaba tiempo para seguir en contacto con ella."
 
 # game/script-stories.rpy:796
 translate spanish mas_story_mother_and_trees_85fd1344:
@@ -1341,7 +1341,7 @@ translate spanish mas_story_mother_and_trees_7023beb2:
 translate spanish mas_story_mother_and_trees_179a5c87:
 
     # m 1eka "He took good care of the trees of course, but he could never bring himself to talk to them."
-    m 1eka "Cuidó los árboles, claro, pero nunca se atrevió a hablarles."
+    m 1eka "Cuidó los árboles, claro, pero nunca fue capaz de hablarles."
 
 # game/script-stories.rpy:801
 translate spanish mas_story_mother_and_trees_00a8be1e:
@@ -1383,7 +1383,7 @@ translate spanish mas_story_mother_and_trees_568f9ada:
 translate spanish mas_story_mother_and_trees_fffd0a6a:
 
     # m 2duu "...And he even went ahead and planted one more tree."
-    m 2duu "E incluso plantó un árbol más."
+    m 2duu "Y hasta plantó un árbol más."
 
 # game/script-stories.rpy:824
 translate spanish mas_story_self_hate_85775f43:
@@ -1395,7 +1395,7 @@ translate spanish mas_story_self_hate_85775f43:
 translate spanish mas_story_self_hate_2f1349c3:
 
     # m 1hua "Life was simple, and they both loved each other. Things were going well."
-    m 1hua "La vida era sencilla y se querían mucho. Las cosas iban bien."
+    m 1hua "La vida era sencilla y se querían mucho. Todo iba bien."
 
 # game/script-stories.rpy:826
 translate spanish mas_story_self_hate_eb309d38:
@@ -1473,7 +1473,7 @@ translate spanish mas_story_self_hate_62bb8a45:
 translate spanish mas_story_self_hate_0c81c3a1:
 
     # m 2eksdld "He just hated himself so much as to deny his own happiness."
-    m 2eksdld "Se odiaba tanto a sí mismo que se negaba a ser feliz."
+    m 2eksdld "Se odiaba tanto a sí mismo que no se permitía ser feliz."
 
 # game/script-stories.rpy:839
 translate spanish mas_story_self_hate_c61f257d:
@@ -1503,13 +1503,13 @@ translate spanish mas_story_self_hate_96625ba1:
 translate spanish mas_story_self_hate_f8070fc7:
 
     # m 3eka "I just want to make sure you remember that I love you."
-    m 3eka "Solo quiero que recuerdes que te quiero."
+    m 3eka "Quiero que tengas claro que te quiero."
 
 # game/script-stories.rpy:845
 translate spanish mas_story_self_hate_ca55eff6:
 
     # m 3ekd "More importantly, I want to make sure that you know how to love yourself."
-    m 3ekd "Y sobre todo, quiero que sepas quererte a ti mism[end_letter_gender]."
+    m 3ekd "Y sobre todo, quiero que aprendas a quererte a ti mism[end_letter_gender]."
 
 # game/script-stories.rpy:846
 translate spanish mas_story_self_hate_e99b5ffb:
@@ -1521,7 +1521,7 @@ translate spanish mas_story_self_hate_e99b5ffb:
 translate spanish mas_story_self_hate_5ee868c8:
 
     # m 1ekbfa "I hope you never forget that~"
-    m 1ekbfa "Espero que nunca olvides eso."
+    m 1ekbfa "Espero que no se te olvide nunca."
 
 # game/script-stories.rpy:849
 translate spanish mas_story_self_hate_b5e119fa:
@@ -1575,13 +1575,13 @@ translate spanish mas_story_o_tei_48696919:
 translate spanish mas_story_o_tei_73ffe107:
 
     # m 3eub "He was engaged to a young woman named Tomoe and they were to be married after he finished his studies."
-    m 3eub "Estaba prometido con una joven llamada Tomoe y se casarían cuando él terminase sus estudios."
+    m 3eub "Estaba prometido con una joven llamada Tomoe y se casarían cuando él acabara sus estudios."
 
 # game/script-stories.rpy:874
 translate spanish mas_story_o_tei_01448652:
 
     # m 1esc "Unfortunately, Tomoe contracted a serious illness before that could happen."
-    m 1esc "Por desgracia, Tomoe contrajo una grave enfermedad antes de que eso pudiera ocurrir."
+    m 1esc "Por desgracia, Tomoe cogió una enfermedad grave antes de que pudieran casarse."
 
 # game/script-stories.rpy:875
 translate spanish mas_story_o_tei_6658ed1f:
@@ -1647,13 +1647,13 @@ translate spanish mas_story_o_tei_d62248d8:
 translate spanish mas_story_o_tei_a4ee2ef2:
 
     # m 4eud "It was then that he decided to abandon his home and take a long journey to forget his troubles."
-    m 4eud "Fue entonces cuando decidió abandonar su hogar y emprender un largo viaje para olvidar sus penas."
+    m 4eud "Fue entonces cuando decidió dejar su casa y hacer un viaje largo para olvidar sus penas."
 
 # game/script-stories.rpy:886
 translate spanish mas_story_o_tei_625e2b0f:
 
     # m 1esc "He traveled all around the country, searching for a cure to his malaise."
-    m 1esc "Viajó por todo el país, buscando una cura para su malestar."
+    m 1esc "Viajó por todo el país, buscando cómo curar ese dolor."
 
 # game/script-stories.rpy:887
 translate spanish mas_story_o_tei_9619d5d9:
@@ -1707,7 +1707,7 @@ translate spanish mas_story_o_tei_04dc08c7:
 translate spanish mas_story_o_tei_96e964fd:
 
     # m 3wud "Immediately, in the unforgotten voice of his deceased beloved, the girl answered, 'My name is Tomoe, and you are Kenji, my promised husband.'"
-    m 3wud "Inmediatamente, con la inolvidable voz de su amada fallecida, la chica respondió: 'Me llamo Tomoe, y tú eres Kenji, mi prometido'."
+    m 3wud "Al momento, con aquella voz inolvidable de su amada muerta, la chica respondió: 'Me llamo Tomoe, y tú eres Kenji, mi prometido'."
 
 # game/script-stories.rpy:896
 translate spanish mas_story_o_tei_536b4246:
@@ -1737,7 +1737,7 @@ translate spanish mas_story_o_tei_c8fde2ce:
 translate spanish mas_story_o_tei_e3682b37:
 
     # m 1dsa "'...Welcome back, Tomoe...'"
-    m 1dsa "'Bienvenida... bienvenida de nuevo, Tomoe...'."
+    m 1dsa "'Bienvenida... has vuelto, Tomoe...'."
 
 # game/script-stories.rpy:901
 translate spanish mas_story_o_tei_c703d608:
@@ -1767,7 +1767,7 @@ translate spanish mas_story_crow_and_pitcher_e64fcbc1:
 translate spanish mas_story_crow_and_pitcher_509e0434:
 
     # m 3eksdlc "However, the pitcher was tall with a narrow neck. No matter how he tried, he could not reach the water with his beak."
-    m 3eksdlc "Sin embargo, el cántaro era alto y de cuello estrecho. Por mucho que lo intentaba, no podía alcanzar el agua con el pico."
+    m 3eksdlc "Pero el cántaro era alto y de cuello estrecho. Por mucho que lo intentaba, no podía alcanzar el agua con el pico."
 
 # game/script-stories.rpy:922
 translate spanish mas_story_crow_and_pitcher_164d21d1:
@@ -1791,19 +1791,19 @@ translate spanish mas_story_crow_and_pitcher_82d9953d:
 translate spanish mas_story_crow_and_pitcher_0545f694:
 
     # m 2efsdlc "Hours passed. It was slow, grueling work, gathering more and more."
-    m 2efsdlc "Pasaron las horas. Era un trabajo lento y agotador reunir más y más piedrecitas."
+    m 2efsdlc "Pasaron las horas. Reunir más y más piedrecitas era un trabajo lento y agotador."
 
 # game/script-stories.rpy:926
 translate spanish mas_story_crow_and_pitcher_25843e41:
 
     # m 2esa "But with each tiny pebble, the water rose higher and higher, until finally..."
-    m 2esa "Pero con cada pequeña piedrecita, el agua subía más y más, hasta que finalmente..."
+    m 2esa "Pero con cada pequeña piedrecita, el agua subía más y más, hasta que por fin..."
 
 # game/script-stories.rpy:927
 translate spanish mas_story_crow_and_pitcher_ec39715c:
 
     # m 4hub "He could take a long, refreshing drink!"
-    m 4hub "¡pudo dar un trago largo y refrescante!"
+    m 4hub "¡pudo pegarse un trago largo y refrescante!"
 
 # game/script-stories.rpy:928
 translate spanish mas_story_crow_and_pitcher_d0f96502:
@@ -1959,7 +1959,7 @@ translate spanish mas_story_friend_22b3501a:
 translate spanish mas_story_tanabata_b0897d45:
 
     # m 1eub "Orihime, the daughter of the Jade Emperor, Ruler of Heaven, wove beautiful clothes by the bank of the Amanogawa."
-    m 1eub "Orihime, la hija del Emperador de Jade, Gobernante del Cielo, tejía hermosos ropajes a orillas del Amanogawa."
+    m 1eub "Orihime, la hija del Emperador de Jade, Gobernante del Cielo, tejía una ropa preciosa a orillas del Amanogawa."
 
 # game/script-stories.rpy:987
 translate spanish mas_story_tanabata_30696cf0:
@@ -1971,7 +1971,7 @@ translate spanish mas_story_tanabata_30696cf0:
 translate spanish mas_story_tanabata_a4653e89:
 
     # m 2ekd "However, Orihime was sad that because of her hard work, she could never meet and fall in love with anyone."
-    m 2ekd "Sin embargo, Orihime estaba triste porque, de tanto trabajar, nunca conocería a nadie ni se enamoraría."
+    m 2ekd "Pero Orihime estaba triste porque, de tanto trabajar, no podía conocer a nadie ni enamorarse."
 
 # game/script-stories.rpy:989
 translate spanish mas_story_tanabata_f450a46f:
@@ -1989,7 +1989,7 @@ translate spanish mas_story_tanabata_c734931f:
 translate spanish mas_story_tanabata_87d8685d:
 
     # m 2eksdld "However, once married, Orihime would no longer weave cloth and Hikoboshi would let his cows stray all over Heaven."
-    m 2eksdld "Sin embargo, una vez casados, Orihime dejó de tejer y Hikoboshi dejó que sus vacas camparan a sus anchas por todo el Cielo."
+    m 2eksdld "Pero en cuanto se casaron, Orihime dejó de tejer y Hikoboshi dejó que sus vacas camparan a sus anchas por todo el Cielo."
 
 # game/script-stories.rpy:992
 translate spanish mas_story_tanabata_9adf377d:
@@ -2025,7 +2025,7 @@ translate spanish mas_story_tanabata_0b0c0876:
 translate spanish mas_story_tanabata_18643326:
 
     # m 7ekd "It is said that if it rains on Tanabata, the magpies cannot come and the lovers must wait until another year to meet."
-    m 7ekd "Se dice que si llueve en Tanabata, las urracas no pueden venir y los amantes deben esperar un año más para verse."
+    m 7ekd "Se dice que si llueve en Tanabata, las urracas no pueden venir y los amantes tienen que esperar otro año para verse."
 
 # game/script-stories.rpy:998
 translate spanish mas_story_tanabata_b7afe4b1:
@@ -2103,7 +2103,7 @@ translate spanish mas_story_mindthegap_d6fabdb1:
 translate spanish mas_story_mindthegap_d034042f:
 
     # m 2ekc "They had loved each other dearly, and his death had left her in terrible grief."
-    m 2ekc "Se querían muchísimo, y su muerte la había dejado sumida en una pena terrible."
+    m 2ekc "Se querían muchísimo, y su muerte la había dejado destrozada de pena."
 
 # game/script-stories.rpy:1028
 translate spanish mas_story_mindthegap_778876ca:
@@ -2115,7 +2115,7 @@ translate spanish mas_story_mindthegap_778876ca:
 translate spanish mas_story_mindthegap_a29e8358:
 
     # m 7eka "Every day, when she was on her way to work, she got to hear his voice at the station.{w=0.3} Sometimes she would linger and sit, just to hear him speak those short words."
-    m 7eka "Todos los días, de camino al trabajo, oía su voz en la estación.{w=0.3} A veces se quedaba sentada un rato, solo para oírle decir esas breves palabras."
+    m 7eka "Todos los días, de camino al trabajo, oía su voz en la estación.{w=0.3} A veces se quedaba sentada un rato, solo para oírle decir esas pocas palabras."
 
 # game/script-stories.rpy:1030
 translate spanish mas_story_mindthegap_57563b82:
@@ -2133,7 +2133,7 @@ translate spanish mas_story_mindthegap_079a9445:
 translate spanish mas_story_mindthegap_be539d6a:
 
     # m 7eud "It turned out that many people who worked at the station empathized, and wanted Margaret to be able to enjoy that precious memory a while longer."
-    m 7eud "Resultó que mucha gente de la estación empatizó con ella y quería que Margaret pudiera disfrutar de ese recuerdo tan preciado un tiempo más."
+    m 7eud "Resultó que mucha gente de la estación empatizó con ella y quería que Margaret pudiera seguir teniendo ese recuerdo tan querido un tiempo más."
 
 # game/script-stories.rpy:1033
 translate spanish mas_story_mindthegap_5dbbb50b:
@@ -2175,7 +2175,7 @@ translate spanish mas_story_mindthegap_c47b578a:
 translate spanish mas_story_mindthegap_4796a618:
 
     # m 1fka "But they knew what it was like to lose someone, and how precious it makes every photo, every memory."
-    m 1fka "Pero sabían lo que es perder a alguien, y lo valiosos que se vuelven cada foto y cada recuerdo."
+    m 1fka "Pero sabían lo que es perder a alguien, y lo valioso que se vuelve cada foto y cada recuerdo."
 
 # game/script-stories.rpy:1040
 translate spanish mas_story_mindthegap_303955c0:
@@ -2217,7 +2217,7 @@ translate spanish mas_story_knock_72160657:
 translate spanish mas_story_knock_7f89295e:
 
     # extend 1dud "But that's not actually true."
-    extend 1dud "Pero en realidad no es cierto."
+    extend 1dud "Pero no es verdad."
 
 # game/script-stories.rpy:1063
 translate spanish mas_story_knock_f316adf3:
@@ -2295,25 +2295,25 @@ translate spanish mas_story_knock_d6734d4e:
 translate spanish mas_story_knock_1a6a4965:
 
     # m 3esc "However, the Zan didn't know that."
-    m 3esc "Sin embargo, los Zan no lo sabían."
+    m 3esc "Pero los Zan no lo sabían."
 
 # game/script-stories.rpy:1076
 translate spanish mas_story_knock_98bf51a0:
 
     # m 1dsc "The human quickly set a strategy in his mind.{w=0.2} He told the Zan the animals would never wake again.{w=0.2} That the Old Grim Reaper was on the loose, killing everyone on sight."
-    m 1dsc "Walter ideó rápidamente un plan.{w=0.2} Le dijo al Zan que los animales nunca volverían a despertar.{w=0.2} Que la Parca andaba suelta, matando a todo el que veía."
+    m 1dsc "Walter pensó un plan en un momento.{w=0.2} Le dijo al Zan que los animales nunca volverían a despertar.{w=0.2} Que la Parca andaba suelta, matando a todo el que veía."
 
 # game/script-stories.rpy:1077
 translate spanish mas_story_knock_43cfb639:
 
     # m 1euc "...But he could help. {w=0.2}On one condition: {w=0.2}The last woman on Earth had to help too."
-    m 1euc "Pero él podía ayudar. {w=0.2}Con una condición: {w=0.2}La última mujer de la Tierra tenía que ayudar también."
+    m 1euc "Pero él podía ayudar. {w=0.2}Con una condición: {w=0.2}La última mujer de la Tierra también tenía que ayudar."
 
 # game/script-stories.rpy:1078
 translate spanish mas_story_knock_572c0b62:
 
     # m 1eua "The Zan allowed him to go see the animals, and a meeting was arranged."
-    m 1eua "El Zan le permitió ir a ver a los animales y concertaron un encuentro."
+    m 1eua "El Zan le permitió ir a ver a los animales y quedaron en verse."
 
 # game/script-stories.rpy:1079
 translate spanish mas_story_knock_6fb2ae3a:
@@ -2325,7 +2325,7 @@ translate spanish mas_story_knock_6fb2ae3a:
 translate spanish mas_story_knock_25a2fc07:
 
     # extend 1wub "but meeting with her was an amazing turn of events!"
-    extend 1wub "¡pero reunirse con ella fue un giro increíble!"
+    extend 1wub "¡pero poder reunirse con ella fue increíble!"
 
 # game/script-stories.rpy:1081
 translate spanish mas_story_knock_b4c9e440:
@@ -2337,7 +2337,7 @@ translate spanish mas_story_knock_b4c9e440:
 translate spanish mas_story_knock_5ed92a2a:
 
     # m 3ttu "...But perhaps they could be killed."
-    m 3ttu "Pero quizás se les podía matar."
+    m 3ttu "Pero a lo mejor sí se les podía matar."
 
 # game/script-stories.rpy:1083
 translate spanish mas_story_knock_65ad1665:
@@ -2349,7 +2349,7 @@ translate spanish mas_story_knock_65ad1665:
 translate spanish mas_story_knock_a2fdcd7e:
 
     # m 3esc "He asked the Zan to see the last duck--since the other one had died--and told the alien what he should do."
-    m 3esc "Le pidió al Zan que le dejara ver al pato que quedaba (el otro había muerto) y le dijo lo que debía hacer."
+    m 3esc "Le pidió al Zan que le dejara ver al pato que quedaba (el otro había muerto) y le dijo lo que tenía que hacer."
 
 # game/script-stories.rpy:1085
 translate spanish mas_story_knock_1ceba0b4:
@@ -2367,7 +2367,7 @@ translate spanish mas_story_knock_e1f53fb9:
 translate spanish mas_story_knock_e0702a40:
 
     # m 1esc "'You must do the same with the remaining snake,' he said."
-    m 1esc "'Debes hacer lo mismo con la serpiente que queda', dijo."
+    m 1esc "'Tienes que hacer lo mismo con la serpiente que queda', dijo."
 
 # game/script-stories.rpy:1088
 translate spanish mas_story_knock_57b888a2:
@@ -2415,7 +2415,7 @@ translate spanish mas_story_knock_0d2dfcdc:
 translate spanish mas_story_knock_cdc648a5:
 
     # extend 2esc "The curse has spread, and you must flee,' the man stated."
-    extend 2esc "La maldición se ha extendido y debéis huir', declaró el hombre."
+    extend 2esc "La maldición se ha extendido y tenéis que huir', declaró el hombre."
 
 # game/script-stories.rpy:1096
 translate spanish mas_story_knock_946ab0ae:
@@ -2529,7 +2529,7 @@ translate spanish mas_scary_story_hunter_dfa7f308:
 translate spanish mas_scary_story_hunter_3a0e4a33:
 
     # m 3esc "The salesman then appeared to the hunter as he grieved his tragic loss, revealing that he was in fact the Devil."
-    m 3esc "Entonces el vendedor se le apareció mientras lloraba a su prometida y le reveló que, en realidad, era el Diablo."
+    m 3esc "Entonces el vendedor se le apareció mientras lloraba a su prometida y le reveló quién era: el Diablo."
 
 # game/script-stories.rpy:1125
 translate spanish mas_scary_story_hunter_46023603:
@@ -2625,7 +2625,7 @@ translate spanish mas_scary_story_hunter_31245fb0:
 translate spanish mas_scary_story_kuchisake_onna_d31f5e5b:
 
     # m 3eud "There once was a beautiful woman who was the wife of a samurai."
-    m 3eud "Érase una vez una hermosa mujer que era la esposa de un samurái."
+    m 3eud "Érase una vez una hermosa mujer casada con un samurái."
 
 # game/script-stories.rpy:1162
 translate spanish mas_scary_story_kuchisake_onna_966e017f:
@@ -2643,13 +2643,13 @@ translate spanish mas_scary_story_kuchisake_onna_6b23e00f:
 translate spanish mas_scary_story_kuchisake_onna_a2616e7d:
 
     # m 1euc "The woman was prone to cheat on her husband multiple times and was soon found out about her affairs."
-    m 1euc "Engañó a su marido muchas veces, hasta que se descubrieron sus aventuras."
+    m 1euc "Engañó a su marido muchas veces, hasta que se supo lo de sus aventuras."
 
 # game/script-stories.rpy:1165
 translate spanish mas_scary_story_kuchisake_onna_61b04c85:
 
     # m 1esc "When he confronted her, he was beyond infuriated as she was damaging their status as nobles, humiliating him."
-    m 1esc "Cuando la encaró, estaba furioso, porque estaba manchando su nombre como nobles y humillándolo."
+    m 1esc "Cuando la encaró, estaba furioso, porque les estaba manchando el nombre y humillándolo a él."
 
 # game/script-stories.rpy:1166
 translate spanish mas_scary_story_kuchisake_onna_4e3cb883:
@@ -2757,13 +2757,13 @@ translate spanish mas_scary_story_mujina_c9a0e6d0:
 translate spanish mas_scary_story_mujina_255f1074:
 
     # m "The man was tired, however, and decided to take the road anyway since it would get him home quicker."
-    m "Pero el hombre estaba cansado y decidió seguir por ese camino igualmente, porque llegaría antes a casa."
+    m "Pero el hombre estaba cansado y aun así decidió seguir por ese camino, porque llegaría antes a casa."
 
 # game/script-stories.rpy:1240
 translate spanish mas_scary_story_mujina_b339b61c:
 
     # m "On the one side of the hill was an old moat that was quite deep."
-    m "A un lado de la colina había un viejo foso que era bastante profundo."
+    m "A un lado de la colina había un foso viejo y bastante profundo."
 
 # game/script-stories.rpy:1241
 translate spanish mas_scary_story_mujina_04d04a6b:
@@ -2805,7 +2805,7 @@ translate spanish mas_scary_story_mujina_b606a75c:
 translate spanish mas_scary_story_mujina_2db285f6:
 
     # m 1euc "Slowly, the woman rose up, still sobbing."
-    m 1euc "Lentamente, la mujer se levantó, todavía sollozando."
+    m 1euc "La mujer se levantó despacio, todavía sollozando."
 
 # game/script-stories.rpy:1248
 translate spanish mas_scary_story_mujina_d18332b1:
@@ -2817,7 +2817,7 @@ translate spanish mas_scary_story_mujina_d18332b1:
 translate spanish mas_scary_story_mujina_c2902e8e:
 
     # m 4wud "When she abruptly turned her head to him, showing a blank face, void of all human features."
-    m 4wud "Entonces ella giró bruscamente la cabeza hacia él, mostrando un rostro en blanco, sin ningún rasgo humano."
+    m 4wud "Entonces ella giró bruscamente la cabeza hacia él y le enseñó una cara en blanco, sin ningún rasgo humano."
 
 # game/script-stories.rpy:1250
 translate spanish mas_scary_story_mujina_35af938d:
@@ -2841,7 +2841,7 @@ translate spanish mas_scary_story_mujina_a52463ee:
 translate spanish mas_scary_story_mujina_1ab903d8:
 
     # m 3euc "The lantern belonged to a traveling salesman that was walking along."
-    m 3euc "La linterna pertenecía a un vendedor ambulante que pasaba por allí."
+    m 3euc "Era de un vendedor ambulante que pasaba por allí."
 
 # game/script-stories.rpy:1254
 translate spanish mas_scary_story_mujina_13bf0796:
@@ -2955,7 +2955,7 @@ translate spanish mas_scary_story_ubume_f680671e:
 translate spanish mas_scary_story_ubume_af218568:
 
     # m 1dsd "The priest told the confectioner that a young woman that was traveling through the village recently had suddenly died on the street."
-    m 1dsd "El sacerdote le dijo al confitero que una joven que había pasado recientemente por el pueblo había muerto de repente en la calle."
+    m 1dsd "El sacerdote le dijo al confitero que una joven que había pasado por el pueblo hacía poco había muerto de repente en la calle."
 
 # game/script-stories.rpy:1299
 translate spanish mas_scary_story_ubume_d3ea598e:
@@ -2979,13 +2979,13 @@ translate spanish mas_scary_story_ubume_768eb73b:
 translate spanish mas_scary_story_ubume_c28e4dd1:
 
     # m "Immediately, they fetched a couple of shovels and dug up the grave."
-    m "Inmediatamente fueron a buscar un par de palas y abrieron la tumba."
+    m "Enseguida fueron a por un par de palas y abrieron la tumba."
 
 # game/script-stories.rpy:1303
 translate spanish mas_scary_story_ubume_6c8f3931:
 
     # m 1wuw "Much to their shock, they found a newborn baby boy sucking on a piece of candy."
-    m 1wuw "Con gran asombro, encontraron a un recién nacido chupando un caramelo."
+    m 1wuw "Para su asombro, encontraron a un recién nacido chupando un caramelo."
 
 # game/script-stories.rpy:1304
 translate spanish mas_scary_story_ubume_af24feda:
@@ -3015,7 +3015,7 @@ translate spanish mas_scary_story_womaninblack_774960ad:
 translate spanish mas_scary_story_womaninblack_949d13ca:
 
     # m 1esd "When he found a comfortable spot to sit, he fell asleep from the day's fatigue."
-    m 1esd "Cuando encontró un sitio cómodo para sentarse, se quedó dormido por la fatiga del día."
+    m 1esd "Cuando encontró un sitio cómodo para sentarse, se quedó dormido del cansancio del día."
 
 # game/script-stories.rpy:1319
 translate spanish mas_scary_story_womaninblack_e817c94e:
@@ -3075,7 +3075,7 @@ translate spanish mas_scary_story_womaninblack_8563288d:
 translate spanish mas_scary_story_womaninblack_42bfbf7a:
 
     # m 3eud "When he came to, the woman was gone. The colonel questioned some of the other passengers, but none of them had seen her."
-    m 3eud "Cuando volvió en sí, la mujer había desaparecido. El coronel preguntó a algunos de los otros pasajeros, pero ninguno la había visto."
+    m 3eud "Cuando volvió en sí, la mujer había desaparecido. El coronel preguntó a otros pasajeros, pero ninguno la había visto."
 
 # game/script-stories.rpy:1333
 translate spanish mas_scary_story_womaninblack_80e749f4:
@@ -3123,7 +3123,7 @@ translate spanish mas_scary_story_womaninblack_37720cf2:
 translate spanish mas_scary_story_resurrection_mary_1d0dc104:
 
     # m 3eua "At a dancehall around Christmas time, a young man named Lewis was enjoying some time with his friends, when a young woman he hadn't seen before caught his attention."
-    m 3eua "En un salón de baile, por Navidad, un joven llamado Lewis estaba con sus amigos, cuando una joven que no había visto antes le llamó la atención."
+    m 3eua "En un salón de baile, por Navidad, un joven llamado Lewis estaba pasándoselo bien con sus amigos, cuando una joven que no había visto antes le llamó la atención."
 
 # game/script-stories.rpy:1351
 translate spanish mas_scary_story_resurrection_mary_cd0d24f9:
@@ -3165,7 +3165,7 @@ translate spanish mas_scary_story_resurrection_mary_ea420abf:
 translate spanish mas_scary_story_resurrection_mary_cf319c55:
 
     # m 1esb "The two spent much of the night together dancing. When the time came to leave, Lewis offered Mary a ride home and she again accepted the invitation."
-    m 1esb "Los dos pasaron gran parte de la noche bailando juntos. Cuando llegó la hora de irse, Lewis se ofreció a llevar a Mary a casa y ella aceptó de nuevo la invitación."
+    m 1esb "Los dos pasaron gran parte de la noche bailando juntos. Cuando llegó la hora de irse, Lewis se ofreció a llevar a Mary a casa y ella volvió a aceptar."
 
 # game/script-stories.rpy:1358
 translate spanish mas_scary_story_resurrection_mary_6d6cc97c:
@@ -3195,7 +3195,7 @@ translate spanish mas_scary_story_resurrection_mary_ebdefc90:
 translate spanish mas_scary_story_resurrection_mary_e1628ae9:
 
     # m 1euc "She got out of the car and walked towards the cemetery gate before disappearing."
-    m 1euc "Salió del coche y caminó hacia la puerta del cementerio antes de desaparecer."
+    m 1euc "Salió del coche, caminó hacia la puerta del cementerio y desapareció."
 
 # game/script-stories.rpy:1363
 translate spanish mas_scary_story_resurrection_mary_2c45aba1:
@@ -3279,7 +3279,7 @@ translate spanish mas_scary_story_corpse_e29ada39:
 translate spanish mas_scary_story_corpse_5a347b51:
 
     # m 3wuo "As soon as his feet touched the ground, however, he heard another creak."
-    m 3wuo "Sin embargo, en cuanto sus pies tocaron el suelo, oyó otro crujido."
+    m 3wuo "Pero en cuanto puso los pies en el suelo, oyó otro crujido."
 
 # game/script-stories.rpy:1394
 translate spanish mas_scary_story_corpse_6c0c33ea:
@@ -3387,13 +3387,13 @@ translate spanish mas_scary_story_jack_o_lantern_bee9b032:
 translate spanish mas_scary_story_jack_o_lantern_58799d5f:
 
     # m 1esa "Once the Devil did so, Jack pocketed the coin and walked out without paying."
-    m 1esa "Una vez que el Diablo lo hizo, Jack se guardó la moneda en el bolsillo y salió sin pagar."
+    m 1esa "En cuanto el Diablo lo hizo, Jack se guardó la moneda en el bolsillo y salió sin pagar."
 
 # game/script-stories.rpy:1434
 translate spanish mas_scary_story_jack_o_lantern_f09fd606:
 
     # m "The Devil could not turn back to his original form because Jack had put it into his pocket next to a silver cross."
-    m "El Diablo no podía volver a su forma original porque Jack la había metido en su bolsillo junto a una cruz de plata."
+    m "El Diablo no podía volver a su forma original porque Jack la había metido en el bolsillo junto a una cruz de plata."
 
 # game/script-stories.rpy:1435
 translate spanish mas_scary_story_jack_o_lantern_84c72f53:
@@ -3429,13 +3429,13 @@ translate spanish mas_scary_story_jack_o_lantern_d0a78913:
 translate spanish mas_scary_story_jack_o_lantern_97688119:
 
     # m 1eua "So, he went down to Hell, where the Devil kept his promise and would not allow Jack to enter."
-    m 1eua "Así que bajó al Infierno, donde el Diablo cumplió su promesa y no permitió a Jack entrar."
+    m 1eua "Así que bajó al Infierno, donde el Diablo cumplió su promesa y no dejó entrar a Jack."
 
 # game/script-stories.rpy:1441
 translate spanish mas_scary_story_jack_o_lantern_db34dcd8:
 
     # m 1eud "Jack became scared, for he had no place to go."
-    m 1eud "Jack se asustó, pues no tenía adónde ir."
+    m 1eud "Jack se asustó, porque no tenía adónde ir."
 
 # game/script-stories.rpy:1442
 translate spanish mas_scary_story_jack_o_lantern_89c498d0:
@@ -3453,7 +3453,7 @@ translate spanish mas_scary_story_jack_o_lantern_e9a0bd94:
 translate spanish mas_scary_story_jack_o_lantern_2f79f76e:
 
     # m "Jack pulled out a turnip he had with him, carved it out, and placed the ember inside of it."
-    m "Jack sacó un nabo que llevaba consigo, lo vació y colocó la brasa en su interior."
+    m "Jack sacó un nabo que llevaba consigo, lo vació y metió la brasa dentro."
 
 # game/script-stories.rpy:1449
 translate spanish mas_scary_story_jack_o_lantern_edefa5c7:
@@ -3483,7 +3483,7 @@ translate spanish mas_scary_story_baobhan_sith_a51980b1:
 translate spanish mas_scary_story_baobhan_sith_4e044b4f:
 
     # m 1tsb "Not too long after they said this, there came a knock at their door."
-    m 1tsb "Poco después de decir esto, llamaron a la puerta."
+    m 1tsb "Poco después de decirlo, llamaron a la puerta."
 
 # game/script-stories.rpy:1467
 translate spanish mas_scary_story_baobhan_sith_013f3678:
@@ -3567,13 +3567,13 @@ translate spanish mas_scary_story_baobhan_sith_4dbe8f67:
 translate spanish mas_scary_story_baobhan_sith_face4e36:
 
     # m 3wuo "When he looked inside, he saw his three comrades dead on the floor, their skin almost translucent, as they lay in a pool of their own blood."
-    m 3wuo "Al mirar dentro, vio a sus tres camaradas muertos en el suelo, con la piel casi translúcida, tendidos en un charco de su propia sangre."
+    m 3wuo "Al mirar dentro, vio a sus tres camaradas muertos en el suelo, con la piel casi translúcida, tendidos en un charco de sangre."
 
 # game/script-stories.rpy:1514
 translate spanish mas_scary_story_serial_killer_ed6b2b31:
 
     # m 3tub "A young couple parked their car next to a large willow tree at a cemetery one night for some undisturbed 'lovemaking.'"
-    m 3tub "Una noche, una joven pareja aparcó su coche junto a un gran sauce en un cementerio para estar a solas sin que los molestaran."
+    m 3tub "Una noche, una joven pareja aparcó el coche junto a un gran sauce en un cementerio para estar a solas sin que los molestaran."
 
 # game/script-stories.rpy:1515
 translate spanish mas_scary_story_serial_killer_ba0320f5:
@@ -3675,7 +3675,7 @@ translate spanish mas_scary_story_revenant_b0ed5d85:
 translate spanish mas_scary_story_revenant_73d809ac:
 
     # m 2esd "Anxious to ascertain the truth, the man told his wife he was going away on a business trip for a few days and left the house."
-    m 2esd "Queriendo comprobar la verdad, le dijo a su mujer que se iba de viaje de negocios unos días y salió de casa."
+    m 2esd "Para comprobar si era verdad, le dijo a su mujer que se iba de viaje de negocios unos días y salió de casa."
 
 # game/script-stories.rpy:1550
 translate spanish mas_scary_story_revenant_6954c5fc:
@@ -3735,7 +3735,7 @@ translate spanish mas_scary_story_revenant_943aac78:
 translate spanish mas_scary_story_revenant_7d7b71c9:
 
     # m 3esd "This continued night after night and people began locking their doors, fearing to go out to run any errands after the sun went down."
-    m 3esd "Esto continuó noche tras noche y la gente empezó a cerrar sus puertas con llave, por miedo a salir de casa al anochecer ni siquiera para hacer recados."
+    m 3esd "Y así noche tras noche, la gente empezó a cerrar sus puertas con llave, por miedo a salir de casa al anochecer ni siquiera para hacer recados."
 
 # game/script-stories.rpy:1560
 translate spanish mas_scary_story_revenant_4fa03516:
@@ -3819,7 +3819,7 @@ translate spanish mas_scary_story_yuki_onna_0d6a7d3f:
 translate spanish mas_scary_story_yuki_onna_ee05b63f:
 
     # m 2wud "To his surprise, a beautiful woman was standing over his father, blowing her breath on him and instantly freezing him."
-    m 2wud "Para su sorpresa, una hermosa mujer estaba inclinada sobre su padre, soplándole el aliento y congelándolo al instante."
+    m 2wud "Y vio, sorprendido, a una hermosa mujer inclinada sobre su padre, soplándole el aliento y congelándolo al instante."
 
 # game/script-stories.rpy:1591
 translate spanish mas_scary_story_yuki_onna_17500bda:
@@ -3843,19 +3843,19 @@ translate spanish mas_scary_story_yuki_onna_61885dd6:
 translate spanish mas_scary_story_yuki_onna_9c3b2826:
 
     # m 2eua "It was starting to snow, and the man offered the woman shelter from the storm, and she quickly accepted."
-    m 2eua "Empezaba a nevar y el hombre le ofreció refugiarse de la tormenta; ella aceptó rápidamente."
+    m 2eua "Empezaba a nevar y el hombre le ofreció refugiarse de la tormenta; ella aceptó enseguida."
 
 # game/script-stories.rpy:1595
 translate spanish mas_scary_story_yuki_onna_41658c8c:
 
     # m 2eua "The two quickly fell in love and ended up marrying each other."
-    m 2eua "Los dos se enamoraron rápidamente y acabaron casándose."
+    m 2eua "Los dos se enamoraron al instante y acabaron casándose."
 
 # game/script-stories.rpy:1596
 translate spanish mas_scary_story_yuki_onna_f773ccb1:
 
     # m 2hua "They lived happily for years and had several kids as time went by."
-    m 2hua "Vivieron felices durante años y con los años tuvieron varios hijos."
+    m 2hua "Vivieron felices muchos años y tuvieron varios hijos."
 
 # game/script-stories.rpy:1597
 translate spanish mas_scary_story_yuki_onna_956c0e07:
@@ -3867,7 +3867,7 @@ translate spanish mas_scary_story_yuki_onna_956c0e07:
 translate spanish mas_scary_story_yuki_onna_012c23b3:
 
     # m 2eud "The man looked up from what he was doing and the memory of the night he was never to speak of came back to him."
-    m 2eud "El hombre levantó la vista de lo que estaba haciendo y le vino a la mente el recuerdo de la noche de la que nunca debía hablar."
+    m 2eud "El hombre levantó la vista de lo que estaba haciendo y le vino a la mente el recuerdo de la noche de la que nunca tenía que hablar."
 
 # game/script-stories.rpy:1599
 translate spanish mas_scary_story_yuki_onna_2b85379b:
@@ -3915,19 +3915,19 @@ translate spanish mas_scary_story_many_loves_de4f63b3:
 translate spanish mas_scary_story_many_loves_6f6759b8:
 
     # m 4eua "She was very beautiful and quickly attracted many suitors."
-    m 4eua "Era muy hermosa y rápidamente atrajo a muchos pretendientes."
+    m 4eua "Era muy hermosa y enseguida atrajo a muchos pretendientes."
 
 # game/script-stories.rpy:1632
 translate spanish mas_scary_story_many_loves_cbdf8c2c:
 
     # m 2eua "Eventually settling down with a husky fisherman."
-    m 2eua "Finalmente acabó casándose con un fornido pescador."
+    m 2eua "Al final acabó casándose con un fornido pescador."
 
 # game/script-stories.rpy:1633
 translate spanish mas_scary_story_many_loves_0b3c7920:
 
     # m 2esd "The two had a happy marriage, but in less than a year, the husband wasted away and died."
-    m 2esd "Fueron felices en su matrimonio, pero en menos de un año el marido se consumió y murió."
+    m 2esd "Su matrimonio fue feliz, pero en menos de un año el marido se consumió y murió."
 
 # game/script-stories.rpy:1634
 translate spanish mas_scary_story_many_loves_4f53f310:
@@ -3969,7 +3969,7 @@ translate spanish mas_scary_story_many_loves_53aa68b6:
 translate spanish mas_scary_story_many_loves_df1b71b4:
 
     # m "Once they found the shaman and told him their story, the shaman indicated he knew what was going on."
-    m "Cuando encontraron al chamán y le contaron lo ocurrido, este les dio a entender que sabía lo que pasaba."
+    m "Cuando encontraron al chamán y le contaron lo ocurrido, les dejó claro que sabía lo que pasaba."
 
 # game/script-stories.rpy:1641
 translate spanish mas_scary_story_many_loves_53bf14e9:
@@ -3993,7 +3993,7 @@ translate spanish mas_scary_story_many_loves_700c3b52:
 translate spanish mas_scary_story_many_loves_491b21f2:
 
     # m 2efc "On the night of their wedding, the assistant placed a knife under his pillow and feigned sleep."
-    m 2efc "En la noche de bodas, el ayudante colocó un cuchillo debajo de la almohada y fingió dormir."
+    m 2efc "En la noche de bodas, el ayudante puso un cuchillo bajo la almohada y fingió dormir."
 
 # game/script-stories.rpy:1645
 translate spanish mas_scary_story_many_loves_1b213670:
@@ -4017,7 +4017,7 @@ translate spanish mas_scary_story_many_loves_a4042a55:
 translate spanish mas_scary_story_many_loves_724dd438:
 
     # m 1dfc "The next day, the bride was found dead some distance from the house with a knife wound in her chest."
-    m 1dfc "Al día siguiente encontraron a la novia muerta a cierta distancia de la casa, con una herida de cuchillo en el pecho."
+    m 1dfc "Al día siguiente encontraron a la novia muerta no muy lejos de la casa, con una herida de cuchillo en el pecho."
 
 # game/script-stories.rpy:1679
 translate spanish mas_scary_story_gray_lady_9826e443:
@@ -4041,7 +4041,7 @@ translate spanish mas_scary_story_gray_lady_b5ebad91:
 translate spanish mas_scary_story_gray_lady_b6bc5573:
 
     # m 2eud "During one of his father's expositions, he saved a beautiful woman and ultimately decided to leave his old life behind and married her."
-    m 2eud "Durante una de aquellas fechorías de su padre, salvó a una hermosa mujer y finalmente decidió dejar atrás su antigua vida y casarse con ella."
+    m 2eud "Durante una de aquellas fechorías de su padre, salvó a una hermosa mujer y al final decidió dejar esa vida y casarse con ella."
 
 # game/script-stories.rpy:1683
 translate spanish mas_scary_story_gray_lady_89897949:
@@ -4167,7 +4167,7 @@ translate spanish mas_scary_story_flowered_lantern_ed17e502:
 translate spanish mas_scary_story_flowered_lantern_47388db9:
 
     # m 4eua "There was once a beautiful, young maiden named Tsuyu, whose father was a high-ranking samurai."
-    m 4eua "Érase una vez una hermosa y joven doncella llamada Tsuyu, cuyo padre era un samurái de alto rango."
+    m 4eua "Érase una vez una hermosa y joven doncella llamada Tsuyu, hija de un samurái de alto rango."
 
 # game/script-stories.rpy:1724
 translate spanish mas_scary_story_flowered_lantern_9aa7afb6:
@@ -4191,7 +4191,7 @@ translate spanish mas_scary_story_flowered_lantern_54efa4ca:
 translate spanish mas_scary_story_flowered_lantern_1f1568cf:
 
     # m "One day, the family physician went to Tsuyu's residence on a routine visit with a young samurai named Hagiwara, who was very handsome."
-    m "Un día, el médico de la familia fue a casa de Tsuyu de visita rutinaria, acompañado de un joven samurái llamado Hagiwara, que era muy apuesto."
+    m "Un día, el médico de la familia fue a casa de Tsuyu en una visita de rutina, acompañado de un joven samurái llamado Hagiwara, que era muy apuesto."
 
 # game/script-stories.rpy:1728
 translate spanish mas_scary_story_flowered_lantern_173940b3:
@@ -4209,7 +4209,7 @@ translate spanish mas_scary_story_flowered_lantern_828bc15b:
 translate spanish mas_scary_story_flowered_lantern_bb7f2d53:
 
     # m 4dsd "Tsuyu whispered to Hagiwara that she would surely die if he didn't return to see her."
-    m 4dsd "Tsuyu le susurró a Hagiwara que seguramente moriría si él no volvía a verla."
+    m 4dsd "Tsuyu le susurró a Hagiwara que se moriría si él no volvía a verla."
 
 # game/script-stories.rpy:1731
 translate spanish mas_scary_story_flowered_lantern_8104b415:
@@ -4221,7 +4221,7 @@ translate spanish mas_scary_story_flowered_lantern_8104b415:
 translate spanish mas_scary_story_flowered_lantern_203cdac1:
 
     # m 2dsd "The doctor, however, had perceived his sudden affection for Tsuyu."
-    m 2dsd "Sin embargo, el médico se había dado cuenta de que Hagiwara se había enamorado de Tsuyu."
+    m 2dsd "Pero el médico se había dado cuenta de que Hagiwara se había enamorado de Tsuyu."
 
 # game/script-stories.rpy:1733
 translate spanish mas_scary_story_flowered_lantern_42684d52:
@@ -4269,7 +4269,7 @@ translate spanish mas_scary_story_flowered_lantern_2_63b9e5b1:
 translate spanish mas_scary_story_flowered_lantern_2_24110b20:
 
     # m 2eud "However, just as he was about to go inside and go to sleep, he heard footsteps on the path outside his gate."
-    m 2eud "Sin embargo, justo cuando estaba a punto de entrar e irse a dormir, oyó pasos en el camino fuera de su puerta."
+    m 2eud "Pero justo cuando estaba a punto de entrar e irse a dormir, oyó pasos en el camino fuera de su puerta."
 
 # game/script-stories.rpy:1769
 translate spanish mas_scary_story_flowered_lantern_2_fb69a8f5:
@@ -4329,7 +4329,7 @@ translate spanish mas_scary_story_flowered_lantern_2_c043e00c:
 translate spanish mas_scary_story_flowered_lantern_2_2a5e420d:
 
     # m 2euc "This time, however, Hagiwara's servant awoke and heard a young woman's voice he didn't recognize."
-    m 2euc "Esta vez, sin embargo, el sirviente de Hagiwara se despertó y oyó la voz de una joven que no reconoció."
+    m 2euc "Pero esta vez, el sirviente de Hagiwara se despertó y oyó la voz de una joven que no reconoció."
 
 # game/script-stories.rpy:1779
 translate spanish mas_scary_story_flowered_lantern_2_202045cd:
@@ -4353,7 +4353,7 @@ translate spanish mas_scary_story_flowered_lantern_2_2fdbc49b:
 translate spanish mas_scary_story_flowered_lantern_2_a4cf648d:
 
     # m 2dsc "He saw that the master had left a window open, so he quietly made his way over to it."
-    m 2dsc "Vio que el amo había dejado una ventana abierta, así que se acercó sigilosamente."
+    m 2dsc "Vio que el amo había dejado una ventana abierta, así que se acercó sin hacer ruido."
 
 # game/script-stories.rpy:1783
 translate spanish mas_scary_story_flowered_lantern_2_7f2afd6a:
@@ -4383,7 +4383,7 @@ translate spanish mas_scary_story_flowered_lantern_2_c31dd9b0:
 translate spanish mas_scary_story_flowered_lantern_2_e79760b2:
 
     # m 4ekc "The servant told Hagiwara what he saw the night before and felt surely his master's life was in danger and pleaded for him to see a priest about it."
-    m 4ekc "El sirviente le contó lo que había visto la noche anterior y, convencido de que la vida de su amo corría peligro, le suplicó que acudiera a un sacerdote."
+    m 4ekc "El sirviente le contó lo que había visto la noche anterior y, convencido de que la vida de su amo corría peligro, le suplicó que fuera a ver a un sacerdote."
 
 # game/script-stories.rpy:1788
 translate spanish mas_scary_story_flowered_lantern_2_9f2e3242:
@@ -4407,7 +4407,7 @@ translate spanish mas_scary_story_flowered_lantern_2_3c0b5b21:
 translate spanish mas_scary_story_flowered_lantern_2_bf10858e:
 
     # m 4dsd "When he decided that searching more would be fruitless, he headed home."
-    m 4dsd "Cuando decidió que seguir buscando no serviría de nada, se dirigió a casa."
+    m 4dsd "Cuando decidió que seguir buscando no serviría de nada, volvió a casa."
 
 # game/script-stories.rpy:1792
 translate spanish mas_scary_story_flowered_lantern_2_296bbf27:
@@ -4485,7 +4485,7 @@ translate spanish mas_scary_story_flowered_lantern_3_82dcd93c:
 translate spanish mas_scary_story_flowered_lantern_3_fd34cd77:
 
     # m 3esd "Hagiwara pleaded with the priest to help him."
-    m 3esd "Hagiwara le suplicó al sacerdote que le ayudara."
+    m 3esd "Hagiwara le suplicó al sacerdote que lo ayudara."
 
 # game/script-stories.rpy:1837
 translate spanish mas_scary_story_flowered_lantern_3_4a9a76c9:
@@ -4623,7 +4623,7 @@ translate spanish mas_scary_story_flowered_lantern_3_bb2f7e5e:
 translate spanish mas_scary_story_prison_escape_84f67ead:
 
     # m 1ekd "A pretty woman was serving a life sentence in prison for murder."
-    m 1ekd "Una guapa mujer cumplía cadena perpetua en prisión por asesinato."
+    m 1ekd "Una mujer guapa cumplía cadena perpetua en prisión por asesinato."
 
 # game/script-stories.rpy:1892
 translate spanish mas_scary_story_prison_escape_03678f6f:
@@ -4653,13 +4653,13 @@ translate spanish mas_scary_story_prison_escape_923980fd:
 translate spanish mas_scary_story_prison_escape_5c9c7a21:
 
     # m 3esc "Next, he got the body and put it in a casket, and then entered his office to fill out the death certificate before returning to nail the casket lid shut."
-    m 3esc "A continuación, metía el cadáver en un ataúd, iba a su despacho a rellenar el certificado de defunción y luego volvía para clavar la tapa."
+    m 3esc "Después metía el cadáver en un ataúd, iba a su despacho a rellenar el certificado de defunción y luego volvía para clavar la tapa."
 
 # game/script-stories.rpy:1897
 translate spanish mas_scary_story_prison_escape_5a641248:
 
     # m 3esd "Finally, he put it on a wagon to take to the graveyard and bury it."
-    m 3esd "Finalmente, lo subía a una carreta para llevarlo al cementerio y enterrarlo."
+    m 3esd "Por último, lo subía a una carreta para llevarlo al cementerio y enterrarlo."
 
 # game/script-stories.rpy:1898
 translate spanish mas_scary_story_prison_escape_9d7e3faa:
@@ -4683,7 +4683,7 @@ translate spanish mas_scary_story_prison_escape_5cef0000:
 translate spanish mas_scary_story_prison_escape_ded21bc1:
 
     # m 3euc "When the caretaker returned, he would nail the lid shut and take the coffin outside the prison and bury it."
-    m 3euc "Cuando el cuidador regresara, clavaría la tapa y llevaría el ataúd fuera de la prisión para enterrarlo."
+    m 3euc "Cuando el cuidador volviera, clavaría la tapa y llevaría el ataúd fuera de la prisión para enterrarlo."
 
 # game/script-stories.rpy:1902
 translate spanish mas_scary_story_prison_escape_f9da0876:
@@ -4701,7 +4701,7 @@ translate spanish mas_scary_story_prison_escape_d4cb2032:
 translate spanish mas_scary_story_prison_escape_a85fbf5f:
 
     # extend 4esa "but since he and the woman had become good friends over the years, he agreed to do it."
-    extend 4esa "pero como él y la mujer se habían hecho buenos amigos a lo largo de los años, aceptó hacerlo."
+    extend 4esa "pero como él y la mujer se habían hecho buenos amigos con los años, aceptó hacerlo."
 
 # game/script-stories.rpy:1905
 translate spanish mas_scary_story_prison_escape_3184efa1:
@@ -4767,7 +4767,7 @@ translate spanish mas_scary_story_prison_escape_95fbb824:
 translate spanish mas_scary_story_prison_escape_1fab1335:
 
     # m 4eksdlc "Finally she heard the dirt dropping onto the top of the wooden coffin, {w=0.1}{nw}"
-    m 4eksdlc "Finalmente oyó caer la tierra sobre la tapa del ataúd de madera, {w=0.1}{nw}"
+    m 4eksdlc "Por fin oyó caer la tierra sobre la tapa del ataúd de madera, {w=0.1}{nw}"
 
 # game/script-stories.rpy:1916
 translate spanish mas_scary_story_prison_escape_7153b381:
@@ -4939,7 +4939,7 @@ translate spanish strings:
 
     # game/script-stories.rpy:906
     old "The Crow and the Pitcher"
-    new "El Cuervo y la Jarra"
+    new "El cuervo y el cántaro"
 
     # game/script-stories.rpy:941
     old "Having A Best Friend"

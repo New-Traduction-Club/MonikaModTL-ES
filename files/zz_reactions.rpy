@@ -561,7 +561,7 @@ translate spanish mas_reaction_gift_coffee_26b7cf02:
 translate spanish mas_reaction_gift_coffee_e44bf370:
 
     # m 1eua "I'll let that brew for a few minutes."
-    m 1eua "Dejaré que se prepare unos minutos."
+    m 1eua "Lo dejo reposar unos minutos."
 
 # game/zz_reactions.rpy:1364
 translate spanish mas_reaction_hotchocolate_11c9281d:
@@ -777,7 +777,7 @@ translate spanish mas_reaction_quetzal_plush_90e5ea7a:
 translate spanish mas_reaction_quetzal_plush_06bb5710:
 
     # m 1eua "A quetzal would be my first choice for a pet..."
-    m 1eua "Un quetzal sería lo primero que elegiría como mascota..."
+    m 1eua "Si pudiera elegir mascota, lo primero sería un quetzal..."
 
 # game/zz_reactions.rpy:1490
 translate spanish mas_reaction_quetzal_plush_6e917744:
@@ -1161,7 +1161,7 @@ translate spanish mas_reaction_cupcake_fc677fa0:
 translate spanish mas_reaction_cupcake_8f7d5d3e:
 
     # m 3euc "Ahora que lo pienso, tenía intención de hacer unas magdalenas yo misma."
-    m 3euc "Ahora que lo pienso, tenía intención de hacer unas magdalenas yo misma."
+    m 3euc "Ahora que lo pienso, pensaba hacer unas magdalenas yo misma."
 
 # game/zz_reactions.rpy:1617
 translate spanish mas_reaction_cupcake_78bbdfd6:
@@ -1881,7 +1881,7 @@ translate spanish mas_reaction_gift_roses_021c15c5:
 translate spanish mas_reaction_gift_roses_af302dec:
 
     # m 1hub "Ehehe, there! Doesn't it look pretty on me?"
-    m 1hub "¡Je, je! ¡Listo! ¿A que me queda bonita?"
+    m 1hub "¡Je, je! ¡Ya está! ¿A que me queda bonita?"
 
 # game/zz_reactions.rpy:2367
 translate spanish mas_reaction_gift_roses_507d86ca:
@@ -2475,7 +2475,7 @@ translate spanish mas_reaction_gift_clothes_finale_jacket_brown_a87e4fab:
 translate spanish mas_reaction_gift_clothes_finale_jacket_brown_a8082965:
 
     # m 3eka "I do appreciate the thought, and I'll be glad to wear it in a few months."
-    m 3eka "Te agradezco el detalle y estaré encantada de ponérmela dentro de unos meses."
+    m 3eka "Te agradezco el detalle y me la pondré encantada dentro de unos meses."
 
 # game/zz_reactions.rpy:2698
 translate spanish mas_reaction_gift_clothes_finale_jacket_brown_ffd6edb4:
@@ -2547,7 +2547,7 @@ translate spanish mas_reaction_gift_clothes_orcaramelo_sweater_shoulderless_fa10
 translate spanish mas_reaction_gift_clothes_orcaramelo_sweater_shoulderless_fc39eaf4:
 
     # m 2dkbsu "It's so...{w=1}comfy. I feel as snug as a bug in a rug. Ehehe~"
-    m 2dkbsu "Es tan... {w=1}cómodo. Me siento muy a gusto. Je, je."
+    m 2dkbsu "Es tan... {w=1}cómodo. Estoy en la gloria. Je, je."
 
 # game/zz_reactions.rpy:2735
 translate spanish mas_reaction_gift_clothes_orcaramelo_sweater_shoulderless_54255a56:
@@ -2559,7 +2559,7 @@ translate spanish mas_reaction_gift_clothes_orcaramelo_sweater_shoulderless_5425
 translate spanish mas_reaction_gift_clothes_orcaramelo_sweater_shoulderless_bd861cb0:
 
     # m 3hubsb "Now whenever I wear it I'll think of your warmth. Ahaha~"
-    m 3hubsb "Ahora, cada vez que lo lleve puesto, me acordaré de ti. ¡Ja, ja, ja!"
+    m 3hubsb "Ahora, cada vez que lo lleve puesto, me acordaré de tu calorcito. ¡Ja, ja, ja!"
 
 # game/zz_reactions.rpy:2752
 translate spanish mas_reaction_gift_clothes_velius94_dress_whitenavyblue_73cacad3:
@@ -2823,7 +2823,7 @@ translate spanish strings:
 
     # game/zz_reactions.rpy:1128
     old "I really appreciate it!"
-    new "¡Te lo agradezco mucho!"
+    new "¡Te lo agradezco muchísimo!"
 
     # game/zz_reactions.rpy:1128
     old "[its] amazing!"

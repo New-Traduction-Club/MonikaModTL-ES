@@ -549,7 +549,7 @@ translate spanish monika_explain_nou_rules_eec6cbf9:
 translate spanish monika_explain_nou_rules_ad6f05b8:
 
     # m 1tsu "And by more, I mean 12 cards in a row."
-    m 1tsu "Y con más quiero decir 12 cartas de golpe."
+    m 1tsu "Y cuando digo más, digo 12 cartas de golpe."
 
 # game/zz_cardgames.rpy:4358
 translate spanish monika_explain_nou_rules_f4e809fc:
@@ -633,19 +633,19 @@ translate spanish mas_nou_game_start_d4ebca2b:
 translate spanish mas_nou_game_start_eaa2f6e6:
 
     # m 1hua "Want to finish our game?"
-    m 1hua "¿Quieres terminar nuestra partida?"
+    m 1hua "¿Terminamos la partida?"
 
 # game/zz_cardgames.rpy:4406
 translate spanish mas_nou_game_start_ebded532:
 
     # m 3eua "Let me grab that note with our score.{w=0.2}.{w=0.2}.{w=0.2}{nw}"
-    m 3eua "Voy a coger la nota con nuestra puntuación.{w=0.2}.{w=0.2}.{w=0.2}{nw}"
+    m 3eua "Voy a coger la nota de los puntos.{w=0.2}.{w=0.2}.{w=0.2}{nw}"
 
 # game/zz_cardgames.rpy:4409
 translate spanish mas_nou_game_start_a785a615:
 
     # m 1eub "Let me deal our cards~"
-    m 1eub "Voy a repartir nuestras cartas."
+    m 1eub "Voy a repartir las cartas."
 
 # game/zz_cardgames.rpy:4490
 translate spanish mas_nou_game_end_1136941e:
@@ -945,7 +945,7 @@ translate spanish mas_nou_reaction_player_wins_round_82f3eef5:
 translate spanish mas_nou_reaction_player_wins_round_4d99b9a7:
 
     # m 1hub "Another quick win for you!"
-    m 1hub "¡Otra victoria rápida para ti!"
+    m 1hub "¡Otra victoria rapidísima!"
 
 # game/zz_cardgames.rpy:4718
 translate spanish mas_nou_reaction_player_wins_round_a5404e5f:
@@ -1017,7 +1017,7 @@ translate spanish mas_nou_reaction_player_wins_round_bafc13cf:
 translate spanish mas_nou_reaction_player_wins_round_07eb62f5:
 
     # m 3hub "That was a quick [_round!t] for you!"
-    m 3hub "¡Ha sido una [_round!t] rápida para ti!"
+    m 3hub "¡Qué [_round!t] tan rápida te has marcado!"
 
 # game/zz_cardgames.rpy:4763
 translate spanish mas_nou_reaction_player_wins_round_a4d98e3c:
@@ -1281,7 +1281,7 @@ translate spanish mas_nou_reaction_monika_wins_round_063d7b23:
 translate spanish mas_nou_reaction_monika_wins_round_38868a44:
 
     # m 1hub "And another win for me!~"
-    m 1hub "¡Y otra victoria para mí!"
+    m 1hub "¡Y otra para mí!"
 
 # game/zz_cardgames.rpy:4887
 translate spanish mas_nou_reaction_monika_wins_round_7f442c66:
@@ -1329,7 +1329,7 @@ translate spanish mas_nou_reaction_monika_wins_round_151d3756:
 translate spanish mas_nou_reaction_monika_wins_round_257f2274:
 
     # m 1hua "Ehehe~ Another win for me~"
-    m 1hua "Je, je, je. Otra victoria para mí."
+    m 1hua "Je, je, je. Otra para mí."
 
 # game/zz_cardgames.rpy:4910
 translate spanish mas_nou_reaction_monika_wins_round_c76a3fba:
@@ -1779,7 +1779,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:156
     old "Go ahead and draw your cards, ehehe~"
-    new "Venga, roba tus cartas, je, je, je."
+    new "Venga, roba las cartas, je, je, je."
 
     # game/zz_cardgames.rpy:156
     old "Oops, looks like you have to draw more cards."
@@ -2027,7 +2027,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:274
     old "You should say 'NOU' before playing your second last card, [player]."
-    new "Tienes que decir '¡NOU!' antes de jugar tu penúltima carta, [player]."
+    new "Tienes que decir '¡NOU!' antes de jugar la penúltima carta, [player]."
 
     # game/zz_cardgames.rpy:274
     old "[player], you can be so silly sometimes~"
@@ -2043,7 +2043,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:284
     old "Thought I wouldn't notice huh?~ You should've said 'NOU'!"
-    new "¿Creías que no me daría cuenta, eh? ¡Deberías haber dicho '¡NOU!'!"
+    new "¿Creías que no me daría cuenta, eh? ¡Tendrías que haber dicho '¡NOU!'!"
 
     # game/zz_cardgames.rpy:284
     old "Sounds like a certain someone forgot to yell 'NOU'~"
@@ -2255,7 +2255,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:440
     old "You...{w=0.3}{i}could{/i} go a bit easier on your girlfriend, you know~"
-    new "Podrías... {w=0.3}ser un poco más buen[end_letter_gender] con tu novia, ¿sabes?"
+    new "Podrías... {w=0.3}tener un poco de piedad con tu novia, ¿sabes?"
 
     # game/zz_cardgames.rpy:440
     old "[player]!"
@@ -2355,7 +2355,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:515
     old "Oh, good, now I'm holding the whole deck in my hands."
-    new "Ah, genial, ahora tengo todo el mazo en las manos."
+    new "Ah, genial, ahora tengo el mazo entero en la mano."
 
     # game/zz_cardgames.rpy:515
     old "Thanks, love!"
@@ -2431,7 +2431,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:2022
     old ".. If you're brave enough~"
-    new " Si eres lo bastante valiente."
+    new "  Si te atreves."
 
     # game/zz_cardgames.rpy:2026
     old "You need to play a {{i}}{}{{/i}} or any {} card."

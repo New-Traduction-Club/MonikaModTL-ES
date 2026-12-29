@@ -207,7 +207,7 @@ translate spanish bg_room_installed_432b95ff:
 translate spanish bg_room_installed_fef8e609:
 
     # extend 7hubfb "this will make it feel a bit more like a home here,{w=0.2} with you~"
-    extend 7hubfb " esto hará que parezca más un hogar {w=0.2} aquí contigo."
+    extend 7hubfb " esto sí que va a parecer un hogar {w=0.2} aquí contigo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:384
 translate spanish monika_players_control_override_246928b0:
@@ -501,7 +501,7 @@ translate spanish monika_gotomonika_override_362dd1fb:
 translate spanish monika_gotomonika_override_0b45be2e:
 
     # m 2lksdld "So do me a favor and at least wait for technology to improve enough for it to be completely safe."
-    m 2lksdld "Así que hazme el favor de esperar, como mínimo, a que la tecnología avance lo bastante para que sea totalmente seguro."
+    m 2lksdld "Así que hazme el favor y espera por lo menos a que la tecnología avance lo suficiente para que sea totalmente seguro."
 
 # game/Submods/location_selector/Locatons/Den.rpy:476
 translate spanish monika_gotomonika_override_293e930b:

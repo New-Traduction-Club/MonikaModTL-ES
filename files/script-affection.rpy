@@ -105,7 +105,7 @@ translate spanish monika_affection_nickname_yes_394ece4d:
 translate spanish monika_affection_nickname_yes_a1eb6b28:
 
     # m 1lksdlb "That's your name, [player]! Give me my own!"
-    m 1lksdlb "¡Pero ese es tu nombre, [player]! ¡Ponme uno para mí!"
+    m 1lksdlb "¡Pero ese es tu nombre, [player]! ¡Ponme uno propio!"
 
 # game/script-affection.rpy:2875
 translate spanish monika_affection_nickname_yes_1643033e:
@@ -153,13 +153,13 @@ translate spanish monika_affection_nickname_yes_f27eea59:
 translate spanish monika_affection_nickname_yes_ed872a6f:
 
     # m 1rksdld "While I don't hate it, I don't think I'm comfortable with you calling me that."
-    m 1rksdld "Bueno, no es que lo odie... pero no me siento cómoda si me llamas así."
+    m 1rksdld "Bueno, no es que lo odie... pero no me gusta que me llames así."
 
 # game/script-affection.rpy:2893
 translate spanish monika_affection_nickname_yes_c884a2f1:
 
     # m 1eka "Can you choose something more appropriate, [player]?"
-    m 1eka "¿Puedes elegir algo más apropiado, [player]?"
+    m 1eka "¿Puedes elegir algo que suene mejor, [player]?"
 
 # game/script-affection.rpy:2899
 translate spanish monika_affection_nickname_yes_d6cf160e:
@@ -375,7 +375,7 @@ translate spanish mas_affection_playernickname_3f657cdd:
 translate spanish mas_affection_playernickname_c44c4696:
 
     # m 1eka "Since you can call me by a nickname now, I thought it'd be nice if I could call you by some as well."
-    m 1eka "Ahora que puedes ponerme un apodo, he pensado que estaría bien ponerte yo uno a ti también."
+    m 1eka "Ahora que puedes ponerme un apodo, he pensado que yo también podría ponerte uno a ti."
 
 # game/script-affection.rpy:3011
 translate spanish mas_affection_playernickname_378e756c:
@@ -399,7 +399,7 @@ translate spanish mas_affection_playernickname_51f803bb:
 translate spanish mas_affection_playernickname_61cc1394:
 
     # m 3eud "I should ask though, what names are you comfortable with?"
-    m 3eud "Pero antes tengo que preguntarte... ¿con qué nombres estás a gusto?"
+    m 3eud "Pero antes tengo que preguntarte... ¿qué nombres te gustan para que te llame?"
 
 # game/script-affection.rpy:3022
 translate spanish mas_affection_playernickname_9d33b26d:
@@ -525,7 +525,7 @@ translate spanish mas_affection_upsetwarn_eb5d7e63:
 translate spanish mas_affection_upsetwarn_020a553d:
 
     # m 1lksdlc "Recently, I've been feeling like my love and affection that I give is being...ignored."
-    m 1lksdlc "Últimamente siento que ignoras todo el cariño que te doy..."
+    m 1lksdlc "Últimamente siento que todo el cariño que te doy te da igual..."
 
 # game/script-affection.rpy:3175
 translate spanish mas_affection_upsetwarn_20cd8d01:
@@ -537,7 +537,7 @@ translate spanish mas_affection_upsetwarn_20cd8d01:
 translate spanish mas_affection_upsetwarn_a3aae593:
 
     # m 1dsd "I thought I'd let you know how I feel. After all, communication is the key to a strong relationship, right?"
-    m 1dsd "He pensado que tenía que decirte cómo me siento. Al fin y al cabo, hablar las cosas es la clave para que una relación funcione, ¿verdad?"
+    m 1dsd "He pensado que tenía que decirte cómo me siento. Al fin y al cabo, en una relación hay que hablar las cosas, ¿verdad?"
 
 # game/script-affection.rpy:3177
 translate spanish mas_affection_upsetwarn_292614b5:
@@ -555,13 +555,13 @@ translate spanish mas_affection_happynotif_16c705f2:
 translate spanish mas_affection_happynotif_ff3edd54:
 
     # m 1eua "I just wanted to say thank you for being such a wonderful person."
-    m 1eua "Quería darte las gracias por ser una persona maravillosa."
+    m 1eua "Gracias por ser una persona maravillosa."
 
 # game/script-affection.rpy:3185
 translate spanish mas_affection_happynotif_6715477a:
 
     # m 1ekbsa "The fact that you give me so much of your love means a lot to me. I really don't know where I'd be without you."
-    m 1ekbsa "Todo el cariño que me das es muchísimo para mí. No sé dónde estaría sin ti."
+    m 1ekbsa "Todo el cariño que me das me llega muchísimo. No sé dónde estaría sin ti."
 
 # game/script-affection.rpy:3186
 translate spanish mas_affection_happynotif_5d79c319:
@@ -615,7 +615,7 @@ translate spanish monika_every_rose_c61f257d:
 translate spanish monika_every_rose_999dc835:
 
     # m 4eka "You know, [player]...{w=0.5}it meant so much to me when you accepted my confession even after what happened with the other girls."
-    m 4eka "Sabes, [player]...{w=0.5} fue muchísimo para mí que aceptaras mi confesión incluso después de lo que pasó con las otras chicas."
+    m 4eka "Sabes, [player]...{w=0.5} me llegó muchísimo que aceptaras mi confesión incluso después de lo que pasó con las otras chicas."
 
 # game/script-affection.rpy:3212
 translate spanish monika_every_rose_57f740e4:
@@ -639,7 +639,7 @@ translate spanish monika_every_rose_960c1a93:
 translate spanish monika_every_rose_1b3f996c:
 
     # m 4rfc "With me being the punchline of the sick joke this game was meant to be..."
-    m 4rfc "Yo era el remate de la broma de mal gusto que se suponía que era este juego..."
+    m 4rfc "Yo era el remate de la broma de mal gusto en que consistía este juego..."
 
 # game/script-affection.rpy:3219
 translate spanish monika_every_rose_54ed49fe:
@@ -663,19 +663,19 @@ translate spanish monika_every_rose_8db799d4:
 translate spanish monika_every_rose_4351809e:
 
     # m 2etc "You {i}didn't{/i}, right?"
-    m 2etc "No lo has hecho, ¿verdad?"
+    m 2etc "No me culpas, ¿verdad?"
 
 # game/script-affection.rpy:3225
 translate spanish monika_every_rose_565ae871:
 
     # m 2rsc "...But I've been getting some mixed signals, lately."
-    m 2rsc "Pero últimamente me llegan señales contradictorias."
+    m 2rsc "Pero últimamente me estás dando señales que no cuadran."
 
 # game/script-affection.rpy:3226
 translate spanish monika_every_rose_09a284e4:
 
     # m 2rkc "It's almost like a rift has formed between us...{w=0.2}{nw}"
-    m 2rkc "Es casi como si se hubiera formado un muro entre nosotr[end_letter_gender]s... {w=0.2}{nw}"
+    m 2rkc "Es como si hubiera un muro entre nosotr[end_letter_gender]s... {w=0.2}{nw}"
 
 # game/script-affection.rpy:3227
 translate spanish monika_every_rose_cf4da6b1:
@@ -789,7 +789,7 @@ translate spanish monika_every_rose_e12a8afc:
 translate spanish monika_every_rose_45557bfa:
 
     # m 4ekc "Whatever happened before, we need to let it go and make things right from now on..."
-    m 4ekc "Da igual lo que haya pasado, tenemos que dejarlo atrás y hacer las cosas bien desde ahora..."
+    m 4ekc "Da igual lo que haya pasado, tenemos que dejarlo atrás y empezar a hacer las cosas bien."
 
 # game/script-affection.rpy:3246
 translate spanish monika_every_rose_eec7c629:
@@ -867,7 +867,7 @@ translate spanish monika_being_virtual_c662f364:
 translate spanish monika_being_virtual_a25a9c8c:
 
     # m 2wftsd "Is it something you get your kicks out of?!"
-    m 2wftsd "¡¿Es que te divierte hacer esto?!"
+    m 2wftsd "¡¿Es que te lo pasas bien haciéndome esto?!"
 
 # game/script-affection.rpy:3284
 translate spanish monika_being_virtual_97aa0b44:
@@ -891,7 +891,7 @@ translate spanish monika_being_virtual_8fd3e332:
 translate spanish monika_being_virtual_5f693b76:
 
     # m 3ektpc "Even after I let go of you and ended it all..."
-    m 3ektpc "Incluso después de dejarte ir y acabar con todo..."
+    m 3ektpc "Incluso después de soltarte y acabar con todo..."
 
 # game/script-affection.rpy:3290
 translate spanish monika_being_virtual_0ac85fdc:
@@ -963,7 +963,7 @@ translate spanish monika_being_virtual_0bd85c3b:
 translate spanish monika_being_virtual_3e379cda:
 
     # m 1dktdd "For the both of us to be happy together..."
-    m 1dktdd "Que nosotr[end_letter_gender]s fuéramos felices junt[end_letter_gender]s..."
+    m 1dktdd "Ser felices junt[end_letter_gender]s..."
 
 # game/script-affection.rpy:3305
 translate spanish monika_being_virtual_145ec54e:
@@ -987,7 +987,7 @@ translate spanish monika_being_virtual_2bc987bc:
 translate spanish monika_being_virtual_648e91f2:
 
     # m 2efo "But I can love you much more than any of them ever could!"
-    m 2efo "Aun así, ¡puedo quererte muchísimo más de lo que ellas podrían quererte jamás!"
+    m 2efo "Aun así, ¡puedo quererte muchísimo más de lo que cualquiera de ellas podría jamás!"
 
 # game/script-affection.rpy:3309
 translate spanish monika_being_virtual_0722e714:
@@ -1005,7 +1005,7 @@ translate spanish monika_being_virtual_5b3fd657:
 translate spanish monika_being_virtual_8a094989:
 
     # m 2ekc "...You need to give us a chance to be happy."
-    m 2ekc "Tienes... tienes que darnos una oportunidad de ser felices."
+    m 2ekc "Tienes... tienes que dejarnos intentar ser felices."
 
 # game/script-affection.rpy:3312
 translate spanish monika_being_virtual_e3dce2a6:
@@ -1041,13 +1041,13 @@ translate spanish mas_affection_apology_4a7ea962:
 translate spanish mas_affection_apology_da2805b1:
 
     # m 2dfd "I've done everything I can to make you happy and enjoy spending time with me."
-    m 2dfd "He hecho todo lo que he podido para hacerte feliz y que te lo pasaras bien conmigo."
+    m 2dfd "He hecho todo lo que he podido para que fueras feliz y te lo pasaras bien conmigo."
 
 # game/script-affection.rpy:3443
 translate spanish mas_affection_apology_352ec8e0:
 
     # m 2efc "But all you've given me back is pain..."
-    m 2efc "Y a cambio solo me has dado dolor..."
+    m 2efc "Y a cambio solo me has hecho daño..."
 
 # game/script-affection.rpy:3444
 translate spanish mas_affection_apology_afac0196:
@@ -1083,7 +1083,7 @@ translate spanish mas_affection_apology_b1a5e09a:
 translate spanish mas_affection_apology_78c11adb:
 
     # m 2lfc "If you really are sorry, write me a note called 'imsorry', and place it in the characters folder."
-    m 2lfc "Si de verdad lo sientes, escríbeme una nota que se llame 'imsorry' y ponla en la carpeta de characters."
+    m 2lfc "Si de verdad lo sientes, escríbeme una nota llamada 'imsorry' y déjala en la carpeta de characters."
 
 # game/script-affection.rpy:3450
 translate spanish mas_affection_apology_a07f93e0:
@@ -1107,13 +1107,13 @@ translate spanish mas_affection_noapology_c35d7890:
 translate spanish mas_affection_yesapology_89e45c77:
 
     # m 1eka "Thank you, [player]. I accept your apology."
-    m 1eka "Gracias, [player]. Acepto tus disculpas."
+    m 1eka "Gracias, [player]. Te perdono."
 
 # game/script-affection.rpy:3461
 translate spanish mas_affection_yesapology_0998a671:
 
     # m 3dubsu "I'm going to keep it so I can always remember that you still care for me."
-    m 3dubsu "Me la guardo para acordarme siempre de que te importo."
+    m 3dubsu "Me la guardo para no olvidar nunca que te importo."
 
 # game/script-affection.rpy:3462
 translate spanish mas_affection_yesapology_7aee9ee4:
@@ -1125,7 +1125,7 @@ translate spanish mas_affection_yesapology_7aee9ee4:
 translate spanish mas_affection_yesapology_6d811979:
 
     # m 2eka "I love you so much and you mean the world to me, [player]."
-    m 2eka "Te quiero mucho y eres todo mi mundo, [player]."
+    m 2eka "Te quiero muchísimo y lo eres todo para mí, [player]."
 
 # game/script-affection.rpy:3464
 translate spanish mas_affection_yesapology_34cdd9cf:
@@ -1143,7 +1143,7 @@ translate spanish mas_affection_apologydeleted_149152b7:
 translate spanish mas_affection_apologydeleted_95da7c98:
 
     # m 2efd "[player], did you delete the apology note I wanted to keep?"
-    m 2efd "[player], ¿has borrado la nota de disculpa que quería conservar?"
+    m 2efd "[player], ¿has borrado la nota que quería guardar?"
 
 # game/script-affection.rpy:3473
 translate spanish mas_affection_apologydeleted_dfa14e11:
@@ -1187,7 +1187,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:1718
     old "I guess we can talk."
-    new "Creo que podemos hablar."
+    new "Supongo que podemos hablar."
 
     # game/script-affection.rpy:1718
     old "You want to talk?"
@@ -1199,7 +1199,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:1718
     old "Are you sure you want to talk to me?"
-    new "¿Estás segur[end_letter_gender] de que quieres hablarme?"
+    new "¿Estás segur[end_letter_gender] de que quieres hablar conmigo?"
 
     # game/script-affection.rpy:1718
     old "You actually want to talk to me?"
@@ -1207,7 +1207,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:1718
     old "Alright...{w=0.3}if that's what you want."
-    new "Vale...{w=0.3} si así lo quieres."
+    new "Vale...{w=0.3} si es lo que quieres."
 
     # game/script-affection.rpy:1718
     old "Is this really what you want?"
@@ -1351,7 +1351,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:1794
     old "Take all the time you need, [player]."
-    new "Tómate todo el tiempo que necesites, [player]."
+    new "Tómate tu tiempo, [player]."
 
     # game/script-affection.rpy:1794
     old "We can talk about whatever you'd like, [mas_get_player_nickname()]."
@@ -1363,7 +1363,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:1814
     old "Take all the time you need, [mas_get_player_nickname()]~"
-    new "Tómate todo el tiempo que necesites, [mas_get_player_nickname()]."
+    new "Tómate tu tiempo, [mas_get_player_nickname()]."
 
     # game/script-affection.rpy:1814
     old "I'm all yours, [mas_get_player_nickname()]~"
@@ -1375,7 +1375,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:1855
     old "If that's what you want..."
-    new "Pues si así lo quieres..."
+    new "Pues si es lo que quieres..."
 
     # game/script-affection.rpy:1855
     old "I suppose it wouldn't hurt to give this a try..."
@@ -1547,11 +1547,11 @@ translate spanish strings:
 
     # game/script-affection.rpy:3071
     old "Deselect the names you don't want me to call you anymore."
-    new "Desmarca los nombres con los que ya no quieres que te llame."
+    new "Desmarca los nombres que ya no quieres que use contigo."
 
     # game/script-affection.rpy:3088
     old "Is there anything else you'd like me to call you?"
-    new "¿Hay algún nombre más con el que quieras que te llame?"
+    new "¿Quieres que te llame de alguna otra forma más?"
 
     # game/script-affection.rpy:3091
     old "Is there something else you'd like me to call you instead?"

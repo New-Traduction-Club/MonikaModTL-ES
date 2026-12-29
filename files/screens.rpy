@@ -21,7 +21,7 @@ translate spanish mas_bad_name_input_first_time_bad_name_dc7ccdf0:
 translate spanish mas_bad_name_input_first_time_bad_name_0da5efd7:
 
     # "But if you call yourself names like that...{w=0.5}{nw}"
-    "Pero si te pones ese tipo de nombres...{w=0.5}{nw}"
+    "Pero si te pones nombres así...{w=0.5}{nw}"
 
 # game/screens.rpy:820
 translate spanish mas_bad_name_input_first_time_bad_name_c840f554:
@@ -39,19 +39,19 @@ translate spanish mas_bad_name_input_first_time_bad_name_b02a73c8:
 translate spanish mas_bad_name_input_first_time_bad_name_013f379f:
 
     # "Why don't you choose something more appropriate."
-    "¿Por qué no eliges algo más apropiado?"
+    "¿Por qué no eliges algo que suene mejor?"
 
 # game/screens.rpy:831
 translate spanish mas_bad_name_input_first_time_bad_name_9191013e:
 
     # "I don't think she would be comfortable calling you that..."
-    "No creo que se sienta cómoda llamándote así..."
+    "No creo que le guste llamarte así..."
 
 # game/screens.rpy:832
 translate spanish mas_bad_name_input_first_time_bad_name_d5fc092f:
 
     # "Why don't you choose something more appropriate instead."
-    "¿Por qué no eliges algo más apropiado?"
+    "¿Por qué no eliges algo que suene mejor?"
 
 translate spanish strings:
 
@@ -61,15 +61,15 @@ translate spanish strings:
 
     # game/screens.rpy:25
     old "Enabling this will let Monika use your system's notifications and check if MAS is your active window "
-    new "Si activas esto, Monika podrá usar las notificaciones de tu sistema y comprobar si MAS es tu ventana activa."
+    new "Si activas esto, Monika podrá usar las notificaciones del sistema y comprobar si MAS es la ventana activa."
 
     # game/screens.rpy:28
     old "If enabled, a custom notification sound will play for Monika's notifications "
-    new "Si lo activas, las notificaciones de Monika sonarán con un sonido personalizado."
+    new "Si lo activas, sonará un sonido personalizado con las notificaciones de Monika."
 
     # game/screens.rpy:31
     old "Enables notifications for the selected group."
-    new "Activa las notificaciones para el grupo seleccionado."
+    new "Activa las notificaciones del grupo seleccionado."
 
     # game/screens.rpy:51
     old "Please don't close the game on me!"
@@ -81,7 +81,7 @@ translate spanish strings:
 
     # game/screens.rpy:53
     old "Leaving without saying goodbye, [player]?"
-    new "¿Acaso te vas sin despedirte, [player]?"
+    new "¿Te vas sin despedirte, [player]?"
 
     # game/screens.rpy:64
     old "You could at least pretend that you care."
@@ -453,7 +453,7 @@ translate spanish strings:
 
     # game/screens.rpy:2386
     old "Timeout occured while checking for updates. Try again later."
-    new "Se ha agotado el tiempo buscando actualizaciones. Inténtalo más tarde."
+    new "La búsqueda de actualizaciones ha tardado demasiado. Inténtalo más tarde."
 
     # game/screens.rpy:2394
     old "Install"
@@ -485,7 +485,7 @@ translate spanish strings:
 
     # game/screens.rpy:2439
     old "Downloading the updates. (Progress bar may not advance during download)"
-    new "Descargando actualizaciones. (La barra de progreso puede no avanzar durante la descarga)"
+    new "Descargando actualizaciones. (Puede que la barra de progreso no avance durante la descarga)"
 
     # game/screens.rpy:2441
     old "Unpacking the updates."
@@ -501,7 +501,7 @@ translate spanish strings:
 
     # game/screens.rpy:2449
     old "The updates were cancelled."
-    new "Se canceló la actualización."
+    new "Actualización cancelada."
 
     # game/screens.rpy:2467
     old "Restart"
