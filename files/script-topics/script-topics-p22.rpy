@@ -1215,7 +1215,7 @@ translate spanish monika_architecture_13db91d3:
 translate spanish monika_architecture_af7ddc1e:
 
     # m 1tkc "Overly-practical buildings can look flat and uninspired, while overly-artistic buildings can serve no purpose other than looking amazing while being completely out of place."
-    m 1tkc "Los edificios demasiado prácticos pueden parecer planos y faltos de inspiración, mientras que los demasiado artísticos pueden no tener más propósito que verse increíbles estando totalmente fuera de lugar."
+    m 1tkc "Los edificios demasiado prácticos pueden verse planos y sin inspiración, y los demasiado artísticos solo sirven para verse increíbles fuera de lugar."
 
 # game/script-topics.rpy:16807
 translate spanish monika_architecture_2c7c40d8:

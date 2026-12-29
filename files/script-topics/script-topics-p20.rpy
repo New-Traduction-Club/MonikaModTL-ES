@@ -1155,7 +1155,7 @@ translate spanish monika_we_9c57b0df:
 translate spanish monika_we_0138a60e:
 
     # m 3eua "The story takes place in a distant future, within an isolated, transparent glass city named simply the One State, {w=0.2}ruled by a dictator figure named the Benefactor."
-    m 3eua "La historia se desarrolla en un futuro lejano, en una ciudad aislada de cristal transparente llamada simplemente el Estado Único, {w=0.2} gobernada por una figura dictatorial llamada el Bienhechor."
+    m 3eua "La historia va de un futuro lejano, en una ciudad de cristal aislada llamada el Estado Único, {w=0.2}gobernada por un dictador, el Bienhechor."
 
 # game/script-topics.rpy:15455
 translate spanish monika_we_5b6aaab5:

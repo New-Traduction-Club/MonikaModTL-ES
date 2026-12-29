@@ -78,13 +78,13 @@ translate spanish greeting_gooday_00f93205:
 translate spanish greeting_gooday_fe639186:
 
     # m "Are you having a good day today?{nw}"
-    m "¿Qué tal te va el día hoy?{nw}"
+    m "¿Estás teniendo un buen día hoy?{nw}"
 
 # game/script-greetings.rpy:382
 translate spanish greeting_gooday_6ea9f9d8:
 
     # m "Are you having a good day today?{fast}" nointeract
-    m "¿Qué tal te va el día hoy?{fast}" nointeract
+    m "¿Estás teniendo un buen día hoy?{fast}" nointeract
 
 # game/script-greetings.rpy:384
 translate spanish greeting_gooday_5534a5db:

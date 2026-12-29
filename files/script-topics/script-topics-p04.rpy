@@ -1874,7 +1874,7 @@ translate spanish monika_favbook_9bb6736c:
 translate spanish monika_favbook_201594ee:
 
     # m 3sub "Oh! Murakami's {i}Hard-Boiled Wonderland and the End of the World{/i}. It's about a man who frees himself from his societal restraints by voluntarily imprisoning himself to be with the one he loves."
-    m 3sub "¡Ah! {i}El fin del mundo y un despiadado país de las maravillas{/i}, de Murakami. Trata sobre un hombre que se libera de sus ataduras sociales encarcelándose voluntariamente para estar con la persona que ama."
+    m 3sub "¡Ah! {i}El fin del mundo y un despiadado país de las maravillas{/i}, de Murakami: un hombre se libera de la sociedad encarcelándose para estar con quien ama."
 
 # game/script-topics.rpy:3866
 translate spanish monika_favbook_0204249a:

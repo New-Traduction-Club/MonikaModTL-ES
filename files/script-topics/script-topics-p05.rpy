@@ -123,7 +123,7 @@ translate spanish monika_love_7080550a_1:
 translate spanish monika_love_cf99af0c:
 
     # m 1hubfb "Looooooooove you too, [player]!"
-    m 1hubfb "¡Te quierooooo yo también, [player]!"
+    m 1hubfb "¡Te quierooooo también, [player]!"
 
 # game/script-topics.rpy:4039
 translate spanish monika_love_34b1f16c:

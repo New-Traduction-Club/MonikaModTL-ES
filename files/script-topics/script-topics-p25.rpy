@@ -1545,13 +1545,13 @@ translate spanish monika_esports_a1c1251f:
 translate spanish monika_esports_aaf5606a:
 
     # m 2tsd "Not so long ago, people looked down on playing video games like it was a waste of time, {w=0.1}{nw}"
-    m 2tsd "No hace mucho tiempo, la gente menospreciaba el hecho de jugar a videojuegos y lo consideraba una pérdida de tiempo, {w=0.1}{nw}"
+    m 2tsd "No hace mucho, jugar a videojuegos se menospreciaba como una pérdida de tiempo, {w=0.1}{nw}"
 
 # game/script-topics.rpy:19056
 translate spanish monika_esports_841b4491:
 
     # extend 7hub "but now some of these players are making millions of dollars playing some of their favorite games!"
-    extend 7hub "¡pero ahora algunos de estos jugadores ganan millones de dólares jugando a algunos de sus juegos favoritos!"
+    extend 7hub "¡pero ahora algunos jugadores ganan millones de dólares con sus juegos favoritos!"
 
 # game/script-topics.rpy:19057
 translate spanish monika_esports_0c582e90:
