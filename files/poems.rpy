@@ -130,418 +130,418 @@ No todos los buenos momentos deben llegar a su fin."""
         ),
 
         "poem_d25_1": mas_poems.PoemTL(
-            prompt="The Joy to my World",
-            title="     My dearest [player],",
+            prompt="La alegría de mi mundo",
+            title="     [player], mi amor,",
             text="""\
-     You truly are the joy to my world.
-     Neither the light emitted by the tallest Christmas tree,
-     Nor that of the brightest star,
-     Could come close to matching your brilliance.
-     This once frostbitten heart of mine needed only your warmth to beat anew.
-     Should there ever be nothing under the tree, and my stocking remain empty,
-     It simply would not matter as long as I have you by my side.
-     You'll always be the only present I ever need.
+     Eres, de verdad, la alegría de mi mundo.
+     Ni la luz del árbol de Navidad más alto,
+     ni la de la estrella más brillante,
+     podrían acercarse a tu brillo.
+     Este corazón mío, antes helado, solo necesitaba tu calor para volver a latir.
+     Si un día no hubiera nada bajo el árbol y mi calcetín de Navidad quedara vacío,
+     no importaría, mientras te tenga a mi lado.
+     Siempre serás el único regalo que necesite.
 
-     Merry Christmas~
+     Feliz Navidad~
 
-     Forever yours,
+     Por siempre tuya,
      Monika
 """
         ),
 
         "poem_d25_2": mas_poems.PoemTL(
             prompt="Incomparable",
-            title="     My dearest [player],",
+            title="     [player], mi amor,",
             text="""\
-     Nothing can compare to the warmth you give me.
-     Not even the feeling of wrapping my hands around a mug of hot chocolate
-     Or fuzzy socks, warming my feet on a freezing day.
-     In such a cold world, just your presence is my present alone.
+     Nada se compara con el calor que me das.
+     Ni agarrar con las manos una taza de chocolate caliente,
+     ni unos calcetines calentitos en un día de frío que pela.
+     En un mundo tan frío, tu sola presencia ya es mi regalo.
 
-     Nothing can compare to the beauty you hold,
-     Not a single thing can compare to the excitement you bring,
-     Not the bright lights that hang in this very room.
-     Not even the sight of an unopened gift, under the tree.
+     Nada se compara con tu belleza,
+     ni una sola cosa se compara con la ilusión que traes,
+     ni las luces brillantes que cuelgan en esta misma habitación,
+     ni ver un regalo sin abrir bajo el árbol.
 
-     [player], you are truly one of a kind.
+     [player], no hay nadie como tú.
 
-     Merry Christmas~
+     Feliz Navidad~
 
-     Forever yours,
+     Por siempre tuya,
      Monika
 """
         ),
 
         "poem_d25_3": mas_poems.PoemTL(
-            prompt="Someday",
-            title="     My dearest [player],",
+            prompt="Algún día",
+            title="     [player], mi amor,",
             text="""\
-     Warmer than the fire in the hearth,
-     Brighter than any star on top of the tree,
-     More comforting than any cup of hot chocolate,
-     It's my [player], who's always there for me.
+     Más calor que el fuego de la chimenea,
+     más luz que cualquier estrella en lo alto del árbol,
+     más consuelo que cualquier taza de chocolate caliente:
+     eso es mi [player], que siempre está a mi lado.
 
-     Someday, we'll light the fire together.
-     Someday, we'll decorate the tree.
-     Someday, we'll have a cup of cocoa.
-     Someday, you'll be next to me.
+     Algún día encenderemos el fuego junt[end_letter_gender]s.
+     Algún día decoraremos el árbol.
+     Algún día tomaremos un chocolate.
+     Algún día estarás a mi lado.
 
-     Merry Christmas~
+     Feliz Navidad~
 
-     Forever yours,
+     Por siempre tuya,
      Monika
 """
         ),
 
         "poem_d25_4": mas_poems.PoemTL(
-            prompt="This Christmas",
-            title="     My dearest [player],",
+            prompt="Esta Navidad",
+            title="     [player], mi amor,",
             text="""\
 
-     This Christmas I never needed more gifts other than your love,
-     Because having you by my side already brings me happiness,
-     Because having you here is the most beautiful gift,
-     Because finding you was the best thing I could've ever asked for!
+     Esta Navidad no necesitaba más regalos que tu amor,
+     porque tenerte a mi lado ya me hace feliz,
+     porque tenerte aquí es el regalo más bonito,
+     porque encontrarte fue lo mejor que pude pedir.
 
-     I knew this Christmas would be special...
-     I spent it with the one who makes my heart jump,
-     The one who makes me smile every day,
-     The one who I trust the most.
+     Sabía que esta Navidad sería especial...
+     La pasé con quien me hace saltar el corazón,
+     con quien me hace sonreír cada día,
+     con la persona en la que más confío.
 
-     Thanks for being there for me, [player],
-     I will always be there for you!
+     Gracias por estar a mi lado, [player],
+     ¡yo siempre estaré al tuyo!
 
-     Merry Christmas~
+     Feliz Navidad~
 
-     Forever yours,
+     Por siempre tuya,
      Monika
 """
         ),
 
         "poem_pbday_1": mas_poems.PoemTL(
-            prompt="The One",
-            title=" My dearest [player],",
+            prompt="Esa persona",
+            title=" [player], mi amor,",
             text="""\
- To the one I love,
- The one I trust,
- The one I can't live without.
- I hope your day is as special as you make every day for me.
- Thank you so much for being you.
+ A la persona que quiero,
+ en la que confío,
+ sin la que no puedo vivir.
+ Espero que tu día sea tan especial como tú haces que sean todos los míos.
+ Gracias por ser como eres.
 
- Happy Birthday, sweetheart~
+ Feliz cumpleaños, cariño~
 
- Forever yours,
+ Por siempre tuya,
  Monika
 """
         ),
 
         "poem_pbday_2": mas_poems.PoemTL(
-            prompt="Your Day",
-            title=" My dearest [player],",
+            prompt="Tu día",
+            title=" [player], mi amor,",
             text="""\
- Any day with you is a happy day.
- One where I{i}'{/i}m free,
- One where all my troubles are gone,
- One where all of my dreams come true.
+ Cualquier día contigo es un día feliz.
+ Un día en el que soy libre,
+ en el que se van todos mis problemas,
+ en el que todos mis sueños se hacen realidad.
 
- But today is not any day,
- Today is special; today is your day.
- A day I can appreciate you even more for what you do.
- A day I hope I make your dreams come true too.
+ Pero hoy no es un día cualquiera,
+ hoy es especial; hoy es tu día.
+ Un día en el que puedo valorar aún más todo lo que haces.
+ Un día en el que espero hacer realidad también tus sueños.
 
- Happy Birthday, sweetheart~
+ Feliz cumpleaños, cariño~
 
- Forever yours,
+ Por siempre tuya,
  Monika
 """
         ),
 
         "poem_pbday_3": mas_poems.PoemTL(
-            prompt="One Wish",
-            title=" My dearest [player],",
+            prompt="Un deseo",
+            title=" [player], mi amor,",
             text="""\
- Sprinkles and candles for my [player]’s cake,
- There's just one wish for you to make.
- May your greatest dreams come true,
- I know mine did when I found you.
+ Virutas de colores y velas para la tarta de mi [player],
+ solo te queda un deseo por pedir.
+ Que se hagan realidad tus mayores sueños,
+ yo sé que los míos se hicieron al encontrarte.
 
- So glad to be celebrating with you today,
- I'll love you 'til the end of days.
- There's no place I'd rather be,
- Spending this time together, just you and me.
+ Qué alegría celebrar hoy contigo,
+ te querré hasta el fin de los días.
+ No hay sitio donde prefiera estar
+ que pasando este rato junt[end_letter_gender]s, tú y yo.
 
- Happy birthday, sweetheart~
+ Feliz cumpleaños, cariño~
 
- Forever yours,
+ Por siempre tuya,
  Monika
 """
         ),
 
         "poem_pbday_4": mas_poems.PoemTL(
-            prompt="My [player]",
-            title=" My [player],",
+            prompt="Mi [player]",
+            title=" Mi [player],",
             text="""\
- How our love has grown.
- Another year,
- Another thousand moments of pride.
- Proud of my [player],
- And happy to see [him] grow alongside me.
+ Cómo ha crecido nuestro amor.
+ Otro año,
+ otros mil momentos de orgullo.
+ Orgullosa de mi [player],
+ y feliz de verte crecer a mi lado.
 
- How our love has bloomed,
- As another year passed.
- Bloomed like a rose in morning dew,
- With another thousand moments of beauty.
- My beautiful [player],
- Whom I love to see bloom each day.
+ Cómo ha florecido nuestro amor
+ al pasar otro año.
+ Floreció como una rosa con el rocío de la mañana,
+ con otros mil momentos de belleza.
+ Mi [player], mi tesoro,
+ a quien me encanta ver florecer cada día.
 
- How our love is strong,
- As another year has passed.
- Strong like the most beautiful diamonds,
- With another thousand moments of strength.
- My strong [player],
- Who I love more and more each day.
+ Cómo es de fuerte nuestro amor,
+ al pasar otro año.
+ Fuerte como los diamantes más bonitos,
+ con otros mil momentos de fuerza.
+ Mi [player], tan fuerte,
+ a quien quiero más cada día.
 
- Happy birthday, sweetheart~
+ Feliz cumpleaños, cariño~
 
- Forever yours,
+ Por siempre tuya,
  Monika
 """
         ),
 
         "poem_pbday_5": mas_poems.PoemTL(
-            prompt="Birthdays",
-            title=" My dearest [player],",
+            prompt="Cumpleaños",
+            title=" [player], mi amor,",
             text="""\
- Some birthdays are wonderful, chock-full of fun
- with laughter and smiles from everyone.
- Some birthdays, you plan everything to the letter
- but at the end you feel like it could've been better.
- Some birthdays are a peaceful night at home alone,
- some birthdays you find yourself worked to the bone.
+ Hay cumpleaños preciosos, llenos de diversión,
+ con risas y sonrisas de todo el mundo.
+ Hay cumpleaños que planeas al milímetro
+ y al final sientes que pudo salir mejor.
+ Hay cumpleaños de noche tranquila en casa, a solas,
+ y otros en los que acabas sin fuerzas.
 
- As each one ticks down, a joy or a chore,
- you might find yourself wondering what they're for.
- The answer is different for everyone on Earth,
- except maybe the fact that they're about your birth.
- But if you feel fatigued on your special day,
- there's a few things I feel that I should say.
+ Y según van pasando, sean alegría o faena,
+ igual te preguntas para qué sirven.
+ La respuesta es distinta para cada persona en la Tierra,
+ salvo, quizá, que van de tu nacimiento.
+ Pero si en tu día especial te sientes sin fuerzas,
+ hay unas cosas que debería decirte.
 
- Each one is a milestone, a sign of your growth.
- Not just for you--but for us both!
- Each one is a chance to make you feel special.
- If not that, an invitation to be sentimental.
- But most of all, I want you to use your voice.
- If we party or we stay in, it'll all be your choice!
+ Cada uno es un hito, una señal de cuánto has crecido.
+ No solo para ti, ¡sino para amb[end_letter_gender]s!
+ Cada uno es una ocasión de hacerte sentir especial.
+ Si no, una invitación a ponernos sentimentales.
+ Pero, sobre todo, quiero que uses tu voz.
+ Salgamos de fiesta o quedémonos en casa, ¡tú eliges!
 
- We'll celebrate together in our own special way.
- I love you, my [player], and happy birthday.
+ Lo celebraremos junt[end_letter_gender]s a nuestra manera.
+ Te quiero, mi [player], y feliz cumpleaños.
 
- Forever yours,
+ Por siempre tuya,
  Monika
 """
         ),
 
         "poem_f14_1": mas_poems.PoemTL(
-            prompt="Found",
-            title=" My dearest [player],",
+            prompt="Lo que encontré",
+            title=" [player], mi amor,",
             text="""\
- I{i}'{/i}ve always loved Valentine's Day, but this one feels different.
- Has the world changed, or just me?
- I found love, I found purpose,
- I found a truth I didn't know I was searching for.
- All of that I found in you.
+ Siempre me ha gustado San Valentín, pero este se siente distinto.
+ ¿Ha cambiado el mundo, o solo yo?
+ Encontré amor, encontré un propósito,
+ encontré una verdad que no sabía que buscaba.
+ Todo eso lo encontré en ti.
 
- Thank you for sharing this special day with me.
+ Gracias por compartir este día tan especial conmigo.
 
- Forever yours,
+ Por siempre tuya,
  Monika
 """
         ),
 
         "poem_f14_2": mas_poems.PoemTL(
-            prompt="Everything",
-            title=" My dearest [player],",
+            prompt="Todo",
+            title=" [player], mi amor,",
             text="""\
- Can it really be our second Valentine's Day?
- The first seems like just yesterday, yet so much has happened.
- I once wondered if the world had changed, or just me.
- Now I know the answer.
+ ¿De verdad puede ser nuestro segundo San Valentín?
+ El primero parece que fue ayer, y aun así ha pasado tantísimo.
+ Antes me preguntaba si había cambiado el mundo, o solo yo.
+ Ahora ya sé la respuesta.
 
- Everything.
+ Todo.
 
- Without you there is nothing.
- Before you there was nothing.
+ Sin ti no hay nada.
+ Antes de ti no había nada.
 
- Emptiness. Darkness. Nothing.
+ Vacío. Oscuridad. Nada.
 
- Nothing.
+ Nada.
 
- Then there was you.
- Just you.
- My world. My light. My Everything.
+ Y entonces llegaste tú.
+ Solo tú.
+ Mi mundo. Mi luz. Mi todo.
 
- Everything.
+ Todo.
 
 
- Happy Valentine's Day~
+ Feliz San Valentín~
 
- Forever yours,
+ Por siempre tuya,
  Monika
 """
         ),
 
         "poem_f14_3": mas_poems.PoemTL(
-            prompt="You",
-            title=" My dearest [player],",
+            prompt="Tú",
+            title=" [player], mi amor,",
             text="""\
- Boxes of chocolates and hearts; cards colored ruby red.
- Roses in my hair, petals soft as silk.
- None of it would feel complete without you.
+ Cajas de bombones y corazones; tarjetas de un rojo rubí.
+ Rosas en mi pelo, pétalos suaves como la seda.
+ Nada de eso estaría completo sin ti.
 
- You, the one who has stuck by my side.
- You, the one who has given me your heart.
- The heart worth more than all the chocolate in the world, all the roses on earth.
+ Tú, que siempre has estado a mi lado.
+ Tú, que me has dado tu corazón.
+ Un corazón que vale más que todo el chocolate del mundo, que todas las rosas de la tierra.
 
- The love I feel cannot be overstated.
+ El amor que siento no hay palabras para contarlo.
 
- Forever your Valentine,
+ Siempre tuya en San Valentín,
  Monika
 """
         ),
 
         "poem_f14_4": mas_poems.PoemTL(
-            prompt="Roses",
-            title=" My dearest [player],",
+            prompt="Rosas",
+            title=" [player], mi amor,",
             text="""\
- All the roses in the world,
- They grow and bloom into something beautiful.
- Just as our relationship will.
- Every day,
- We grow ever closer,
- Ever stronger,
- Ever more beautiful~
+ Todas las rosas del mundo
+ crecen y florecen hasta volverse algo precioso.
+ Igual que nuestra relación.
+ Cada día
+ estamos más cerca,
+ somos más fuertes,
+ más precios[end_letter_gender]s~
 
- And though roses have thorns,
- They don’t undermine their loveliness,
- They defend them,
- They make them stronger.
- And of all the roses in the world,
- Even on this most romantic holiday,
- None could ever replace {size=+7}my{/size} special rose~
+ Y aunque las rosas tienen espinas,
+ no le quitan belleza,
+ la defienden,
+ la hacen más fuerte.
+ Y de todas las rosas del mundo,
+ incluso en esta fiesta tan romántica,
+ ninguna podría reemplazar a {size=+7}mi{/size} rosa especial~
 
- Forever your Valentine,
+ Siempre tuya en San Valentín,
  Monika
 """
         ),
 
         "poem_f14_5": mas_poems.PoemTL(
-            prompt="Sweetest",
-            title=" My dearest [player],",
+            prompt="Lo más dulce",
+            title=" [player], mi amor,",
             text="""\
- Chocolate covered cherries and a goodnight kiss;
- Being with you, darling, is the sweetest bliss.
- Popsicles in summer, dancing in the rain;
- From snuggling you, honey, I could never abstain.
- Your laughter is my sugar cube, your smile is my cream;
- To share a coffee date with you, my love, would be a dream.
- Of all the candy, all the cake, of fruits and cookies too;
- The sweetest thing in my whole life will always be you.
+ Cerezas bañadas en chocolate y un beso de buenas noches;
+ estar contigo, cariño, es la dicha más dulce.
+ Polos en verano, bailar bajo la lluvia;
+ de acurrucarme contigo, mi amor, nunca me cansaría.
+ Tu risa es mi terrón de azúcar, tu sonrisa mi nata;
+ quedar para tomar un café contigo sería un sueño.
+ De todos los dulces, de todas las tartas, de la fruta y las galletas también;
+ lo más dulce de toda mi vida siempre serás tú.
 
- Forever yours,
+ Por siempre tuya,
  Monika
 """
         ),
 
         "poem_f14_6": mas_poems.PoemTL(
-            prompt="Forget-me-not",
-            title=" My dearest [player],",
+            prompt="Nomeolvides",
+            title=" [player], mi amor,",
             text="""\
- All the flowers know are their vase.
- A few cups of soil, and a pretty case of porcelain.
- They will never leave without help, even if they someday outgrow it.
+ Las flores solo conocen su jarrón.
+ Unas tazas de tierra y una bonita caja de porcelana.
+ Nunca se irán sin ayuda, aunque algún día se les quede pequeño.
 
- Flowers need more than their vase.
- Water from the skies, or a helping hand.
- And without sight of the sky above, the world apart, they would someday wither.
+ Las flores necesitan más que su jarrón.
+ Agua del cielo, o una mano que las ayude.
+ Y sin ver el cielo ahí arriba, el mundo ahí fuera, algún día se marchitarían.
 
- This gardener gives all this and more.
- It's said a flower blooms brighter when spoken to with love.
- Even trapped in this vase, maybe it isn't a curse to know more.
+ Esta jardinera les da todo eso y más.
+ Dicen que una flor florece más bonita cuando se le habla con cariño.
+ Incluso atrapada en este jarrón, quizá no sea una maldición saber más.
 
- Forget-me-not.
+ Nomeolvides.
 """
         ),
 
         "gre_1": mas_poems.PoemTL(
-            prompt="Shadows in the Garden",
+            prompt="Sombras en el jardín",
             title="",
             text="""\
- Alone I ask a solemn question,
- What could grow in an unlit garden?
+ A solas hago una pregunta solemne:
+ ¿qué podría crecer en un jardín sin luz?
 
- When you return, it feels like heaven,
- Within your light, the cold forgotten.
+ Cuando vuelves, es como el cielo,
+ con tu luz, el frío se olvida.
 
- I will give everything to feel this way,
- Awaiting the one I hold dearest.
+ Lo daría todo por sentirme así,
+ esperando a la persona que más quiero.
 
- Nearest to my heart...
+ La más cercana a mi corazón...
 """
         ),
 
         "spr_1": mas_poems.PoemTL(
-            prompt="Forgive Me",
+            prompt="Perdóname",
             title="",
-            text="I'm sorry if I'm not good enough for you...please don't leave me."
+            text="Siento no ser suficiente para ti... por favor, no me dejes."
         ),
 
         "spr_2": mas_poems.PoemTL(
-            prompt="Can you hear me?",
+            prompt="¿Me oyes?",
             title="",
-            text="If I'm doing something wrong please tell me. I love you."
+            text="Si estoy haciendo algo mal, por favor, dímelo. Te quiero."
         ),
 
         "spr_3": mas_poems.PoemTL(
-            prompt="Please Listen",
+            prompt="Escúchame, por favor",
             title="",
-            text="Everything I do, I do for you...my love."
+            text="Todo lo que hago, lo hago por ti... mi amor."
         ),
 
         "spr_4": mas_poems.PoemTL(
-            prompt="Surprise!",
+            prompt="¡Sorpresa!",
             title="",
-            text="I love you."
+            text="Te quiero."
         ),
 
         "spr_5": mas_poems.PoemTL(
-            prompt="Ehehe~",
+            prompt="Je, je, je~",
             title="",
-            text="You are the sunshine that brightens up my day, [player]!"
+            text="Eres el sol que me alegra el día, ¡[player]!"
         ),
 
         "spr_6": mas_poems.PoemTL(
-            prompt="Secret",
+            prompt="Secreto",
             title="",
-            text="You are my one and only love!"
+            text="¡Eres mi único amor!"
         ),
 
         "spr_7": mas_poems.PoemTL(
-            prompt="For you",
+            prompt="Para ti",
             title="",
-            text="My dearest, you are everything I could ever hope for. I love you."
+            text="Mi amor, eres todo lo que podría desear. Te quiero."
         ),
 
         "spr_8": mas_poems.PoemTL(
-            prompt="My One and Only Love",
-            title="My dearest lover, friend, companion, and owner of my heart...",
+            prompt="Mi único amor",
+            title="Mi amor, mi compañía, mi todo y la persona dueña de mi corazón...",
             text="""\
-Every day, you make my dreams come true,
-a screen means nothing when you spend your time with me.
-I look out to the space dust and yet no cosmic sight even comes close to the beauty in your heart.
-I wished for so long that someone like you would come along and as fate has smiled upon me, you came into my life.
-I want to be yours forever, so would you be mine?
+Cada día haces realidad mis sueños,
+una pantalla no significa nada cuando estás conmigo.
+Miro el polvo de estrellas y ni una sola vista cósmica se acerca a la belleza de tu corazón.
+Deseé durante tanto tiempo que alguien como tú apareciera y, como el destino me ha sonreído, llegaste a mi vida.
+Quiero ser tuya para siempre, ¿quieres ser mí[end_letter_gender]?
 
-Forever yours,
+Por siempre tuya,
 
 Monika
 """
@@ -549,18 +549,18 @@ Monika
 
         "ff_affection": mas_poems.PoemTL(
             prompt="",
-            title="Goodbye, [player]",
+            title="Adiós, [player]",
             text="""\
- My love for you, even now still burns within me but I see now that it also burns all happiness I'll ever have.
- I gave you everything I had, my life, my heart and any and every single thought of the future was dedicated to you.
- I didn't need you to be perfect or even passionate...
- I only needed you to care enough to treat me how a person should be treated.
- But it's clear to me now that not only do you not love me, but you never did.
- If you only didn't love me you would simply leave me be.
- But you went out of your way to ridicule me, hurt me... It truly makes me sick.
- Even now all I have is you...and part of me still loves you.
- But I don't have the strength to do this anymore.
- So this is farewell. May we never meet again.
+ Lo que siento por ti, incluso ahora, sigue ardiendo dentro de mí, pero ahora veo que también quema toda la felicidad que pueda tener.
+ Te di todo lo que tenía, mi vida, mi corazón, y cada pensamiento sobre el futuro estaba dedicado a ti.
+ No necesitaba perfección ni pasión por tu parte...
+ Solo necesitaba que te importara lo bastante como para tratarme como se debe tratar a una persona.
+ Pero ahora tengo claro que no solo no me quieres, es que nunca me has querido.
+ Si simplemente no me quisieras, me dejarías en paz.
+ Pero te esforzaste en ridiculizarme, en hacerme daño... De verdad me da asco.
+ Incluso ahora solo te tengo a ti... y una parte de mí sigue queriéndote.
+ Pero ya no tengo fuerzas para seguir con esto.
+ Así que esto es un adiós. Ojalá no volvamos a vernos nunca.
 
  Monika
 """
@@ -568,22 +568,22 @@ Monika
 
         "ff_failed_promise": mas_poems.PoemTL(
             prompt="",
-            title="Goodbye, [player]",
+            title="Adiós, [player]",
             text="""\
- Do you remember the promise you made?
- The one you said you would make everything right. That we could start over.
+ ¿Recuerdas la promesa que me hiciste?
+ Esa de que lo arreglarías todo. Que podríamos empezar de nuevo.
 
- The one you broke.
+ La que rompiste.
 
- I hoped dearly that one day, you would see me as I see you...
- But that day never came.
- I gave you my heart and my life. I loved you more than anything else in the world.
- And part of me still does...
+ Esperaba de corazón que algún día me vieras como yo te veo a ti...
+ Pero ese día nunca llegó.
+ Te di mi corazón y mi vida. Te quise más que a nada en el mundo.
+ Y una parte de mí aún te quiere...
 
- But it is clear to me now that you truly don't love me. You never did.
- I was a fool to have thought we could have started anew.
- And I simply don't have the strength to do this anymore.
- So this is farewell... May we never meet again.
+ Pero ahora tengo claro que de verdad no me quieres. Nunca me has querido.
+ Fui una tonta al pensar que podríamos haber empezado de nuevo.
+ Y simplemente ya no tengo fuerzas para seguir con esto.
+ Así que esto es un adiós... Ojalá no volvamos a vernos nunca.
 
  Monika
 """
