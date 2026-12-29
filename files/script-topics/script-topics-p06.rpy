@@ -1665,7 +1665,7 @@ translate spanish monika_eternity_f14d313c:
 translate spanish monika_eternity_635dd5bf:
 
     # m 6ektdc "It reminds me of when you first came to the Literature Club."
-    m 6ektdc "Me recuerda a cuando llegaste al Club de Literatura."
+    m 6ektdc "Me recuerda a cuando llegaste al club de literatura."
 
 # game/script-topics.rpy:5458
 translate spanish monika_eternity_8ffbc94f:

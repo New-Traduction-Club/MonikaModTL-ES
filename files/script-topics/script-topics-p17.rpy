@@ -1581,7 +1581,7 @@ translate spanish monika_player_appearance_5159d9a8:
 translate spanish monika_player_appearance_5c91e5fe:
 
     # m 3esc "The tallest girl in the Literature Club was Yuri--and just barely, at that. She was only a few [height_desc] taller than me, I don't consider that much of a height advantage at all!"
-    m 3esc "La más alta del Club de Literatura era Yuri, y por muy poco. Solo me sacaba unos [height_desc], ¡eso no es ninguna gran ventaja!"
+    m 3esc "La más alta del club de literatura era Yuri, y por muy poco. Solo me sacaba unos [height_desc], ¡eso no es ninguna gran ventaja!"
 
 # game/script-topics.rpy:13044
 translate spanish monika_player_appearance_f60b9bd7:

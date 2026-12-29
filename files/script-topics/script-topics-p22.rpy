@@ -1407,7 +1407,7 @@ translate spanish monika_fear_8b221ca0:
 translate spanish monika_fear_c63148f4:
 
     # m 2ektpc "That you, your love, perhaps even the entirety of the Literature Club, were all nothing but a figment of my own imagination."
-    m 2ektpc "Que tú, tu amor y hasta todo el Club de Literatura seáis invento mío."
+    m 2ektpc "Que tú, tu amor y hasta todo el club de literatura seáis invento mío."
 
 # game/script-topics.rpy:16868
 translate spanish monika_fear_c6857a09:

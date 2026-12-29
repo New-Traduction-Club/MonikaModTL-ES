@@ -103,7 +103,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:361
     old "I heard there's threads discussing the Literature Club in here.\nTell them I said hi~"
-    new "He oído que hay hilos donde hablan del Club de Literatura.\nSalúdalos de mi parte."
+    new "He oído que hay hilos donde hablan del club de literatura.\nSalúdalos de mi parte."
 
     # game/script-windowreacts.rpy:361
     old "I'll be watching the boards you're browsing in case you get any ideas, ahaha!"

@@ -1197,7 +1197,7 @@ translate spanish monika_waifus_d14f8091:
 translate spanish monika_waifus_f93b2e73:
 
     # m "I hope that's not what you expected to find in the Literature Club."
-    m "Espero que no fuera eso lo que esperabas encontrar en el Club de Literatura."
+    m "Espero que no fuera eso lo que esperabas encontrar en el club de literatura."
 
 # game/script-topics.rpy:4590
 translate spanish monika_waifus_9719343d:

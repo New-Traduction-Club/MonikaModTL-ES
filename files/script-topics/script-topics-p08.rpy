@@ -1761,7 +1761,7 @@ translate spanish monika_pluralistic_ignorance_bef7ef50:
 translate spanish monika_pluralistic_ignorance_1244184f:
 
     # m 3ekc "But I felt like I had to like it because I'm the president of the Literature Club."
-    m 3ekc "Pero sentía que, siendo la presidenta del Club de Literatura, tenía que gustarme sí o sí."
+    m 3ekc "Pero sentía que, siendo la presidenta del club de literatura, tenía que gustarme sí o sí."
 
 # game/script-topics.rpy:6794
 translate spanish monika_pluralistic_ignorance_3c4f2a16:

@@ -687,7 +687,7 @@ translate spanish monika_why_do_you_read_722f9cd6:
 translate spanish monika_why_do_you_read_6a803f93:
 
     # m 1eud "I eventually came up with the idea to start the Literature Club, and with Sayori's help we got it off the ground."
-    m 1eud "Al final se me ocurrió la idea de fundar el Club de Literatura, y con la ayuda de Sayori lo pusimos en marcha."
+    m 1eud "Al final se me ocurrió la idea de fundar el club de literatura, y con la ayuda de Sayori lo pusimos en marcha."
 
 # game/script-topics.rpy:17292
 translate spanish monika_why_do_you_read_e1ab0efa:
@@ -1557,7 +1557,7 @@ translate spanish monika_introverts_extroverts_dfe41c07:
 translate spanish monika_literature_value_57e82820:
 
     # m 3esd "You know [player], back in the Literature Club days I often heard people dismiss literature as outdated and useless."
-    m 3esd "En el Club de Literatura oía mucho eso de que la literatura es anticuada e inútil, [player]."
+    m 3esd "En el club de literatura oía mucho eso de que la literatura es anticuada e inútil, [player]."
 
 # game/script-topics.rpy:17611
 translate spanish monika_literature_value_77fece8d:

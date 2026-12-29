@@ -1695,7 +1695,7 @@ translate spanish monika_grad_speech_caf58725:
 translate spanish monika_grad_speech_3be5c0f6:
 
     # m 4eub "Starting the Literature Club,{w=0.7} however,{w=0.7} was one of the best things I ever did.{w=0.6}{nw}"
-    m 4eub "Pero{w=0.7} fundar el Club de Literatura{w=0.7} fue una de las mejores cosas que he hecho en mi vida.{w=0.6}{nw}"
+    m 4eub "Pero{w=0.7} fundar el club de literatura{w=0.7} fue una de las mejores cosas que he hecho en mi vida.{w=0.6}{nw}"
 
 # game/script-topics.rpy:12279
 translate spanish monika_grad_speech_e2353b54:

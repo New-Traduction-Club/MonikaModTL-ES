@@ -759,7 +759,7 @@ translate spanish monika_brainstorming_09ef6ba9:
 translate spanish monika_brainstorming_ffe20508:
 
     # m 3esa "Brainstorming is usually practiced in groups or teams...{w=0.2}we even tried it in the Literature Club when deciding what to do for the festival."
-    m 3esa "La lluvia de ideas se suele hacer en grupos o equipos... {w=0.2}hasta la probamos en el Club de Literatura cuando estábamos decidiendo qué hacer para el festival."
+    m 3esa "La lluvia de ideas se suele hacer en grupos o equipos... {w=0.2}hasta la probamos en el club de literatura cuando estábamos decidiendo qué hacer para el festival."
 
 # game/script-topics.rpy:18002
 translate spanish monika_brainstorming_ee1537d0:
