@@ -2187,7 +2187,7 @@ translate spanish mas_remove_choc_17273ef2:
 translate spanish mas_remove_choc_8f54a9a6:
 
     # m 1rksdla "If I leave them here much longer there won't be any left to enjoy later!"
-    m 1rksdla "¡Si los dejo aquí mucho más tiempo no quedará ninguno para disfrutar más tarde!"
+    m 1rksdla "¡Si los dejo aquí mucho más tiempo, no quedará ninguno para disfrutar más tarde!"
 
 # game/zz_reactions.rpy:2540
 translate spanish mas_remove_choc_303f46fc:

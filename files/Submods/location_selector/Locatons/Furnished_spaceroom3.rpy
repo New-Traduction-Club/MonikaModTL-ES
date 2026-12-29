@@ -369,7 +369,7 @@ translate spanish monika_gotomonika_override_d98ba6e1_3:
 translate spanish monika_gotomonika_override_1e5f4d08_3:
 
     # m 3eka "I'd much rather be there than have you come here."
-    m 3eka "Preferiría mil veces estar allí en vez de que tú vengas."
+    m 3eka "Preferiría mil veces estar allí en vez de que tú vinieras."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom3.rpy:456
 translate spanish monika_gotomonika_override_8082484f_3:
