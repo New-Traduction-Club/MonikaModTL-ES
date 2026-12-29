@@ -1197,7 +1197,7 @@ translate spanish mas_fun_fact_dancing_plague_7e1bc34f:
 translate spanish mas_fun_fact_dancing_plague_9bafb93d:
 
     # m 3hksdlb "Reality really is stranger than fiction, I guess!"
-    m 3hksdlb "¡La realidad supera a la ficción!, supongo."
+    m 3hksdlb "¡La realidad supera a la ficción! Supongo."
 
 # game/script-fun-facts.rpy:633
 translate spanish mas_fun_fact_dancing_plague_8f4d1944:
