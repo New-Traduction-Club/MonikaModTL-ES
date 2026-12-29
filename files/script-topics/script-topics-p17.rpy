@@ -1665,7 +1665,7 @@ translate spanish monika_player_appearance_20388628:
 translate spanish monika_player_appearance_03e3f7dd:
 
     # m 2rksdld "And then there was all that trouble with her father. It can't have been easy, being so defenseless, and being small on top of it all."
-    m 2rksdld "Y luego estaban todos esos problemas con su padre. No debió ser nada fácil, ser tan indefensa, y además ser tan pequeña."
+    m 2rksdld "Y luego estaban todos esos problemas con su padre. No debió de ser nada fácil, ser tan indefensa, y además ser tan pequeña."
 
 # game/script-topics.rpy:13068
 translate spanish monika_player_appearance_b92f2bf6:

@@ -177,7 +177,7 @@ translate spanish monika_ptod_tip002_db321b1a:
 translate spanish monika_ptod_tip002_4e3d9295:
 
     # m "Booleans are special types that represent {b}True{/b} or {b}False{/b} values."
-    m "Los booleanos son tipos especiales que representan valores {b}True{/b} (Verdadero) o {b}False{/b} (Falso)."
+    m "Los booleanos son tipos especiales que representan valores {b}True{/b} (verdadero) o {b}False{/b} (falso)."
 
 # game/script-python.rpy:252
 translate spanish monika_ptod_tip002_204094a4:
@@ -849,7 +849,7 @@ translate spanish monika_ptod_tip006_1b71b2b4:
 translate spanish monika_ptod_tip006_ee70e813:
 
     # m 1eksdla "That's okay.{w=0.2} Even though I mentioned symbols and values here, programmers usually just refer to this as creating, assigning, or setting variables."
-    m 1eksdla "No pasa nada.{w=0.2} Aunque he mencionado símbolos y valores aquí, los programadores suelen referirse a esto simplemente como crear, asignar o establecer variables."
+    m 1eksdla "No pasa nada.{w=0.2} Aunque he mencionado símbolos y valores aquí, los programadores suelen llamarlo simplemente crear, asignar o establecer variables."
 
 # game/script-python.rpy:664
 translate spanish monika_ptod_tip006_6b0cc034:
@@ -957,7 +957,7 @@ translate spanish monika_ptod_tip008_1ce945e2:
 translate spanish monika_ptod_tip008_b6c4d4b6:
 
     # m "If I type in just '10', however..."
-    m "Si escribo solo '10', sin embargo..."
+    m "Si, en cambio, escribo solo '10'..."
 
 # game/script-python.rpy:758
 translate spanish monika_ptod_tip008_1f25e2ec:

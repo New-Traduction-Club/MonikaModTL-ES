@@ -921,7 +921,7 @@ translate spanish monika_heroism_7c4d869d:
 translate spanish monika_heroism_07c63f53:
 
     # m 3eua "If someone really inspires you to improve yourself, they're your hero."
-    m 3eua "Si alguien te inspira de verdad a mejorarte a ti mism[end_letter_gender], es tu héroe."
+    m 3eua "Si alguien te inspira de verdad a superarte, es tu héroe."
 
 # game/script-topics.rpy:4503
 translate spanish monika_heroism_1318f77e:

@@ -1401,7 +1401,7 @@ translate spanish mas_song_hero_53605fc3:
 translate spanish mas_song_hero_c05b613f:
 
     # m 3eua "So please remember to always believe in yourself, and if you ever find you're doubting yourself, just come to me..."
-    m 3eua "Así que no dejes de creer en ti, y si alguna vez dudas de ti mism[end_letter_gender], ven conmigo..."
+    m 3eua "Así que no dejes de creer en ti, y si alguna vez dudas de ti mism[end_letter_gender], ven a verme..."
 
 # game/script-songs.rpy:1034
 translate spanish mas_song_hero_a3efc3ae:
@@ -2763,7 +2763,7 @@ translate spanish mas_song_ageage_again_65a69de7:
 translate spanish mas_song_ageage_again_5d448446:
 
     # m 1rksdld "There are a lot of other Vocaloid songs that {i}sound{/i} upbeat, but their lyrics are sad and sometimes disturbing..."
-    m 1rksdld "Hay muchas otras canciones de Vocaloid que aparentan ser alegres, pero sus letras son tristes y a veces perturbadoras..."
+    m 1rksdld "Hay muchas otras canciones de Vocaloid que suenan alegres, pero sus letras son tristes y a veces perturbadoras..."
 
 # game/script-songs.rpy:1538
 translate spanish mas_song_ageage_again_7ea3d5bc:
@@ -2781,7 +2781,7 @@ translate spanish mas_song_ageage_again_57a763ad:
 translate spanish mas_song_ageage_again_1d80e74e:
 
     # m 1eub "Even though we didn't meet at a party, the feel of this song really reminds me of us."
-    m 1eub "Aunque no nos conociéramos en una fiesta, el sentimiento que transmite esta canción me recuerda mucho a nosotr[end_letter_gender]s."
+    m 1eub "Aunque no nos conocimos en una fiesta, el sentimiento que transmite esta canción me recuerda mucho a nosotr[end_letter_gender]s."
 
 # game/script-songs.rpy:1541
 translate spanish mas_song_ageage_again_915e552e:
@@ -3705,13 +3705,13 @@ translate spanish mas_song_save_the_last_dance_for_me_26e3226a:
 translate spanish mas_song_save_the_last_dance_for_me_d8ce6699:
 
     # m 1eua "There's actually a story behind this song, do you have time to hear it now?{nw}"
-    m 1eua "En realidad hay una historia detrás de esta canción, ¿tienes tiempo para escucharla ahora?{nw}"
+    m 1eua "En realidad hay una historia detrás de esta canción. ¿Tienes tiempo para escucharla ahora?{nw}"
 
 # game/script-songs.rpy:1926
 translate spanish mas_song_save_the_last_dance_for_me_9332cf6b:
 
     # m "There's actually a story behind this song, do you have time to hear it now?{fast}" nointeract
-    m "En realidad hay una historia detrás de esta canción, ¿tienes tiempo para escucharla ahora?{fast}" nointeract
+    m "En realidad hay una historia detrás de esta canción. ¿Tienes tiempo para escucharla ahora?{fast}" nointeract
 
 # game/script-songs.rpy:1932
 translate spanish mas_song_save_the_last_dance_for_me_05fef4ff:
@@ -3801,7 +3801,7 @@ translate spanish mas_song_save_the_last_dance_for_me_analysis_9042192f:
 translate spanish mas_song_save_the_last_dance_for_me_analysis_b2c53bc9:
 
     # m 1rkd "A few years later, the strong feelings of that night reignited as he found a wedding invitation they had not sent out."
-    m 1rkd "Unos años más tarde, los fuertes sentimientos de aquella noche resurgieron al encontrar una invitación de boda que no habían llegado a enviar."
+    m 1rkd "Unos años más tarde, los fuertes sentimientos de aquella noche resurgieron cuando encontró una invitación de boda que no habían llegado a enviar."
 
 # game/script-songs.rpy:1975
 translate spanish mas_song_save_the_last_dance_for_me_analysis_682287a2:

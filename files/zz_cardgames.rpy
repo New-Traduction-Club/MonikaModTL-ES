@@ -2243,7 +2243,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:440
     old "I.{w=0.1}.{w=0.1}.{w=0.1}will let it slide...{w=0.3}but just this time!"
-    new "Lo.{w=0.1}.{w=0.1}.{w=0.1}dejaré pasar...{w=0.3}¡pero solo por esta vez!"
+    new "Lo.{w=0.1}.{w=0.1}.{w=0.1} dejaré pasar...{w=0.3} ¡pero solo por esta vez!"
 
     # game/zz_cardgames.rpy:440
     old "You're pretty lucky!"

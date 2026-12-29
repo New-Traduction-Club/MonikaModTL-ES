@@ -333,7 +333,7 @@ translate spanish monika_pleasure_e8c44fe3:
 translate spanish monika_pleasure_d9213570:
 
     # m 1euc "Is it that good of a feeling?"
-    m 1euc "¿De verdad se siente tan bien?"
+    m 1euc "¿De verdad sienta tan bien?"
 
 # game/script-topics.rpy:6270
 translate spanish monika_pleasure_367e8422:

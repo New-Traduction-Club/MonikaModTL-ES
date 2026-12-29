@@ -1395,7 +1395,7 @@ translate spanish monika_motivation_d71ec225:
 translate spanish monika_motivation_be621862:
 
     # m 1duu "I know it can be hard, but just doing one tiny thing can help so much on days like those...even if they've been happening for what seems like forever."
-    m 1duu "Sé que puede ser duro, pero hacer una sola cosa pequeña puede ayudar mucho en días así... aunque parezca que llevan pasando una eternidad."
+    m 1duu "Sé que puede ser duro, pero hacer una sola cosa pequeña puede ayudar mucho en días así... aunque parezca que llevan así una eternidad."
 
 # game/script-topics.rpy:5993
 translate spanish monika_motivation_5ea1cc8b:

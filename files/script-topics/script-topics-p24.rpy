@@ -393,7 +393,7 @@ translate spanish monika_stargazing_adfb3308:
 translate spanish monika_stargazing_ccefc2c6:
 
     # m 6sub "...maybe we could even bring a telescope and look at planets!"
-    m 6sub "¡A lo mejor hasta podríamos llevar un telescopio y mirar los planetas!"
+    m 6sub "¡a lo mejor hasta podríamos llevar un telescopio y mirar los planetas!"
 
 # game/script-topics.rpy:17870
 translate spanish monika_stargazing_58f44e2a:
@@ -873,7 +873,7 @@ translate spanish monika_gmos_b16fa9a6:
 translate spanish monika_gmos_c107b8e4:
 
     # m 4wud "This is huge. {w=0.2}Imagine crops that can produce double their normal yield, tolerate climate change, and fend off drug-resistant superbugs. {w=0.2}So many problems could be solved!"
-    m 4wud "Esto es importantísimo. {w=0.2}Imagínate cultivos capaces de rendir el doble de lo normal, tolerar el cambio climático y combatir superbacterias inmunes a los medicamentos. {w=0.2}¡Podrían resolverse muchísimos problemas!"
+    m 4wud "Esto es importantísimo. {w=0.2}Imagínate cultivos capaces de rendir el doble de lo normal, tolerar el cambio climático y combatir superbacterias resistentes a los medicamentos. {w=0.2}¡Podrían resolverse muchísimos problemas!"
 
 # game/script-topics.rpy:18039
 translate spanish monika_gmos_6cce6ecd:

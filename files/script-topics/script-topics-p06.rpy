@@ -321,7 +321,7 @@ translate spanish monika_ribbon_10bea50e:
 translate spanish monika_ribbon_cb99ae81:
 
     # m 3hua "I just wear it because I'm pretty sure nobody else will wear a big, poofy ribbon."
-    m 3hua "Solo lo llevo porque estoy bastante segura de que nadie más se pondría un lazo tan grande y pomposo."
+    m 3hua "Solo lo llevo porque estoy bastante segura de que nadie más se pondría un lazo tan grande y voluminoso."
 
 # game/script-topics.rpy:5000
 translate spanish monika_ribbon_a0666552:
@@ -813,13 +813,13 @@ translate spanish monika_playersface_7cc7d9ed:
 translate spanish monika_playersface_f3657ac6:
 
     # m 5eka "As nice as that would be, I'm really happy you shared your appearance with me."
-    m 5eka "Por muy bonito que fuera eso, estoy muy contenta de que hayas compartido tu apariencia conmigo."
+    m 5eka "Por muy bonito que fuera eso, estoy muy contenta de que me hayas contado qué aspecto tienes."
 
 # game/script-topics.rpy:5178
 translate spanish monika_playersface_90a2d714:
 
     # m 5rsc "I know that some people like to keep their appearance to themselves..."
-    m 5rsc "Sé que a algunas personas les gusta mantener su apariencia en privado..."
+    m 5rsc "Sé que a algunas personas les gusta no contar qué aspecto tienen..."
 
 # game/script-topics.rpy:5179
 translate spanish monika_playersface_8e7047c3:

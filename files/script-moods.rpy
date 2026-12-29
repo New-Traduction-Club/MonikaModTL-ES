@@ -1881,7 +1881,7 @@ translate spanish mas_mood_upset_5884ee6e:
 translate spanish mas_mood_upset_b635a03d:
 
     # m 2eksdld "Whether you're upset with a task, a person, or things simply aren't going as planned, {w=0.1}{nw}"
-    m 2eksdld "Tanto si estás disgustad[end_letter_gender] por una tarea, con una persona, o simplemente porque las cosas no han salido como planeabas... {w=0.1}{nw}"
+    m 2eksdld "Tanto si estás disgustad[end_letter_gender] por una tarea, con una persona o simplemente porque las cosas no han salido como planeabas... {w=0.1}{nw}"
 
 # game/script-moods.rpy:780
 translate spanish mas_mood_upset_909c8b5c:

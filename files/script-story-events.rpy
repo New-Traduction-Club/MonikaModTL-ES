@@ -3637,7 +3637,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:77
     old "Could you call me by different pronouns?"
-    new "¿Podrías tratarme con pronombres diferentes?"
+    new "¿Podrías referirte a mí con otros pronombres?"
 
     # game/script-story-events.rpy:96
     old "I was just too shy."

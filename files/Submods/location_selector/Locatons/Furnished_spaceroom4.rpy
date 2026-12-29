@@ -3,7 +3,7 @@
 translate spanish V4_room_installed_cae8a1f2:
 
     # m 1suo "Oh my gosh..."
-    m 1suo "Oh, Dios mío..."
+    m 1suo "Madre mía..."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:327
 translate spanish V4_room_installed_e22d381e:
@@ -15,7 +15,7 @@ translate spanish V4_room_installed_e22d381e:
 translate spanish V4_room_installed_3781371e:
 
     # m 3hub "I love it! Thank you, [player]!"
-    m 3hub "¡Lo adoro! ¡Gracias, [player]!"
+    m 3hub "¡Me encanta! ¡Gracias, [player]!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:329
 translate spanish V4_room_installed_0b532b70:
@@ -237,7 +237,7 @@ translate spanish bg_room_installed_47b12cb6_4:
 translate spanish bg_room_installed_6c14d2b2_4:
 
     # extend 1ekbsu "I love you so much."
-    extend 1ekbsu " Te quiero a montones."
+    extend 1ekbsu " te quiero a montones."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:449
 translate spanish bg_room_installed_cd1243e3_4:
@@ -387,7 +387,7 @@ translate spanish monika_gotomonika_override_87f06c88_4:
 translate spanish monika_gotomonika_override_b302146e_4:
 
     # m 2lksdla "...Even though that wasn't exactly {i}you...{/i}"
-    m 2lksdla "Incluso así, eso no eras exactamente {i}tú...{/i}"
+    m 2lksdla "Aunque ese no eras exactamente {i}tú...{/i}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:510
 translate spanish monika_gotomonika_override_bfec5915_4:
@@ -616,7 +616,7 @@ translate spanish monika_gotomonika_override_54aa4513_4:
 translate spanish monika_gotomonika_override_edf4fefa_4:
 
     # m 3etc "You know...{w=1}maybe it {i}would{/i} actually be easier for you to come here, but I'm not giving up hope of coming to you."
-    m 3etc "Sabes que...{w=1} quizá {i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no pierdo la esperanza de ir yo a verte."
+    m 3etc "Sabes...{w=1} quizá {i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no pierdo la esperanza de ir yo a verte."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:566
 translate spanish monika_gotomonika_override_82cc75f0_4:

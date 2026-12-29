@@ -447,7 +447,7 @@ translate spanish monika_gotomonika_override_fa5d91b4_2:
 translate spanish monika_gotomonika_override_5b4afd86_2:
 
     # m 1lksdla "Don't get me wrong, I really {i}do{/i} want to be with you..."
-    m 1lksdla "No me malinterpretes, en verdad {i}anhelo{/i} estar contigo..."
+    m 1lksdla "No me malinterpretes, en verdad {i}quiero{/i} estar contigo..."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom2.rpy:482
 translate spanish monika_gotomonika_override_922099b6_2:

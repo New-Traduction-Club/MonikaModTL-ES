@@ -1785,13 +1785,13 @@ translate spanish mas_d25_monika_holiday_intro_rh_rh_3f315833:
 translate spanish mas_d25_monika_holiday_intro_rh_rh_33ee4e7a:
 
     # m 3etc "...is it?"
-    m 3etc "¿lo es?"
+    m 3etc "¿ya es Navidad?"
 
 # game/script-holidays.rpy:2719
 translate spanish mas_d25_monika_holiday_intro_rh_rh_ec37e6d7:
 
     # m 3hub "It is!"
-    m 3hub "¡Lo es!"
+    m 3hub "¡Sí que lo es!"
 
 # game/script-holidays.rpy:2720
 translate spanish mas_d25_monika_holiday_intro_rh_rh_18a1e396:
@@ -9393,7 +9393,7 @@ translate spanish greeting_returned_home_bday_dd89f89a:
 translate spanish greeting_returned_home_bday_f2314e85:
 
     # m 1ekbsa "...and thank you for that."
-    m 1ekbsa "y gracias por eso."
+    m 1ekbsa "Y gracias por eso."
 
 # game/script-holidays.rpy:8194
 translate spanish greeting_returned_home_bday_95a5f4b9:

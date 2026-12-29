@@ -153,7 +153,7 @@ translate spanish monika_soft_rains_c91813c9:
 translate spanish monika_soft_rains_8fdf23c7:
 
     # extend 1dksdld "I wouldn't even know."
-    extend 1dksdld "Ni siquiera me enteraría."
+    extend 1dksdld "ni siquiera me enteraría."
 
 # game/script-topics.rpy:16450
 translate spanish monika_soft_rains_0ff33dfe:

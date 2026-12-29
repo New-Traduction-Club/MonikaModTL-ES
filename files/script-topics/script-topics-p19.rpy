@@ -1743,7 +1743,7 @@ translate spanish monika_robotbody_d6eb34eb:
 translate spanish monika_robotbody_e47f8e69:
 
     # m 1eua "Of course, I would never do anything to hurt you or anyone else."
-    m 1eua "Por supuesto, nunca haría nada para hacerte daño a ti o a nadie más."
+    m 1eua "Por supuesto, nunca haría nada para hacerte daño a ti ni a nadie más."
 
 # game/script-topics.rpy:15001
 translate spanish monika_robotbody_3b71548c:

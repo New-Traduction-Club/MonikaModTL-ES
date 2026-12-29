@@ -380,7 +380,7 @@ translate spanish monika_consumables_check_d789c0e9:
 translate spanish monika_consumables_check_bf389125:
 
     # m 1rksdla "I've been running out of [items_running_out_of]."
-    m 1rksdla "Me he estado quedando sin [mas_consumables.es_low_cons_list(low_cons)]."
+    m 1rksdla "Me estoy quedando sin [mas_consumables.es_low_cons_list(low_cons)]."
 
 # game/zz_consumables.rpy:1854
 translate spanish monika_consumables_check_f9bef97b:

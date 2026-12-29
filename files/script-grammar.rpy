@@ -831,7 +831,7 @@ translate spanish monika_gtod_tip009_6f9b19a4:
 translate spanish monika_gtod_tip009_0af44593:
 
     # m 3eub "For plural words, this is simple; just add the apostrophe at the end:{w=0.5} '{b}monkeys’{/b}.'"
-    m 3eub "Para palabras en plural, es simple; solo añade el apóstrofo al final:{w=0.5} '{b}monkeys'{/b}'.."
+    m 3eub "Para palabras en plural, es simple; solo añade el apóstrofo al final:{w=0.5} '{b}monkeys'{/b}'."
 
 # game/script-grammar.rpy:405
 translate spanish monika_gtod_tip009_37dc1efb:

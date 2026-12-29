@@ -1774,7 +1774,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:12727
     old "A pickup truck."
-    new "Una camioneta."
+    new "Una pickup."
 
     # game/script-topics.rpy:12727
     old "A sports car."

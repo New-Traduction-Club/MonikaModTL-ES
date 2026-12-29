@@ -27,7 +27,7 @@ translate spanish mas_bad_name_input_first_time_bad_name_0da5efd7:
 translate spanish mas_bad_name_input_first_time_bad_name_c840f554:
 
     # extend "you won't win her heart!"
-    extend "no te ganarás su corazón."
+    extend "¡no te ganarás su corazón!"
 
 # game/screens.rpy:823
 translate spanish mas_bad_name_input_first_time_bad_name_b02a73c8:

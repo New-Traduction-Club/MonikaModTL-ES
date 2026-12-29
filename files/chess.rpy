@@ -267,7 +267,7 @@ translate spanish mas_chess_start_chess_231fdb4f:
 translate spanish mas_chess_start_chess_436c0307:
 
     # m 1eua "[undo_count] undos, not bad at all. If we keep practicing together, I'm sure we can lower that~"
-    m 1eua "[undo_count] jugadas deshechas, ni tan mal. Si seguimos practicando junt[end_letter_gender]s, seguro que podemos bajarlas."
+    m 1eua "[undo_count] jugadas deshechas, ni tan mal. Si seguimos practicando junt[end_letter_gender]s, seguro que podemos bajar ese número."
 
 # game/chess.rpy:1163
 translate spanish mas_chess_start_chess_f10da59f:
@@ -591,7 +591,7 @@ translate spanish mas_chess_dlg_quicksave_lost_d22ee58b:
 translate spanish mas_chess_dlg_quicksave_lost_d8c79967:
 
     # extend 3hua "by starting a new game!"
-    extend 3hua " empezando una partida nueva."
+    extend 3hua " ¡empezando una partida nueva!"
 
 # game/chess.rpy:1480
 translate spanish mas_chess_dlg_quicksave_lost_0fb41a85:
@@ -831,7 +831,7 @@ translate spanish mas_chess_dlg_quickfile_lost_ofcoursenot_fac6bd8d:
 translate spanish mas_chess_dlg_quickfile_lost_ofcoursenot_6abb7f43:
 
     # extend 1eub "by starting a new game!"
-    extend 1eub " creando una nueva partida."
+    extend 1eub " ¡creando una nueva partida!"
 
 # game/chess.rpy:1597
 translate spanish mas_chess_dlg_quickfile_lost_maybe_1cfb3648:

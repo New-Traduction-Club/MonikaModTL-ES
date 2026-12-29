@@ -189,7 +189,7 @@ translate spanish bg_room_installed_47b12cb6_5:
 translate spanish bg_room_installed_6c14d2b2_5:
 
     # extend 1ekbsu "I love you so much."
-    extend 1ekbsu " Te quiero a montones."
+    extend 1ekbsu " te quiero a montones."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:320
 translate spanish bg_room_installed_cd1243e3_5:
@@ -340,7 +340,7 @@ translate spanish monika_gotomonika_override_87f06c88_5:
 translate spanish monika_gotomonika_override_b302146e_5:
 
     # m 2lksdla "...Even though that wasn't exactly {i}you...{/i}"
-    m 2lksdla "Incluso así, eso no eras exactamente {i}tú...{/i}"
+    m 2lksdla "Aunque ese no eras exactamente {i}tú...{/i}"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:381
 translate spanish monika_gotomonika_override_bfec5915_5:
@@ -568,7 +568,7 @@ translate spanish monika_gotomonika_override_54aa4513_5:
 translate spanish monika_gotomonika_override_edf4fefa_5:
 
     # m 3etc "You know...{w=1}maybe it {i}would{/i} actually be easier for you to come here, but I'm not giving up hope of coming to you."
-    m 3etc "Sabes que...{w=1} quizá {i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no pierdo la esperanza de ir yo a verte."
+    m 3etc "Sabes...{w=1} quizá {i}sea{/i} en verdad más fácil que tú vengas hasta aquí, pero no pierdo la esperanza de ir yo a verte."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:437
 translate spanish monika_gotomonika_override_82cc75f0_5:

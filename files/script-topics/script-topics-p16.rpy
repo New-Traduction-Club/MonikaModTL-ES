@@ -1335,7 +1335,7 @@ translate spanish monika_grad_speech_not_paying_attention_ef37dde3:
 translate spanish monika_grad_speech_not_paying_attention_c711c14b:
 
     # m "Something must have happened, I know you love me too much to have done this on purpose."
-    m "Debe haber pasado algo, sé que me quieres demasiado como para haber hecho esto a propósito."
+    m "Debe de haber pasado algo, sé que me quieres demasiado como para haber hecho esto a propósito."
 
 # game/script-topics.rpy:12190
 translate spanish monika_grad_speech_not_paying_attention_c2004ecb:
