@@ -5238,7 +5238,7 @@ translate spanish greeting_back_from_work_8a664e22:
 translate spanish greeting_back_from_work_b11518ab:
 
     # extend 3hub "I'm so proud of you!"
-    extend 3hub "¡Estoy muy orgullosa de ti!"
+    extend 3hub "¡estoy muy orgullosa de ti!"
 
 # game/script-greetings.rpy:3199
 translate spanish greeting_back_from_work_63088832:
@@ -5262,7 +5262,7 @@ translate spanish greeting_back_from_work_32eed313:
 translate spanish greeting_back_from_work_297c99c5:
 
     # m 3eua "I can only imagine how well you must work on days like that."
-    m 3eua "Solo puedo imaginar lo bien que debes trabajar en días así."
+    m 3eua "Solo puedo imaginar lo bien que debes de trabajar en días así."
 
 # game/script-greetings.rpy:3212
 translate spanish greeting_back_from_work_17f7f5c2:

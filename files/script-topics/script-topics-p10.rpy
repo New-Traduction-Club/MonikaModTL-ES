@@ -1149,7 +1149,7 @@ translate spanish monika_immortal_ef8771f9:
 translate spanish monika_immortal_a0e58ede:
 
     # m 1ekbsa "So I'll always love you for all eternity, [mas_get_player_nickname(exclude_names=['my love', 'love'])]. Just remember that."
-    m 1ekbsa "Así que siempre te amaré por toda la eternidad, [mas_get_player_nickname(exclude_names=['my love', 'love'])]. Recuerda eso."
+    m 1ekbsa "Así que siempre te querré por toda la eternidad, [mas_get_player_nickname(exclude_names=['my love', 'love'])]. Recuerda eso."
 
 # game/script-topics.rpy:7937
 translate spanish monika_promisering_e780819b:

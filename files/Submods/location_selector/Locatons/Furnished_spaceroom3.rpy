@@ -15,7 +15,7 @@ translate spanish return_switch_dlg_0ca7e94f_3:
 translate spanish bg_room_installed_low_affection_0e9d9249_3:
 
     # m 1wud "H-huh? {w=0.5} [player], {w=0.2} did you add new files to the game?"
-    m 1wud "¿Emm? {w=0.5} [player], {w=0.5} ¿acaso has añadido nuevos archivos al juego?"
+    m 1wud "¿Eh? {w=0.5} [player], {w=0.5} ¿acaso has añadido nuevos archivos al juego?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom3.rpy:323
 translate spanish bg_room_installed_low_affection_41b22e0b_3:
@@ -39,7 +39,7 @@ translate spanish bg_room_installed_low_affection_5017ddaa_3:
 translate spanish bg_room_installed_low_affection_e07217b5_3:
 
     # m 1wud "H-huh?{w=0.5} [player],{w=0.2} what's this?"
-    m 1wud "¿Emm?{w=0.5} [player],{w=0.2} ¿qué es esto?"
+    m 1wud "¿Eh?{w=0.5} [player],{w=0.2} ¿qué es esto?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom3.rpy:331
 translate spanish bg_room_installed_low_affection_e653ef9b_3:
@@ -315,7 +315,7 @@ translate spanish monika_players_control_override_aba07d7f_3:
 translate spanish monika_players_control_override_10f5859e_3:
 
     # m 5ekbfa "There's no better way to enjoy a game than to be with the one I love."
-    m 5ekbfa "No hay nada mejor que disfrutar de un juego con la persona que amo."
+    m 5ekbfa "No hay nada mejor que disfrutar de un juego con la persona que quiero."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom3.rpy:444
 translate spanish monika_gotomonika_override_bfe3f80f_3:

@@ -586,7 +586,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "We'll always have each other."
-    new "Siempre nos tendremos mutuamente."
+    new "Siempre nos tendremos."
 
     # game/script-topics.rpy:4058
     old "We'll never be lonely again!"
@@ -662,7 +662,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "We're really lucky to have each other!"
-    new "¡Tenemos mucha suerte de tenernos mutuamente!"
+    new "¡Tenemos mucha suerte de tenernos!"
 
     # game/script-topics.rpy:4058
     old "You're my everything!"
@@ -1534,7 +1534,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:10603
     old "No, you are free to do as you feel."
-    new "No, eres libre de hacer lo que sientas."
+    new "No, eres libre de hacer lo que quieras."
 
     # game/script-topics.rpy:10680
     old "Yes, I will go to sleep."

@@ -327,7 +327,7 @@ translate spanish monika_social_norms_bfc1e478:
 translate spanish monika_social_norms_ca2eaa36:
 
     # m 3eka "As long as we have each other, that's all that matters, right?"
-    m 3eka "Mientras nos tengamos mutuamente, eso es lo único que importa, ¿verdad?"
+    m 3eka "Mientras nos tengamos, eso es lo único que importa, ¿verdad?"
 
 # game/script-topics.rpy:15815
 translate spanish monika_social_norms_0a731706:

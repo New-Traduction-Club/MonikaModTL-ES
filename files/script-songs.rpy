@@ -411,13 +411,13 @@ translate spanish mas_song_need_you_1c8206d1:
 translate spanish mas_song_i_will_af811c97:
 
     # m 1dso "{i}~Who knows how long I've loved you?~{/i}"
-    m 1dso "{i}¿Quién sabe cuánto tiempo te he amado?{/i}"
+    m 1dso "{i}¿Quién sabe cuánto tiempo te he querido?{/i}"
 
 # game/script-songs.rpy:642
 translate spanish mas_song_i_will_d51b6903:
 
     # m "{i}~You know I love you still~{/i}"
-    m "{i}Sabes que te sigo amando{/i}"
+    m "{i}Sabes que te sigo queriendo{/i}"
 
 # game/script-songs.rpy:643
 translate spanish mas_song_i_will_841f998f:
@@ -1743,7 +1743,7 @@ translate spanish mas_song_my_silver_lining_analysis_23ce9b47:
 translate spanish mas_song_my_silver_lining_analysis_9ca8cd37:
 
     # m 3eub "Let me sing you the song first then--"
-    m 3eub "Primero déjame cantarte la canción..."
+    m 3eub "Primero déjame cantarte la canción--"
 
 # game/script-songs.rpy:1181
 translate spanish mas_song_my_silver_lining_analysis_cfd24026:
@@ -2535,7 +2535,7 @@ translate spanish mas_song_cant_help_falling_in_love_second_verse_c12deae4:
 translate spanish mas_song_cant_help_falling_in_love_third_verse_24381382:
 
     # m 1dud "{cps=16}{i}~Take my hand~{/i}{/cps}"
-    m 1dud "{cps=16}{i}Toma mi mano{/i}{/cps}"
+    m 1dud "{cps=16}{i}Cógeme la mano{/i}{/cps}"
 
 # game/script-songs.rpy:1447
 translate spanish mas_song_cant_help_falling_in_love_third_verse_1d6ca79d:
@@ -2601,7 +2601,7 @@ translate spanish mas_song_lamour_toujours_f6e30b22:
 translate spanish mas_song_lamour_toujours_b1b48c1d:
 
     # m 3dubsb "{i}~Because I'll live to love you some day~{/i}"
-    m 3dubsb "{i}Porque viviré para amarte algún día{/i}"
+    m 3dubsb "{i}Porque viviré para quererte algún día{/i}"
 
 # game/script-songs.rpy:1475
 translate spanish mas_song_lamour_toujours_08f9d9d9:
@@ -3459,7 +3459,7 @@ translate spanish mas_song_when_you_say_nothing_at_all_3c0f7c39:
 translate spanish mas_song_when_you_say_nothing_at_all_3cdf1932:
 
     # m 1dkbsu "And I hope that you feel loved by me too, even though I don't always have something new to say."
-    m 1dkbsu "Y espero que tú también te sientas amad[end_letter_gender] por mí, aunque no siempre tenga algo nuevo que decir."
+    m 1dkbsu "Y espero que tú también te sientas querid[end_letter_gender] por mí, aunque no siempre tenga algo nuevo que decir."
 
 # game/script-songs.rpy:1807
 translate spanish mas_song_when_you_say_nothing_at_all_70f5c079:
@@ -3873,7 +3873,7 @@ translate spanish mas_song_fly_me_to_the_moon_dc4106d6:
 translate spanish mas_song_fly_me_to_the_moon_63b35344:
 
     # m 3eub "{i}~In other words, hold my hand~{/i}"
-    m 3eub "{i}En otras palabras, coge mi mano{/i}"
+    m 3eub "{i}En otras palabras, cógeme la mano{/i}"
 
 # game/script-songs.rpy:2003
 translate spanish mas_song_fly_me_to_the_moon_227aab6e:
@@ -4281,7 +4281,7 @@ translate spanish mas_monika_plays_or_9ea16724:
 translate spanish mas_monika_plays_or_a92950c0:
 
     # m 1hubsa "{i}{cps=16}And in our reality,{w=1} knowing I'll forever love you{/cps}{w=4.2}{/i}{nw}"
-    m 1hubsa "{i}{cps=16}Y en nuestra realidad,{w=1} sabiendo que siempre te amaré{/cps}{w=4.2}{/i}{nw}"
+    m 1hubsa "{i}{cps=16}Y en nuestra realidad,{w=1} sabiendo que siempre te querré{/cps}{w=4.2}{/i}{nw}"
 
 # game/script-songs.rpy:2286
 translate spanish mas_monika_plays_or_0534b98f:

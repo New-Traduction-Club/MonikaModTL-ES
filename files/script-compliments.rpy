@@ -573,7 +573,7 @@ translate spanish mas_compliment_thanks_80105132:
 translate spanish mas_compliment_thanks_fd18caf8:
 
     # m 3ekbsa "I guess we're both lucky that we have each other, [player]~"
-    m 3ekbsa "Supongo que l[end_letter_gender]s dos tenemos suerte de tenernos mutuamente, [player]."
+    m 3ekbsa "Supongo que l[end_letter_gender]s dos tenemos suerte de tenernos, [player]."
 
 # game/script-compliments.rpy:542
 translate spanish mas_compliment_thanks_48645c18:
@@ -2179,7 +2179,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:996
     old "We're so lucky to have one another!"
-    new "¡Tenemos mucha suerte de tenernos mutuamente!"
+    new "¡Tenemos mucha suerte de tenernos!"
 
     # game/script-compliments.rpy:996
     old "We don't need to feel lonely anymore!"

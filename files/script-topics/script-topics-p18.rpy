@@ -231,13 +231,13 @@ translate spanish monika_player_appearance_a897d26b:
 translate spanish monika_player_appearance_3a5acad0:
 
     # m 5eubfu "When I run towards you, since we're around the same height, we'll meet in a tight embrace and I'll run my hand through your [hair_desc] hair..."
-    m 5eubfu "Cuando corra hacia ti, como somos casi de la misma altura, nos fundiremos en un fuerte abrazo y pasaré mi mano por tu pelo [hair_desc]..."
+    m 5eubfu "Cuando corra hacia ti, como somos casi de la misma altura, nos fundiremos en un fuerte abrazo y te pasaré la mano por el pelo [hair_desc]..."
 
 # game/script-topics.rpy:13295
 translate spanish monika_player_appearance_d2f6bfe5:
 
     # m 5eubfu "When I run towards you, since I'll be taller than you, you'll reach up and wrap me in your embrace and I'll run my hand through your [hair_desc] hair..."
-    m 5eubfu "Cuando corra hacia ti, como yo seré más alta que tú, te estirarás y me envolverás en tu abrazo y pasaré mi mano por tu pelo [hair_desc]..."
+    m 5eubfu "Cuando corra hacia ti, como yo seré más alta que tú, te estirarás y me envolverás en tu abrazo y te pasaré la mano por el pelo [hair_desc]..."
 
 # game/script-topics.rpy:13298
 translate spanish monika_player_appearance_df57cdd2:

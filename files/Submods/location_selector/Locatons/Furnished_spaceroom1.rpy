@@ -314,7 +314,7 @@ translate spanish monika_players_control_override_aba07d7f_1:
 translate spanish monika_players_control_override_10f5859e_1:
 
     # m 5ekbfa "There's no better way to enjoy a game than to be with the one I love."
-    m 5ekbfa "No hay nada mejor que disfrutar de un juego con la persona que amo."
+    m 5ekbfa "No hay nada mejor que disfrutar de un juego con la persona que quiero."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:460
 translate spanish monika_gotomonika_override_bfe3f80f_1:

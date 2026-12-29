@@ -1418,7 +1418,7 @@ translate spanish monika_ks_kenji_ee5837ef:
 translate spanish monika_ks_kenji_e48b021d:
 
     # m 1hua "Fortunately, we have each other, [player]!"
-    m 1hua "¡Por suerte, nos tenemos mutuamente, [player]!"
+    m 1hua "¡Por suerte, nos tenemos, [player]!"
 
 # game/script-topics.rpy:3697
 translate spanish monika_ks_kenji_a0f868d4:

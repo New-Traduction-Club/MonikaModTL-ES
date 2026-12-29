@@ -597,7 +597,7 @@ translate spanish monika_snow_gets_snow_66d06a5e:
 translate spanish monika_snow_gets_snow_6060c3ca:
 
     # m 5ekbfa "...and we could hold each other close to keep each other warm~"
-    m 5ekbfa "Y podríamos abrazarnos para darnos calor."
+    m 5ekbfa "y podríamos abrazarnos para darnos calor."
 
 # game/script-topics.rpy:14477
 translate spanish monika_snow_gets_snow_11846f58:
@@ -1533,7 +1533,7 @@ translate spanish monika_perspective_19d0eda0:
 translate spanish monika_perspective_7b0817db:
 
     # m 3esc "...but then see a mouse cursor and know {i}that{/i} is."
-    m 3esc "Pero luego ver el cursor del ratón y saber que eso sí lo es."
+    m 3esc "pero luego ver el cursor del ratón y saber que eso sí lo es."
 
 # game/script-topics.rpy:14937
 translate spanish monika_perspective_a1348be0:

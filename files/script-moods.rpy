@@ -2463,7 +2463,7 @@ translate spanish mas_mood_loved_94541648:
 translate spanish mas_mood_loved_cd4e1b5f:
 
     # extend 1ekbsu "and I'll do my best to make sure you always feel loved, [mas_get_player_nickname()]~"
-    extend 1ekbsu "y haré todo lo que pueda para asegurarme de que siempre te sientas amad[end_letter_gender], [mas_get_player_nickname()]."
+    extend 1ekbsu "y haré todo lo que pueda para asegurarme de que siempre te sientas querid[end_letter_gender], [mas_get_player_nickname()]."
 
 # game/script-moods.rpy:1019
 translate spanish mas_mood_guilty_99c74b8b:

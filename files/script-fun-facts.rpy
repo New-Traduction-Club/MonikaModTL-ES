@@ -261,7 +261,7 @@ translate spanish mas_fun_fact_otter_hand_holding_0f7fbeff:
 translate spanish mas_fun_fact_otter_hand_holding_e4ee3782:
 
     # m 3hksdlb "Oh, not being a sea otter, but holding the hand of the one I love while I sleep."
-    m 3hksdlb "Ah, no siendo una nutria marina, sino cogiendo de la mano a la persona que amo mientras duermo."
+    m 3hksdlb "Ah, no siendo una nutria marina, sino cogiendo de la mano a la persona a la que quiero mientras duermo."
 
 # game/script-fun-facts.rpy:190
 translate spanish mas_fun_fact_otter_hand_holding_23167dc8:

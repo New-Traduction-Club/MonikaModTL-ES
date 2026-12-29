@@ -1359,7 +1359,7 @@ translate spanish bye_going_somewhere_79c83639:
 translate spanish bye_going_somewhere_d603f484:
 
     # m 1ekd "Are you sure this isn't some--{nw}"
-    m 1ekd "¿Segur[end_letter_gender] de que esto no es...?{nw}"
+    m 1ekd "¿Segur[end_letter_gender] de que esto no es--{nw}"
 
 # game/script-farewells.rpy:1207
 translate spanish bye_going_somewhere_8018692b:

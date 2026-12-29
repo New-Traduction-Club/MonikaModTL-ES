@@ -9895,7 +9895,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5918
     old " To the one I love,\n The one I trust,\n The one I can't live without.\n I hope your day is as special as you make every day for me.\n Thank you so much for being you.\n\n Happy Birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new "  A quien amo,\n En quien confío,\n Sin quien no puedo vivir.\n Espero que tu día sea tan especial como tú haces que sean todos los míos.\n Muchas gracias por ser tú.\n\n Feliz cumpleaños, cariño\n\n Siempre tuya,\n Monika\n"
+    new "  A quien quiero,\n En quien confío,\n Sin quien no puedo vivir.\n Espero que tu día sea tan especial como tú haces que sean todos los míos.\n Muchas gracias por ser tú.\n\n Feliz cumpleaños, cariño\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:5938
     old "Your Day"
