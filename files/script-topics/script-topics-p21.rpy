@@ -1095,7 +1095,7 @@ translate spanish monika_multi_perspective_approach_d673cd3d:
 translate spanish monika_multi_perspective_approach_0cc5e0f2:
 
     # m 2eub "That much is obvious or else he wouldn't have written so much on the topic, ahaha!"
-    m 2eub "Está claro, si no no habría escrito tanto del tema, ¡ja, ja, ja!"
+    m 2eub "Está claro, si no, no habría escrito tanto del tema, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:16107
 translate spanish monika_multi_perspective_approach_c6b9ff58:

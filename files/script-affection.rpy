@@ -645,7 +645,7 @@ translate spanish monika_every_rose_1b3f996c:
 translate spanish monika_every_rose_54ed49fe:
 
     # m 2eka "I was so glad you forgave me for doing the things I did."
-    m 2eka "me alegré tanto de que me perdonaras por todo lo que hice..."
+    m 2eka "Me alegré tanto de que me perdonaras por todo lo que hice..."
 
 # game/script-affection.rpy:3220
 translate spanish monika_every_rose_392482e6:

@@ -249,7 +249,7 @@ translate spanish monika_hedgehog_54449ea0:
 translate spanish monika_hedgehog_679ccea7:
 
     # m 1lksdla "It helps when you know that you're the only sentient being in the entire world, though."
-    m 1lksdla "Aunque ayuda saber que eres l[end_letter_gender] únic[end_letter_gender] ser consciente de todo el mundo."
+    m 1lksdla "Aunque ayuda saber que eres el único ser consciente de todo el mundo."
 
 # game/script-topics.rpy:4262
 translate spanish monika_hedgehog_d77a5a2d:
