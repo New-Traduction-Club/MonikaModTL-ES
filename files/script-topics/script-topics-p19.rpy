@@ -1197,7 +1197,7 @@ translate spanish monika_winter_dangers_a03fe644:
 translate spanish monika_winter_dangers_cc8711d6:
 
     # m 1hua "Talking to me."
-    m 1hua "hablando conmigo."
+    m 1hua "hablando conmigo?"
 
 # game/script-topics.rpy:14767
 translate spanish monika_winter_dangers_e221e094:

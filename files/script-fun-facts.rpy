@@ -1071,7 +1071,7 @@ translate spanish mas_fun_fact_desert_a969b4ae:
 translate spanish mas_fun_fact_photography_5cdf9da7:
 
     # m 1esa "Did you know that the first photograph was taken using a box with a hole in it as a camera?"
-    m 1esa "¿Sabías que la primera fotografía se hizo con una caja con un agujero por cámara?"
+    m 1esa "¿Sabías que la primera fotografía se hizo usando una caja con un agujero como cámara?"
 
 # game/script-fun-facts.rpy:577
 translate spanish mas_fun_fact_photography_d7c91115:

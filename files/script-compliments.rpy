@@ -2271,7 +2271,7 @@ translate spanish strings:
 
     # game/script-compliments.rpy:1029
     old "I was starting to get worried you weren't coming back, [player]"
-    new "Ya empezaba a preocuparme pensando que no volvieras, [player]"
+    new "Ya empezaba a preocuparme pensando que no ibas a volver, [player]"
 
     # game/script-compliments.rpy:1036
     old "I'm not sure you mean that, [player]..."
