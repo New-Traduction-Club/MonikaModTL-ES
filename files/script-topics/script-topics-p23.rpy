@@ -1545,7 +1545,7 @@ translate spanish monika_introverts_extroverts_795e5d78:
 translate spanish monika_introverts_extroverts_a04ef8cf:
 
     # m 5eua "I'm sure we'll be able to figure out each other's comfort zones over time."
-    m 5eua "Con el tiempo iremos viendo dónde está a gusto cada uno."
+    m 5eua "Con el tiempo iremos viendo dónde está a gusto cada un[end_letter_gender]."
 
 # game/script-topics.rpy:17590
 translate spanish monika_introverts_extroverts_dfe41c07:
@@ -1707,7 +1707,7 @@ translate spanish monika_nature_64e06069:
 translate spanish monika_nature_e36e2816:
 
     # extend 3wud "Without them, most life on Earth wouldn't even exist!"
-    extend 3wud "¡Sin ellos casi no habría vida en la Tierra!"
+    extend 3wud "¡Sin ellas casi no habría vida en la Tierra!"
 
 # game/script-topics.rpy:17662
 translate spanish monika_nature_38e29a5b:

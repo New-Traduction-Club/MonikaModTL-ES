@@ -6198,7 +6198,7 @@ translate spanish greeting_returned_home_lessthan5mins_2efc1dd4:
 translate spanish greeting_returned_home_lessthan5mins_6541b465:
 
     # m "I...{w=0.5}I was so excited when you asked me to go with you."
-    m "Yo...{w=0.5} me hizo tanta ilusión que me pidieras que fuera contigo."
+    m "A mí...{w=0.5} me hizo tanta ilusión que me pidieras que fuera contigo."
 
 # game/script-greetings.rpy:3704
 translate spanish greeting_returned_home_lessthan5mins_e2e6c954:
