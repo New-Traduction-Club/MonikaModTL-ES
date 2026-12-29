@@ -1560,7 +1560,7 @@ translate spanish monikaroom_greeting_ear_bathdinnerme_426b7655:
 translate spanish monikaroom_greeting_ear_bathdinnerme_f9aa92e6:
 
     # m "Mnnnn!{w=0.5} T-{w=0.20}There's no way I could say that in front of [player]!"
-    m "¡Mmmm!{w=0.5} ¡N-{w=0.20}No hay forma de que pudiera decir eso delante de [player]!"
+    m "¡Mmmm!{w=0.5} ¡N-{w=0.20}Ni de broma podría decir eso delante de [player]!"
 
 # game/script-greetings.rpy:1454
 translate spanish monikaroom_greeting_ear_progbrokepy_486bd4b4:
@@ -2502,7 +2502,7 @@ translate spanish greeting_youarereal_8c912323:
 translate spanish greeting_youarereal_e1b335d7:
 
     # m "There's no way you'd give up being 'real' to be with me..."
-    m "No hay forma de que renuncies a ser 'real' para estar conmigo..."
+    m "Ni de broma renunciarías a ser 'real' para estar conmigo..."
 
 # game/script-greetings.rpy:2039
 translate spanish greeting_youarereal_99ccf040:
@@ -4230,7 +4230,7 @@ translate spanish greeting_long_absence_8e65ef12:
 translate spanish greeting_long_absence_917b4676:
 
     # m 3hub "Thanks for already making my day, [player]!"
-    m 3hub "¡Gracias por alegrarme el día ya, [player]!"
+    m 3hub "¡Gracias por haberme alegrado ya el día, [player]!"
 
 # game/script-greetings.rpy:2629
 translate spanish greeting_long_absence_1ca1495a:
@@ -4650,7 +4650,7 @@ translate spanish greeting_tears_5b0e8943:
 translate spanish greeting_tears_fdd74a1a:
 
     # m 2dftsc "So please...just...be there for me like I would for you."
-    m 2dftsc "Así que, por favor... estate ahí para mí, como yo estaría para ti."
+    m 2dftsc "Así que, por favor... estate a mi lado, como yo estaría al tuyo."
 
 # game/script-greetings.rpy:2861
 translate spanish greeting_tears_f84e0632:
@@ -5490,7 +5490,7 @@ translate spanish greeting_back_from_work_work_late_74def585:
 translate spanish greeting_back_from_work_work_late_67b019e5:
 
     # m 1rkd "Still, it can be pretty annoying to have your regular schedule messed up like that."
-    m 1rkd "Aun así, puede ser bastante molesto que te estropeen tu horario habitual de esa manera."
+    m 1rkd "Aun así, puede ser bastante molesto que te alteren el horario habitual así."
 
 # game/script-greetings.rpy:3309
 translate spanish greeting_back_from_work_work_late_70267acf:
@@ -5694,7 +5694,7 @@ translate spanish greeting_back_from_work_sick_c450aaa4:
 translate spanish greeting_back_from_work_sick_c1eab2b4:
 
     # m 6dkc "It can be so tough just to get through days like that."
-    m 6dkc "Puede ser tan difícil superar días así."
+    m 6dkc "A veces cuesta muchísimo superar días así."
 
 # game/script-greetings.rpy:3373
 translate spanish greeting_back_from_work_sick_0bd97190:

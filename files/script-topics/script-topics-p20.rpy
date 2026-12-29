@@ -9,7 +9,7 @@ translate spanish monika_sleigh_b4e1cead:
 translate spanish monika_sleigh_1b28edd2:
 
     # m 1eka "Maybe we could even take a soft, fleece blanket along to cuddle under."
-    m 1eka "Incluso podríamos llevarnos una mantita de lana suave para taparnos y acurrucarnos."
+    m 1eka "Incluso podríamos llevarnos una mantita polar suave para taparnos y acurrucarnos."
 
 # game/script-topics.rpy:15089
 translate spanish monika_sleigh_fde296c3:

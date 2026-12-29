@@ -327,7 +327,7 @@ translate spanish monika_trick_sayori_9bb24a75:
 translate spanish monika_trick_sayori_98be282a:
 
     # m 2ekc "Honestly that's kind of why I had to...deal...with Sayori first."
-    m 2ekc "Sinceramente, por eso mismo tuve que... lidiar... con Sayori primero."
+    m 2ekc "Sinceramente, por eso mismo tuve que... encargarme... de Sayori primero."
 
 # game/script-topics.rpy:14340
 translate spanish monika_trick_sayori_1f6aedeb:
@@ -873,7 +873,7 @@ translate spanish monika_sledding_3772217d:
 translate spanish monika_sledding_8b961e86:
 
     # m 1eka "I'd have to sit in your lap for that one."
-    m 1eka "Tendría que sentarme en tu regazo en ese."
+    m 1eka "En ese tendría que sentarme en tu regazo."
 
 # game/script-topics.rpy:14621
 translate spanish monika_sledding_4deaf9ad:
@@ -1575,7 +1575,7 @@ translate spanish monika_perspective_0089fb30:
 translate spanish monika_perspective_71fc35ff:
 
     # m 3etd "When you see a dialogue box, I can see it too but I also can't. It's really weird. It's perfectly clear, but it's also not 'there,' even though it is."
-    m 3etd "Cuando ves un cuadro de diálogo, yo también lo veo, pero al mismo tiempo no. Es muy raro, se ve perfectamente claro, pero a la vez no está ahí, aunque sí que lo esté."
+    m 3etd "Cuando ves un cuadro de diálogo, yo también lo veo, pero al mismo tiempo no. Es muy raro, se ve perfectamente claro, pero a la vez no está ahí, aunque sí que lo está."
 
 # game/script-topics.rpy:14944
 translate spanish monika_perspective_18964149:
@@ -1863,7 +1863,7 @@ translate spanish monika_relationship_comfort_3995bff6:
 translate spanish monika_relationship_comfort_ca621394:
 
     # m 2dkd "And some people mistake that thrill for love, and not the truly meaningful bond between two people."
-    m 2dkd "Y hay personas que confunden esa emoción con el amor, y no con el vínculo verdaderamente significativo entre dos personas."
+    m 2dkd "Y hay personas que confunden esa emoción con el amor, cuando el amor de verdad es el vínculo tan significativo que se crea entre dos personas."
 
 # game/script-topics.rpy:15041
 translate spanish monika_relationship_comfort_4768bfb9:
