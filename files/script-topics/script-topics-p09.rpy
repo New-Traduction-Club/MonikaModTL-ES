@@ -1041,7 +1041,7 @@ translate spanish monika_panties_8e01ea6a:
 translate spanish monika_panties_3e7b0e03:
 
     # m 3rksdlb "Someone who maybe stole a certain pen?"
-    m 3rksdlb "¿Alguien que tal vez robó cierto bolígrafo?"
+    m 3rksdlb "¿Alguien que a lo mejor robó cierto bolígrafo?"
 
 # game/script-topics.rpy:7268
 translate spanish monika_panties_760512c9:
@@ -1593,7 +1593,7 @@ translate spanish monika_music2_ab77aa66:
 translate spanish monika_music2_69320e42:
 
     # m 1hubfa "Maybe one day, we can make that dream come true~"
-    m 1hubfa "Quizá algún día podamos hacer ese sueño realidad."
+    m 1hubfa "Quizá algún día podamos hacer realidad ese sueño."
 
 # game/script-topics.rpy:7487
 translate spanish monika_music2_969a4d33:
@@ -1959,7 +1959,7 @@ translate spanish monika_music2_ab77aa66_1:
 translate spanish monika_music2_69320e42_1:
 
     # m 1hubfa "Maybe one day, we can make that dream come true~"
-    m 1hubfa "Quizá algún día podamos hacer ese sueño realidad."
+    m 1hubfa "Quizá algún día podamos hacer realidad ese sueño."
 
 # game/script-topics.rpy:7570
 translate spanish monika_confidence_2_51e11833:

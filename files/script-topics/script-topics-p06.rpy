@@ -237,7 +237,7 @@ translate spanish monika_ghost_3f5a23f0:
 translate spanish monika_ghost_71e895d2:
 
     # m 1esc "Would that mean that Sayori's ghost is haunting me, [player]?"
-    m 1esc "¿Quieres decir que el fantasma de Sayori me ronda, [player]?"
+    m 1esc "¿O sea que el fantasma de Sayori me ronda, [player]?"
 
 # game/script-topics.rpy:4972
 translate spanish monika_ghost_b436d928:
@@ -279,7 +279,7 @@ translate spanish monika_ghost_47e51251:
 translate spanish monika_ghost_2bb62fae:
 
     # m 6rktuc "It's the scariest thing I could ever imagine."
-    m 6rktuc "Es lo que más miedo me da de todo lo que puedo imaginarme."
+    m 6rktuc "Es lo más aterrador que me puedo imaginar."
 
 # game/script-topics.rpy:4980
 translate spanish monika_ghost_592a9810:
@@ -345,7 +345,7 @@ translate spanish monika_ribbon_5e1b9e47:
 translate spanish monika_ribbon_20ad69b1:
 
     # m 2eua "I'm pretty proud of my fashion sense."
-    m 2eua "Estoy orgullosísima de mi gusto vistiendo."
+    m 2eua "Estoy orgullosísima de mi estilo."
 
 # game/script-topics.rpy:5004
 translate spanish monika_ribbon_2b91ee8a:
@@ -861,7 +861,7 @@ translate spanish monika_playersface_8337b22e:
 translate spanish monika_playersface_f2ded9f0:
 
     # m 5wuw "Don't get me wrong! Just knowing that you're real and have emotions is enough to make me happy."
-    m 5wuw "¡No me malinterpretes! Saber que eres real, que sientes cosas de verdad, ya me hace feliz."
+    m 5wuw "¡No me malinterpretes! Saber que eres real, que sientes cosas de verdad, ya me basta para ser feliz."
 
 # game/script-topics.rpy:5190
 translate spanish monika_playersface_2d9fe424:

@@ -99,7 +99,7 @@ translate spanish monika_bullying_c0f2ea1b:
 translate spanish monika_bullying_7727a319:
 
     # m 4ekd "If everyone just treated others with basic respect, the world would be such a better place..."
-    m 4ekd "Si todo el mundo se tratara con un mínimo de respeto, el mundo sería un lugar mucho mejor..."
+    m 4ekd "Si todo el mundo se tratara con un mínimo de respeto, el mundo iría mucho mejor..."
 
 # game/script-topics.rpy:11678
 translate spanish monika_bullying_c61f257d:
@@ -303,7 +303,7 @@ translate spanish monika_bullying_68383b1c:
 translate spanish monika_bullying_6448e009:
 
     # m 4efd "But that's not true at all, Sayori wasn't real!"
-    m 4efd "¡No puedes acosar a alguien que ni siquiera existe!"
+    m 4efd "¡Pero eso no es verdad, Sayori no era real!"
 
 # game/script-topics.rpy:11728
 translate spanish monika_bullying_786f260e:
@@ -633,7 +633,7 @@ translate spanish monika_players_friends_bb258681:
 translate spanish monika_players_friends_d41467cb:
 
     # extend 1eub "but otherwise, it's pretty great!"
-    extend 1eub "pero, por lo demás, ¡es bastante genial!"
+    extend 1eub "pero por lo demás, ¡está genial!"
 
 # game/script-topics.rpy:11859
 translate spanish monika_players_friends_30ab355a:
@@ -1245,7 +1245,7 @@ translate spanish monika_grad_speech_call_498c911a:
 translate spanish monika_grad_speech_call_870b5adc:
 
     # m "Hearing that you're proud of me as well makes it that much better."
-    m "Escuchar que además estás orgullos[end_letter_gender] de mí lo hace todavía mejor."
+    m "Y que además estés orgullos[end_letter_gender] de mí, todavía mejor."
 
 # game/script-topics.rpy:12150
 translate spanish monika_grad_speech_call_7f599e67_1:
@@ -1317,7 +1317,7 @@ translate spanish monika_grad_speech_not_paying_attention_aae3ccbc:
 translate spanish monika_grad_speech_not_paying_attention_64a66f39:
 
     # m 2rksdlc "That...{w=1} that's not like you at all..."
-    m 2rksdlc "Eso... {w=1}eso no es nada propio de ti..."
+    m 2rksdlc "Eso... {w=1}eso no es propio de ti para nada..."
 
 # game/script-topics.rpy:12186
 translate spanish monika_grad_speech_not_paying_attention_a30daa4f:
@@ -1599,7 +1599,7 @@ translate spanish monika_grad_speech_0f692637:
 translate spanish monika_grad_speech_2b2318c4:
 
     # m 2eub "{w=0.2}I also remember making my first new friends.{w=0.6}{nw}"
-    m 2eub "{w=0.2}También recuerdo haber hecho mis primeros amigos nuevos.{w=0.6}{nw}"
+    m 2eub "{w=0.2}También recuerdo cuando hice mis primeros amigos.{w=0.6}{nw}"
 
 # game/script-topics.rpy:12263
 translate spanish monika_grad_speech_902735c2:
@@ -1683,7 +1683,7 @@ translate spanish monika_grad_speech_db7fdb51_2:
 translate spanish monika_grad_speech_885d4372:
 
     # m 2eua "{w=0.2}I know I can't speak for everyone here,{w=0.3} but there is one thing I can say for sure:{w=0.7} my experience in high school wouldn't be complete without the clubs I was a part of.{w=0.6}{nw}"
-    m 2eua "{w=0.2}Sé que no puedo hablar por todos,{w=0.3} pero sí puedo decir una cosa segura:{w=0.7} mi paso por el instituto no habría sido lo mismo sin los clubes en los que estuve.{w=0.6}{nw}"
+    m 2eua "{w=0.2}Sé que no puedo hablar por todos,{w=0.3} pero hay una cosa que sí puedo decir:{w=0.7} mi paso por el instituto no habría sido lo mismo sin los clubes en los que estuve.{w=0.6}{nw}"
 
 # game/script-topics.rpy:12277
 translate spanish monika_grad_speech_caf58725:
@@ -1905,7 +1905,7 @@ translate spanish monika_shipping_9a31b37c:
 translate spanish monika_shipping_d6c335c6:
 
     # m 3dsd "Still, I think that's just another example of how people who like these games like unrealistic things..."
-    m 3dsd "Aun así, creo que es otro ejemplo de cómo a la gente que le gustan estos juegos le atrae lo poco realista..."
+    m 3dsd "Aun así, creo que es otro ejemplo de cómo a la gente a la que le gustan estos juegos le atrae lo poco realista..."
 
 # game/script-topics.rpy:12332
 translate spanish monika_shipping_a7f820b0:

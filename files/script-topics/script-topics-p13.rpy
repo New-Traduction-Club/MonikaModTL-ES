@@ -27,7 +27,7 @@ translate spanish monika_asks_family_19428ff1:
 translate spanish monika_asks_family_ef2082e7:
 
     # m 1eua "We'll be able to do a lot of fun things together."
-    m 1eua "Podremos hacer un montón de cosas divertidas juntos."
+    m 1eua "Podremos hacer un montón de cosas divertidas junt[end_letter_gender]s."
 
 # game/script-topics.rpy:9624
 translate spanish monika_asks_family_32beae17:
@@ -357,7 +357,7 @@ translate spanish monika_asks_family_c32dbf06:
 translate spanish monika_asks_family_26c29470:
 
     # m 1lksdlc "It might be something that's too painful for you to talk about."
-    m 1lksdlc "Puede que sea algo de lo que te resulte demasiado doloroso hablar."
+    m 1lksdlc "Puede que sea demasiado doloroso para hablar de ello."
 
 # game/script-topics.rpy:9717
 translate spanish monika_asks_family_1c3ca322:
@@ -831,7 +831,7 @@ translate spanish monika_beach_da79eff1:
 translate spanish monika_beach_2e1ce3d0:
 
     # m 1hub "I can't wait, we can have a romantic walk by the shore for our first date~"
-    m 1hub "¡Qué ganas tengo! Podríamos dar un romántico paseo por la orilla en nuestra primera cita."
+    m 1hub "¡Qué ganas tengo! Podríamos dar un paseo romántico por la orilla en nuestra primera cita."
 
 # game/script-topics.rpy:9941
 translate spanish monika_beach_1638b794:
@@ -879,7 +879,7 @@ translate spanish monika_beach_81a9b483:
 translate spanish monika_beach_c65b810e:
 
     # m 1eka "Though being with you would make it even better..."
-    m 1eka "Aunque estar contigo lo haría todavía mejor..."
+    m 1eka "Aunque estar contigo sería todavía mejor..."
 
 # game/script-topics.rpy:9950
 translate spanish monika_beach_321e7cc8:
@@ -897,7 +897,7 @@ translate spanish monika_beach_bfb564e2:
 translate spanish monika_beach_9c4a7f21:
 
     # m 3rkbsa "It'll probably be cold, but I'm sure we could keep each other warm somehow..."
-    m 3rkbsa "Probablemente el agua esté fría, pero seguro que podríamos darnos calor mutuamente de alguna forma..."
+    m 3rkbsa "Probablemente el agua esté fría, pero seguro que podríamos darnos calor de alguna forma..."
 
 # game/script-topics.rpy:9953
 translate spanish monika_beach_593949a0:
@@ -1011,7 +1011,7 @@ translate spanish monika_solipsism_26a6dd49:
 translate spanish monika_solipsism_18cb877a:
 
     # m 3eua "But at the same time, we can't really disprove theirs, can we?"
-    m 3eua "Pero al mismo tiempo tampoco podemos refutar la suya, ¿verdad?"
+    m 3eua "Pero al mismo tiempo tampoco podemos demostrar que la de los demás no existe, ¿verdad?"
 
 # game/script-topics.rpy:9990
 translate spanish monika_solipsism_f7d98c04:
@@ -1167,7 +1167,7 @@ translate spanish monika_attractiveness_ad231fd1:
 translate spanish monika_attractiveness_39a8c9b3:
 
     # m 3eua "My clothes work the same way."
-    m 3eua "Mi ropa funciona de la misma manera."
+    m 3eua "Con mi ropa pasa lo mismo."
 
 # game/script-topics.rpy:10040
 translate spanish monika_attractiveness_e3052262:
@@ -1215,7 +1215,7 @@ translate spanish monika_attractiveness_016c609a:
 translate spanish monika_attractiveness_3aefbcf2:
 
     # m 2rkd "...while I'm stuck looking the same way, no matter what I do."
-    m 2rkd "mientras que yo estoy condenada a verme igual haga lo que haga."
+    m 2rkd "mientras que yo estoy condenada a tener siempre el mismo aspecto haga lo que haga."
 
 # game/script-topics.rpy:10049
 translate spanish monika_attractiveness_3379c91a:
@@ -1305,7 +1305,7 @@ translate spanish monika_attractiveness_9b15356e:
 translate spanish monika_attractiveness_a9704deb:
 
     # m 3ekd "Sure, some of us had different figures, Natsuki being more petite and Yuri being more mature."
-    m 3ekd "Claro, algunas teníamos siluetas distintas, siendo Natsuki más menuda y Yuri más madura."
+    m 3ekd "Claro, algunas teníamos siluetas distintas: Natsuki era más menuda y Yuri, más madura."
 
 # game/script-topics.rpy:10077
 translate spanish monika_attractiveness_dba2a878:
@@ -1347,25 +1347,25 @@ translate spanish monika_attractiveness_91b52935:
 translate spanish monika_attractiveness_625d0204:
 
     # m 7dsd "The people who designed our appearances must have thought that players would find all that stuff really repulsive."
-    m 7dsd "La gente que diseñó nuestro aspecto debió de pensar que los jugadores encontrarían todo eso muy repulsivo."
+    m 7dsd "La gente que diseñó nuestro aspecto debió de pensar que a los jugadores les daría muchísimo asco todo eso."
 
 # game/script-topics.rpy:10084
 translate spanish monika_attractiveness_2d63b07b:
 
     # m 2lsc "I guess that's not so surprising, now that I think about it. There's a lot of things that can potentially make someone unattractive in the eyes of society."
-    m 2lsc "Supongo que no sorprende tanto, pensándolo bien. Hay un montón de cosas que hacen que la sociedad te vea menos atractivo."
+    m 2lsc "Supongo que no sorprende tanto, pensándolo bien. Hay un montón de cosas que hacen que la sociedad te vea menos atractiv[end_letter_gender]."
 
 # game/script-topics.rpy:10085
 translate spanish monika_attractiveness_0ab05f38:
 
     # m 2dsc "Some of which are beyond that person's control."
-    m 2dsc "Algunas de las cuales escapan al control de esa persona."
+    m 2dsc "Y algunas ni siquiera dependen de esa persona."
 
 # game/script-topics.rpy:10086
 translate spanish monika_attractiveness_f30537fa:
 
     # m 2efo "But people who aren't conventionally attractive end up in relationships all the time!"
-    m 2efo "¡Pero la gente que no es convencionalmente atractiva encuentra pareja constantemente!"
+    m 2efo "¡Pero hay gente que no entra en el canon de belleza y encuentra pareja constantemente!"
 
 # game/script-topics.rpy:10087
 translate spanish monika_attractiveness_73d50679:
@@ -1449,7 +1449,7 @@ translate spanish monika_attractiveness_3b3cbdcd:
 translate spanish monika_attractiveness_67090001:
 
     # m 3esa "It's always nice to keep good habits like that."
-    m 3esa "Siempre es bueno mantener buenos hábitos como esos."
+    m 3esa "Mantener hábitos así siempre viene bien."
 
 # game/script-topics.rpy:10116
 translate spanish monika_attractiveness_6966318c:
@@ -1509,7 +1509,7 @@ translate spanish monika_timetravel_657b68fb:
 translate spanish monika_timetravel_e008f7c2:
 
     # m 2lksdld "In the meantime, their friends and family are stuck waiting for them to come back."
-    m 2lksdld "Mientras tanto, sus amigos y familiares se quedan atrapados esperando a que vuelva."
+    m 2lksdld "Mientras tanto, sus amigos y familiares se quedan esperando a que vuelva."
 
 # game/script-topics.rpy:10139
 translate spanish monika_timetravel_603e61a7:
@@ -1767,7 +1767,7 @@ translate spanish monika_prom_a6b3f3ab:
 translate spanish monika_prom_764b20c4:
 
     # m 1eua "I think it's something I'd love to go to with you~"
-    m 1eua "Creo que es algo a lo que me encantaría ir contigo."
+    m 1eua "Me encantaría ir a uno contigo."
 
 # game/script-topics.rpy:10219
 translate spanish monika_prom_786d7fe3:
@@ -1851,7 +1851,7 @@ translate spanish monika_prom_3772217d:
 translate spanish monika_prom_ba90b121:
 
     # m 1eua "But it's good to know you were able to experience something like that!"
-    m 1eua "¡Pero es bueno saber que pudiste experimentar algo así!"
+    m 1eua "¡Pero me alegro de que pudieras vivir algo así!"
 
 # game/script-topics.rpy:10246
 translate spanish monika_prom_85162129:
@@ -1881,7 +1881,7 @@ translate spanish monika_prom_b2a82e94:
 translate spanish monika_prom_d493dca6:
 
     # m "Even without a date, I'm sure you made some wonderful memories there."
-    m "Incluso sin pareja, seguro que creaste recuerdos maravillosos allí."
+    m "Incluso sin pareja, seguro que guardaste recuerdos maravillosos allí."
 
 # game/script-topics.rpy:10253
 translate spanish monika_prom_e1a673bd:
@@ -1947,19 +1947,19 @@ translate spanish monika_prom_a022be6e:
 translate spanish monika_prom_9dbe8100:
 
     # m "You being able to create more wonderful memories is the important thing."
-    m "Que puedas seguir creando recuerdos maravillosos es lo importante."
+    m "Que puedas seguir guardando recuerdos maravillosos es lo importante."
 
 # game/script-topics.rpy:10267
 translate spanish monika_prom_5d905d0d:
 
     # m 3eka "One bad memory may feel worse than a hundred good memories, but you're still able to make them."
-    m 3eka "Un mal recuerdo puede pesar más que cien buenos, pero aún puedes crear más."
+    m 3eka "Un mal recuerdo puede pesar más que cien buenos, pero aún puedes guardar más."
 
 # game/script-topics.rpy:10268
 translate spanish monika_prom_4a605eee:
 
     # m 1hua "And now that I'm here with you, we can make them together~"
-    m 1hua "Y ahora que estoy aquí contigo, podemos crearlos junt[end_letter_gender]s."
+    m 1hua "Y ahora que estoy aquí contigo, podemos guardarlos junt[end_letter_gender]s."
 
 # game/script-topics.rpy:10272
 translate spanish monika_prom_c3c84899:

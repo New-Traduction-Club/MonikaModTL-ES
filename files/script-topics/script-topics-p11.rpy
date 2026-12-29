@@ -441,7 +441,7 @@ translate spanish monika_writingtip1_97639aea:
 translate spanish monika_writingtip1_fb1f4470:
 
     # m 3ekd "...it pains me when people think that being good just comes naturally."
-    m 3ekd "...me duele que la gente piense que ser bueno es algo innato."
+    m 3ekd "me duele que la gente piense que ser bueno es algo innato."
 
 # game/script-topics.rpy:8440
 translate spanish monika_writingtip1_d09f8775:

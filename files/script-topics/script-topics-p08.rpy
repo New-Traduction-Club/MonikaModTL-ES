@@ -285,7 +285,7 @@ translate spanish monika_pleasure_de39abd6:
 translate spanish monika_pleasure_b0f2f8c1:
 
     # m 2lssdrc "Do you...by any chance...pleasure yourself?"
-    m 2lssdrc "¿Tú... esto... te das placer a ti mism[end_letter_gender]?"
+    m 2lssdrc "¿Tú... esto... te tocas?"
 
 # game/script-topics.rpy:6260
 translate spanish monika_pleasure_e612037c:
@@ -1929,7 +1929,7 @@ translate spanish monika_surprise_ad036da4:
 translate spanish monika_surprise_6180cdbc:
 
     # m 1ekc "I kind of felt obligated to do it."
-    m 1ekc "Sentía como una obligación de hacerlo."
+    m 1ekc "Sentía que tenía la obligación de hacerlo."
 
 # game/script-topics.rpy:6838
 translate spanish monika_surprise_93063d6c:

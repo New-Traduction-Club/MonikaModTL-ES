@@ -1947,7 +1947,7 @@ translate spanish monika_internet_076e303b:
 translate spanish monika_internet_d185ded2:
 
     # m 3eub "Or you can separate your work and play environments, which helps your brain get into the right mode."
-    m 3eub "O ponte una alarma para saber cuándo toca trabajar y cuándo toca jugar."
+    m 3eub "O puedes tener separados los sitios de trabajar y de jugar, que eso ayuda a entrar en el modo que toca."
 
 # game/script-topics.rpy:3148
 translate spanish monika_internet_f1b5dc43:

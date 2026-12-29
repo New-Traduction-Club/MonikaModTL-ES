@@ -555,7 +555,7 @@ translate spanish mas_story_genie_simple_db7aed49:
 translate spanish mas_story_genie_simple_c4d56969:
 
     # m 3euc "During his journeys, he met a woman that challenged the way he saw the world."
-    m 3euc "Érase una vez un genio que viajaba por distintos mundos para escapar del caos del suyo."
+    m 3euc "En sus viajes conoció a una mujer que le hizo ver el mundo de otra manera."
 
 # game/script-stories.rpy:599
 translate spanish mas_story_genie_simple_38e78a8a:
@@ -2865,13 +2865,13 @@ translate spanish mas_scary_story_mujina_5be3fcae:
 translate spanish mas_scary_story_mujina_cb5fe030:
 
     # m 2tub "The salesman responded, 'Oh, you mean...{w=2}{b}like this?{/b}'{nw}"
-    m 2tub "El vendedor respondió: 'Ah, ¿quieres decir... {w=2}como esta?'{nw}"
+    m 2tub "El vendedor respondió: 'Ah, ¿te refieres a... {w=2}esto?'{nw}"
 
 # game/script-stories.rpy:1268
 translate spanish mas_scary_story_mujina_4972fe4c:
 
     # m 2tub "The salesman responded, 'Oh, you mean like this?'"
-    m 2tub "El vendedor respondió: 'Ah, ¿quieres decir como esta?'"
+    m 2tub "El vendedor respondió: 'Ah, ¿te refieres a esto?'"
 
 # game/script-stories.rpy:1269
 translate spanish mas_scary_story_mujina_78c38ea8:

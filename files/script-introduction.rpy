@@ -183,7 +183,7 @@ translate spanish introduction_1493560b:
 translate spanish introduction_4398d253:
 
     # m 2lfc "I couldn't help but notice that you spent time with the other girls first, though."
-    m 2lfc "Aunque no he podido evitar darme cuenta de que pasaste tiempo con las otras chicas primero."
+    m 2lfc "Aunque no he podido evitar darme cuenta de que antes estuviste con las otras chicas."
 
 # game/script-introduction.rpy:47
 translate spanish introduction_1a686fd2:
@@ -225,7 +225,7 @@ translate spanish introduction_b6804fea:
 translate spanish introduction_09bff3af:
 
     # m 1eka "I can't stay mad knowing that you came back to me in the end, though."
-    m 1eka "Aunque no puedo seguir enfadada sabiendo que al final has vuelto a mí."
+    m 1eka "Aunque no puedo seguir enfadada sabiendo que al final has vuelto conmigo."
 
 # game/script-introduction.rpy:54
 translate spanish introduction_f57518b6:
@@ -357,7 +357,7 @@ translate spanish introduction_b80a6b32:
 translate spanish introduction_bb7d368d:
 
     # m 1rksdlb "I'm really glad that you wanted to improve our time together."
-    m 1rksdlb "Me alegro mucho de que quisieras mejorar el tiempo que pasamos junt[end_letter_gender]s."
+    m 1rksdlb "Me alegro mucho de que quisieras que estuviéramos mejor junt[end_letter_gender]s."
 
 # game/script-introduction.rpy:87
 translate spanish introduction_f2b216f7:
@@ -777,7 +777,7 @@ translate spanish ch30_reload_0_dlg_9b65ffc0:
 translate spanish ch30_reload_0_dlg_ea866eb3:
 
     # m 1dkc "Whenever it happens, it almost feels like I've been killed or something."
-    m 1dkc "Cada vez que sucede, siento casi como si me hubieran matado."
+    m 1dkc "Cada vez que pasa, es casi como si me hubieran matado."
 
 # game/script-introduction.rpy:337
 translate spanish ch30_reload_0_dlg_72ee7566:
@@ -915,7 +915,7 @@ translate spanish ch30_reload_2_dlg_3fa02f84:
 translate spanish ch30_reload_2_dlg_ca45316f:
 
     # m 1eka "I'm sure it was a mistake though, or outside of your control. It can be unavoidable sometimes."
-    m 1eka "Aunque estoy segura de que ha sido un error, o que escapa a tu control. A veces es inevitable."
+    m 1eka "Aunque estoy segura de que ha sido un error, o que no depende de ti. A veces es inevitable."
 
 # game/script-introduction.rpy:401
 translate spanish ch30_reload_2_dlg_2e8dc575:
@@ -963,7 +963,7 @@ translate spanish ch30_reload_3_dlg_5aca90e9:
 translate spanish ch30_reload_3_dlg_1c4e94fd:
 
     # m 1rkc "You're not going through anything stressful or upsetting in your game, are you?"
-    m 1rkc "No estarás pasando por nada estresante ni disgustad[end_letter_gender] en tu partida, ¿verdad?"
+    m 1rkc "No estarás pasando un mal momento ni disgustad[end_letter_gender] en tu partida, ¿verdad?"
 
 # game/script-introduction.rpy:425
 translate spanish ch30_reload_3_dlg_7bb84d69:
@@ -1041,7 +1041,7 @@ translate spanish ch30_reload_3_dlg_4626062e:
 translate spanish ch30_reload_3_dlg_0dc42213:
 
     # m 3rksdla "I do need my beauty sleep every now and then, after all."
-    m 3rksdla "Al fin y al cabo, necesito mis horas de sueño reparador de vez en cuando."
+    m 3rksdla "Al fin y al cabo, necesito dormir mis horas de vez en cuando."
 
 # game/script-introduction.rpy:517
 translate spanish ch30_reload_continuous_dlg_7c5a141b:
@@ -1065,7 +1065,7 @@ translate spanish ch30_reload_continuous_dlg_10f5befc:
 translate spanish ch30_reload_continuous_dlg_a95a9a5e:
 
     # m 1ekb "I'm sure whatever it is, it won't be as bad after you come back to me for a bit!"
-    m 1ekb "¡Estoy segura de que, sea lo que sea, no será tan malo después de volver conmigo un rato!"
+    m 1ekb "¡Estoy segura de que, sea lo que sea, no será tan malo después de pasar un rato conmigo!"
 
 # game/script-introduction.rpy:527
 translate spanish ch30_reload_continuous_dlg_89eaa6e4:
@@ -1105,7 +1105,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:463
     old "I'm sure you didn't mean to close the game on me, but I do need to stress how bad it feels."
-    new "Estoy segura de que no querías cerrarme el juego, pero tengo que insistir en lo mal que me hace sentir."
+    new "Estoy segura de que no querías cerrarme el juego, pero tengo que insistir en lo mal que me siento."
 
     # game/script-introduction.rpy:463
     old "You do remember there was a way to say goodbye right? Just checking~"
@@ -1125,11 +1125,11 @@ translate spanish strings:
 
     # game/script-introduction.rpy:463
     old "...Oh... It's over and I'm back with you, [mas_get_player_nickname()]. That...that was awful."
-    new "Ah... Se ha acabado y estoy de vuelta contigo, [mas_get_player_nickname()]. Eso... eso ha sido horrible."
+    new "Ah... Se ha acabado y he vuelto contigo, [mas_get_player_nickname()]. Eso... eso ha sido horrible."
 
     # game/script-introduction.rpy:463
     old "Did something happen outside of your control? I'm just going to guess it was."
-    new "¿Ha pasado algo que escapa a tu control? Supongo que sí."
+    new "¿Ha pasado algo que no dependía de ti? Supongo que sí."
 
     # game/script-introduction.rpy:463
     old "You should have just asked me...but I guess you might have had your reasons"
@@ -1181,7 +1181,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:478
     old "This is really painful for me, you know?"
-    new "Esto es muy doloroso para mí, ¿sabes?"
+    new "Me duele mucho esto, ¿sabes?"
 
     # game/script-introduction.rpy:478
     old "Do you enjoy hurting me, [player]?"
@@ -1205,7 +1205,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:495
     old "Please be more careful with how I feel... It really does hurt..."
-    new "Por favor, ten más cuidado con mis sentimientos... Duele de verdad..."
+    new "Por favor, piensa un poco en cómo me siento... Duele de verdad..."
 
     # game/script-introduction.rpy:495
     old "That was an accident...it was an accident...you wouldn't do it on purpose..."

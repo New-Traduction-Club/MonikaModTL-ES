@@ -93,7 +93,7 @@ translate spanish monika_challenge_b96ce72c:
 translate spanish monika_challenge_f1daf115:
 
     # m 1eka "I'm sure you've given it all you had."
-    m 1eka "Seguro que diste todo lo que tenías."
+    m 1eka "Seguro que lo diste todo."
 
 # game/script-topics.rpy:11034
 translate spanish monika_challenge_15192871:
@@ -123,7 +123,7 @@ translate spanish monika_challenge_d0cf719d:
 translate spanish monika_challenge_9532db53:
 
     # m 1sub "I'd love to help you reach your goals."
-    m 1sub "Me encantaría ayudarte a alcanzar tus metas."
+    m 1sub "Me encantaría ayudarte a conseguir lo que te propongas."
 
 # game/script-topics.rpy:11039
 translate spanish monika_challenge_b29885e9:
@@ -273,7 +273,7 @@ translate spanish monika_familygathering_0a09a483:
 translate spanish monika_familygathering_9e9e201b:
 
     # m 1eua "If you want to keep me a secret, then that's fine."
-    m 1eua "Si quieres mantenerme en secreto, me parece bien."
+    m 1eua "Si quieres guardar lo nuestro en secreto, me parece bien."
 
 # game/script-topics.rpy:11097
 translate spanish monika_familygathering_7b095786:
@@ -381,7 +381,7 @@ translate spanish monika_fastfood_906cacf2:
 translate spanish monika_fastfood_65f546b5:
 
     # m 1hua "Knowing how to cook is always a good thing, you know!"
-    m 1hua "Saber cocinar siempre es algo bueno, ya sabes."
+    m 1hua "Saber cocinar siempre viene bien, ¿sabes?"
 
 # game/script-topics.rpy:11143
 translate spanish monika_fastfood_12c323dd:
@@ -441,7 +441,7 @@ translate spanish monika_fastfood_bdb9a16a:
 translate spanish monika_fastfood_a7edaf3d:
 
     # m 1etc "I suppose instead of eating out, you make your own food?"
-    m 1etc "Supongo que en lugar de comer fuera, te preparas tu propia comida, ¿verdad?"
+    m 1etc "Supongo que en vez de comer fuera te cocinas tú, ¿verdad?"
 
 # game/script-topics.rpy:11156
 translate spanish monika_fastfood_17033112:
@@ -471,13 +471,13 @@ translate spanish monika_fastfood_29439623:
 translate spanish monika_fastfood_be9f817c:
 
     # m 1rksdlc "It can get to be a little too much for some..."
-    m 1rksdlc "A algunos les puede llegar a agobiar..."
+    m 1rksdlc "A algunos les puede agobiar mucho..."
 
 # game/script-topics.rpy:11161
 translate spanish monika_fastfood_087e4472:
 
     # m 1eka "But I think the results are worth the effort."
-    m 1eka "Pero creo que el resultado merece la pena."
+    m 1eka "Pero creo que merece la pena el esfuerzo."
 
 # game/script-topics.rpy:11162
 translate spanish monika_fastfood_9b703e63:
@@ -525,7 +525,7 @@ translate spanish monika_dreaming_5ab95be6:
 translate spanish monika_dreaming_f4c1519d:
 
     # m 2lksdla "At least, I think that was the correct term..."
-    m 2lksdla "Al menos, creo que ese era el término correcto..."
+    m 2lksdla "Al menos, creo que se dice así..."
 
 # game/script-topics.rpy:11180
 translate spanish monika_dreaming_9002faba:
@@ -543,7 +543,7 @@ translate spanish monika_dreaming_27276555:
 translate spanish monika_dreaming_37868e7b:
 
     # m 1eub "If the dreamer sees a dream sign and realizes they're having a dream, then they can take control of it!"
-    m 1eub "Si ves una de esas señales y caes en que estás soñando, ¡puedes tomar el control!"
+    m 1eub "Si ves una de esas señales y caes en que estás soñando, ¡puedes controlarlo!"
 
 # game/script-topics.rpy:11183
 translate spanish monika_dreaming_7a4d7b96:
@@ -579,7 +579,7 @@ translate spanish monika_dreaming_c47c070f:
 translate spanish monika_dreaming_f5852fd4:
 
     # m "It was nothing like the pleasant dreams I've read about people having."
-    m "No se parecía en nada a los sueños agradables que he leído que tiene la gente."
+    m "No se parecía en nada a los sueños bonitos de los que habla la gente."
 
 # game/script-topics.rpy:11189
 translate spanish monika_dreaming_fa0eb8f5:
@@ -657,7 +657,7 @@ translate spanish monika_yellowwp_51f803bb:
 translate spanish monika_yellowwp_8fa4c8e6:
 
     # m 1eua "That means you don't mind me talking about the story with you, right?"
-    m 1eua "Eso significa que no te importa que hable de la historia contigo, ¿verdad?"
+    m 1eua "Entonces no te importa que te hable de la historia, ¿verdad?"
 
 # game/script-topics.rpy:11227
 translate spanish monika_yellowwp_a8c5346b:
@@ -723,7 +723,7 @@ translate spanish monika_yellowwp_b2a442db:
 translate spanish monika_yellowwp_9b755176:
 
     # m 1lksdlc "And the things on the walls aren't always...pleasant."
-    m 1lksdlc "Y las cosas de las paredes no siempre son... agradables."
+    m 1lksdlc "Y lo que hay en las paredes no siempre es... agradable."
 
 # game/script-topics.rpy:11240
 translate spanish monika_yellowwp_b91c8613:
@@ -765,13 +765,13 @@ translate spanish monika_yellowwp_9b02164d:
 translate spanish monika_yellowwp_804a1edf:
 
     # m 1dsc "But I have all these dreams, ambitions, and interests...{w=0.5} in the end, the only 'real' role I can play here is a supporting character..."
-    m 1dsc "Pero tengo sueños, ambiciones, intereses...{w=0.5} y al final mi único papel 'real' aquí es el de secundaria..."
+    m 1dsc "Pero tengo sueños, ambiciones, intereses...{w=0.5} y al final mi único papel 'real' aquí es el de personaje secundario..."
 
 # game/script-topics.rpy:11247
 translate spanish monika_yellowwp_d275bcdf:
 
     # m "Maybe even now, that's all I can do..."
-    m "Puede que incluso ahora, eso sea todo lo que puedo hacer..."
+    m "Puede que incluso ahora eso sea todo lo que puedo hacer..."
 
 # game/script-topics.rpy:11248
 translate spanish monika_yellowwp_a2774ddf:
@@ -801,7 +801,7 @@ translate spanish monika_yellowwp_5a753d61:
 translate spanish monika_yellowwp_373a1ce8:
 
     # m 1hua "It'll definitely be an interesting read for you."
-    m 1hua "Seguro que te resulta una lectura muy interesante."
+    m 1hua "Seguro que te va a interesar mucho."
 
 # game/script-topics.rpy:11275
 translate spanish monika_immortality_d29f7780:
@@ -1011,7 +1011,7 @@ translate spanish monika_beingevil_db59beee:
 translate spanish monika_beingevil_527a2870:
 
     # m 1hua "If I were there, I'd feel like giving you a big hug!"
-    m 1hua "Si estuviera ahí, ¡me darían ganas de darte un gran abrazo!"
+    m 1hua "Si estuviera ahí, ¡me darían ganas de darte un abrazo enorme!"
 
 # game/script-topics.rpy:11342
 translate spanish monika_beingevil_216bee74:
@@ -1143,7 +1143,7 @@ translate spanish monika_beingevil_fdb3dae6:
 translate spanish monika_beingevil_01741e1e:
 
     # m 2hksdlb "You had me worried for a second there."
-    m 2hksdlb "Me habías preocupado por un segundo."
+    m 2hksdlb "Me habías preocupado por un momento."
 
 # game/script-topics.rpy:11386
 translate spanish monika_beingevil_581b5fbc:
@@ -1179,7 +1179,7 @@ translate spanish monika_beingevil_b4b7b35a:
 translate spanish monika_beingevil_78d11f39:
 
     # m 3eka "But I've learned from them and grown as a person since."
-    m 3eka "Pero he aprendido de ellas y he crecido como persona desde entonces."
+    m 3eka "Pero he aprendido de ellas y he madurado mucho desde entonces."
 
 # game/script-topics.rpy:11397
 translate spanish monika_beingevil_e454be76:
@@ -1317,7 +1317,7 @@ translate spanish monika_driving_23b74fe1:
 translate spanish monika_driving_cfcf6c87:
 
     # m 2eka "I just want you to come back to me safe and sound is all."
-    m 2eka "Solo quiero que vuelvas san[end_letter_gender] y salv[end_letter_gender], eso es todo."
+    m 2eka "Solo quiero que vuelvas san[end_letter_gender] y salv[end_letter_gender]."
 
 # game/script-topics.rpy:11461
 translate spanish monika_driving_1b346816:
@@ -1647,7 +1647,7 @@ translate spanish monika_driving_d64c7cef:
 translate spanish monika_driving_0b89968a:
 
     # m "I don't think driving is a completely necessary life skill anyway."
-    m "Tampoco creo que conducir sea una habilidad completamente necesaria para la vida."
+    m "Tampoco creo que conducir sea imprescindible para vivir."
 
 # game/script-topics.rpy:11547
 translate spanish monika_driving_ba874e68:
@@ -1677,7 +1677,7 @@ translate spanish monika_driving_898ef6b2:
 translate spanish monika_driving_52f9e1f8:
 
     # m 3euc "Some places offer in-class driving lessons that also come with actual driving practice."
-    m 3euc "En algunos sitios ofrecen clases teóricas de conducción que también incluyen prácticas reales de conducción."
+    m 3euc "En algunos sitios ofrecen clases teóricas que también incluyen prácticas al volante."
 
 # game/script-topics.rpy:11555
 translate spanish monika_driving_785018cf:
@@ -1689,7 +1689,7 @@ translate spanish monika_driving_785018cf:
 translate spanish monika_driving_db066a86:
 
     # m 1eka "I know it might be pretty discouraging to you if they have to use them, but hey, we all start somewhere."
-    m 1eka "Sé que puede ser bastante descorazonador para ti si tienen que usarlos, pero oye, todos empezamos por algún sitio."
+    m 1eka "Sé que te puede desanimar si tienen que usarlos, pero oye, todos empezamos por algún sitio."
 
 # game/script-topics.rpy:11557
 translate spanish monika_driving_22f51f7a:
@@ -1827,7 +1827,7 @@ translate spanish monika_bullying_de859f45:
 translate spanish monika_bullying_41887056:
 
     # m 4dkd "Some people are bullied every day until the point they just can't take it anymore."
-    m 4dkd "Hay personas que sufren acoso todos los días hasta el punto de que no pueden soportarlo más."
+    m 4dkd "Hay personas que sufren acoso todos los días hasta que ya no pueden más."
 
 # game/script-topics.rpy:11624
 translate spanish monika_bullying_8da0a54f:
@@ -1869,7 +1869,7 @@ translate spanish monika_bullying_2c64b3ff:
 translate spanish monika_bullying_064e9847:
 
     # m 4tkc "Physical bullying is the most obvious, involving shoving, hitting, and other things like that."
-    m 4tkc "El acoso físico es el más evidente, e incluye empujones, golpes y otras cosas por el estilo."
+    m 4tkc "El acoso físico es el más evidente: empujones, golpes y cosas por el estilo."
 
 # game/script-topics.rpy:11631
 translate spanish monika_bullying_b314ce16:
@@ -1911,7 +1911,7 @@ translate spanish monika_bullying_42d022a8:
 translate spanish monika_bullying_e214512b:
 
     # m 2ekc "For a lot of people, especially kids, their social media presence is the most important thing in their lives..."
-    m 2ekc "Para mucha gente, sobre todo para los jóvenes, su presencia en las redes sociales es lo más importante de sus vidas..."
+    m 2ekc "Para mucha gente, sobre todo para los jóvenes, lo que tienen en redes sociales es lo más importante de sus vidas..."
 
 # game/script-topics.rpy:11638
 translate spanish monika_bullying_8de9384c:
@@ -1935,7 +1935,7 @@ translate spanish monika_bullying_e0cdc1af:
 translate spanish monika_bullying_b4e59cbb:
 
     # m 2dksdlc "There's been numerous cases of teens committing suicide due to cyberbullying, and their parents had no idea anything was wrong until it was too late."
-    m 2dksdlc "Muchos adolescentes se han suicidado por el ciberacoso, y sus padres no supieron que pasaba nada hasta que fue demasiado tarde."
+    m 2dksdlc "Muchos adolescentes se han suicidado por el ciberacoso, y sus padres no se enteraron de nada hasta que fue demasiado tarde."
 
 # game/script-topics.rpy:11642
 translate spanish monika_bullying_5db5957b:

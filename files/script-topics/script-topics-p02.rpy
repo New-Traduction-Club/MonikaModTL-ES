@@ -1137,7 +1137,7 @@ translate spanish monika_college_405bcc4f:
 translate spanish monika_college_ba8add1b:
 
     # m "So the basic job requirements get higher, which forces even more people to go to college."
-    m "Al final hay menos trabajo para los que acaban de graduarse, ¿no?"
+    m "Así que los requisitos para los trabajos básicos suben, lo que obliga a aún más gente a ir a la universidad."
 
 # game/script-topics.rpy:1822
 translate spanish monika_college_1c080618:

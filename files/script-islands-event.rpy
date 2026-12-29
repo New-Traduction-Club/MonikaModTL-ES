@@ -231,7 +231,7 @@ translate spanish mas_island_cherry_blossom1_a6c99ff7:
 translate spanish mas_island_cherry_blossom1_4e66d75f:
 
     # m "Just staring at the falling petals is awe-inspiring."
-    m "Solo mirar los pétalos caer es impresionante."
+    m "Mirar caer los pétalos es impresionante, sin más."
 
 # game/script-islands-event.rpy:2374
 translate spanish mas_island_cherry_blossom1_707eab57:
@@ -243,7 +243,7 @@ translate spanish mas_island_cherry_blossom1_707eab57:
 translate spanish mas_island_cherry_blossom1_92e2ef95:
 
     # m "I can't wait until we get the chance to experience that, [player]."
-    m "Tengo muchas ganas de que tengamos la oportunidad de ver eso, [player]."
+    m "Tengo muchas ganas de que podamos verlo, [player]."
 
 # game/script-islands-event.rpy:2380
 translate spanish mas_island_cherry_blossom2_febc5d00:
@@ -303,7 +303,7 @@ translate spanish mas_island_cherry_blossom3_88e56367:
 translate spanish mas_island_cherry_blossom4_b9761ba0:
 
     # m "You know what'd be nice to drink under the Cherry Blossom tree?"
-    m "¿Sabes qué estaría bien beber bajo el cerezo?"
+    m "¿Sabes qué pegaría beber bajo el cerezo?"
 
 # game/script-islands-event.rpy:2401
 translate spanish mas_island_cherry_blossom4_b8dae84a:
@@ -423,13 +423,13 @@ translate spanish mas_island_day1_191e2b9e:
 translate spanish mas_island_day1_33aa32aa:
 
     # m "This weather would be good for a little book reading under the Cherry Blossom tree right, [player]?"
-    m "Este tiempo sería genial para leer un poco bajo el cerezo, ¿verdad, [player]?"
+    m "Con este tiempo apetece leer un poco bajo el cerezo, ¿verdad, [player]?"
 
 # game/script-islands-event.rpy:2466
 translate spanish mas_island_day1_e3a7f53c:
 
     # m "This weather would be good for a little book reading outside right, [player]?"
-    m "Este tiempo sería genial para leer un poco fuera, ¿verdad, [player]?"
+    m "Con este tiempo apetece leer un poco fuera, ¿verdad, [player]?"
 
 # game/script-islands-event.rpy:2468
 translate spanish mas_island_day1_9881e16e:
@@ -483,7 +483,7 @@ translate spanish mas_island_day2_21a6c1fd:
 translate spanish mas_island_day2_87104adb:
 
     # m "Going outdoors with this kind of weather doesn't look very appealing..."
-    m "Salir fuera con este tiempo no parece muy apetecible..."
+    m "Salir fuera con este tiempo no apetece mucho..."
 
 # game/script-islands-event.rpy:2486
 translate spanish mas_island_day2_3ab541a2:
@@ -531,7 +531,7 @@ translate spanish mas_island_day2_a03ed661:
 translate spanish mas_island_day2_8ec1ce5f:
 
     # m "We even have a great view to accompany it with!"
-    m "¡E incluso tenemos unas vistas geniales para acompañarlo!"
+    m "¡Y encima tenemos unas vistas geniales!"
 
 # game/script-islands-event.rpy:2496
 translate spanish mas_island_day2_c9095fae:
@@ -579,7 +579,7 @@ translate spanish mas_island_day3_43c5c56a:
 translate spanish mas_island_day3_81064dce:
 
     # m "Though being indoors at a time like this feels pretty cozy, don't you think?"
-    m "Aunque estar dentro en un momento así es bastante acogedor, ¿no crees?"
+    m "Aunque con este tiempo, estar dentro se está muy a gusto, ¿no crees?"
 
 # game/script-islands-event.rpy:2514
 translate spanish mas_island_day3_81e5801c:
@@ -615,7 +615,7 @@ translate spanish mas_island_day3_ebc242fe:
 translate spanish mas_island_day3_20d3bbb0:
 
     # m "I wouldn't mind lazing around in the grass right now..."
-    m "No me importaría holgazanear en la hierba ahora mismo..."
+    m "No me importaría tumbarme en la hierba a no hacer nada ahora mismo..."
 
 # game/script-islands-event.rpy:2524
 translate spanish mas_island_day3_f3d7904e:
@@ -639,7 +639,7 @@ translate spanish mas_island_night1_2682391c:
 translate spanish mas_island_night1_abb37dd9:
 
     # m "The sounds of crickets chirping mixed with a gentle breeze is so relaxing."
-    m "El sonido de los grillos cantando mezclado con una brisa suave es muy relajante."
+    m "Oír a los grillos con una brisa suave de fondo relaja muchísimo."
 
 # game/script-islands-event.rpy:2532
 translate spanish mas_island_night1_d8f223d0:
@@ -915,7 +915,7 @@ translate spanish mas_island_bookshelf1_63b8c014:
 translate spanish mas_island_bookshelf1_70e79dd1:
 
     # m "At times like this, I wish I would've kept my books indoors..."
-    m "En momentos así, desearía haber guardado mis libros dentro..."
+    m "En momentos así, ojalá hubiera guardado los libros dentro..."
 
 # game/script-islands-event.rpy:2642
 translate spanish mas_island_bookshelf1_0b050d56:
@@ -981,7 +981,7 @@ translate spanish mas_island_bookshelf2_64f30ad1:
 translate spanish mas_island_bookshelf2_9d8d0bf4:
 
     # m "But I'm sure we'll manage somehow."
-    m "Pero estoy segura de que nos las arreglaremos de alguna manera."
+    m "Pero estoy segura de que ya nos las apañaremos."
 
 # game/script-islands-event.rpy:2662
 translate spanish mas_island_bookshelf2_26116031:
@@ -993,7 +993,7 @@ translate spanish mas_island_bookshelf2_26116031:
 translate spanish mas_island_bookshelf2_5e66c502:
 
     # m "Reading indoors with rain just outside the window is pretty relaxing."
-    m "Leer dentro con la lluvia justo al otro lado de la ventana es bastante relajante."
+    m "Leer dentro mientras llueve fuera relaja un montón."
 
 # game/script-islands-event.rpy:2666
 translate spanish mas_island_bookshelf2_5325f703:
@@ -1065,7 +1065,7 @@ translate spanish mas_island_spooky_ambience_ca0e74d5:
 translate spanish mas_island_spooky_ambience_ddbd6d02:
 
     # m "Although, I don't mind just enjoying the ambience with you for now."
-    m "Aunque me basta con disfrutar del ambiente contigo por ahora."
+    m "Aunque me basta con disfrutar del ambiente contigo de momento."
 
 # game/script-islands-event.rpy:2694
 translate spanish mas_island_bloodfall_09ad6983:
@@ -1107,7 +1107,7 @@ translate spanish mas_island_pumpkins_a2d5d287:
 translate spanish mas_island_pumpkins_d7b59758:
 
     # m "Maybe I could make some flavored coffee to enhance the mood even more."
-    m "A lo mejor puedo hacer un café aromatizado para crear aún más ambiente."
+    m "A lo mejor puedo hacer un café con algún sabor para crear aún más ambiente."
 
 # game/script-islands-event.rpy:2711
 translate spanish mas_island_gravestones_e9a00f13:

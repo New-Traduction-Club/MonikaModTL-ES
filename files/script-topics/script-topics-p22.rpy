@@ -351,7 +351,7 @@ translate spanish monika_hot_springs_aa96fc8d:
 translate spanish monika_hot_springs_e473124a:
 
     # m "The heat of the water slowly taking over, making our hearts beat faster..."
-    m "El calor del agua envolviendo poco a poco a nosotr[end_letter_gender]s, con el corazón latiéndonos más deprisa..."
+    m "El calor del agua envolviéndonos poco a poco, con el corazón latiéndonos más deprisa..."
 
 # game/script-topics.rpy:16509
 translate spanish monika_hot_springs_cd912eee:
@@ -939,7 +939,7 @@ translate spanish monika_using_pcs_healthily_d70ccd9f:
 translate spanish monika_using_pcs_healthily_47f00cb9:
 
     # m 4eua "Next, make sure you have some distance between yourself and the display...{w=0.2}about an arm's length is fine."
-    m 4eua "Después, deja distancia con el monitor... {w=0.2}un brazo más o menos vale."
+    m 4eua "Después, deja distancia con el monitor... {w=0.2}con un brazo de distancia basta."
 
 # game/script-topics.rpy:16717
 translate spanish monika_using_pcs_healthily_1cadbce8:

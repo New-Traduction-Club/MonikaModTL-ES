@@ -723,7 +723,7 @@ translate spanish monika_unknown_2d81a4bd:
 translate spanish monika_unknown_fc6faacc:
 
     # m 3rksdld "It just seems like it's easier being miserable because it's more comfortable,{w=0.5} even if they'd be much happier in the long run."
-    m 3rksdld "Parece más fácil aguantarse infeliz porque es lo cómodo,{w=0.5} aunque a la larga fueran mucho más felices cambiando."
+    m 3rksdld "Parece más fácil seguir infeliz porque es lo cómodo,{w=0.5} aunque a la larga fueran mucho más felices cambiando."
 
 # game/script-topics.rpy:15314
 translate spanish monika_unknown_bc743421:

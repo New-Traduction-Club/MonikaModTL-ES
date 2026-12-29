@@ -69,7 +69,7 @@ translate spanish bye_farewellfornow_953cf712:
 translate spanish bye_untilwemeetagain_6dbffbf5:
 
     # m 2eka "'{i}Goodbyes are not forever, Goodbyes are not the end. They simply mean I'll miss you, Until we meet again.{/i}'"
-    m 2eka "'{i}Los adioses no son para siempre, los adioses no son el final. Simplemente significan que te echaré de menos, hasta que nos volvamos a encontrar.{/i}'"
+    m 2eka "'{i}Los adioses no son para siempre, los adioses no son el final. Solo quieren decir que te echaré de menos, hasta que nos volvamos a encontrar.{/i}'"
 
 # game/script-farewells.rpy:338
 translate spanish bye_untilwemeetagain_d7f547dd:

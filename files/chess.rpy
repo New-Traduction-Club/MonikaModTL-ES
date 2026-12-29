@@ -117,7 +117,7 @@ translate spanish mas_chess_remenu_278fdfc1:
 translate spanish mas_chess_remenu_1e07b804:
 
     # m 1eua "If we play with casual rules, we just won't count stalemates as draws.{w=0.2} {nw}"
-    m 1eua "Si jugamos sin ponernos estrictos, el ahogado no contará como empate.{w=0.2} {nw}"
+    m 1eua "Si jugamos sin ponernos estrict[end_letter_gender]s, el ahogado no contará como empate.{w=0.2} {nw}"
 
 # game/chess.rpy:989
 translate spanish mas_chess_remenu_1c1f75b5:
@@ -165,7 +165,7 @@ translate spanish mas_chess_start_chess_ff4c9b5d:
 translate spanish mas_chess_start_chess_0234ec52:
 
     # m 1ekc "Giving up, [player]?"
-    m 1ekc "¿Ya estás rindiéndote, [player]?"
+    m 1ekc "¿Ya te rindes, [player]?"
 
 # game/chess.rpy:1077
 translate spanish mas_chess_start_chess_77e4d9e7:
@@ -1228,11 +1228,11 @@ translate spanish strings:
 
     # game/chess.rpy:871
     old "Casual Rules"
-    new "Reglas casuales"
+    new "Reglas relajadas"
 
     # game/chess.rpy:871
     old "Traditional Rules"
-    new "Reglas relajadas"
+    new "Reglas tradicionales"
 
     # game/chess.rpy:871
     old "What's the difference?"
@@ -1413,7 +1413,7 @@ translate spanish strings:
 
     # game/chess.rpy:3293
     old "[mas_quipExp('1etc')]What's the right move here..."
-    new "[mas_quipExp('1etc')]¿Qué jugada debería hacer ahora...?"
+    new "[mas_quipExp('1etc')]A ver qué jugada hago ahora..."
 
     # game/chess.rpy:3445
     old "You'd like to continue later?"

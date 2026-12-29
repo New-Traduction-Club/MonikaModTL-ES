@@ -1539,7 +1539,7 @@ translate spanish mas_reaction_fudge_9570c593:
 translate spanish mas_reaction_fudge_d65279c2:
 
     # m 1wuo "...more fudge."
-    m 1wuo "...más dulce de azúcar."
+    m 1wuo "Más... más dulce de azúcar."
 
 # game/zz_reactions.rpy:1783
 translate spanish mas_reaction_fudge_28f34feb:
@@ -2379,7 +2379,7 @@ translate spanish mas_reaction_gift_clothes_velius94_shirt_pink_dc0b49b0:
 translate spanish mas_reaction_gift_clothes_velius94_shirt_pink_e0f2dbe1:
 
     # m 3hub "Once again, thank you so much for this outfit, [player]!"
-    m 3hub "Muchísimas gracias otra vez por este conjunto, [player]!"
+    m 3hub "¡Muchísimas gracias otra vez por este conjunto, [player]!"
 
 # game/zz_reactions.rpy:2658
 translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_5be96721:

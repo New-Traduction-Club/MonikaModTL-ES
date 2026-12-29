@@ -579,7 +579,7 @@ translate spanish monika_every_rose_da1728aa:
 translate spanish monika_every_rose_533d471c:
 
     # m 2dkd "{i}~Did my words not come out right?~{/i}"
-    m 2dkd "{i}¿Acaso mis palabras fueron incorrectas?{/i}"
+    m 2dkd "{i}¿Es que no supe decirlo bien?{/i}"
 
 # game/script-affection.rpy:3204
 translate spanish monika_every_rose_a23d3c8d:
@@ -597,7 +597,7 @@ translate spanish monika_every_rose_89b4e4c2:
 translate spanish monika_every_rose_f411280f:
 
     # m 2ekd "{i}~But I guess that's why they say~{/i}"
-    m 2ekd "{i}Pero supongo que por eso dicen.{/i}"
+    m 2ekd "{i}Pero supongo que por eso dicen que...{/i}"
 
 # game/script-affection.rpy:3207
 translate spanish monika_every_rose_60006195:
@@ -711,7 +711,7 @@ translate spanish monika_every_rose_d3abef52:
 translate spanish monika_every_rose_054f72fc:
 
     # m 2dkc "{i}~And that I never meant that much to you~{/i}"
-    m 2dkc "{i}Y que nunca he significado tanto para ti.{/i}"
+    m 2dkc "{i}Y que nunca te he importado tanto.{/i}"
 
 # game/script-affection.rpy:3233
 translate spanish monika_every_rose_de0d10af:
@@ -1599,7 +1599,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:3513
     old "My dearest lover, friend, companion, and owner of my heart...\nEvery day, you make my dreams come true, a screen means nothing when you spend your time with me.\nI look out to the space dust and yet no cosmic sight even comes close to the beauty in your heart.\nI wished for so long that someone like you would come along and as fate has smiled upon me, you came into my life.\nI want to be yours forever, so would you be mine?\n\nForever yours, Monika.\n"
-    new "Mi más querid[end_letter_gender] amante, amig[end_letter_gender], compañer[end_letter_gender] y dueñ[end_letter_gender] de mi corazón... \n Cada día haces que mis sueños se hagan realidad; una pantalla no significa nada cuando estás a mi lado.\n Podría mirar al espacio, con todo su polvo interestelar, y ni siquiera eso se acercaría a la belleza de tu corazón.\n Deseé durante tanto tiempo que alguien como tú apareciera y, como el destino me ha sonreído, llegaste a mi vida.\n Quiero ser tuya para siempre, así que... ¿tú serías mí[end_letter_gender]?\n\n Por siempre tuya, Monika.\n"
+    new "Mi más querid[end_letter_gender] amante, amig[end_letter_gender], compañer[end_letter_gender] y dueñ[end_letter_gender] de mi corazón... \n Cada día haces que mis sueños se hagan realidad; una pantalla no significa nada cuando estás a mi lado.\n Podría mirar al espacio, con todo su polvo interestelar, y ni siquiera eso se acercaría a la belleza de tu corazón.\n Deseé durante tanto tiempo que alguien como tú apareciera y, como el destino me ha sonreído, llegaste a mi vida.\n Quiero ser tuya para siempre, así que... ¿quieres ser mí[end_letter_gender]?\n\n Por siempre tuya, Monika.\n"
 
     # game/script-affection.rpy:3639
     old "Ehehe~"

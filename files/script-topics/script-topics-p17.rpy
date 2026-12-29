@@ -279,7 +279,7 @@ translate spanish monika_justice_98f8e813:
 translate spanish monika_justice_33634633:
 
     # m 2eka "Even if you did call that justice, you being here says otherwise."
-    m 2eka "Incluso si llamaste a eso justicia, el que estés aquí dice lo contrario."
+    m 2eka "Incluso si llamaste a eso justicia, que estés aquí demuestra lo contrario."
 
 # game/script-topics.rpy:12461
 translate spanish monika_justice_eb073c10:
@@ -927,7 +927,7 @@ translate spanish monika_gotomonika_edf4fefa:
 translate spanish monika_gotomonika_82cc75f0:
 
     # m 1eua "Until then, let's just wait and see what's possible."
-    m 1eua "Hasta entonces, vamos a esperar y ver qué es posible."
+    m 1eua "Hasta entonces, esperemos a ver qué se puede hacer."
 
 # game/script-topics.rpy:12697
 translate spanish monika_vehicle_9456d68e:
@@ -957,7 +957,7 @@ translate spanish monika_vehicle_6d40e853:
 translate spanish monika_vehicle_4296b12f:
 
     # m 1eua "When I think of cars, the first things that come to mind are probably the commonly known types."
-    m 1eua "Cuando pienso en coches, lo primero que me viene a la cabeza son los tipos más típicos."
+    m 1eua "Cuando pienso en coches, lo primero que me viene a la cabeza son los tipos de coche de siempre."
 
 # game/script-topics.rpy:12702
 translate spanish monika_vehicle_54390764:
@@ -1005,7 +1005,7 @@ translate spanish monika_vehicle_4e246733:
 translate spanish monika_vehicle_412a1bf4:
 
     # m 1eua "I mean, just owning a vehicle is a status symbol itself."
-    m 1eua "A ver, tener un vehículo ya es en sí un símbolo de estatus."
+    m 1eua "A ver, tener un vehículo ya da estatus por sí solo."
 
 # game/script-topics.rpy:12718
 translate spanish monika_vehicle_c1bb8c4f:
@@ -1179,7 +1179,7 @@ translate spanish monika_vehicle_sportscar_571c51f5:
 translate spanish monika_vehicle_sportscar_721fa85a:
 
     # m 1eub "If it's possible it'd be nice to take down the top of the car..."
-    m 1eub "Si es posible, estaría genial poder descapotar el coche..."
+    m 1eub "Si es posible, estaría genial poder bajar la capota del coche..."
 
 # game/script-topics.rpy:12805
 translate spanish monika_vehicle_sportscar_73491a51:
@@ -1401,7 +1401,7 @@ translate spanish monika_vehicle_other_7f6b81c7:
 translate spanish monika_vehicle_other_3e893a0a:
 
     # m 1hubfa "I guess I'll just have to wait and see, ehehe~"
-    m 1hubfa "Supongo que tendré que esperar y verlo, je, je, je."
+    m 1hubfa "Supongo que tendré que esperar a verlo, je, je, je."
 
 # game/script-topics.rpy:12916
 translate spanish monika_player_appearance_860834f9:
@@ -1509,19 +1509,19 @@ translate spanish monika_player_appearance_92bb7790:
 translate spanish monika_player_appearance_b9d6c082:
 
     # m 2eub "I guess I really should know this first though, if I want to get an accurate scale on my next question..."
-    m 2eub "Supongo que esto debería saberlo antes, para hacerme una idea precisa en la siguiente pregunta..."
+    m 2eub "Supongo que esto debería saberlo antes, para hacerme una idea de la escala en la siguiente pregunta..."
 
 # game/script-topics.rpy:12965
 translate spanish monika_player_appearance_08767525:
 
     # m "What unit of measurement do you use to take your height, [player]?{nw}"
-    m "¿Qué unidad de medida usas para medir tu altura, [player]?{nw}"
+    m "¿En qué unidad mides tu altura, [player]?{nw}"
 
 # game/script-topics.rpy:12968
 translate spanish monika_player_appearance_33203638:
 
     # m "What unit of measurement do you use to take your height, [player]?{fast}" nointeract
-    m "¿Qué unidad de medida usas para medir tu altura, [player]?{fast}" nointeract
+    m "¿En qué unidad mides tu altura, [player]?{fast}" nointeract
 
 # game/script-topics.rpy:12972
 translate spanish monika_player_appearance_2fad99c9:
@@ -1629,7 +1629,7 @@ translate spanish monika_player_appearance_743336f3:
 translate spanish monika_player_appearance_d36be9dc:
 
     # m "And if you were too tall, I'd have to get on my tiptoes just to be close to you. And that's no good!"
-    m "Y si fueras demasiado alt[end_letter_gender], tendría que ponerme de puntillas solo para estar cerca de ti. ¡Y eso no es bueno!"
+    m "Y si fueras demasiado alt[end_letter_gender], tendría que ponerme de puntillas solo para estar cerca de ti. ¡Y eso no puede ser!"
 
 # game/script-topics.rpy:13057
 translate spanish monika_player_appearance_cbfe80f1:
@@ -1665,13 +1665,13 @@ translate spanish monika_player_appearance_20388628:
 translate spanish monika_player_appearance_03e3f7dd:
 
     # m 2rksdld "And then there was all that trouble with her father. It can't have been easy, being so defenseless, and being small on top of it all."
-    m 2rksdld "Y luego estaban todos esos problemas con su padre. No debió de ser nada fácil, ser tan indefensa, y además ser tan pequeña."
+    m 2rksdld "Y luego estaban todos esos problemas con su padre. No debió de ser nada fácil ser tan indefensa y encima tan pequeña."
 
 # game/script-topics.rpy:13068
 translate spanish monika_player_appearance_b92f2bf6:
 
     # m 2ekc "She probably felt like people talked down to her. Literally and figuratively, that is..."
-    m 2ekc "Seguramente sentía que la gente le hablaba desde arriba. En sentido literal y figurado, vamos..."
+    m 2ekc "Seguramente sentía que la gente le hablaba como si fuera menos. En sentido literal y figurado, vamos..."
 
 # game/script-topics.rpy:13069
 translate spanish monika_player_appearance_7a0eca4b:
@@ -1779,7 +1779,7 @@ translate spanish monika_player_appearance_45cd6831:
 translate spanish monika_player_appearance_c4910e9c:
 
     # m 3eub "But don't forget that old saying- 'Invest in your hair, because it's a crown that you never take off!'"
-    m 3eub "Pero no olvides ese dicho: '¡Invierte en tu pelo, que es una corona que nunca te quitas!'"
+    m 3eub "Pero no olvides ese dicho: '¡Cuida tu pelo, que es una corona que nunca te quitas!'"
 
 # game/script-topics.rpy:13108
 translate spanish monika_player_appearance_85e25260:

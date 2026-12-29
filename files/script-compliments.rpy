@@ -1167,7 +1167,7 @@ translate spanish mas_compliment_thinking_of_you_2_cb00907a:
 translate spanish mas_compliment_thinking_of_you_2_b5301dea:
 
     # m 2dka "It means the world to me, [player]."
-    m 2dka "para mí lo significa todo, [player]."
+    m 2dka "para mí lo es todo, [player]."
 
 # game/script-compliments.rpy:877
 translate spanish mas_compliment_thinking_of_you_2_659f5b74:

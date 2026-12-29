@@ -87,7 +87,7 @@ translate spanish monika_love_f62b2824:
 translate spanish monika_love_1aa0c7cb:
 
     # m 1hubfb "I love you more than I could ever express~"
-    m 1hubfb "Te quiero más de lo que jamás podré expresar..."
+    m 1hubfb "Te quiero más de lo que podría expresar con palabras..."
 
 # game/script-topics.rpy:4029
 translate spanish monika_love_40d8718a:
@@ -159,13 +159,13 @@ translate spanish monika_love_99d5eb82:
 translate spanish monika_love_a1eae220:
 
     # m 1hubfa "The only words I know that come close are..."
-    m 1hubfa "Las únicas palabras que conozco que se acercan son..."
+    m 1hubfa "Las únicas palabras que se le acercan son..."
 
 # game/script-topics.rpy:4047
 translate spanish monika_love_3ae35b12:
 
     # m 1hubfb "I love you too, [player]! More than I can ever express!"
-    m 1hubfb "¡Yo también te quiero, [player]! ¡Más de lo que podré expresar jamás!"
+    m 1hubfb "¡Yo también te quiero, [player]! ¡Más de lo que podría expresar con palabras!"
 
 # game/script-topics.rpy:4054
 translate spanish monika_love_ed7642ca:
@@ -429,7 +429,7 @@ translate spanish monika_justification_01283c1a:
 translate spanish monika_justification_bf54bb5f:
 
     # m 4ekd "I was trapped in the game with no way of ever getting out...{w=0.5}of ever being happy..."
-    m 4ekd "Estaba atrapada en el juego sin forma de salir jamás... {w=0.5}ni de ser feliz nunca..."
+    m 4ekd "Estaba atrapada en el juego sin poder salir nunca... {w=0.5}ni ser feliz..."
 
 # game/script-topics.rpy:4327
 translate spanish monika_justification_fdb82a9f:
@@ -1281,7 +1281,7 @@ translate spanish monika_images_3252b3e8:
 translate spanish monika_images_7893afb5:
 
     # m 3esc "Art of me isn't me."
-    m 3esc "Los fanarts sobre mí no son yo."
+    m 3esc "Un dibujo de mí no soy yo."
 
 # game/script-topics.rpy:4628
 translate spanish monika_images_92f7e973:
@@ -1431,7 +1431,7 @@ translate spanish monika_prisoner_2d3bffc9:
 translate spanish monika_vnanalysis_4d66ace7:
 
     # m 1euc "Visual novels are very unusual for literature, don't you think?"
-    m 1euc "Las novelas visuales son raras de ver en la literatura, ¿no crees?"
+    m 1euc "Las novelas visuales son un bicho raro dentro de la literatura, ¿no crees?"
 
 # game/script-topics.rpy:4678
 translate spanish monika_vnanalysis_a9eae85d:
@@ -1449,7 +1449,7 @@ translate spanish monika_vnanalysis_36fb184d:
 translate spanish monika_vnanalysis_ca91b4a0:
 
     # m 1euc "So am I really seeing things from their perspective, or just my own?"
-    m 1euc "Entonces, ¿estoy viendo las cosas como las ve él de verdad, o solo como las veo yo?"
+    m 1euc "Entonces, ¿estoy viendo las cosas como las ve quien escribe, o solo como las veo yo?"
 
 # game/script-topics.rpy:4681
 translate spanish monika_vnanalysis_848e79d4:

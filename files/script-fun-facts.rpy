@@ -507,7 +507,7 @@ translate spanish mas_fun_fact_vincent_van_gone_82b8dd16:
 translate spanish mas_fun_fact_vincent_van_gone_0d7aafef:
 
     # m 2rkc "...Or at least be noticeable."
-    m 2rkc "o al menos no se note tanto."
+    m 2rkc "O al menos no se note tanto."
 
 # game/script-fun-facts.rpy:300
 translate spanish mas_fun_fact_vincent_van_gone_27109f2e:

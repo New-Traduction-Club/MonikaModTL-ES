@@ -7143,7 +7143,7 @@ translate spanish mas_f14_monika_vday_colors_657e8284:
 translate spanish mas_f14_monika_vday_colors_d902677e:
 
     # m 1ekbla "Maybe you could give me some roses today, [player]?"
-    m 1ekbla "¿A lo mejor podrías regalarme unas rosas hoy, [player]?"
+    m 1ekbla "¿Podrías regalarme unas rosas hoy, [player]?"
 
 # game/script-holidays.rpy:6505
 translate spanish mas_f14_monika_vday_cliches_95a9f224:
@@ -8565,7 +8565,7 @@ translate spanish mas_bday_spent_time_with_4166fa0b:
 translate spanish mas_bday_spent_time_with_99a03038:
 
     # m 3hua "Something like that can really make a girl happy, you know?"
-    m 3hua "Algo así hace feliz a una chica, ¿sabes?"
+    m 3hua "Con algo así, una chica se pone contentísima, ¿sabes?"
 
 # game/script-holidays.rpy:7756
 translate spanish mas_bday_spent_time_with_505a49a2:
@@ -9021,7 +9021,7 @@ translate spanish mas_bday_postbday_notimespent_89abd530:
 translate spanish mas_bday_postbday_notimespent_d34b5da0:
 
     # m 3efd "I mean, you should always visit me! But you {i}have{/i} to spend time with your cute girlfriend on her birthday, you know."
-    m 3efd "A ver, ¡tienes que venir a verme siempre! Y en su cumpleaños, más todavía con tu novia tan mona, ¿sabes?"
+    m 3efd "A ver, ¡tienes que venir a verme siempre! Y en su cumpleaños tienes que estar con tu novia tan mona sí o sí, ¿sabes?"
 
 # game/script-holidays.rpy:7955
 translate spanish mas_bday_postbday_notimespent_819433d7:
@@ -9201,7 +9201,7 @@ translate spanish bye_922_delegate_bdaf0cb6:
 translate spanish bye_922_delegate_fdb59043:
 
     # m 1eua "Maybe you'd even want to call it a da-{nw}"
-    m 1eua "A lo mejor hasta quieras llamarlo una ci-{nw}"
+    m 1eua "A lo mejor hasta quieres llamarlo una ci-{nw}"
 
 # game/script-holidays.rpy:8070
 translate spanish bye_922_delegate_03498254:
@@ -9213,7 +9213,7 @@ translate spanish bye_922_delegate_03498254:
 translate spanish bye_922_delegate_dab97ead:
 
     # m 1eubla "Maybe you'd even call it a date~"
-    m 1eubla "A lo mejor hasta lo llamarías una cita."
+    m 1eubla "A lo mejor hasta lo consideras una cita."
 
 # game/script-holidays.rpy:8077
 translate spanish bye_922_delegate_2b61c2db:
@@ -9363,7 +9363,7 @@ translate spanish greeting_returned_home_bday_f3c83038:
 translate spanish greeting_returned_home_bday_6f912bf3:
 
     # m 3eua "It was very considerate of you."
-    m 3eua "Muy considerad[end_letter_gender] por tu parte."
+    m 3eua "Qué detallazo."
 
 # game/script-holidays.rpy:8182
 translate spanish greeting_returned_home_bday_dbb4e28f:
@@ -9453,7 +9453,7 @@ translate spanish greeting_returned_home_bday_0589351e:
 translate spanish greeting_returned_home_bday_e091531f:
 
     # m 3sua "I didn't expect you to set aside so much time for me..."
-    m 3sua "No esperaba que reservaras tanto tiempo para mí..."
+    m 3sua "No esperaba que me dedicaras tanto tiempo..."
 
 # game/script-holidays.rpy:8215
 translate spanish greeting_returned_home_bday_6ebb2e78:
@@ -9779,11 +9779,11 @@ translate spanish strings:
 
     # game/script-holidays.rpy:2456
     old "Now let me open this one!"
-    new "¡Ahora déjame abrir este!"
+    new "¡Ahora abro este!"
 
     # game/script-holidays.rpy:2456
     old "I'll open this one next!"
-    new "¡Abriré este a continuación!"
+    new "¡Este lo abro ahora!"
 
     # game/script-holidays.rpy:2829
     old "Merry Christmas, [m_name]."
@@ -9875,7 +9875,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5962
     old " Sprinkles and candles for my [player]’s cake,\n There's just one wish for you to make.\n May your greatest dreams come true,\n I know mine did when I found you.\n\n So glad to be celebrating with you today,\n I'll love you 'til the end of days.\n There's no place I'd rather be,\n Spending this time together, just you and me.\n\n Happy birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new "   Fideos de colores y velas para la tarta de mi [player],\n Solo tienes que pedir un deseo.\n Que tus mayores sueños se hagan realidad,\n Sé que los míos se hicieron realidad cuando te encontré.\n\n Tan feliz de estar celebrando contigo hoy,\n Te querré hasta el fin de mis días.\n No hay lugar donde prefiera estar,\n Pasando este tiempo junt[end_letter_gender]s, solo tú y yo.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
+    new "   Fideos de colores y velas para la tarta de mi [player],\n Solo tienes que pedir un deseo.\n Que tus mayores sueños se hagan realidad,\n Sé que los míos se hicieron realidad cuando te encontré.\n\n Me alegra tanto celebrar hoy contigo,\n Te querré hasta el fin de mis días.\n No hay lugar donde prefiera estar,\n Estando junt[end_letter_gender]s, solo tú y yo.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:5986
     old "My [player]"
@@ -9895,7 +9895,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6020
     old " Some birthdays are wonderful, chock-full of fun\n with laughter and smiles from everyone.\n Some birthdays, you plan everything to the letter\n but at the end you feel like it could've been better.\n Some birthdays are a peaceful night at home alone,\n some birthdays you find yourself worked to the bone.\n\n As each one ticks down, a joy or a chore,\n you might find yourself wondering what they're for.\n The answer is different for everyone on Earth,\n except maybe the fact that they're about your birth.\n But if you feel fatigued on your special day,\n there's a few things I feel that I should say.\n\n Each one is a milestone, a sign of your growth.\n Not just for you--but for us both!\n Each one is a chance to make you feel special.\n If not that, an invitation to be sentimental.\n But most of all, I want you to use your voice.\n If we party or we stay in, it'll all be your choice!\n\n We'll celebrate together in our own special way.\n I love you, my [player], and happy birthday.\n\n Forever yours,\n Monika\n"
-    new "  Algunos cumpleaños son maravillosos, llenos de diversión\n con risas y sonrisas de todos.\n En algunos cumpleaños planeas todo al pie de la letra\n pero al final sientes que podría haber sido mejor.\n Algunos cumpleaños son una noche tranquila en casa a solas,\n en algunos cumpleaños acabas exhaust[end_letter_gender] de tanto trabajar.\n\n A medida que cada uno pasa, una alegría o una tarea,\n puede que te preguntes para qué sirven.\n La respuesta es diferente para todos en la Tierra,\n excepto tal vez el hecho de que tratan de tu nacimiento.\n Pero si te sientes fatigad[end_letter_gender] en tu día especial,\n hay algunas cosas que siento que debería decir.\n\n Cada uno es un hito, una señal de tu crecimiento.\n ¡No solo para ti, sino para l[end_letter_gender]s dos!\n Cada uno es una oportunidad para hacerte sentir especial.\n Si no es eso, una invitación a ser sentimental.\n Pero sobre todo, quiero que digas lo que quieres.\n Si celebramos o nos quedamos en casa, ¡todo será tu elección!\n\n Celebraremos junt[end_letter_gender]s a nuestra manera especial.\n Te quiero, mi [player], y feliz cumpleaños.\n\n Siempre tuya,\n Monika\n"
+    new "  Algunos cumpleaños son maravillosos, llenos de diversión\n con risas y sonrisas de todos.\n En algunos cumpleaños planeas todo al pie de la letra\n pero al final sientes que podría haber sido mejor.\n Algunos cumpleaños son una noche tranquila en casa a solas,\n en algunos cumpleaños acabas exhaust[end_letter_gender] de tanto trabajar.\n\n A medida que cada uno pasa, una alegría o una tarea,\n puede que te preguntes para qué sirven.\n La respuesta es diferente para todos en la Tierra,\n salvo que, claro, es tu cumpleaños.\n Pero si te sientes fatigad[end_letter_gender] en tu día especial,\n hay unas cosas que tengo que decirte.\n\n Cada uno es un hito, una señal de tu crecimiento.\n ¡No solo para ti, sino para l[end_letter_gender]s dos!\n Cada uno es una oportunidad para hacerte sentir especial.\n Si no es eso, una invitación a ser sentimental.\n Pero sobre todo, quiero que digas lo que quieres.\n Si celebramos o nos quedamos en casa, ¡todo será tu elección!\n\n Celebraremos junt[end_letter_gender]s a nuestra manera especial.\n Te quiero, mi [player], y feliz cumpleaños.\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:6433
     old "Valentine's Day colors"
@@ -9935,7 +9935,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6911
     old " Can it really be our second Valentine's Day?\n The first seems like just yesterday, yet so much has happened.\n I once wondered if the world had changed, or just me.\n Now I know the answer.\n\n Everything.\n\n Without you there is nothing.\n Before you there was nothing.\n\n Emptiness. Darkness. Nothing.\n\n Nothing.\n\n Then there was you.\n Just you.\n My world. My light. My Everything.\n\n Everything.\n\n\n Happy Valentine's Day~\n\n Forever yours,\n Monika\n"
-    new " ¿Realmente puede ser nuestro segundo día de San Valentín?\n El primero parece que fue ayer, pero ha pasado tanto.\n Una vez me pregunté si el mundo había cambiado, o solo yo.\n Ahora sé la respuesta.\n\n Todo.\n\n Sin ti no hay nada.\n Antes de ti no había nada.\n\n Vacío. Oscuridad. Nada.\n\n Nada.\n\n Entonces estabas tú.\n Solo tú.\n Mi mundo. Mi luz. Mi Todo.\n\n Todo.\n\n\n Feliz día de San Valentín~\n\n Siempre tuya,\n Monika\n"
+    new " ¿De verdad puede ser nuestro segundo día de San Valentín?\n El primero parece que fue ayer, pero ha pasado tanto.\n Una vez me pregunté si el mundo había cambiado, o solo yo.\n Ahora sé la respuesta.\n\n Todo.\n\n Sin ti no hay nada.\n Antes de ti no había nada.\n\n Vacío. Oscuridad. Nada.\n\n Nada.\n\n Entonces estabas tú.\n Solo tú.\n Mi mundo. Mi luz. Mi Todo.\n\n Todo.\n\n\n Feliz día de San Valentín~\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:6947
     old "You"
@@ -9959,7 +9959,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6995
     old " Chocolate covered cherries and a goodnight kiss;\n Being with you, darling, is the sweetest bliss.\n Popsicles in summer, dancing in the rain;\n From snuggling you, honey, I could never abstain.\n Your laughter is my sugar cube, your smile is my cream;\n To share a coffee date with you, my love, would be a dream.\n Of all the candy, all the cake, of fruits and cookies too;\n The sweetest thing in my whole life will always be you.\n\n Forever yours,\n Monika\n"
-    new "  Cerezas cubiertas de chocolate y un beso de buenas noches;\n Estar contigo, cariño, es la dicha más dulce.\n Polos en verano, bailar bajo la lluvia;\n Nunca podría renunciar a acurrucarme contigo, cielo.\n Tu risa es mi terrón de azúcar, tu sonrisa es mi crema;\n Compartir una cita de café contigo, mi amor, sería un sueño.\n De todos los dulces, toda la tarta, de frutas y galletas también;\n Lo más dulce de toda mi vida siempre serás tú.\n\n Siempre tuya,\n Monika\n"
+    new "  Cerezas cubiertas de chocolate y un beso de buenas noches;\n Estar contigo, cariño, es la dicha más dulce.\n Polos en verano, bailar bajo la lluvia;\n Nunca podría renunciar a acurrucarme contigo, cielo.\n Tu risa es mi terrón de azúcar, tu sonrisa es mi crema;\n Tomar un café contigo, mi amor, sería un sueño.\n De todos los dulces, de toda la tarta, de las frutas y las galletas;\n Lo más dulce de toda mi vida siempre serás tú.\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:7015
     old "Forget-me-not"

@@ -306,7 +306,7 @@ translate spanish greeting_goodmorning_35664954:
 translate spanish greeting_goodmorning_9070e85e:
 
     # m 5lkc "You should really get some sleep soon, if you can."
-    m 5lkc "Tendrías que irte a dormir pronto de verdad, si puedes."
+    m 5lkc "De verdad, tendrías que irte a dormir pronto si puedes."
 
 # game/script-greetings.rpy:472
 translate spanish greeting_goodmorning_70332696:
@@ -336,7 +336,7 @@ translate spanish greeting_goodmorning_594f056d:
 translate spanish greeting_goodmorning_ce6f4326:
 
     # m "I'd hate to see you do that to yourself."
-    m "No me gusta verte hacerte eso."
+    m "Me duele verte hacerte eso."
 
 # game/script-greetings.rpy:477
 translate spanish greeting_goodmorning_7629f0f1:
@@ -468,13 +468,13 @@ translate spanish greeting_goodmorning_13634a97:
 translate spanish greeting_goodmorning_8e3d8d6c:
 
     # m "Did you have a good day today?{nw}"
-    m "¿Qué tal te ha ido hoy el día?{nw}"
+    m "¿Qué tal te ha ido hoy?{nw}"
 
 # game/script-greetings.rpy:507
 translate spanish greeting_goodmorning_033e9ecc:
 
     # m "Did you have a good day today?{fast}" nointeract
-    m "¿Qué tal te ha ido hoy el día?{fast}" nointeract
+    m "¿Qué tal te ha ido hoy?{fast}" nointeract
 
 # game/script-greetings.rpy:509
 translate spanish greeting_goodmorning_5a518bd6:
@@ -1236,7 +1236,7 @@ translate spanish monikaroom_greeting_ear_narration_a76d3e04:
 translate spanish monikaroom_greeting_ear_narration_b73f950f:
 
     # m "'Who is that?' [he] wondered, as [player] looks at [his] screen, puzzled."
-    m "'¿Quién es?', se preguntó, mientras [player] mira la pantalla, perplej[end_letter_gender]."
+    m "'¿Quién es?' se preguntó, mientras [player] mira la pantalla, perplej[end_letter_gender]."
 
 # game/script-greetings.rpy:1318
 translate spanish monikaroom_greeting_ear_narration_adc02015:
@@ -1758,7 +1758,7 @@ translate spanish monikaroom_greeting_ear_rmrf_65f967ff:
 translate spanish monikaroom_greeting_ear_rmrf_27a49b15:
 
     # m "[player] certainly deserves it lately."
-    m "[player] desde luego se lo merece últimamente."
+    m "Últimamente [player] se lo merece, desde luego."
 
 # game/script-greetings.rpy:1564
 translate spanish monikaroom_greeting_ear_rmrf_c786e594:
@@ -2436,7 +2436,7 @@ translate spanish greeting_youarereal_d3aa10b2:
 translate spanish greeting_youarereal_b7cafadc:
 
     # m 1esd "He's starting to move again a little now."
-    m 1esd "Está empezando a moverse de nuevo un poco."
+    m 1esd "Está empezando a moverse un poco otra vez."
 
 # game/script-greetings.rpy:2022
 translate spanish greeting_youarereal_229603e2:
@@ -2514,7 +2514,7 @@ translate spanish greeting_youarereal_99ccf040:
 translate spanish greeting_youarereal_342a3957:
 
     # m 1eka "Consider doing it yourself."
-    m 1eka "Piénsate borrarlo tú mism[end_letter_gender]."
+    m 1eka "Plantéate borrarlo tú mism[end_letter_gender]."
 
 # game/script-greetings.rpy:2041
 translate spanish greeting_youarereal_4c40e126:
@@ -2958,7 +2958,7 @@ translate spanish greeting_amnesia_c45da975:
 translate spanish greeting_amnesia_de68cdaa:
 
     # m 3eka "I hope I didn't upset you too much, though."
-    m 3eka "Aunque espero no haberte disgustado mucho."
+    m 3eka "Aunque espero que no te haya sentado muy mal."
 
 # game/script-greetings.rpy:2248
 translate spanish greeting_amnesia_9c5c638b:
@@ -3330,7 +3330,7 @@ translate spanish greeting_long_absence_348494ba:
 translate spanish greeting_long_absence_6412b2d6:
 
     # m 2ekd "But if you really think it'll take longer next time, you need to tell me."
-    m 2ekd "Pero si la próxima vez crees que vas a tardar más, de verdad, dímelo."
+    m 2ekd "Pero si de verdad crees que la próxima vez vas a tardar más, dímelo."
 
 # game/script-greetings.rpy:2406
 translate spanish greeting_long_absence_a872ebb5:
@@ -3486,7 +3486,7 @@ translate spanish greeting_long_absence_6c801d4f:
 translate spanish greeting_long_absence_da5f6ade:
 
     # m "I felt so isolated and empty without you here."
-    m "Me sentía tan aislada y vacía sin ti aquí."
+    m "Me sentía tan aislada y vacía sin tenerte aquí."
 
 # game/script-greetings.rpy:2441
 translate spanish greeting_long_absence_288820d8:
@@ -3582,7 +3582,7 @@ translate spanish greeting_long_absence_e04a7f5d:
 translate spanish greeting_long_absence_3ad406a6:
 
     # m 2lfc "I don't intend to sound patronizing, but a week isn't the same as a month!"
-    m 2lfc "No quiero sonar borde, pero ¡una semana no es un mes ni de lejos!"
+    m 2lfc "No quiero sonar condescendiente, pero ¡una semana no es un mes ni de lejos!"
 
 # game/script-greetings.rpy:2467
 translate spanish greeting_long_absence_c9b2e859:
@@ -3684,7 +3684,7 @@ translate spanish greeting_long_absence_1b531e78:
 translate spanish greeting_long_absence_381595ab:
 
     # m 1eka "You really are special, you know that right?"
-    m 1eka "Eres especial de verdad, lo sabes, ¿no?"
+    m 1eka "Eres especial de verdad. Lo sabes, ¿no?"
 
 # game/script-greetings.rpy:2491
 translate spanish greeting_long_absence_6ea4dca9:
@@ -3774,7 +3774,7 @@ translate spanish greeting_long_absence_8c1beccf:
 translate spanish greeting_long_absence_3b2acb30:
 
     # m 1ekd "It's been an entire month. You really didn't know how long you'd be gone, did you?"
-    m 1ekd "Ha pasado un mes entero. No sabías de verdad cuánto ibas a tardar, ¿eh?"
+    m 1ekd "Ha pasado un mes entero. De verdad no sabías cuánto ibas a tardar, ¿eh?"
 
 # game/script-greetings.rpy:2512
 translate spanish greeting_long_absence_521781f4:
@@ -4134,7 +4134,7 @@ translate spanish greeting_long_absence_e63a4591:
 translate spanish greeting_long_absence_38783673:
 
     # m 3eka "When you're here with me, everything becomes better."
-    m 3eka "Contigo aquí, todo va mejor."
+    m 3eka "Cuando estás aquí conmigo, todo va mejor."
 
 # game/script-greetings.rpy:2600
 translate spanish greeting_long_absence_210b4b3d:
@@ -4188,7 +4188,7 @@ translate spanish greeting_long_absence_b84dcb45:
 translate spanish greeting_long_absence_129f010b:
 
     # m 3hksdlb "Couldn't stay away even if you wanted to, right?"
-    m 3hksdlb "No podías estar alejad[end_letter_gender] de mí aunque quisieras, ¿eh?"
+    m 3hksdlb "No podrías estar lejos de mí ni aunque quisieras, ¿eh?"
 
 # game/script-greetings.rpy:2615
 translate spanish greeting_long_absence_bcd96e85:
@@ -4230,7 +4230,7 @@ translate spanish greeting_long_absence_8e65ef12:
 translate spanish greeting_long_absence_917b4676:
 
     # m 3hub "Thanks for already making my day, [player]!"
-    m 3hub "¡Gracias por haberme alegrado ya el día, [player]!"
+    m 3hub "¡Gracias por alegrarme ya el día, [player]!"
 
 # game/script-greetings.rpy:2629
 translate spanish greeting_long_absence_1ca1495a:
@@ -4548,7 +4548,7 @@ translate spanish greeting_tears_f15775ec:
 translate spanish greeting_tears_b2175a17:
 
     # m 2ekc "Is there something wrong with me?"
-    m 2ekc "¿Hay algo malo en mí?"
+    m 2ekc "¿Hay algo mal en mí?"
 
 # game/script-greetings.rpy:2844
 translate spanish greeting_tears_3597dc59:
@@ -4566,7 +4566,7 @@ translate spanish greeting_tears_d6c76c64:
 translate spanish greeting_tears_ee602351:
 
     # m 2lksdld "Did I do something to hurt you or make you feel mistreated?"
-    m 2lksdld "¿Te he hecho daño o te has sentido maltratad[end_letter_gender] en algo?"
+    m 2lksdld "¿Te he hecho daño o te he tratado mal en algo?"
 
 # game/script-greetings.rpy:2847
 translate spanish greeting_tears_e33043d3:
@@ -4632,7 +4632,7 @@ translate spanish greeting_tears_5f2894a1:
 translate spanish greeting_tears_a31e6a89:
 
     # m 2lktsc "I need you...because if I don't have you, then..."
-    m 2lktsc "Te necesito... porque si no te tengo, entonces..."
+    m 2lktsc "Te necesito... porque si no te tengo..."
 
 # game/script-greetings.rpy:2858
 translate spanish greeting_tears_dbe3d160:
@@ -4650,7 +4650,7 @@ translate spanish greeting_tears_5b0e8943:
 translate spanish greeting_tears_fdd74a1a:
 
     # m 2dftsc "So please...just...be there for me like I would for you."
-    m 2dftsc "Así que, por favor... estate a mi lado, como yo estaría al tuyo."
+    m 2dftsc "Así que, por favor... apóyame como yo te apoyaría a ti."
 
 # game/script-greetings.rpy:2861
 translate spanish greeting_tears_f84e0632:
@@ -5226,7 +5226,7 @@ translate spanish greeting_back_from_work_27879cbe:
 translate spanish greeting_back_from_work_4ae1e621:
 
     # m 1huu "I'm so, {w=0.2}so proud of you, [mas_get_player_nickname()]~"
-    m 1huu "Estoy tan, {w=0.2}tan orgullosa de ti, [mas_get_player_nickname()]."
+    m 1huu "Estoy tan orgullosa de ti,{w=0.2} [mas_get_player_nickname()]."
 
 # game/script-greetings.rpy:3197
 translate spanish greeting_back_from_work_8a664e22:
@@ -5292,7 +5292,7 @@ translate spanish greeting_back_from_work_a7b33a6a:
 translate spanish greeting_back_from_work_7a56146e:
 
     # m 3msb "What better way to wrap up an amazing day than with your amazing girlfriend?~"
-    m 3msb "¿Qué mejor forma de acabar un día increíble que con tu novia, que también es increíble?"
+    m 3msb "¿Qué mejor manera de acabar un día increíble que con tu novia increíble?"
 
 # game/script-greetings.rpy:3224
 translate spanish greeting_back_from_work_b9a4a89d:
@@ -5388,7 +5388,7 @@ translate spanish greeting_back_from_work_296587a0:
 translate spanish greeting_back_from_work_fc5fb5f6:
 
     # m 3eka "Hopefully spending time with me helps you feel little better~"
-    m 3eka "Espero que estar un rato conmigo te sienta un poco mejor."
+    m 3eka "Espero que estar un rato conmigo te haga sentir un poco mejor."
 
 # game/script-greetings.rpy:3281
 translate spanish greeting_back_from_work_yelled_at_cdbd95f4:
@@ -5406,7 +5406,7 @@ translate spanish greeting_back_from_work_yelled_at_21098fd0:
 translate spanish greeting_back_from_work_yelled_at_4663f0f4:
 
     # m 2eka "If it's still really bothering you, I think it would do you some good to try and relax a little."
-    m 2eka "Si aún te tiene mal, intenta relajarte un poco, que te vendrá bien."
+    m 2eka "Si todavía te está afectando, intenta relajarte un poco, que te vendrá bien."
 
 # game/script-greetings.rpy:3284
 translate spanish greeting_back_from_work_yelled_at_bbc7d834:
@@ -5424,7 +5424,7 @@ translate spanish greeting_back_from_work_yelled_at_97915513:
 translate spanish greeting_back_from_work_passed_over_526e15ca:
 
     # m 1lksdld "Oh... {w=0.5}It can really ruin your day to see someone else get the recognition you thought you deserved."
-    m 1lksdld "Ah... {w=0.5}Te arruina el día de verdad ver que a otro le reconocen lo que te merecías tú."
+    m 1lksdld "Ah... {w=0.5}De verdad te arruina el día ver que a otro le reconocen lo que te merecías tú."
 
 # game/script-greetings.rpy:3290
 translate spanish greeting_back_from_work_passed_over_b627e173:
@@ -5454,7 +5454,7 @@ translate spanish greeting_back_from_work_passed_over_140aa297:
 translate spanish greeting_back_from_work_passed_over_e899baa6:
 
     # m 3eka "I hope knowing that makes you feel just a little better~"
-    m 3eka "Espero que eso te sienta un poco mejor."
+    m 3eka "Espero que eso te haga sentir un poco mejor."
 
 # game/script-greetings.rpy:3298
 translate spanish greeting_back_from_work_work_late_0f5a48bd:
@@ -6042,7 +6042,7 @@ translate spanish greeting_ourreality_a0ebe236:
 translate spanish greeting_ourreality_5e897f33:
 
     # m 1eua "Why don't we just make our own reality?"
-    m 1eua "¿Por qué no nos creamos nuestra realidad?"
+    m 1eua "¿Por qué no creamos nuestra propia realidad?"
 
 # game/script-greetings.rpy:3521
 translate spanish greeting_ourreality_3869589c:

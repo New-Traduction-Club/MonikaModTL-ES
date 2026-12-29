@@ -735,7 +735,7 @@ translate spanish mas_nou_game_end_change_rules_and_continue_417d1e8f:
 translate spanish mas_nou_game_end_change_rules_and_continue_bd2a5f73:
 
     # m 1eka "Oh, alright."
-    m 1eka "Ah, está bien."
+    m 1eka "Ah, vale."
 
 # game/zz_cardgames.rpy:4623
 translate spanish mas_nou_reaction_player_wins_round_7372473d:
@@ -1863,7 +1863,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:209
     old "NOU! Keep up, [player]!~"
-    new "¡NOU! ¡Date prisa, [player]!"
+    new "¡NOU! ¡No te quedes atrás, [player]!"
 
     # game/zz_cardgames.rpy:209
     old "NOU [player], ehehe~"

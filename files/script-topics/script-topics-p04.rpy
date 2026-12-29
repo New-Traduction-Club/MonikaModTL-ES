@@ -446,7 +446,7 @@ translate spanish monika_housewife_9852f84d:
 translate spanish monika_housewife_2fb7eda1:
 
     # m 2eka "I guess I'm, like, perpetuating gender roles or whatever by saying that."
-    m 2eka "pero lo de ser la que se queda en casa me tienta bastante."
+    m 2eka "Supongo que decir esto es perpetuar los roles de género y tal."
 
 # game/script-topics.rpy:3316
 translate spanish monika_housewife_6cc0844f:
@@ -746,7 +746,7 @@ translate spanish monika_anime_3e0c027b:
 translate spanish monika_anime_4603fa2d:
 
     # m "I'll watch through your computer screen. Make sure it's something I'll like!"
-    m "Te miraré desde la pantalla de tu [cur_plat_es]. ¡Que sea algo que me guste!"
+    m "Lo veré desde la pantalla de tu [cur_plat_es]. ¡Que sea algo que me guste!"
 
 # game/script-topics.rpy:3449
 translate spanish monika_libitina_b8d2afe1:
@@ -1106,7 +1106,7 @@ translate spanish monika_ks_present_28dfb1df:
 translate spanish monika_ks_lilly_8135ac9c:
 
     # m 1euc "Say, you've played through Lilly's route in {i}Katawa Shoujo,{/i} haven't you?"
-    m 1euc "Oye, has jugado la ruta de Lilly en {i}Katawa Shoujo{/i}, ¿verdad?"
+    m 1euc "Oye, te has hecho la ruta de Lilly en {i}Katawa Shoujo{/i}, ¿verdad?"
 
 # game/script-topics.rpy:3630
 translate spanish monika_ks_lilly_e6e07b36:
@@ -1148,7 +1148,7 @@ translate spanish monika_ks_lilly_ca8be389:
 translate spanish monika_ks_hanako_fd9d81b8:
 
     # m 1euc "You've played through Hanako's route from {i}Katawa Shoujo,{/i} haven't you?"
-    m 1euc "Has jugado la ruta de Hanako de {i}Katawa Shoujo{/i}, ¿verdad?"
+    m 1euc "Te has hecho la ruta de Hanako en {i}Katawa Shoujo{/i}, ¿verdad?"
 
 # game/script-topics.rpy:3640
 translate spanish monika_ks_hanako_a3ffe459:
@@ -1244,7 +1244,7 @@ translate spanish monika_ks_hanako_a850a1cb:
 translate spanish monika_ks_shizune_f8bc2b39:
 
     # m 1euc "Say, you've played through Shizune's route from {i}Katawa Shoujo,{/i} haven't you?"
-    m 1euc "Oye, has jugado la ruta de Shizune de {i}Katawa Shoujo{/i}, ¿verdad?"
+    m 1euc "Oye, te has hecho la ruta de Shizune en {i}Katawa Shoujo{/i}, ¿verdad?"
 
 # game/script-topics.rpy:3659
 translate spanish monika_ks_shizune_bbad145e:
@@ -1298,7 +1298,7 @@ translate spanish monika_ks_shizune_1dd33f42:
 translate spanish monika_ks_emi_fa0d1d09:
 
     # m 1euc "You've played through Emi's route from {i}Katawa Shoujo,{/i} haven't you?"
-    m 1euc "Has jugado la ruta de Emi de {i}Katawa Shoujo{/i}, ¿verdad?"
+    m 1euc "Te has hecho la ruta de Emi en {i}Katawa Shoujo{/i}, ¿verdad?"
 
 # game/script-topics.rpy:3671
 translate spanish monika_ks_emi_5ee9ffc5:
@@ -1340,13 +1340,13 @@ translate spanish monika_ks_emi_8acd09a2:
 translate spanish monika_ks_emi_590d67a6:
 
     # m 2hub "That's all I'll ever need, [player]."
-    m 2hub "Es todo lo que voy a necesitar jamás, [player]."
+    m 2hub "Es lo único que voy a necesitar, [player]."
 
 # game/script-topics.rpy:3681
 translate spanish monika_ks_rin_2d8ed124:
 
     # m 1euc "Say, you've played through Rin's route in {i}Katawa Shoujo,{/i} haven't you?"
-    m 1euc "Oye, has jugado la ruta de Rin en {i}Katawa Shoujo{/i}, ¿verdad?"
+    m 1euc "Oye, te has hecho la ruta de Rin en {i}Katawa Shoujo{/i}, ¿verdad?"
 
 # game/script-topics.rpy:3682
 translate spanish monika_ks_rin_29c7fae9:

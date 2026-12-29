@@ -123,7 +123,7 @@ translate spanish mas_song_merry_christmas_baby_8b091c4d_1:
 translate spanish mas_song_merry_christmas_baby_65672891:
 
     # m 1eua "{i}~And I feel like I'm living, {w=0.2}just living in paradise~{/i}"
-    m 1eua "{i}Y siento como si viviera, {w=0.2}simplemente viviera en el paraíso{/i}"
+    m 1eua "{i}Y siento como si viviera, {w=0.2}viviera en el paraíso, sin más{/i}"
 
 # game/script-songs.rpy:498
 translate spanish mas_song_merry_christmas_baby_2402c21a:
@@ -267,7 +267,7 @@ translate spanish mas_song_lover_boy_6dc063f8:
 translate spanish mas_song_lover_boy_0c0718fe:
 
     # m "{i}~I can serenade and gently play on your heart strings~{/i}"
-    m "{i}Puedo darte una serenata y tocar suavemente las fibras de tu corazón{/i}"
+    m "{i}Puedo darte una serenata y tocarte suavemente las fibras del corazón{/i}"
 
 # game/script-songs.rpy:554
 translate spanish mas_song_lover_boy_2be8d206:
@@ -375,7 +375,7 @@ translate spanish mas_song_need_you_f3020152:
 translate spanish mas_song_need_you_bdd3ff25:
 
     # m 3dkd "{i}~I could never really live without you~{/i}"
-    m 3dkd "{i}Nunca podría vivir realmente sin ti{/i}"
+    m 3dkd "{i}Sin ti, de verdad, no podría vivir{/i}"
 
 # game/script-songs.rpy:620
 translate spanish mas_song_need_you_6183facf:
@@ -645,7 +645,7 @@ translate spanish mas_song_with_you_eb76178b:
 translate spanish mas_song_with_you_2a54dcf4:
 
     # m 3dso "{i}~'Cause I'm happy just to dance with you~{/i}"
-    m 3dso "{i}Porque soy feliz solo con bailar contigo{/i}"
+    m 3dso "{i}Porque bailar contigo me basta para ser feliz{/i}"
 
 # game/script-songs.rpy:745
 translate spanish mas_song_with_you_013650ec:
@@ -987,7 +987,7 @@ translate spanish mas_song_stand_by_me_286b3c69:
 translate spanish mas_song_drift_away_bbd6f3b2:
 
     # m 1ekb "{i}~Happily waiting, all on my own~{/i}"
-    m 1ekb "{i}Esperando felizmente, completamente sola{/i}"
+    m 1ekb "{i}Esperando contenta, sola del todo{/i}"
 
 # game/script-songs.rpy:906
 translate spanish mas_song_drift_away_3bbe1e52:
@@ -1011,7 +1011,7 @@ translate spanish mas_song_drift_away_299e0131:
 translate spanish mas_song_drift_away_958295d6:
 
     # m 2hkb "{i}~Happily wondering, night after night~{/i}"
-    m 2hkb "{i}Preguntándome felizmente, noche tras noche{/i}"
+    m 2hkb "{i}Preguntándome contenta, noche tras noche{/i}"
 
 # game/script-songs.rpy:910
 translate spanish mas_song_drift_away_0ab42581:
@@ -1023,19 +1023,19 @@ translate spanish mas_song_drift_away_0ab42581:
 translate spanish mas_song_drift_away_dd939eba:
 
     # m 1ekb "{i}~Happy to listen~{/i}"
-    m 1ekb "{i}Feliz de escuchar{/i}"
+    m 1ekb "{i}Encantada de escuchar{/i}"
 
 # game/script-songs.rpy:912
 translate spanish mas_song_drift_away_30678cbc:
 
     # m 3eka "{i}~Happy to stay~{/i}"
-    m 3eka "{i}Feliz de quedarme{/i}"
+    m 3eka "{i}Encantada de quedarme{/i}"
 
 # game/script-songs.rpy:913
 translate spanish mas_song_drift_away_35621118:
 
     # m 3dkd "{i}~Happily watching her drift away~{/i}"
-    m 3dkd "{i}Viendo felizmente cómo se aleja{/i}"
+    m 3dkd "{i}Contenta viendo cómo se aleja{/i}"
 
 # game/script-songs.rpy:914
 translate spanish mas_song_drift_away_d68c0e32:
@@ -1305,7 +1305,7 @@ translate spanish mas_song_hero_8433de71:
 translate spanish mas_song_hero_44016f92:
 
     # m 4esd "{i}~And you'll finally see the truth~{/i}"
-    m 4esd "{i}Y finalmente verás la verdad{/i}"
+    m 4esd "{i}Y al final verás la verdad{/i}"
 
 # game/script-songs.rpy:1012
 translate spanish mas_song_hero_aca294e6:
@@ -1503,7 +1503,7 @@ translate spanish mas_song_hero_long_dd6c9369:
 translate spanish mas_song_hero_long_5ac0154e:
 
     # m 6eud "{i}~And you'll finally see the truth~{/i}"
-    m 6eud "{i}Y finalmente verás la verdad{/i}"
+    m 6eud "{i}Y al final verás la verdad{/i}"
 
 # game/script-songs.rpy:1071
 translate spanish mas_song_hero_long_0099c457:
@@ -1593,7 +1593,7 @@ translate spanish mas_song_hero_long_dd6c9369_1:
 translate spanish mas_song_hero_long_f2d3a211:
 
     # m 4eud "{i}~And you'll finally see the truth~{/i}"
-    m 4eud "{i}Y finalmente verás la verdad{/i}"
+    m 4eud "{i}Y al final verás la verdad{/i}"
 
 # game/script-songs.rpy:1088
 translate spanish mas_song_hero_long_5466f1f5:
@@ -1869,7 +1869,7 @@ translate spanish mas_song_my_silver_lining_analysis_06c6ac85:
 translate spanish mas_song_my_silver_lining_analysis_aa951fd4:
 
     # m 3etc "...Though if you were to keep going, like in this next verse..."
-    m 3etc "Aunque, si seguimos con el siguiente verso..."
+    m 3etc "Aunque si sigues adelante, como en el siguiente verso..."
 
 # game/script-songs.rpy:1202
 translate spanish mas_song_my_silver_lining_analysis_f5c992e4:
@@ -2091,7 +2091,7 @@ translate spanish mas_song_shelter_781ee4ed:
 translate spanish mas_song_shelter_be725d99:
 
     # m 2ekbsu "And if someday you feel like you're all alone in the world...{w=0.3}{nw}"
-    m 2ekbsu "Y si algún día sientes que estás completamente sol[end_letter_gender] en el mundo... {w=0.3}{nw}"
+    m 2ekbsu "Y si algún día sientes que estás sol[end_letter_gender] del todo en el mundo... {w=0.3}{nw}"
 
 # game/script-songs.rpy:1276
 translate spanish mas_song_shelter_93f9d8e0:
@@ -2541,7 +2541,7 @@ translate spanish mas_song_cant_help_falling_in_love_third_verse_24381382:
 translate spanish mas_song_cant_help_falling_in_love_third_verse_1d6ca79d:
 
     # m 1dub "{cps=16}{i}~Take my whole life,{w=0.3} too~{/i}{/cps}"
-    m 1dub "{cps=16}{i}Toma mi vida entera,{w=0.3} también{/i}{/cps}"
+    m 1dub "{cps=16}{i}Llévate mi vida entera,{w=0.3} también{/i}{/cps}"
 
 # game/script-songs.rpy:1448
 translate spanish mas_song_cant_help_falling_in_love_third_verse_4451c41a:
@@ -2643,7 +2643,7 @@ translate spanish mas_song_god_knows_51c44db9:
 translate spanish mas_song_god_knows_d9827007:
 
     # extend 1eub "{i} I would follow you, no matter what we go through~{/i}"
-    extend 1eub "{i} te seguiría, sin importar por lo que pasemos{/i}"
+    extend 1eub "{i} te seguiría, pasemos por lo que pasemos{/i}"
 
 # game/script-songs.rpy:1501
 translate spanish mas_song_god_knows_0a54054b:
@@ -2655,7 +2655,7 @@ translate spanish mas_song_god_knows_0a54054b:
 translate spanish mas_song_god_knows_e92d9252:
 
     # m 1hua "{i}~Because you’ll shine{w=0.2} no matter if the future is bleak~{/i}"
-    m 1hua "{i}Porque brillarás{w=0.2} sin importar si el futuro es sombrío{/i}"
+    m 1hua "{i}Porque brillarás{w=0.2} aunque el futuro pinte sombrío{/i}"
 
 # game/script-songs.rpy:1503
 translate spanish mas_song_god_knows_6ed65427:
@@ -2805,7 +2805,7 @@ translate spanish mas_song_ageage_again_9e1e9a6b:
 translate spanish mas_song_falling_in_love_at_a_coffee_shop_1c8d6b6a:
 
     # m 1tub "{i}~I think that possibly, maybe I'm falling for you~{/i}"
-    m 1tub "{i}Creo que posiblemente, tal vez me estoy enamorando de ti{/i}"
+    m 1tub "{i}Creo que quizá... quizá me estoy enamorando de ti{/i}"
 
 # game/script-songs.rpy:1562
 translate spanish mas_song_falling_in_love_at_a_coffee_shop_7f889637:
@@ -2847,7 +2847,7 @@ translate spanish mas_song_falling_in_love_at_a_coffee_shop_0c8877ea:
 translate spanish mas_song_falling_in_love_at_a_coffee_shop_a1162255:
 
     # m 5hubsb "{i}~About this old coffee shop I love so much~{/i}"
-    m 5hubsb "{i}De esta vieja cafetería que tanto amo{/i}"
+    m 5hubsb "{i}De esta vieja cafetería que me encanta{/i}"
 
 # game/script-songs.rpy:1570
 translate spanish mas_song_falling_in_love_at_a_coffee_shop_18ca7d0d:
@@ -2871,7 +2871,7 @@ translate spanish mas_song_falling_in_love_at_a_coffee_shop_319d26be:
 translate spanish mas_song_falling_in_love_at_a_coffee_shop_d8c776ca:
 
     # m 1etc "Like not knowing why you're suddenly so drawn to some ordinary coffee shop...{w=0.2}{nw}"
-    m 1etc "Como no saber por qué de repente estás tan atraíd[end_letter_gender] por una cafetería cualquiera... {w=0.2}{nw}"
+    m 1etc "Como no saber por qué de repente te tira tanto una cafetería cualquiera... {w=0.2}{nw}"
 
 # game/script-songs.rpy:1575
 translate spanish mas_song_falling_in_love_at_a_coffee_shop_16369547:
@@ -3141,7 +3141,7 @@ translate spanish mas_song_wonderwall_lyrics_802aae46:
 translate spanish mas_song_wonderwall_lyrics_d4d0264b:
 
     # m 1hubsb "{i}~Because maybe~{/i}"
-    m 1hubsb "{i}Porque tal vez{/i}"
+    m 1hubsb "{i}Porque quizá{/i}"
 
 # game/script-songs.rpy:1680
 translate spanish mas_song_wonderwall_lyrics_dba9f604:
@@ -3153,7 +3153,7 @@ translate spanish mas_song_wonderwall_lyrics_dba9f604:
 translate spanish mas_song_wonderwall_lyrics_d7c361ff:
 
     # m 3dubso "{i}~And after all~{/i}"
-    m 3dubso "{i}Y después de todo{/i}"
+    m 3dubso "{i}Y al fin y al cabo{/i}"
 
 # game/script-songs.rpy:1682
 translate spanish mas_song_wonderwall_lyrics_41c326ba:
@@ -3873,13 +3873,13 @@ translate spanish mas_song_fly_me_to_the_moon_dc4106d6:
 translate spanish mas_song_fly_me_to_the_moon_63b35344:
 
     # m 3eub "{i}~In other words, hold my hand~{/i}"
-    m 3eub "{i}En otras palabras, cógeme la mano{/i}"
+    m 3eub "{i}Dicho de otro modo, cógeme la mano{/i}"
 
 # game/script-songs.rpy:2003
 translate spanish mas_song_fly_me_to_the_moon_227aab6e:
 
     # m 1dud "{i}~In other words,{/i}{w=0.2}{nw}"
-    m 1dud "{i}En otras palabras,{/i}{w=0.2}{nw}"
+    m 1dud "{i}Dicho de otro modo,{/i}{w=0.2}{nw}"
 
 # game/script-songs.rpy:2004
 translate spanish mas_song_fly_me_to_the_moon_67dd3208:
@@ -3903,13 +3903,13 @@ translate spanish mas_song_fly_me_to_the_moon_0230ecf9:
 translate spanish mas_song_fly_me_to_the_moon_f61bda57:
 
     # m 1eud "{i}~In other words, please be true~{/i}"
-    m 1eud "{i}En otras palabras, por favor, sé fiel{/i}"
+    m 1eud "{i}Dicho de otro modo, por favor, sé fiel{/i}"
 
 # game/script-songs.rpy:2008
 translate spanish mas_song_fly_me_to_the_moon_34f35126:
 
     # m "{i}~In other words, {/i}{nw}"
-    m "{i}En otras palabras, {/i}{nw}"
+    m "{i}Dicho de otro modo, {/i}{nw}"
 
 # game/script-songs.rpy:2009
 translate spanish mas_song_fly_me_to_the_moon_6f92d70a:
@@ -4215,7 +4215,7 @@ translate spanish mas_monika_plays_or_20705a9c:
 translate spanish mas_monika_plays_or_b8c282fd:
 
     # m 1hua "{i}{cps=18}When you're here,{w=0.25} {/cps}{cps=13.25}everything that we do is fun for them anyway{w=4}{/cps}{/i}{nw}"
-    m 1hua "{i}{cps=18}Cuando estás aquí,{w=0.25} {/cps}{cps=13.25}todo lo que hacemos es divertido para ellas de todos modos{w=4}{/cps}{/i}{nw}"
+    m 1hua "{i}{cps=18}Cuando estás aquí,{w=0.25} {/cps}{cps=13.25}todo lo que hacemos les divierte igual{w=4}{/cps}{/i}{nw}"
 
 # game/script-songs.rpy:2272
 translate spanish mas_monika_plays_or_b8562dbd:
@@ -4251,7 +4251,7 @@ translate spanish mas_monika_plays_or_d6336dd1:
 translate spanish mas_monika_plays_or_bff1a639:
 
     # m 1ekbsa "{i}{cps=15}You my love,{w=0.5} {/cps}{cps=16.5}hold the key to the day, when I'll be finally free{/cps}{w=8.5}{/i}{nw}"
-    m 1ekbsa "{i}{cps=15}Tú, mi amor,{w=0.5} {/cps}{cps=16.5}tienes la llave del día en que finalmente seré libre{/cps}{w=8.5}{/i}{nw}"
+    m 1ekbsa "{i}{cps=15}Tú, mi amor,{w=0.5} {/cps}{cps=16.5}tienes la llave del día en que por fin seré libre{/cps}{w=8.5}{/i}{nw}"
 
 # game/script-songs.rpy:2281
 translate spanish mas_monika_plays_or_d51e1272:

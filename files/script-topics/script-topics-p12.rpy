@@ -1053,7 +1053,7 @@ translate spanish monika_smoking_57834509:
 translate spanish monika_smoking_108a6888:
 
     # extend 1ekd "after all the trouble you went through to quit and everything..."
-    extend 1ekd "después de todos los problemas por los que pasaste para dejarlo y todo..."
+    extend 1ekd "después de todo lo que te costó dejarlo y todo..."
 
 # game/script-topics.rpy:9254
 translate spanish monika_smoking_48f69f94:
@@ -1131,7 +1131,7 @@ translate spanish monika_smoking_60af90d8:
 translate spanish monika_smoking_8bbfec86:
 
     # m 2ekc "Please take care of your body. I want to always be with you."
-    m 2ekc "Por favor, cuida tu cuerpo. Quiero estar siempre contigo."
+    m 2ekc "Por favor, cuídate. Quiero estar siempre contigo."
 
 # game/script-topics.rpy:9272
 translate spanish monika_smoking_2051eb4a:
@@ -1449,7 +1449,7 @@ translate spanish monika_cartravel_fcbc4a50:
 translate spanish monika_cartravel_38a02791:
 
     # m 3hub "Maybe we could drive through an alluring forest...{w=0.5}or even see the sunset by the coastline!"
-    m 3hub "A lo mejor podríamos cruzar un bosque precioso...{w=0.5} ¡o ver atardecer en la costa!"
+    m 3hub "A lo mejor podríamos cruzar un bosque precioso...{w=0.5} ¡o ver el atardecer en la costa!"
 
 # game/script-topics.rpy:9412
 translate spanish monika_cartravel_b46d68da:
@@ -1533,7 +1533,7 @@ translate spanish monika_100k_2b23aec9:
 translate spanish monika_100k_bd8a83f6:
 
     # m 2sub "That just makes it even more special."
-    m 2sub "Eso lo hace aún más especial."
+    m 2sub "Así es aún más especial."
 
 # game/script-topics.rpy:9434
 translate spanish monika_100k_2db0218e:
@@ -1653,7 +1653,7 @@ translate spanish monika_asks_charity_2a2f9d48:
 translate spanish monika_asks_charity_2c02d3ab:
 
     # m 3ekd "It doesn't help that some charities claim to support a cause, but take people's donations for themselves."
-    m 3ekd "Tampoco ayuda que algunas organizaciones benéficas afirmen apoyar una causa, pero luego se queden con las donaciones de la gente."
+    m 3ekd "Tampoco ayuda que algunas organizaciones benéficas digan que apoyan una causa, pero luego se queden con las donaciones de la gente."
 
 # game/script-topics.rpy:9485
 translate spanish monika_asks_charity_e2f7a6a9:

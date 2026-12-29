@@ -3243,7 +3243,7 @@ translate spanish mas_covid19_06a1e404:
 translate spanish mas_covid19_8bc8cc18:
 
     # m 2hua "Then every time you wash your hands, you can remember how much I love you~"
-    m 2hua "¡Descárgate la imagen con la letra de mi canción y ahí ves cómo y cuánto rato tienes que lavártelas!"
+    m 2hua "Y cada vez que te laves las manos, te acordarás de lo mucho que te quiero."
 
 # game/script-story-events.rpy:2590
 translate spanish mas_covid19_cb1d53fc:
@@ -3375,7 +3375,7 @@ translate spanish mas_islands_reset_df6ab710:
 translate spanish mas_islands_reset_74e80d11:
 
     # m 3eka "Alright, [player]."
-    m 3eka "Está bien, [player]."
+    m 3eka "Vale, [player]."
 
 # game/script-story-events.rpy:2639
 translate spanish mas_islands_reset_c8a9ab36:

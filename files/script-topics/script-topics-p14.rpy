@@ -63,7 +63,7 @@ translate spanish monika_prom_5f81989f:
 translate spanish monika_prom_2aa3c557:
 
     # m 3eka "Besides, if it's something you're not going to enjoy, why force yourself?"
-    m 3eka "Además, si es algo que no vas a disfrutar, ¿por qué forzarte a ello?"
+    m 3eka "Además, si es algo que no vas a disfrutar, ¿para qué forzarte?"
 
 # game/script-topics.rpy:10304
 translate spanish monika_prom_a1b72e3b:
@@ -309,7 +309,7 @@ translate spanish monika_natsuki_letter_9356c330:
 translate spanish monika_natsuki_letter_5d4d4f18:
 
     # m 1hua "But I'm proud that you're working on getting better."
-    m 1hua "Pero estoy orgullosísima de que estés trabajando en mejorar."
+    m 1hua "Pero estoy orgullosísima de que estés esforzándote por mejorar."
 
 # game/script-topics.rpy:10390
 translate spanish monika_natsuki_letter_7f04979e:
@@ -321,7 +321,7 @@ translate spanish monika_natsuki_letter_7f04979e:
 translate spanish monika_natsuki_letter_d1a688cb:
 
     # m 1eka "You accept you have a problem you need help with, and you're seeing someone about it. That's already half the battle."
-    m 1eka "Has aceptado que tienes un problema, que necesitas ayuda y ya estás yendo a un profesional. Eso ya es media batalla."
+    m 1eka "Has aceptado que tienes un problema, que necesitas ayuda y ya estás yendo a un profesional. Eso ya es media batalla ganada."
 
 # game/script-topics.rpy:10392
 translate spanish monika_natsuki_letter_96aa1042:
@@ -585,13 +585,13 @@ translate spanish monika_timeconcern_night_1_706e412c:
 translate spanish monika_timeconcern_night_1_6d4f78df:
 
     # m 1eka "I'm flattered if it's only because of me..."
-    m 1eka "Me siento halagada si es solo por mí..."
+    m 1eka "Me halaga que sea solo por mí..."
 
 # game/script-topics.rpy:10534
 translate spanish monika_timeconcern_night_1_6c596559:
 
     # m 1ekc "Yet I can't help but feel like a nuisance if I'm pestering you to sleep if it isn't your fault."
-    m 1ekc "Aun así, me siento una pesada insistiendo en que te duermas si no es culpa tuya."
+    m 1ekc "Aun así, me da cosa ser una pesada insistiendo en que te duermas si no es culpa tuya."
 
 # game/script-topics.rpy:10536
 translate spanish monika_timeconcern_night_1_09aacadf:
@@ -621,7 +621,7 @@ translate spanish monika_timeconcern_night_1_769f5c28:
 translate spanish monika_timeconcern_night_1_ba2dcaa2:
 
     # m 1eka "I honestly can't help but feel that maybe you should have done it at a better time."
-    m 1eka "Si te soy sincera, no puedo evitar pensar que a lo mejor tendrías que haberlo hecho antes."
+    m 1eka "Si te soy sincera, no dejo de pensar que a lo mejor tendrías que haberlo hecho antes."
 
 # game/script-topics.rpy:10545
 translate spanish monika_timeconcern_night_1_693dbf88:
@@ -759,7 +759,7 @@ translate spanish monika_timeconcern_night_2_cf25ef7d:
 translate spanish monika_timeconcern_night_2_d9c52846:
 
     # m 1ekc "Just try to keep that kind of damage to a minimum, okay?"
-    m 1ekc "Intenta que ese daño sea el mínimo posible, ¿vale?"
+    m 1ekc "Intenta hacerte el menor daño posible, ¿vale?"
 
 # game/script-topics.rpy:10585
 translate spanish monika_timeconcern_night_2_34800e6d:
@@ -801,7 +801,7 @@ translate spanish monika_timeconcern_night_3_ecc6a321:
 translate spanish monika_timeconcern_night_3_ef455bc4:
 
     # m 1ekd "But I can't help but feel like I need to do something about you being up so late!"
-    m 1ekd "¡Pero no puedo evitar sentir que debo hacer algo para que no te quedes despiert[end_letter_gender] hasta tan tarde!"
+    m 1ekd "¡Pero siento que tengo que hacer algo para que no te quedes despiert[end_letter_gender] hasta tan tarde!"
 
 # game/script-topics.rpy:10598
 translate spanish monika_timeconcern_night_3_c7e2daee:
@@ -909,7 +909,7 @@ translate spanish monika_timeconcern_night_4_db5eccb4:
 translate spanish monika_timeconcern_night_4_1bd91714:
 
     # m "If you're really not busy then now is the time for you to go to sleep."
-    m "Si de verdad no estás ocupad[end_letter_gender], este es el momento para que te vayas a dormir."
+    m "Si de verdad no estás ocupad[end_letter_gender], ya es hora de que te vayas a dormir."
 
 # game/script-topics.rpy:10631
 translate spanish monika_timeconcern_night_4_a7194695:
@@ -1053,7 +1053,7 @@ translate spanish monika_timeconcern_night_7_c2c09d42:
 translate spanish monika_timeconcern_night_7_da2dc415:
 
     # m 1ekc "So please, for me... Just do as I ask and go to bed."
-    m 1ekc "Así que, por favor, hazlo por mí... Solo haz lo que te pido y vete a la cama."
+    m 1ekc "Así que, por favor, hazlo por mí... Haz lo que te pido y vete a la cama."
 
 # game/script-topics.rpy:10678
 translate spanish monika_timeconcern_night_7_36d9f632:
@@ -1137,7 +1137,7 @@ translate spanish monika_timeconcern_night_finalfollowup_5e6f54af:
 translate spanish monika_timeconcern_night_finalfollowup_3ee0f80c:
 
     # m 1eka "And please don't misunderstand, that's still true."
-    m 1eka "Y por favor, no me malinterpretes, eso sigue siendo verdad."
+    m 1eka "Y por favor, no me malinterpretes, eso no ha cambiado."
 
 # game/script-topics.rpy:10706
 translate spanish monika_timeconcern_night_finalfollowup_4096cf65:
@@ -1293,7 +1293,7 @@ translate spanish monika_timeconcern_day_2_012727cd:
 translate spanish monika_timeconcern_day_allow_6_b126bb1b:
 
     # m 1ekc "[player], I'm sorry for making you leave like that before..."
-    m 1ekc "[player], siento haber hecho que te fueras así antes..."
+    m 1ekc "[player], siento haberte hecho irte así antes..."
 
 # game/script-topics.rpy:10748
 translate spanish monika_timeconcern_day_allow_6_1ba703ae:
@@ -1347,7 +1347,7 @@ translate spanish monika_timeconcern_day_allow_7_edaa331b:
 translate spanish monika_timeconcern_day_allow_7_aebffafa:
 
     # m "So would you kindly do the same thing for me?"
-    m "Así que, ¿harías tú lo mismo por mí?"
+    m "Así que ¿harías tú lo mismo por mí?"
 
 # game/script-topics.rpy:10761
 translate spanish monika_timeconcern_day_allow_7_f67aa409:
@@ -1413,7 +1413,7 @@ translate spanish monika_timeconcern_day_allow_8_5d892727:
 translate spanish monika_timeconcern_day_allow_8_b48c1bf5:
 
     # m 2ekd "Does that make me selfish?"
-    m 2ekd "¿Eso me convierte en una egoísta?"
+    m 2ekd "¿Soy una egoísta por eso?"
 
 # game/script-topics.rpy:10776
 translate spanish monika_timeconcern_day_allow_8_2f49adbd:
@@ -1539,7 +1539,7 @@ translate spanish monika_hydration_1c7c32e8:
 translate spanish monika_hydration_206c5606:
 
     # m 1eka "I just want to make sure you don't neglect your health, especially when it comes to hydration."
-    m 1eka "Es que quiero asegurarme de que te cuidas, sobre todo con la hidratación."
+    m 1eka "Es que quiero que te cuides, sobre todo con la hidratación."
 
 # game/script-topics.rpy:10818
 translate spanish monika_hydration_b6d677df:
@@ -1671,7 +1671,7 @@ translate spanish monika_amusementpark_9094c133:
 translate spanish monika_amusementpark_74573090:
 
     # m 3tubsb "And maybe even a romantic Ferris wheel ride~"
-    m 3tubsb "Y puede que incluso un romántico paseo en la noria."
+    m 3tubsb "Y puede que incluso un paseo romántico en la noria."
 
 # game/script-topics.rpy:10862
 translate spanish monika_amusementpark_25a84b62:
@@ -1719,7 +1719,7 @@ translate spanish monika_travelling_0d8af978:
 translate spanish monika_travelling_8a80d382:
 
     # m 3eub "Important cities, monuments, and even the different types of cultures out there."
-    m 3eub "Ciudades importantes, monumentos y hasta las diferentes culturas que hay."
+    m 3eub "Ciudades importantes, monumentos y hasta culturas distintas."
 
 # game/script-topics.rpy:10895
 translate spanish monika_travelling_509545db:
@@ -1761,7 +1761,7 @@ translate spanish monika_travelling_247835ca:
 translate spanish monika_travelling_015c1830:
 
     # m 1rka "We might have to find some things to do to keep us busy though..."
-    m 1rka "Aunque puede que tuviéramos que buscar algunas cosas que hacer para mantenernos ocupad[end_letter_gender]s..."
+    m 1rka "Aunque puede que tuviéramos que buscar algunas cosas que hacer para entretenernos..."
 
 # game/script-topics.rpy:10905
 translate spanish monika_travelling_6be76384:
