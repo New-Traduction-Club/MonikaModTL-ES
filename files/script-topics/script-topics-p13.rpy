@@ -27,7 +27,7 @@ translate spanish monika_asks_family_19428ff1:
 translate spanish monika_asks_family_ef2082e7:
 
     # m 1eua "We'll be able to do a lot of fun things together."
-    m 1eua "Podremos hacer un montón de cosas divertidas junt[end_letter_gender]s."
+    m 1eua "Podremos hacer un montón de cosas divertidas juntos."
 
 # game/script-topics.rpy:9624
 translate spanish monika_asks_family_32beae17:
@@ -1227,7 +1227,7 @@ translate spanish monika_attractiveness_3379c91a:
 translate spanish monika_attractiveness_a4104aaa:
 
     # m 2rka "...But I think it's important to make sure that you look good in your partner's eyes...{w=0.3}{nw}"
-    m 2rka "Pero creo que es importante asegurarse de verse bien a los ojos de tu pareja...{w=0.3}{nw}"
+    m 2rka "Pero creo que es importante que tu pareja te vea bien...{w=0.3}{nw}"
 
 # game/script-topics.rpy:10051
 translate spanish monika_attractiveness_587353d9:

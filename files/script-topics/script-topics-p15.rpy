@@ -417,7 +417,7 @@ translate spanish monika_fastfood_5a73c329:
 translate spanish monika_fastfood_be37574a:
 
     # m 3eua "Just don't forget, [player]."
-    m 3eua "Solo no lo olvides, [player]."
+    m 3eua "Eso sí, no lo olvides, [player]."
 
 # game/script-topics.rpy:11149
 translate spanish monika_fastfood_17b4d0b4:

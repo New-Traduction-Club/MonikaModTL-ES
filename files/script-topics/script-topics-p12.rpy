@@ -1803,7 +1803,7 @@ translate spanish monika_asks_charity_812ad0b6:
 translate spanish monika_asks_charity_494193c1:
 
     # m 2ekd "And even the people that try to help them, struggling to change anything..."
-    m 2ekd "E incluso a la gente que intenta ayudarlas, luchando por cambiar algo..."
+    m 2ekd "E incluso a quienes intentan ayudar a esa gente, luchando por cambiar algo..."
 
 # game/script-topics.rpy:9519
 translate spanish monika_asks_charity_3d2c41b2:
