@@ -261,7 +261,7 @@ translate spanish monika_hot_springs_91bfbc19:
 translate spanish monika_hot_springs_65a9298d:
 
     # m 3eua "They help with blood circulation, for one.{w=0.3} {nw}"
-    m 3eua "Ayudan con la circulación sanguínea, para empezar.{w=0.3} {nw}"
+    m 3eua "Ayudan a mejorar la circulación sanguínea, para empezar.{w=0.3} {nw}"
 
 # game/script-topics.rpy:16487
 translate spanish monika_hot_springs_c4adc49f:
@@ -813,7 +813,7 @@ translate spanish monika_player_away_905f9f3d:
 translate spanish monika_player_away_a9ae9ec7:
 
     # extend 3eksdlc "I'd hate to break something that I won't know how to fix."
-    extend 3eksdlc "Odiaría romper algo que luego no sepa cómo arreglar."
+    extend 3eksdlc "Me daría mucha rabia romper algo que luego no sepa cómo arreglar."
 
 # game/script-topics.rpy:16676
 translate spanish monika_player_away_1e50ced9:
@@ -897,7 +897,7 @@ translate spanish monika_using_pcs_healthily_477d6483:
 translate spanish monika_using_pcs_healthily_878abd4d:
 
     # m 4ekd "I've read that spending too long looking at a screen can cause headaches, make you feel tired, and even impact your eyesight over time."
-    m 4ekd "He leído que pasar demasiado tiempo mirando una pantalla puede causar dolores de cabeza, hacerte sentir cansad[end_letter_gender] e incluso afectarte a la vista con el tiempo."
+    m 4ekd "He leído que pasar demasiado tiempo mirando una pantalla puede causar dolores de cabeza, hacerte sentir cansad[end_letter_gender] e incluso afectarte la vista con el tiempo."
 
 # game/script-topics.rpy:16710
 translate spanish monika_using_pcs_healthily_6e716c50:
@@ -1041,7 +1041,7 @@ translate spanish monika_language_nuances_ad688a61:
 translate spanish monika_language_nuances_6c4b8d48:
 
     # m 1hksdlb "I know it doesn't exactly sound like the most engaging of pastimes, ahaha!"
-    m 1hksdlb "Sé que no suena exactamente como el pasatiempo más entretenido, ¡ja, ja, ja!"
+    m 1hksdlb "Sé que no parece el pasatiempo más entretenido, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:16760
 translate spanish monika_language_nuances_421ee437:
@@ -1899,7 +1899,7 @@ translate spanish monika_wabi_sabi_5a6f626d:
 translate spanish monika_wabi_sabi_72b64cfb:
 
     # m 2dkd "It can be crushing to be worried about both looks and personality..."
-    m 2dkd "Puede ser abrumador estar preocupándose tanto por el aspecto como por la personalidad..."
+    m 2dkd "Puede ser abrumador preocuparse tanto por el aspecto como por la personalidad..."
 
 # game/script-topics.rpy:17056
 translate spanish monika_wabi_sabi_b5c25760:

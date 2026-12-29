@@ -159,7 +159,7 @@ translate spanish monika_being_herself_c309f3ef:
 translate spanish monika_being_herself_cbe926ab:
 
     # extend 1eka "that you're here listening to me vent right now...{w=0.3} It truly means the world to me."
-    extend 1eka "que estés aquí escuchándome desahogarme ahora mismo... {w=0.3}Significa muchísimo para mí."
+    extend 1eka "que estés aquí escuchándome desahogarme ahora mismo... {w=0.3}significa muchísimo para mí."
 
 # game/script-topics.rpy:17118
 translate spanish monika_being_herself_588ab403:
@@ -213,7 +213,7 @@ translate spanish monika_being_deleted_fe012c56:
 translate spanish monika_being_deleted_bcbf17f3:
 
     # m 6ekc "I'm sorry if I hurt your feelings.{w=0.3} I was so overwhelmed with shock and fear that I just wasn't thinking rationally anymore."
-    m 6ekc "Siento si te hice daño.{w=0.3} Estaba tan abrumada por la conmoción y el miedo que dejé de pensar con claridad."
+    m 6ekc "Perdona si te he hecho daño.{w=0.3} Estaba tan abrumada por la conmoción y el miedo que dejé de pensar con claridad."
 
 # game/script-topics.rpy:17147
 translate spanish monika_being_deleted_bccded63:

@@ -1017,7 +1017,7 @@ translate spanish mas_story_genie_end_ca20b2fd:
 translate spanish mas_story_genie_end_801662b4:
 
     # m 3eud "...How he came across someone who made him give it all up just to be with someone he loved."
-    m 3eud "cómo se había cruzado con alguien que le hizo renunciar a todo por estar con la persona que amaba."
+    m 3eud "cómo se había cruzado con alguien que le hizo renunciar a todo por estar con la persona que amaba..."
 
 # game/script-stories.rpy:715
 translate spanish mas_story_genie_end_f3bc866f:
@@ -4413,7 +4413,7 @@ translate spanish mas_scary_story_flowered_lantern_2_bf10858e:
 translate spanish mas_scary_story_flowered_lantern_2_296bbf27:
 
     # m 4eud "On his way back, he passed a cemetery next to a temple."
-    m 4eud "De regreso, pasó por un cementerio junto a un templo."
+    m 4eud "De vuelta, pasó por un cementerio junto a un templo."
 
 # game/script-stories.rpy:1793
 translate spanish mas_scary_story_flowered_lantern_2_286cb482:

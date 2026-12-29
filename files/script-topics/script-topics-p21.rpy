@@ -849,7 +849,7 @@ translate spanish monika_sweatercurse_706ad77a:
 translate spanish monika_sweatercurse_b794d51e:
 
     # m 2eksdlc "Or worse...{w=0.2}the knitter might be trying to make the sweater as a great gift to save an already suffering relationship."
-    m 2eksdlc "O peor aún... {w=0.2} la persona que teje podría estar intentando hacer el jersey como un gran regalo para salvar una relación que ya está sufriendo."
+    m 2eksdlc "O peor aún... {w=0.2} la persona que teje podría estar intentando hacer el jersey como un gran regalo para salvar una relación que ya va mal."
 
 # game/script-topics.rpy:16029
 translate spanish monika_sweatercurse_d08e527f:
@@ -1197,7 +1197,7 @@ translate spanish monika_allegory_of_the_cave_f04f0b10:
 translate spanish monika_allegory_of_the_cave_c2164a68:
 
     # m 1rksdlc "Of course, it would be a bit difficult to open your eyes to the truth when you've believed a lie your whole life."
-    m 1rksdlc "Por supuesto, sería un poco difícil abrir los ojos a la verdad cuando has creído una mentira toda tu vida."
+    m 1rksdlc "Por supuesto, sería un poco difícil abrir los ojos a la verdad cuando te has creído una mentira toda tu vida."
 
 # game/script-topics.rpy:16142
 translate spanish monika_allegory_of_the_cave_445045b5:

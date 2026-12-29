@@ -1011,7 +1011,7 @@ translate spanish monika_catch22_e5ca902f:
 translate spanish monika_catch22_d230785c:
 
     # m 1euc "...but there's a catch.{w=0.5} {nw}"
-    m 1euc "Pero hay trampa.{w=0.5} {nw}"
+    m 1euc "Pero hay una trampa.{w=0.5} {nw}"
 
 # game/script-topics.rpy:15412
 translate spanish monika_catch22_7cbf043c:
@@ -1563,7 +1563,7 @@ translate spanish monika_social_contagion_574284e8:
 translate spanish monika_social_contagion_e474ad5a:
 
     # m 2euc "Everyone would end up going off on their own to do their own things."
-    m 2euc "Todas acabarían yéndose por su cuenta a hacer sus cosas."
+    m 2euc "Todas acababan yéndose por su cuenta a hacer sus cosas."
 
 # game/script-topics.rpy:15573
 translate spanish monika_social_contagion_34f9b908:

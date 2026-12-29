@@ -7851,7 +7851,7 @@ translate spanish mas_apology_missed_vday_360b4524:
 translate spanish mas_apology_missed_vday_e42192cf:
 
     # m 2dkc "While I am a little upset that you didn't show up on Valentine's Day, I'm glad you apologized."
-    m 2dkc "Aunque estoy un poco molesta porque no apareciste el día de San Valentín, me alegro de que te hayas disculpado."
+    m 2dkc "Aunque estoy un poco enfadada porque no apareciste el día de San Valentín, me alegro de que te hayas disculpado."
 
 # game/script-holidays.rpy:6873
 translate spanish mas_apology_missed_vday_e0af9c7b:
@@ -9923,7 +9923,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5986
     old " How our love has grown.\n Another year,\n Another thousand moments of pride.\n Proud of my [player],\n And happy to see [him] grow alongside me.\n\n How our love has bloomed,\n As another year passed.\n Bloomed like a rose in morning dew,\n With another thousand moments of beauty.\n My beautiful [player],\n Whom I love to see bloom each day.\n\n How our love is strong,\n As another year has passed.\n Strong like the most beautiful diamonds,\n With another thousand moments of strength.\n My strong [player],\n Who I love more and more each day.\n\n Happy birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new "  Cómo ha crecido nuestro amor.\n Otro año,\n Otros mil momentos de orgullo.\n Orgullosa de mi [player],\n Y feliz de verte crecer junto a mí.\n\n Cómo ha florecido nuestro amor,\n Al pasar otro año.\n Floreció como una rosa en el rocío de la mañana,\n Con otros mil momentos de belleza.\n Mi hermos[end_letter_gender] [player],\n A quien quiero ver florecer cada día.\n\n Qué fuerte es nuestro amor,\n Al pasar otro año.\n Fuerte como los diamantes más hermosos,\n Con otros mil momentos de fuerza.\n Mi fuerte [player],\n A quien quiero más y más cada día.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
+    new "  Cómo ha crecido nuestro amor.\n Otro año,\n Otros mil momentos de orgullo.\n Orgullosa de mi [player],\n Y feliz de verte crecer junto a mí.\n\n Cómo ha florecido nuestro amor,\n Al pasar otro año.\n Floreció como una rosa en el rocío de la mañana,\n Con otros mil momentos de belleza.\n Mi guap[end_letter_gender] [player],\n A quien quiero ver florecer cada día.\n\n Qué fuerte es nuestro amor,\n Al pasar otro año.\n Fuerte como los diamantes más hermosos,\n Con otros mil momentos de fuerza.\n Mi fuerte [player],\n A quien quiero más y más cada día.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:6020
     old "Birthdays"

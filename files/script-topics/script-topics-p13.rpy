@@ -1437,7 +1437,7 @@ translate spanish monika_attractiveness_863ba1bc:
 translate spanish monika_attractiveness_fefdc600:
 
     # m 2ekc "I'm sorry, [player]. I guess I've just been a bit upset lately and I just needed to vent."
-    m 2ekc "Lo siento, [player]. Supongo que he estado un poco molesta últimamente y necesitaba desahogarme."
+    m 2ekc "Lo siento, [player]. Supongo que he estado un poco enfadada últimamente y necesitaba desahogarme."
 
 # game/script-topics.rpy:10114
 translate spanish monika_attractiveness_3b3cbdcd:
