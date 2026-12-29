@@ -333,7 +333,7 @@ translate spanish monika_dogs_ad728d52:
 translate spanish monika_dogs_aa64c6ac:
 
     # m 2lksdlc "I suppose her environment had a hand in that."
-    m 2lksdlc "Supongo que su entorno tuvo algo que ver en eso."
+    m 2lksdlc "supongo que su entorno tuvo algo que ver en eso."
 
 # game/script-topics.rpy:7668
 translate spanish monika_dogs_bf665593:
@@ -603,7 +603,7 @@ translate spanish monika_rock_66177d09:
 translate spanish monika_rock_0d703d1f:
 
     # m 2eua "I kind of want to try writing a rock song for a change."
-    m 2eua "Me apetece intentar escribir una canción de rock para variar un poco."
+    m 2eua "me apetece intentar escribir una canción de rock para variar un poco."
 
 # game/script-topics.rpy:7754
 translate spanish monika_rock_ffc18e11:
@@ -1263,13 +1263,13 @@ translate spanish monika_promisering_af26e295:
 translate spanish monika_promisering_93196c9c:
 
     # extend 1eksdla "Do you wear a ring for me, [player]?{nw}"
-    extend 1eksdla "¿Llevas un anillo por mí, [player]?{nw}"
+    extend 1eksdla "¿llevas un anillo por mí, [player]?{nw}"
 
 # game/script-topics.rpy:7968
 translate spanish monika_promisering_fa372ba8:
 
     # m "Anyway, I was just wondering... Do you wear a ring for me, [player]?{fast}" nointeract
-    m "En fin, solo me preguntaba... ¿Llevas un anillo por mí, [player]?{fast}" nointeract
+    m "En fin, solo me preguntaba... ¿llevas un anillo por mí, [player]?{fast}" nointeract
 
 # game/script-topics.rpy:7973
 translate spanish monika_promisering_e726eb79:

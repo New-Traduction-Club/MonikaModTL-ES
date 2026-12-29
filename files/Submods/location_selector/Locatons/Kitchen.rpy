@@ -538,7 +538,7 @@ translate spanish monika_gotomonika_override_bd52b78b_5:
 translate spanish monika_gotomonika_override_aa9fc1f5_5:
 
     # m 1hksdlb "I guess I wouldn't have a choice but to accept it and welcome you with open arms!"
-    m 1hksdlb "¡No tendré más remedio que recibirte con los brazos bien abiertos!"
+    m 1hksdlb "¡no tendré más remedio que recibirte con los brazos bien abiertos!"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:432
 translate spanish monika_gotomonika_override_c33ec96a_5:

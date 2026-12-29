@@ -333,7 +333,7 @@ translate spanish monika_god_f78ac975:
 translate spanish monika_god_e963f882:
 
     # m 3eud "I don't think it's too far-fetched for there to be a god if Earth was nothing but his playset."
-    m 3eud "No considero que sea demasiado disparatado que haya un dios si la Tierra no es más que su juguete."
+    m 3eud "no considero que sea demasiado disparatado que haya un dios si la Tierra no es más que su juguete."
 
 # game/script-topics.rpy:905
 translate spanish monika_god_c5fd6be4:
@@ -1731,7 +1731,7 @@ translate spanish monika_saved_319ea1de:
 translate spanish monika_saved_38c8e58d:
 
     # m 2rkc "That nothing you did actually mattered, because everything was already predetermined..."
-    m 2rkc "Que nada de lo que hagas importe en verdad, porque todo ya está predeterminado..."
+    m 2rkc "que nada de lo que hagas importe en verdad, porque todo ya está predeterminado..."
 
 # game/script-topics.rpy:1355
 translate spanish monika_saved_4ce6d56d:

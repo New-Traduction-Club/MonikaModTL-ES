@@ -63,7 +63,7 @@ translate spanish monika_think_first_kiss_c38e8562:
 translate spanish monika_think_first_kiss_fab07a6d:
 
     # m 4eud "Which is fine, {w=0.2}it's important to live in the present after all."
-    m 4eud "Lo cual está bien, {w=0.2}al fin y al cabo es importante vivir el presente."
+    m 4eud "lo cual está bien, {w=0.2}al fin y al cabo es importante vivir el presente."
 
 # game/script-topics.rpy:2232
 translate spanish monika_think_first_kiss_5d55f705:
@@ -567,7 +567,7 @@ translate spanish monika_rain_360afd7e:
 translate spanish monika_rain_57107fae:
 
     # m 1hua "I think you'll come to enjoy it."
-    m 1hua "Creo que llegarás a disfrutarlo."
+    m 1hua "creo que llegarás a disfrutarlo."
 
 # game/script-topics.rpy:2474
 translate spanish monika_rain_holdme_d26ce502:
@@ -627,7 +627,7 @@ translate spanish monika_holdme_reactions_75830d22:
 translate spanish monika_holdme_reactions_160654a9:
 
     # m 2ekbfa "Being wrapped in your arms..."
-    m 2ekbfa "Estar envuelta en tus brazos..."
+    m 2ekbfa "estar envuelta en tus brazos..."
 
 # game/script-topics.rpy:2588
 translate spanish monika_holdme_reactions_47944a28:
@@ -915,7 +915,7 @@ translate spanish monika_holdme_reactions_0bee94db:
 translate spanish monika_holdme_reactions_5e3b5a2b:
 
     # m 1hubfa "I'm happy just sitting with you now."
-    m 1hubfa "Estoy feliz solo con estar sentada contigo ahora."
+    m 1hubfa "estoy feliz solo con estar sentada contigo ahora."
 
 # game/script-topics.rpy:2661
 translate spanish monika_holdme_reactions_8bb88ff4:
@@ -1839,7 +1839,7 @@ translate spanish monika_debate_595eb640:
 translate spanish monika_debate_feb9f8bc:
 
     # m 3eua "Then it's much more like you're putting your knowledge on the table, rather than forcing it onto them."
-    m 3eua "Es como si estuvieras poniendo tus conocimientos sobre la mesa en lugar de imponerlos."
+    m 3eua "es como si estuvieras poniendo tus conocimientos sobre la mesa en lugar de imponerlos."
 
 # game/script-topics.rpy:3118
 translate spanish monika_debate_b8edf0ee:

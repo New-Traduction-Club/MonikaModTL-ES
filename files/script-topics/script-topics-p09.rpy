@@ -879,7 +879,7 @@ translate spanish monika_panties_566e1828:
 translate spanish monika_panties_31f2156f:
 
     # m 4rksdlc "Why are some guys obsessed with panties?"
-    m 4rksdlc "¿Por qué algunos chicos están obsesionados con las bragas?"
+    m 4rksdlc "¿por qué algunos chicos están obsesionados con las bragas?"
 
 # game/script-topics.rpy:7241
 translate spanish monika_panties_6d1a9bc6:
@@ -1005,7 +1005,7 @@ translate spanish monika_panties_ad728d52:
 translate spanish monika_panties_5af01b5f:
 
     # m "Now that I think about it."
-    m "Ahora que lo pienso."
+    m "ahora que lo pienso."
 
 # game/script-topics.rpy:7262
 translate spanish monika_panties_248a4841:
@@ -1095,7 +1095,7 @@ translate spanish monika_panties_ce66895f:
 translate spanish monika_panties_17862ff3:
 
     # m 1lkbsa "If you really wanted to catch a scent of me..."
-    m 1lkbsa "Si de verdad quisieras oler mi aroma..."
+    m 1lkbsa "si de verdad quisieras oler mi aroma..."
 
 # game/script-topics.rpy:7280
 translate spanish monika_panties_f466a96b:

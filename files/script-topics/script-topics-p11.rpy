@@ -3,7 +3,7 @@
 translate spanish monika_orchestra_cce90aac:
 
     # m 2esa "Personally, I prefer the {cps=*0.7}{i}harmonika{/i}{/cps}..."
-    m 2esa "Personalmente, prefiero la {cps=*0.7}armónika{/cps}..."
+    m 2esa "personalmente, prefiero la {cps=*0.7}armónika{/cps}..."
 
 # game/script-topics.rpy:8265
 translate spanish monika_orchestra_b1d8253c:
@@ -333,7 +333,7 @@ translate spanish monika_otaku_01183982:
 translate spanish monika_otaku_5d3a10e3:
 
     # m 2lksdlc "I can't deny that hardcore otakus do exist."
-    m 2lksdlc "No puedo negar que los otakus empedernidos existen."
+    m 2lksdlc "no puedo negar que los otakus empedernidos existen."
 
 # game/script-topics.rpy:8400
 translate spanish monika_otaku_8fd32707:

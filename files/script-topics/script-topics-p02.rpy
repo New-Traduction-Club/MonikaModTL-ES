@@ -1743,7 +1743,7 @@ translate spanish monika_date_fd0f007e:
 translate spanish monika_date_9ce3f070:
 
     # m "Go shopping together..."
-    m "Ir de compras junt[end_letter_gender]s..."
+    m "ir de compras junt[end_letter_gender]s..."
 
 # game/script-topics.rpy:2059
 translate spanish monika_date_75f3aa02:

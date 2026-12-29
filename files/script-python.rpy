@@ -855,7 +855,7 @@ translate spanish monika_ptod_tip006_ee70e813:
 translate spanish monika_ptod_tip006_6b0cc034:
 
     # m "The symbol / value names are really only useful for hinting at how variables work under the hood, so don't feel bad if you didn't understand it all."
-    m "Estos conceptos de símbolo y valor solo sirven para entender cómo funcionan las variables por dentro, así que no te ralles si te ha costado un poco pillarlo."
+    m "Estos conceptos de símbolo y valor solo sirven para entender cómo funcionan las variables por dentro, así que no te rayes si te ha costado un poco pillarlo."
 
 # game/script-python.rpy:665
 translate spanish monika_ptod_tip006_30d731eb:
