@@ -11,7 +11,7 @@
     "rec_layer": 3,
     "acs_type": "ribbon",
     "stay_on_start": true,
-    "dlg_desc": "bisexual-pride-themed ribbon",
+    "dlg_desc": "lazo con los colores del orgullo bisexual",
     "dlg_plural": false,
     "ex_props": {
         "bisexualpride": true,

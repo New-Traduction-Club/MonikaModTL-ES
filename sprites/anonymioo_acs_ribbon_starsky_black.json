@@ -11,7 +11,7 @@
     "rec_layer": 3,
     "acs_type": "ribbon",
     "stay_on_start": true,
-    "dlg_desc": "night-sky-themed ribbon",
+    "dlg_desc": "lazo de noche estrellada",
     "dlg_plural": false,
     "select_info": {
         "display_name": "Lazo (noche estrellada)",

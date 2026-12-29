@@ -12,7 +12,7 @@
     "acs_type": "choker",
     "stay_on_start": true,
     "priority": 8,
-    "dlg_desc": "choker",
+    "dlg_desc": "gargantilla",
     "dlg_plural": false,
     "select_info": {
         "display_name": "Gargantilla de corazones",

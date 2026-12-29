@@ -11,7 +11,7 @@
     "rec_layer": 3,
     "acs_type": "twin-ribbons",
     "stay_on_start": true,
-    "dlg_desc": "green twin ribbons",
+    "dlg_desc": "lazos verdes",
     "dlg_plural": true,
     "select_info": {
         "display_name": "Lazo doble (verde)",

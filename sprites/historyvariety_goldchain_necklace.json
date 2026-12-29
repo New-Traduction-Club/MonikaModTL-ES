@@ -12,7 +12,7 @@
     "acs_type": "necklace",
     "stay_on_start": true,
     "priority": 8,
-    "dlg_desc": "necklace",
+    "dlg_desc": "collar",
     "dlg_plural": false,
     "select_info": {
         "display_name": "Collar con cadena de oro",

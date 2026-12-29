@@ -11,7 +11,7 @@
     "rec_layer": 3,
     "acs_type": "ribbon",
     "stay_on_start": true,
-    "dlg_desc": "bronze ribbon",
+    "dlg_desc": "lazo de bronce",
     "dlg_plural": false,
     "select_info": {
         "display_name": "Lazo (bronce)",

@@ -12,14 +12,14 @@
     "acs_type": "necklace",
     "stay_on_start": true,
     "priority": 8,
-    "dlg_desc": "necklace",
+    "dlg_desc": "collar",
     "dlg_plural": false,
     "select_info": {
         "display_name": "Collar de la Trifuerza",
         "thumb": "historyvariety_triforce_necklace",
         "group": "necklace",
         "select_dlg": [
-            "It's dangerous to go alone, take this!"
+            "Es peligroso ir sol[end_letter_gender], ¡coge esto!"
         ]
     },
     "giftname": "triforce_necklace",

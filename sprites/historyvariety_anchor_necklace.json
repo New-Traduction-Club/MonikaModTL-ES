@@ -12,14 +12,14 @@
     "acs_type": "necklace",
     "stay_on_start": true,
     "priority": 8,
-    "dlg_desc": "necklace",
+    "dlg_desc": "collar",
     "dlg_plural": false,
     "select_info": {
         "display_name": "Collar con ancla",
         "thumb": "historyvariety_anchor_necklace",
         "group": "necklace",
         "select_dlg": [
-            "You were a strange person in a strange place but, in that moment, you were exactly what I needed..."
+            "Eras una persona extraña en un lugar extraño, pero en ese momento eras justo lo que necesitaba..."
         ]
     },
     "giftname": "anchor_necklace",

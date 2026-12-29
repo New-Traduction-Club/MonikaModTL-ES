@@ -63,12 +63,12 @@
         "use_reg_for_l": true
     },
     "select_info": {
-        "display_name": "Pullover (Wine Asymmetrical)",
+        "display_name": "Jersey (granate, asimétrico)",
         "group": "clothes",
         "select_dlg": [
-            "How do I look, [player]?",
-            "Pretty cute, right?",
-            "Great choice, [player]! This is so comfortable~"
+            "¿Qué tal estoy, [player]?",
+            "Estoy mona, ¿no?",
+            "¡Buena elección, [player]! Es comodísimo~"
         ],
         "thumb": "multimokia_wine_asymmetrical_pullover"
     },

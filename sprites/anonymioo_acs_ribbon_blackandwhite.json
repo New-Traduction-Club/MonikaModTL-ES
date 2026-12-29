@@ -11,7 +11,7 @@
     "rec_layer": 3,
     "acs_type": "ribbon",
     "stay_on_start": true,
-    "dlg_desc": "black and white ribbon",
+    "dlg_desc": "lazo blanco y negro",
     "dlg_plural": false,
     "ex_props": {
         "ribbon-multicolor": true

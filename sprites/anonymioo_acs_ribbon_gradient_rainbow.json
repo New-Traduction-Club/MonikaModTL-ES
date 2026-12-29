@@ -11,7 +11,7 @@
     "rec_layer": 3,
     "acs_type": "ribbon",
     "stay_on_start": true,
-    "dlg_desc": "rainbow-colored ribbon",
+    "dlg_desc": "lazo arcoíris",
     "dlg_plural": false,
     "ex_props": {
         "ribbon-multicolor": true,

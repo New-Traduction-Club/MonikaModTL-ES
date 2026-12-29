@@ -12,14 +12,14 @@
     "acs_type": "necklace",
     "stay_on_start": true,
     "priority": 8,
-    "dlg_desc": "necklace",
+    "dlg_desc": "collar",
     "dlg_plural": false,
     "select_info": {
         "display_name": "Collar de girasoles",
         "thumb": "historyvariety_sunflower_necklace",
         "group": "necklace",
         "select_dlg": [
-            "You are my sunshine..."
+            "Eres mi sol..."
         ]
     },
     "giftname": "sunflower_necklace",
