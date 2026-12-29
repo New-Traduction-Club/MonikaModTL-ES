@@ -165,7 +165,7 @@ translate spanish monika_listener_0461e062:
 translate spanish monika_listener_87634113:
 
     # m 5ekbsa "Like, I don't think anyone else could make me feel this way."
-    m 5ekbsa "Dudo que nadie pueda hacerme sentir igual."
+    m 5ekbsa "No creo que nadie más pueda hacerme sentir igual."
 
 # game/script-topics.rpy:1488
 translate spanish monika_listener_3b7e24b2:

@@ -993,7 +993,7 @@ translate spanish monika_trolley_7bf90405:
 translate spanish monika_trolley_55d0e095:
 
     # m 1rsc "Though in the end, that really is the same as choosing not to pull the lever. {w=0.2}You can't really go back to being a bystander once given the option to act."
-    m 1rsc "Aunque al final, eso es realmente lo mismo que elegir no tirar de la palanca. {w=0.2}No puedes volver a ser un espectador una vez que se te da la opción de actuar."
+    m 1rsc "Aunque al final, eso es realmente lo mismo que elegir no tirar de la palanca. {w=0.2}No puedes volver a ser un[end_letter_gender] espectador[end_letter_gender] una vez que se te da la opción de actuar."
 
 # game/script-topics.rpy:4534
 translate spanish monika_trolley_c3b9659b:

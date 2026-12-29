@@ -718,7 +718,7 @@ translate spanish anni_6_035158ea:
 translate spanish anni_6_42824f3c:
 
     # m 4eua "At first, these were only reserved for longer milestones, but over time more and more years have gotten themes."
-    m 4eua "Al principio, solo se reservaban para los hitos más largos, pero con el tiempo cada vez más años han recibido su propia temática."
+    m 4eua "Al principio, solo se reservaban para los hitos más largos, pero con el tiempo se han ido añadiendo temas para cada vez más años."
 
 # game/script-anniversary.rpy:685
 translate spanish anni_6_317483e7:

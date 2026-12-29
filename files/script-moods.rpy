@@ -123,7 +123,7 @@ translate spanish mas_mood_sad_105d89af:
 translate spanish mas_mood_sad_69af7675:
 
     # m 1lfc "I don't care how many other people don't like you, or find you off-putting."
-    m 1lfc "Me da igual cuánta gente no te quiera o te encuentre desagradable."
+    m 1lfc "Me da igual cuánta gente no te quiera o le resultes desagradable."
 
 # game/script-moods.rpy:157
 translate spanish mas_mood_sad_340c62c8:
@@ -903,7 +903,7 @@ translate spanish mas_mood_angry_1caea8a0:
 translate spanish mas_mood_angry_26d756d1:
 
     # m 1lksdld "And I'd hate for you to say something you really don't mean to me."
-    m 1lksdld "Y no me gustaría nada que me dijeses algo que en realidad no sientes."
+    m 1lksdld "Y no me gustaría nada que me dijeses algo que en realidad no quieres decir."
 
 # game/script-moods.rpy:416
 translate spanish mas_mood_angry_2114d5ca:

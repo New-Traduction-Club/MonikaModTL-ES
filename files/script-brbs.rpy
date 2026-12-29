@@ -1233,7 +1233,7 @@ translate spanish monika_idle_reading_callback_5f61fb24:
 translate spanish monika_idle_reading_callback_6bcb41b4:
 
     # extend 3wub "that's great, [player]!"
-    extend 3wub "¡Eso es genial, [player]!"
+    extend 3wub "¡eso es genial, [player]!"
 
 # game/script-brbs.rpy:1013
 translate spanish monika_idle_reading_callback_4feff29f:

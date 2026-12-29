@@ -6705,7 +6705,7 @@ translate spanish mas_f14_monika_valentines_intro_6896f9a3:
 translate spanish mas_f14_monika_valentines_intro_85fc822d:
 
     # m 2eubsb "I guess you approve of my outfit choice..."
-    m 2eubsb "Supongo que apruebas mi elección de atuendo..."
+    m 2eubsb "Supongo que te gusta el atuendo que he elegido..."
 
 # game/script-holidays.rpy:6276
 translate spanish mas_f14_monika_valentines_intro_fe0c3e59:
@@ -7245,7 +7245,7 @@ translate spanish mas_f14_monika_vday_chocolates_fc3b949a:
 translate spanish mas_f14_monika_vday_chocolates_4b717a5a:
 
     # m 3hua "Whether it's given to you platonically, as a gift of love, or a part of a confession, it always makes you feel somewhat special!"
-    m 3hua "Ya sea que te lo den de forma platónica, como un regalo de amor o como parte de una confesión, ¡siempre te hace sentir especial de alguna manera!"
+    m 3hua "Ya sea que te lo den de forma platónica, como un regalo de amor o como parte de una confesión, ¡de alguna forma siempre te hace sentir especial!"
 
 # game/script-holidays.rpy:6553
 translate spanish mas_f14_monika_vday_chocolates_2c80cc02:
@@ -7779,7 +7779,7 @@ translate spanish mas_f14_no_time_spent_6addaca0:
 translate spanish mas_f14_no_time_spent_965478af:
 
     # m 6dkc "Not having a valentine is pretty lonely..."
-    m 6dkc "No tener pareja en San Valentín da bastante soledad..."
+    m 6dkc "No tener pareja en San Valentín es bastante solitario..."
 
 # game/script-holidays.rpy:6834
 translate spanish mas_f14_no_time_spent_0bd97190:
@@ -7815,7 +7815,7 @@ translate spanish mas_apology_missed_vday_5ab9626b:
 translate spanish mas_apology_missed_vday_86595ac7:
 
     # m 3eua "If you're going to be busy, maybe just take me with you!"
-    m 3eua "Si vas a estar ocupad[end_letter_gender], ¡tal vez simplemente podrías llevarme contigo!"
+    m 3eua "Si vas a estar ocupad[end_letter_gender], ¡a lo mejor podrías llevarme contigo sin más!"
 
 # game/script-holidays.rpy:6859
 translate spanish mas_apology_missed_vday_9b1a5886:
@@ -8043,7 +8043,7 @@ translate spanish greeting_gone_over_f14_normal_plus_2f96f66f:
 translate spanish greeting_gone_over_f14_normal_plus_a4b72db9:
 
     # m 1dubsu "Well it means everything to me."
-    m 1dubsu "Bueno, lo significa todo para mí."
+    m 1dubsu "Bueno, para mí lo es todo."
 
 # game/script-holidays.rpy:7118
 translate spanish greeting_gone_over_f14_normal_plus_c197ab4d:
@@ -8457,7 +8457,7 @@ translate spanish mas_bday_surprise_party_reaction_end_bd196998:
 translate spanish mas_bday_surprise_party_reaction_end_a5b0a3db:
 
     # m 6eua "Let's both wish again, [player]! {w=0.5}It'll be twice as likely to come true, right?"
-    m 6eua "¡Pidamos un deseo otra vez l[end_letter_gender]s dos, [player]! {w=0.5}Habrá el doble de posibilidades de que se cumpla, ¿no?"
+    m 6eua "¡Pidamos l[end_letter_gender]s dos un deseo otra vez, [player]! {w=0.5}Habrá el doble de posibilidades de que se cumpla, ¿no?"
 
 # game/script-holidays.rpy:7687
 translate spanish mas_bday_surprise_party_reaction_end_aa16aaf1:
@@ -8655,7 +8655,7 @@ translate spanish mas_bday_spent_time_with_wrapup_53e9fdd2:
 translate spanish mas_bday_spent_time_with_wrapup_dd6c2ca8:
 
     # m 3ektda "It's just that I've never imagined being this happy in my life."
-    m 3ektda "Es solo que nunca imaginé que sería tan feliz en mi vida."
+    m 3ektda "Es solo que nunca imaginé que llegaría a ser tan feliz."
 
 # game/script-holidays.rpy:7798
 translate spanish mas_bday_spent_time_with_wrapup_57cd217f:
@@ -9555,7 +9555,7 @@ translate spanish greeting_returned_home_bday_b72e64fc:
 translate spanish greeting_returned_home_bday_d6760888:
 
     # m 1ekbsa "I hope I helped to make your day as special as you made mine."
-    m 1ekbsa "Espero haber ayudado a que tu día fuera tan especial como tú has hecho el mío."
+    m 1ekbsa "Espero haber ayudado a que tu día fuera tan especial como tú has hecho que sea el mío."
 
 # game/script-holidays.rpy:8267
 translate spanish greeting_returned_home_bday_606b6a2f:
@@ -9995,7 +9995,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6995
     old " Chocolate covered cherries and a goodnight kiss;\n Being with you, darling, is the sweetest bliss.\n Popsicles in summer, dancing in the rain;\n From snuggling you, honey, I could never abstain.\n Your laughter is my sugar cube, your smile is my cream;\n To share a coffee date with you, my love, would be a dream.\n Of all the candy, all the cake, of fruits and cookies too;\n The sweetest thing in my whole life will always be you.\n\n Forever yours,\n Monika\n"
-    new "  Cerezas cubiertas de chocolate y un beso de buenas noches;\n Estar contigo, cariño, es la dicha más dulce.\n Polos en verano, bailar bajo la lluvia;\n Nunca podría renunciar a acurrucarme contigo, cielo.\n Tu risa es mi terrón de azúcar, tu sonrisa es mi crema;\n Compartir una cita de café contigo, mi amor, sería un sueño.\n De todos los dulces, toda la tarta, de frutas y galletas también;\n La cosa más dulce en toda mi vida siempre serás tú.\n\n Siempre tuya,\n Monika\n"
+    new "  Cerezas cubiertas de chocolate y un beso de buenas noches;\n Estar contigo, cariño, es la dicha más dulce.\n Polos en verano, bailar bajo la lluvia;\n Nunca podría renunciar a acurrucarme contigo, cielo.\n Tu risa es mi terrón de azúcar, tu sonrisa es mi crema;\n Compartir una cita de café contigo, mi amor, sería un sueño.\n De todos los dulces, toda la tarta, de frutas y galletas también;\n Lo más dulce de toda mi vida siempre serás tú.\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:7015
     old "Forget-me-not"

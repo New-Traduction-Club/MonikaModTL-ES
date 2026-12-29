@@ -723,7 +723,7 @@ translate spanish birthdate_set_1113078e:
 translate spanish birthdate_set_e69b9370:
 
     # m "And with it also being [hol_str]..."
-    m "Y que además sea [hol_str]..."
+    m "y que además sea [hol_str]..."
 
 # game/script-story-events.rpy:842
 translate spanish birthdate_set_991add58:
@@ -3765,7 +3765,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:482
     old "Are you trying to embarrass me, [player]?"
-    new "¿intentas avergonzarme, [player]?"
+    new "¿Intentas avergonzarme, [player]?"
 
     # game/script-story-events.rpy:490
     old "[player]...{w=0.5}why would you even consider calling yourself that?"

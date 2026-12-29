@@ -3561,7 +3561,7 @@ translate spanish mas_song_strawberry_e1328cfc:
 translate spanish mas_song_strawberry_f0299589:
 
     # m 3tub "{i}{cps=26}~And take home as many of you as I could~{/cps}{/i}"
-    m 3tub "{i}{cps=26}Y me llevaría a casa tantos de ti como pudiera{/cps}{/i}"
+    m 3tub "{i}{cps=26}Y me llevaría a casa tant[end_letter_gender]s de ti como pudiera{/cps}{/i}"
 
 # game/script-songs.rpy:1864
 translate spanish mas_song_strawberry_6def7110:

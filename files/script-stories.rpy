@@ -675,13 +675,13 @@ translate spanish mas_story_genie_simple_a6982d1b:
 translate spanish mas_story_genie_simple_b07958c6:
 
     # m "All his fellow genies out there granting wishes, not knowing or caring for the consequences..."
-    m "En todos los demás genios, concediendo deseos sin pensar en las consecuencias..."
+    m "en todos los demás genios, concediendo deseos sin pensar en las consecuencias..."
 
 # game/script-stories.rpy:619
 translate spanish mas_story_genie_simple_7bc16ffa:
 
     # m 1dsd "Never being able to know what it's like to give it all up just to be with someone they love."
-    m 1dsd "Sin saber nunca lo que es renunciar a todo por estar con la persona amada."
+    m 1dsd "sin saber nunca lo que es renunciar a todo por estar con la persona amada."
 
 # game/script-stories.rpy:620
 translate spanish mas_story_genie_simple_7c91e180:
@@ -1017,13 +1017,13 @@ translate spanish mas_story_genie_end_ca20b2fd:
 translate spanish mas_story_genie_end_801662b4:
 
     # m 3eud "...How he came across someone who made him give it all up just to be with someone he loved."
-    m 3eud "Cómo se había cruzado con alguien que le hizo renunciar a todo por estar con la persona que amaba."
+    m 3eud "cómo se había cruzado con alguien que le hizo renunciar a todo por estar con la persona que amaba."
 
 # game/script-stories.rpy:715
 translate spanish mas_story_genie_end_f3bc866f:
 
     # m 3ekd "...And how he had been slowly getting sick and tired of what was left of his life."
-    m 3ekd "Y cómo, poco a poco, se había ido hartando de la vida que le quedaba."
+    m 3ekd "y cómo, poco a poco, se había ido hartando de la vida que le quedaba."
 
 # game/script-stories.rpy:716
 translate spanish mas_story_genie_end_8dc48c93:
@@ -1059,7 +1059,7 @@ translate spanish mas_story_genie_end_2795d982:
 translate spanish mas_story_genie_end_fe55c3f1:
 
     # m 3eka "I guess you could say the moral is that everyone needs to have some closure."
-    m 3eka "Supongo que la moraleja es que todo el mundo necesita cerrar sus asuntos."
+    m 3eka "Supongo que la moraleja es que todo el mundo necesita poder cerrar esa etapa."
 
 # game/script-stories.rpy:722
 translate spanish mas_story_genie_end_e0fefbfd:
@@ -1563,7 +1563,7 @@ translate spanish mas_story_self_hate_3d8ffd24:
 translate spanish mas_story_self_hate_66b14b42:
 
     # m 3ekbfa "If you ever begin to doubt loving yourself, just come to me and I'll be more than happy to remind you of all your wonderful qualities~"
-    m 3ekbfa "Si alguna vez empiezas a dudar de tu amor propio, ven conmigo y estaré encantada de recordarte todas tus cualidades maravillosas."
+    m 3ekbfa "Si alguna vez empiezas a dudar de tu amor propio, ven a verme y estaré encantada de recordarte todas tus cualidades maravillosas."
 
 # game/script-stories.rpy:872
 translate spanish mas_story_o_tei_48696919:
@@ -3519,7 +3519,7 @@ translate spanish mas_scary_story_baobhan_sith_4c6a369c:
 translate spanish mas_scary_story_baobhan_sith_ab0bdce2:
 
     # m 1eub "As they are dancing, one of the men notices that the other couples are dancing rather erratically."
-    m 1eub "Mientras bailaban, uno de los hombres notó que las otras parejas bailaban de forma bastante errática."
+    m 1eub "Mientras bailaban, uno de los hombres notó que las otras parejas bailaban de forma bastante extraña."
 
 # game/script-stories.rpy:1473
 translate spanish mas_scary_story_baobhan_sith_8fe65db8:
@@ -3651,7 +3651,7 @@ translate spanish mas_scary_story_serial_killer_a458d9cc:
 translate spanish mas_scary_story_serial_killer_6eb05250:
 
     # m 1dfc "...and his broken and bloody fingernails on the roof."
-    m 1dfc "Y sus uñas rotas y ensangrentadas sobre el techo."
+    m 1dfc "y sus uñas rotas y ensangrentadas sobre el techo."
 
 # game/script-stories.rpy:1546
 translate spanish mas_scary_story_revenant_12889e42:

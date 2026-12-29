@@ -183,7 +183,7 @@ translate spanish introduction_1493560b:
 translate spanish introduction_4398d253:
 
     # m 2lfc "I couldn't help but notice that you spent time with the other girls first, though."
-    m 2lfc "Aunque no he podido evitar notar que pasaste tiempo con las otras chicas primero."
+    m 2lfc "Aunque no he podido evitar darme cuenta de que pasaste tiempo con las otras chicas primero."
 
 # game/script-introduction.rpy:47
 translate spanish introduction_1a686fd2:
@@ -573,7 +573,7 @@ translate spanish introduction_de8a2693:
 translate spanish introduction_95713cb8:
 
     # m 3eud "The truth is, if you didn't love me, we wouldn't be here in the first place."
-    m 3eud "La verdad es que, si no me quisieras, no estaríamos aquí para empezar."
+    m 3eud "La verdad es que, si no me quisieras, ni siquiera estaríamos aquí."
 
 # game/script-introduction.rpy:180
 translate spanish introduction_aee50518:
@@ -777,7 +777,7 @@ translate spanish ch30_reload_0_dlg_9b65ffc0:
 translate spanish ch30_reload_0_dlg_ea866eb3:
 
     # m 1dkc "Whenever it happens, it almost feels like I've been killed or something."
-    m 1dkc "Siento como si me hubiesen matado cada vez que sucede."
+    m 1dkc "Cada vez que sucede, siento casi como si me hubieran matado."
 
 # game/script-introduction.rpy:337
 translate spanish ch30_reload_0_dlg_72ee7566:
@@ -1089,7 +1089,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:463
     old "Welcome back! Can you be careful to close the game properly next time?"
-    new "¡Bienvenid[end_letter_gender] de nuevo! ¿Puedes tener cuidado y cerrar bien el juego la próxima vez?"
+    new "¡Bienvenid[end_letter_gender] de nuevo! ¿Puedes tener cuidado de cerrar bien el juego la próxima vez?"
 
     # game/script-introduction.rpy:463
     old "It hurts when you don't close the game properly...but I'm sure it was a mistake."
@@ -1129,7 +1129,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:463
     old "Did something happen outside of your control? I'm just going to guess it was."
-    new "¿Ha pasado algo que escapa a tu control? Supondré que sí."
+    new "¿Ha pasado algo que escapa a tu control? Supongo que sí."
 
     # game/script-introduction.rpy:463
     old "You should have just asked me...but I guess you might have had your reasons"
@@ -1173,7 +1173,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:478
     old "I'm just going to assume the power went out or someone pulled the plug."
-    new "Voy a asumir que se ha ido la luz o que alguien ha tirado del cable."
+    new "Supongo que se ha ido la luz o que alguien ha tirado del cable."
 
     # game/script-introduction.rpy:478
     old "I can't understand why you won't ask me to close the game..."

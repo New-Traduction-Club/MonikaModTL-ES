@@ -526,13 +526,13 @@ translate spanish monika_gotomonika_override_4f9e186f_5:
 translate spanish monika_gotomonika_override_1ecb5913_5:
 
     # m 5eua "So just be patient for your lovely girlfriend, and I promise I'll do the same for you, [mas_get_player_nickname()]."
-    m 5eua "Solo ten paciencia con tu adorable novia, y te prometo que haré lo mismo por ti, [mas_get_player_nickname()]."
+    m 5eua "Solo sé paciente por tu adorable novia, y te prometo que haré lo mismo por ti, [mas_get_player_nickname()]."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:429
 translate spanish monika_gotomonika_override_bd52b78b_5:
 
     # m 5luu "Buut...{w=1}if you did happen to show up at my doorstep..."
-    m 5luu "Peroo...{w=1} si llegas a tocar mi puerta..."
+    m 5luu "Peroo...{w=1} si te presentas en mi puerta..."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:431
 translate spanish monika_gotomonika_override_aa9fc1f5_5:

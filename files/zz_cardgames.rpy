@@ -2479,7 +2479,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:4017
     old "I'd like to play with unrestricted Wild Draw 4's"
-    new "Me gustaría jugar con Comodín Roba 4 sin restricciones"
+    new "Me gustaría jugar con Comodines Roba 4 sin restricciones"
 
     # game/zz_cardgames.rpy:4017
     old "I'd like to play with restricted Wild Draw 4's"

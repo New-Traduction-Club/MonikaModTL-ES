@@ -153,7 +153,7 @@ translate spanish bye_going_to_sleep_7785a314:
 translate spanish bye_going_to_sleep_91269047:
 
     # m 6rkc "Oh...goodnight, [player]."
-    m 6rkc "Ah... Buenas noches, [player]."
+    m 6rkc "Ah... buenas noches, [player]."
 
 # game/script-farewells.rpy:423
 translate spanish bye_going_to_sleep_53e2c55e:
@@ -609,7 +609,7 @@ translate spanish bye_prompt_sleep_goodnight_kiss_5364a71c:
 translate spanish bye_prompt_sleep_goodnight_kiss_7f9c63ab:
 
     # extend 1ekbla "okay, but you owe me one."
-    extend 1ekbla " Vale, pero me debes una."
+    extend 1ekbla " vale, pero me debes una."
 
 # game/script-farewells.rpy:834
 translate spanish bye_prompt_sleep_goodnight_kiss_1132fd08:

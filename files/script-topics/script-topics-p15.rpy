@@ -1359,7 +1359,7 @@ translate spanish monika_driving_308809fe:
 translate spanish monika_driving_5b0a1bfd:
 
     # m 2lksdlb "I mean, here you are with me so it must have been alright."
-    m 2lksdlb "Bueno, aquí estás conmigo, así que todo debió salir bien."
+    m 2lksdlb "Bueno, aquí estás conmigo, así que todo debió de salir bien."
 
 # game/script-topics.rpy:11472
 translate spanish monika_driving_e2f7a6a9:

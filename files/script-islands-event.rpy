@@ -279,7 +279,7 @@ translate spanish mas_island_cherry_blossom3_7f25e046:
 translate spanish mas_island_cherry_blossom3_03680d74:
 
     # m "But with you here, it's always blooming beautifully."
-    m "Pero contigo aquí, siempre está floreciendo maravillosamente."
+    m "Pero contigo aquí, siempre florece de maravilla."
 
 # game/script-islands-event.rpy:2391
 translate spanish mas_island_cherry_blossom3_c4b163bf:
@@ -717,7 +717,7 @@ translate spanish mas_island_night2_c8f52fa0:
 translate spanish mas_island_night2_901d5eed:
 
     # m "And seeing all kinds of constellations in the sky just fills your mind with wonder."
-    m "Y ver todo tipo de constelaciones en el cielo te llena la mente de asombro."
+    m "Y ver todo tipo de constelaciones en el cielo es simplemente asombroso."
 
 # game/script-islands-event.rpy:2554
 translate spanish mas_island_night2_64d26fcd:
@@ -1107,7 +1107,7 @@ translate spanish mas_island_pumpkins_a2d5d287:
 translate spanish mas_island_pumpkins_d7b59758:
 
     # m "Maybe I could make some flavored coffee to enhance the mood even more."
-    m "Quizá podría hacer café de sabores para mejorar aún más el ambiente."
+    m "Quizá podría hacer un café aromatizado para mejorar aún más el ambiente."
 
 # game/script-islands-event.rpy:2711
 translate spanish mas_island_gravestones_e9a00f13:
