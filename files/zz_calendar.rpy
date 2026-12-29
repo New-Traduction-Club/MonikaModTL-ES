@@ -9,7 +9,7 @@ translate spanish mas_show_calendar_detail_9c5ff161:
 translate spanish mas_show_calendar_detail_6b069f8b:
 
     # m 3hua "It helps me keep track of important events, like your birthday, ehehe~"
-    m 3hua "Me ayuda a llevar la cuenta de los eventos importantes, como tu cumpleaños. Je, je, je."
+    m 3hua "Me ayuda a llevar la cuenta de las fechas importantes, como tu cumpleaños. Je, je, je."
 
 # game/zz_calendar.rpy:2167
 translate spanish mas_show_calendar_detail_72782367:
@@ -21,7 +21,7 @@ translate spanish mas_show_calendar_detail_72782367:
 translate spanish mas_show_calendar_detail_b262b5f6:
 
     # m 3hua "It helps me keep track of important events, ehehe~"
-    m 3hua "Me ayuda a no olvidar los sucesos importantes. Je, je, je."
+    m 3hua "Me ayuda a no olvidar las fechas importantes. Je, je, je."
 
 # game/zz_calendar.rpy:2170
 translate spanish mas_show_calendar_detail_ce9b94b7:

@@ -27,7 +27,7 @@ translate spanish mas_monika_islands_progress_e897b346:
 translate spanish mas_monika_islands_progress_57f5ac34:
 
     # extend 1rua "and I thought maybe you'd like to take a look."
-    extend 1rua "y pensé que quizá te gustaría echar un vistazo."
+    extend 1rua "y pensé que a lo mejor te apetecía echarles un vistazo."
 
 # game/script-islands-event.rpy:2033
 translate spanish mas_monika_islands_progress_dc7aae08:
@@ -159,7 +159,7 @@ translate spanish mas_island_upsidedownisland_46ee9bfc:
 translate spanish mas_island_upsidedownisland_96405f54:
 
     # m "It's just...mesmerizing."
-    m "Es simplemente... hipnótica."
+    m "Es... hipnótica, sin más."
 
 # game/script-islands-event.rpy:2332
 translate spanish mas_island_glitchedmess_a8b836db:
@@ -291,7 +291,7 @@ translate spanish mas_island_cherry_blossom3_c4b163bf:
 translate spanish mas_island_cherry_blossom3_b1190179:
 
     # m "Know that I'll always be grateful to you for being in my life."
-    m "Que sepas que siempre te estaré agradecida por estar en mi vida."
+    m "Que sepas que siempre te agradeceré que estés en mi vida."
 
 # game/script-islands-event.rpy:2394
 translate spanish mas_island_cherry_blossom3_88e56367:
@@ -393,7 +393,7 @@ translate spanish mas_island_day1_90572908:
 translate spanish mas_island_day1_776a52ca:
 
     # m "Another time, maybe."
-    m "Quizá en otro momento."
+    m "A lo mejor en otro momento."
 
 # game/script-islands-event.rpy:2455
 translate spanish mas_island_day1_60c8cd6c:
@@ -489,7 +489,7 @@ translate spanish mas_island_day2_87104adb:
 translate spanish mas_island_day2_3ab541a2:
 
     # m "Maybe if I had an umbrella I'd feel more comfortable."
-    m "Quizá si tuviera un paraguas me sentiría más cómoda."
+    m "A lo mejor con un paraguas me sentiría más cómoda."
 
 # game/script-islands-event.rpy:2487
 translate spanish mas_island_day2_a5e3e0c2:
@@ -507,7 +507,7 @@ translate spanish mas_island_day2_43ec7f75:
 translate spanish mas_island_day2_3bb1ddd1:
 
     # m "Then we start leaning closer and closer until we're almost-"
-    m "Entonces empezamos a acercarnos más y más hasta que estamos casi..."
+    m "Y empezamos a acercarnos más y más hasta que casi--"
 
 # game/script-islands-event.rpy:2490
 translate spanish mas_island_day2_d92a1ddf:
@@ -699,7 +699,7 @@ translate spanish mas_island_night2_35230d20:
 translate spanish mas_island_night2_2472b865:
 
     # m "Taking some time out of your evening to look at the night sky and to just stare at the beauty of the sky above..."
-    m "Dedicar un rato de tu noche a mirar el cielo y simplemente contemplar la belleza del firmamento..."
+    m "Dedicar un rato de la noche a mirar el cielo y contemplar sin más la belleza del firmamento..."
 
 # game/script-islands-event.rpy:2551
 translate spanish mas_island_night2_c4d6c148:
@@ -711,19 +711,19 @@ translate spanish mas_island_night2_c4d6c148:
 translate spanish mas_island_night2_c8f52fa0:
 
     # m "I've found that it can really relieve stress and clear your head..."
-    m "He descubierto que realmente puede aliviar el estrés y despejarte la mente..."
+    m "He descubierto que de verdad ayuda a aliviar el estrés y a despejarte la mente..."
 
 # game/script-islands-event.rpy:2553
 translate spanish mas_island_night2_901d5eed:
 
     # m "And seeing all kinds of constellations in the sky just fills your mind with wonder."
-    m "Y ver todo tipo de constelaciones en el cielo es simplemente asombroso."
+    m "Y ver toda clase de constelaciones en el cielo es asombroso."
 
 # game/script-islands-event.rpy:2554
 translate spanish mas_island_night2_64d26fcd:
 
     # m "Of course, it really makes you realize just how small we are in the universe."
-    m "Por supuesto, realmente te hace darte cuenta de lo pequeñ[end_letter_gender]s que somos en el universo."
+    m "Y claro, te hace darte cuenta de lo pequeñ[end_letter_gender]s que somos en el universo."
 
 # game/script-islands-event.rpy:2555
 translate spanish mas_island_night2_f6daf90a:
@@ -741,7 +741,7 @@ translate spanish mas_island_night3_475e9edd:
 translate spanish mas_island_night3_85c3e1ba:
 
     # m "Especially at nighttime, when it hides the stars away from our view."
-    m "Especialmente por la noche, cuando nos oculta las estrellas."
+    m "Sobre todo por la noche, cuando nos tapa las estrellas."
 
 # game/script-islands-event.rpy:2563
 translate spanish mas_island_night3_f20ede78:
@@ -765,7 +765,7 @@ translate spanish mas_island_night3_c9290083:
 translate spanish mas_island_night3_587adf69:
 
     # m "The contrast of the dark sky and the land covered in snow is really breathtaking, don't you think?"
-    m "El contraste entre el cielo oscuro y la tierra cubierta de nieve es realmente impresionante, ¿no crees?"
+    m "El contraste entre el cielo oscuro y la tierra cubierta de nieve impresiona de verdad, ¿no crees?"
 
 # game/script-islands-event.rpy:2572
 translate spanish mas_island_night3_e4ee3c05:
@@ -789,7 +789,7 @@ translate spanish mas_island_night3_31906a89:
 translate spanish mas_island_daynight1_1e694a08:
 
     # m "Maybe I should add more shrubs and trees."
-    m "Quizá debería añadir más arbustos y árboles."
+    m "A lo mejor debería añadir más arbustos y árboles."
 
 # game/script-islands-event.rpy:2580
 translate spanish mas_island_daynight1_b64c78d4:
@@ -807,13 +807,13 @@ translate spanish mas_island_daynight1_71e05845:
 translate spanish mas_island_daynight1_f6e66dda:
 
     # m "Or maybe each island should have its own set of plants so that everything will be different and have variety."
-    m "O quizá cada isla debería tener su propio conjunto de plantas para que todo sea diferente y haya variedad."
+    m "O a lo mejor cada isla debería tener sus propias plantas, para que cada una sea distinta y haya variedad."
 
 # game/script-islands-event.rpy:2583
 translate spanish mas_island_daynight1_20851de6:
 
     # m "I'm getting excited thinking about it~"
-    m "Me emociono solo de pensarlo."
+    m "Me hace mucha ilusión solo de pensarlo."
 
 # game/script-islands-event.rpy:2588
 translate spanish mas_island_daynight2_c241877f:
@@ -957,7 +957,7 @@ translate spanish mas_island_bookshelf1_a5acafe7:
 translate spanish mas_island_bookshelf1_6e3fcff1:
 
     # m "Maybe we can read them together sometime~"
-    m "Quizá podamos leerlos junt[end_letter_gender]s alguna vez."
+    m "A lo mejor podemos leerlos junt[end_letter_gender]s algún día."
 
 # game/script-islands-event.rpy:2658
 translate spanish mas_island_bookshelf2_445d5105:
@@ -1005,7 +1005,7 @@ translate spanish mas_island_bookshelf2_5325f703:
 translate spanish mas_island_bookshelf2_10ccb00b:
 
     # m "I should probably bring some in here when I get the chance."
-    m "Probablemente debería traer algunos aquí cuando tenga la oportunidad."
+    m "Debería traer algunos aquí en cuanto pueda."
 
 # game/script-islands-event.rpy:2668
 translate spanish mas_island_bookshelf2_35af9f61:
@@ -1029,13 +1029,13 @@ translate spanish mas_island_bookshelf2_bbf2806b:
 translate spanish mas_island_bookshelf2_24df9cce:
 
     # m "Maybe I should add a table underneath the Cherry Blossom tree."
-    m "Quizá debería añadir una mesa bajo el cerezo."
+    m "A lo mejor debería poner una mesa bajo el cerezo."
 
 # game/script-islands-event.rpy:2674
 translate spanish mas_island_bookshelf2_49056641:
 
     # m "It'd be nice to enjoy a cup of coffee with some snacks to go alongside my book reading."
-    m "Estaría bien disfrutar de una taza de café con algo de picar para acompañar mi lectura."
+    m "Estaría genial tomarme un café con algo de picar mientras leo."
 
 # game/script-islands-event.rpy:2675
 translate spanish mas_island_bookshelf2_88a83baa:
@@ -1077,7 +1077,7 @@ translate spanish mas_island_bloodfall_09ad6983:
 translate spanish mas_island_bloodfall_919a0b57:
 
     # m "All I really had to do was change the value of the water to #641F21, and--{nw}"
-    m "Lo único que tuve que hacer fue cambiar el valor del agua a #641F21 y... {nw}"
+    m "Lo único que tuve que hacer fue cambiar el valor del agua a #641F21 y--{nw}"
 
 # game/script-islands-event.rpy:2697
 translate spanish mas_island_bloodfall_262bc979:
@@ -1107,7 +1107,7 @@ translate spanish mas_island_pumpkins_a2d5d287:
 translate spanish mas_island_pumpkins_d7b59758:
 
     # m "Maybe I could make some flavored coffee to enhance the mood even more."
-    m "Quizá podría hacer un café aromatizado para mejorar aún más el ambiente."
+    m "A lo mejor puedo hacer un café aromatizado para crear aún más ambiente."
 
 # game/script-islands-event.rpy:2711
 translate spanish mas_island_gravestones_e9a00f13:
@@ -1187,5 +1187,5 @@ translate spanish strings:
 
     # game/script-islands-event.rpy:2037
     old "Maybe later."
-    new "Quizá luego."
+    new "A lo mejor luego."
 

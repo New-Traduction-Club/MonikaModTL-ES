@@ -33,7 +33,7 @@ translate spanish ch30_noskip_f261fc2d:
 translate spanish ch30_noskip_70aba2cf:
 
     # m "It's just the two of us, after all..."
-    m "Después de todo, estamos sol[end_letter_gender]s tú y yo."
+    m "Al fin y al cabo, estamos sol[end_letter_gender]s tú y yo."
 
 # game/script-ch30.rpy:1704
 translate spanish ch30_noskip_6c95bb65:

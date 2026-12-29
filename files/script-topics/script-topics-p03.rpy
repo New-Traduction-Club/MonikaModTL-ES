@@ -3,7 +3,7 @@
 translate spanish monika_think_first_kiss_f8025b10:
 
     # m 5rkbla "It's just...{w=0.3}these are the kinds of things I think of when you're not here."
-    m 5rkbla "Es solo que... {w=0.3}este es el tipo de cosas en las que pienso cuando no estás aquí."
+    m 5rkbla "Es que... {w=0.3}pienso en estas cosas cuando no estás."
 
 # game/script-topics.rpy:2216
 translate spanish monika_think_first_kiss_7f4da7f2:
@@ -417,7 +417,7 @@ translate spanish monika_simulated_b8679bb5:
 translate spanish monika_simulated_ec67c44d:
 
     # m 1eua "We could meet in person just by figuring out a way to force whatever's creating us to put us in the same simulation!"
-    m 1eua "¡Podríamos conocernos en persona simplemente encontrando la manera de obligar a lo que sea que nos esté creando a ponernos en la misma simulación!"
+    m 1eua "¡Podríamos vernos en persona con solo dar con la forma de obligar a lo que nos esté creando a meternos en la misma simulación!"
 
 # game/script-topics.rpy:2368
 translate spanish monika_simulated_f7e5a2f0:
@@ -753,7 +753,7 @@ translate spanish monika_holdme_reactions_e05b6f0a:
 translate spanish monika_holdme_reactions_091ea126:
 
     # m 3rubsb "Nothing wrong with that, I just thought you'd let go a lot sooner, ahaha!"
-    m 3rubsb "No tiene nada de malo, es solo que pensaba que me soltarías mucho antes, ¡ja, ja, ja!"
+    m 3rubsb "No pasa nada, es que pensaba que me soltarías mucho antes, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:2619
 translate spanish monika_holdme_reactions_03d3d7b5:
@@ -915,7 +915,7 @@ translate spanish monika_holdme_reactions_0bee94db:
 translate spanish monika_holdme_reactions_5e3b5a2b:
 
     # m 1hubfa "I'm happy just sitting with you now."
-    m 1hubfa "estoy feliz solo con estar sentada contigo ahora."
+    m 1hubfa "me basta con estar aquí sentada contigo."
 
 # game/script-topics.rpy:2661
 translate spanish monika_holdme_reactions_8bb88ff4:
@@ -951,7 +951,7 @@ translate spanish monika_holdme_reactions_23afcb59:
 translate spanish monika_holdme_reactions_930cbe25:
 
     # m 1hkbfsdlb "Actually...{w=0.5}you can hold me again either way~"
-    m 1hkbfsdlb "En realidad... {w=0.5}puedes volver a abrazarme de todas formas."
+    m 1hkbfsdlb "La verdad... {w=0.5}puedes volver a abrazarme sea como sea."
 
 # game/script-topics.rpy:2667
 translate spanish monika_holdme_reactions_0420fcad:
@@ -975,7 +975,7 @@ translate spanish monika_holdme_reactions_1c72ae09:
 translate spanish monika_holdme_reactions_8c4f655b:
 
     # m 1eub "Thanks for that, [player]!"
-    m 1eub "¡Gracias por eso, [player]!"
+    m 1eub "¡Gracias, [player]!"
 
 # game/script-topics.rpy:2673
 translate spanish monika_holdme_reactions_57b51c9f:
@@ -1035,7 +1035,7 @@ translate spanish monika_holdme_reactions_e33428b0:
 translate spanish monika_holdme_reactions_e18f7c7e:
 
     # m 5eubfu "Sorry, I meant {i}at least{/i} thirty seconds, ehehe~"
-    m 5eubfu "Perdona, quería decir que tienen que ser {w=0.1}como mínimo {w=0.1}treinta segundos, je, je, je."
+    m 5eubfu "Perdona, me refería a {w=0.1}como mínimo {w=0.1}treinta segundos, je, je, je."
 
 # game/script-topics.rpy:2689
 translate spanish monika_holdme_reactions_d81c1322:
@@ -1131,7 +1131,7 @@ translate spanish monika_holdme_reactions_3a4d78bb:
 translate spanish monika_holdme_reactions_8b0071ca:
 
     # m 2hksdlb "Alright, fine."
-    m 2hksdlb "Está bien, vale."
+    m 2hksdlb "Vale, vale."
 
 # game/script-topics.rpy:2733
 translate spanish monika_holdme_reactions_0f8fc798:
@@ -1143,13 +1143,13 @@ translate spanish monika_holdme_reactions_0f8fc798:
 translate spanish monika_holdme_reactions_e4d57a51:
 
     # m 2hksdlb "Ahaha~ Alright!"
-    m 2hksdlb "¡Ja, ja, ja! ¡De acuerdo!"
+    m 2hksdlb "¡Ja, ja, ja! ¡Vale!"
 
 # game/script-topics.rpy:2737
 translate spanish monika_holdme_reactions_f3db8651:
 
     # m 2tsbsb "But you better to make it up next time, [player]~"
-    m 2tsbsb "Pero será mejor que me compenses la próxima vez, [player]."
+    m 2tsbsb "Pero la próxima me lo compensas, ¿eh, [player]?"
 
 # game/script-topics.rpy:2740
 translate spanish monika_holdme_reactions_2ed3588d_1:
@@ -1221,7 +1221,7 @@ translate spanish monika_holdme_reactions_3447774c:
 translate spanish monika_holdme_reactions_3a00a1a6:
 
     # m 1eka "Alright, then."
-    m 1eka "De acuerdo, entonces."
+    m 1eka "Vale, entonces."
 
 # game/script-topics.rpy:2769
 translate spanish monika_holdme_reactions_cdbf2d66:
@@ -1239,7 +1239,7 @@ translate spanish monika_holdme_reactions_2866c99b:
 translate spanish monika_holdme_reactions_e2767e1c:
 
     # extend 1hkbfsdlb "but maybe next time it'll last a bit longer~"
-    extend 1hkbfsdlb "pero quizá la próxima vez dure un poco más."
+    extend 1hkbfsdlb "pero a lo mejor la próxima dura un poco más."
 
 # game/script-topics.rpy:2777
 translate spanish monika_holdme_reactions_288c305a:
@@ -1323,7 +1323,7 @@ translate spanish monika_holdme_long_e4665cf0:
 translate spanish monika_holdme_long_089333d3:
 
     # m 3hubfb "...So make sure to hug me often, ahaha!"
-    m 3hubfb "¡Así que asegúrate de abrazarme a menudo, ja, ja, ja!"
+    m 3hubfb "¡Así que abrázame a menudo, ja, ja, ja!"
 
 # game/script-topics.rpy:2807
 translate spanish monika_holdme_long_2adc75af:
@@ -1395,7 +1395,7 @@ translate spanish monika_holdme_long_ad5c9c5e:
 translate spanish monika_holdme_long_963b4cab:
 
     # m 1ekbfu "It...{w=1}felt nice~"
-    m 1ekbfu "Ha... {w=1}sido agradable."
+    m 1ekbfu "Ha... {w=1}estado genial."
 
 # game/script-topics.rpy:2823
 translate spanish monika_holdme_long_e50cac63:
@@ -1569,13 +1569,13 @@ translate spanish monika_holdrequest_af999e6c:
 translate spanish monika_holdrequest_a32442fd:
 
     # m 3ekbsa "Would you mind holding me for a while?{w=0.5} It really makes me feel closer to you~{nw}"
-    m 3ekbsa "¿Te importaría abrazarme un rato? {w=0.5} De verdad me hace sentir más cerca de ti.{nw}"
+    m 3ekbsa "¿Me abrazas un rato? {w=0.5} Me siento mucho más cerca de ti así.{nw}"
 
 # game/script-topics.rpy:2910
 translate spanish monika_holdrequest_c945e263:
 
     # m "Would you mind holding me for a while? It really makes me feel closer to you~{fast}" nointeract
-    m "¿Te importaría abrazarme un rato? De verdad me hace sentir más cerca de ti.{fast}" nointeract
+    m "¿Me abrazas un rato? Me siento mucho más cerca de ti así.{fast}" nointeract
 
 # game/script-topics.rpy:2923
 translate spanish monika_holdrequest_93fb52c5:
@@ -1623,7 +1623,7 @@ translate spanish monika_closeness_27f36651:
 translate spanish monika_closeness_5908bf9e:
 
     # m 3eka "Well, who knows? Maybe that dream will come true someday."
-    m 3eka "Bueno, ¿quién sabe? Quizá ese sueño se haga realidad algún día."
+    m 3eka "Bueno, quién sabe, a lo mejor ese sueño se hace realidad algún día."
 
 # game/script-topics.rpy:2956
 translate spanish monika_closeness_d67d9649:
@@ -1923,7 +1923,7 @@ translate spanish monika_internet_297cf03c:
 translate spanish monika_internet_39ce5cf2:
 
     # m 1eud "Addiction isn't something you can just make disappear with your own willpower."
-    m 1eud "La adicción no es algo que puedas hacer desaparecer simplemente con tu fuerza de voluntad."
+    m 1eud "Una adicción no desaparece solo con fuerza de voluntad."
 
 # game/script-topics.rpy:3144
 translate spanish monika_internet_172bc7d5:
@@ -1965,7 +1965,7 @@ translate spanish monika_internet_c5d3f9c7:
 translate spanish monika_internet_5bab249d:
 
     # m 3eka "Just don't be too hard on yourself if you're having trouble."
-    m 3eka "Simplemente no seas demasiado dur[end_letter_gender] contigo mism[end_letter_gender] si te está costando."
+    m 3eka "Eso sí, no seas demasiado dur[end_letter_gender] contigo mism[end_letter_gender] si te cuesta."
 
 # game/script-topics.rpy:3151
 translate spanish monika_internet_c375ce7f:

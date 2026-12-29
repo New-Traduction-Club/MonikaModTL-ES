@@ -21,13 +21,13 @@ translate spanish monika_showpoem_3aa9bd6c:
 translate spanish monika_showpoem_851a6cd5:
 
     # m 1eka "Would you like to read another poem?{nw}"
-    m 1eka "¿Te gustaría leer otro poema?{nw}"
+    m 1eka "¿Quieres leer otro poema?{nw}"
 
 # game/zz_poems.rpy:362
 translate spanish monika_showpoem_27e2b183:
 
     # m "Would you like to read another poem?{fast}" nointeract
-    m "¿Te gustaría leer otro poema?{fast}" nointeract
+    m "¿Quieres leer otro poema?{fast}" nointeract
 
 # game/zz_poems.rpy:368
 translate spanish monika_showpoem_bd219ce5:
@@ -43,5 +43,5 @@ translate spanish strings:
 
     # game/zz_poems.rpy:334
     old "Which poem would you like to read?"
-    new "¿Qué poema te gustaría leer?"
+    new "¿Qué poema quieres leer?"
 

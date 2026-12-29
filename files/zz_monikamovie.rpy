@@ -9,19 +9,19 @@ translate spanish mas_monikamovie_a8bb27b9:
 translate spanish mm_choose_movie_c739ccaa:
 
     # m "Which movie would you like to watch?"
-    m "¿Qué película te gustaría ver?"
+    m "¿Qué película quieres ver?"
 
 # game/zz_monikamovie.rpy:236
 translate spanish mm_found_movie_904eb62f:
 
     # m 3eub "Let's synchronize the start of the film."
-    m 3eub "Vamos a sincronizar el inicio de la película."
+    m 3eub "Vamos a sincronizarla para empezarla a la vez."
 
 # game/zz_monikamovie.rpy:237
 translate spanish mm_found_movie_1224f3c7:
 
     # m 1hub "Get ready to start the film, I'll do the countdown!"
-    m 1hub "Prepárate para empezar la película, ¡que haré la cuenta atrás!"
+    m 1hub "Prepárate, ¡que hago la cuenta atrás!"
 
 # game/zz_monikamovie.rpy:244
 translate spanish mm_movie_resume_1045306a:
@@ -69,7 +69,7 @@ translate spanish mm_movie_pausefilm_c50cd863:
 translate spanish mm_movie_pausefilm_ef4dc71c:
 
     # m 1eua "Oh, alright then, [player]."
-    m 1eua "Ah, pues de acuerdo, [player]."
+    m 1eua "Ah, vale, [player]."
 
 # game/zz_monikamovie.rpy:306
 translate spanish mm_movie_settime_b13c6f9f:

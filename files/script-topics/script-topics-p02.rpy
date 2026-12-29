@@ -291,7 +291,7 @@ translate spanish monika_why_56dd6079:
 translate spanish monika_why_6b039283:
 
     # m 2etc "Were you that lonely?"
-    m 2etc "¿Tanto ansiabas tener compañía?"
+    m 2etc "¿Tan sol[end_letter_gender] estabas?"
 
 # game/script-topics.rpy:1529
 translate spanish monika_why_3fdd74bd:
@@ -537,7 +537,7 @@ translate spanish monika_archetype_d4ce6795:
 translate spanish monika_archetype_73ce8839:
 
     # m 3rksdlb "After all, I've found myself attracted to some pretty weird stuff, too..."
-    m 3rksdlb "Después de todo, me he dado cuenta de que a mí también me van cosas bastante raras."
+    m 3rksdlb "Al fin y al cabo, a mí también me gustan cosas bastante raras."
 
 # game/script-topics.rpy:1621
 translate spanish monika_archetype_cbf0e1d6:
@@ -1371,7 +1371,7 @@ translate spanish monika_horror_aec09a61:
 translate spanish monika_horror_cd74ac39:
 
     # m 4eub "Personally I can enjoy horror novels, but not really horror movies."
-    m 4eub "Personalmente, puedo disfrutar de las novelas de terror, pero no tanto de las películas."
+    m 4eub "A mí me gustan las novelas de terror, pero las películas no tanto."
 
 # game/script-topics.rpy:1925
 translate spanish monika_horror_bc7d991d:
@@ -1407,13 +1407,13 @@ translate spanish monika_horror_d10b8d0e:
 translate spanish monika_horror_cf8ad326:
 
     # m 2eka "To me, it's just not fun or inspiring to get scared by stuff that just takes advantage of human instinct."
-    m 2eka "Para mí, no es divertido ni inspirador asustarse por cosas que simplemente se aprovechan del instinto humano."
+    m 2eka "A mí no me divierte ni me inspira asustarme con cosas que solo se aprovechan del instinto humano."
 
 # game/script-topics.rpy:1945
 translate spanish monika_horror_f5647319:
 
     # m 4eka "Yeah, it's just not fun or inspiring to get scared by stuff that just takes advantage of human instinct."
-    m 4eka "Sí, no es divertido ni inspirador asustarse por cosas que simplemente se aprovechan del instinto humano."
+    m 4eka "Sí, no me divierte ni me inspira asustarme con cosas que solo se aprovechan del instinto humano."
 
 # game/script-topics.rpy:1947
 translate spanish monika_horror_27dc8f47:
@@ -1449,7 +1449,7 @@ translate spanish monika_horror_3413cad6:
 translate spanish monika_horror_2ea1d1da:
 
     # m 3tfu "...and then, you just start inverting things and pulling the pieces apart."
-    m 3tfu "y luego, simplemente empiezas a invertir las cosas y a desmontar las piezas."
+    m 3tfu "y luego empiezas a darle la vuelta a todo y a desmontarlo pieza a pieza."
 
 # game/script-topics.rpy:1953
 translate spanish monika_horror_3c90498f:
@@ -1605,7 +1605,7 @@ translate spanish monika_rap_12ba6d34:
 translate spanish monika_rap_130b2d0f:
 
     # m 1hub "And feel free to turn up the bass if you'd like, ahaha!"
-    m 1hub "Y no dudes en subir los graves si quieres, ¡ja, ja, ja!"
+    m 1hub "Y sube los graves si te apetece, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:2015
 translate spanish monika_rap_25d9d5d6:
@@ -1617,7 +1617,7 @@ translate spanish monika_rap_25d9d5d6:
 translate spanish monika_rap_92810ef8:
 
     # m 3eua "All you have to do is follow these steps..."
-    m 3eua "Todo lo que tienes que hacer es seguir estos pasos..."
+    m 3eua "Solo tienes que seguir estos pasos..."
 
 # game/script-topics.rpy:2021
 translate spanish monika_rap_f14d0772:
@@ -1725,7 +1725,7 @@ translate spanish monika_wine_e3d2c543:
 translate spanish monika_wine_6778a4b6:
 
     # m 2eua "I mean, I've never drank or anything, so...yeah."
-    m 2eua "Quiero decir, nunca he probado nada de eso, así que... sí."
+    m 2eua "A ver, yo nunca he bebido ni nada, así que... eso."
 
 # game/script-topics.rpy:2056
 translate spanish monika_date_51095e9d:
@@ -1797,7 +1797,7 @@ translate spanish monika_date_12c443fa:
 translate spanish monika_date_e764b407:
 
     # m 1ekbsa "I'm so happy that I'm your girlfriend, [player]."
-    m 1ekbsa "Estoy tan contenta de ser tu novia, [player]..."
+    m 1ekbsa "Me alegro tanto de ser tu novia, [player]."
 
 # game/script-topics.rpy:2068
 translate spanish monika_date_1d8af94c:
@@ -1923,7 +1923,7 @@ translate spanish monika_think_first_kiss_e8a022f3:
 translate spanish monika_think_first_kiss_c95786b0:
 
     # m 3hub "That makes me so happy! I think about it all the time!"
-    m 3hub "¡Eso me hace muy feliz! ¡Pienso en ello todo el tiempo!"
+    m 3hub "¡Me alegro muchísimo! ¡Yo pienso en eso a todas horas!"
 
 # game/script-topics.rpy:2202
 translate spanish monika_think_first_kiss_0b0811cd:

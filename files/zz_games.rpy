@@ -33,15 +33,15 @@ translate spanish strings:
 
     # game/zz_games.rpy:226
     old "Okay, let's play."
-    new "Vale, juguemos."
+    new "Vale, a jugar."
 
     # game/zz_games.rpy:226
     old "I guess we can play that."
-    new "Supongo que podemos jugar a eso."
+    new "Vale, jugamos a eso."
 
     # game/zz_games.rpy:226
     old "Fine."
-    new "Bien."
+    new "Vale."
 
     # game/zz_games.rpy:236
     old "Let's do this!"
@@ -53,15 +53,15 @@ translate spanish strings:
 
     # game/zz_games.rpy:236
     old "Ready to lose, [mas_get_player_nickname()]?"
-    new "¿List[end_letter_gender] para perder, [mas_get_player_nickname()]?"
+    new "¿Preparad[end_letter_gender] para perder, [mas_get_player_nickname()]?"
 
     # game/zz_games.rpy:236
     old "I'm ready when you are, [mas_get_player_nickname()]!"
-    new "¡Estoy lista cuando tú lo estés, [mas_get_player_nickname()]!"
+    new "¡Yo estoy lista, cuando quieras, [mas_get_player_nickname()]!"
 
     # game/zz_games.rpy:236
     old "I hope you're ready, [mas_get_player_nickname()]~"
-    new "Espero que estés list[end_letter_gender], [mas_get_player_nickname()]."
+    new "Espero que estés preparad[end_letter_gender], [mas_get_player_nickname()]."
 
     # game/zz_games.rpy:236
     old "Let's have some fun, [mas_get_player_nickname()]!"

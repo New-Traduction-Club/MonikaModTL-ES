@@ -45,13 +45,13 @@ translate spanish monika_change_weather_321f071e_1:
 translate spanish monika_change_weather_b6849ce6:
 
     # m 1eka "I thought you didn't like rain."
-    m 1eka "Pensé que no te gustaba mucho la lluvia."
+    m 1eka "Creía que no te gustaba la lluvia."
 
 # game/zz_weather.rpy:1203
 translate spanish monika_change_weather_45325133:
 
     # m 2etc "Maybe you changed your mind?"
-    m 2etc "¿Has cambiado de parecer?"
+    m 2etc "¿O has cambiado de idea?"
 
 # game/zz_weather.rpy:1204
 translate spanish monika_change_weather_6111571a:

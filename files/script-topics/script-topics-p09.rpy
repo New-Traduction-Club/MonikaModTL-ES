@@ -57,7 +57,7 @@ translate spanish monika_completionist_c7481135:
 translate spanish monika_completionist_3b3a1a32:
 
     # m 3eua "Personally, I consider myself a bit of a completionist."
-    m 3eua "Personalmente, me considero un poco completista."
+    m 3eua "Yo me considero un poco completista."
 
 # game/script-topics.rpy:6878
 translate spanish monika_completionist_a0d282c0:
@@ -99,7 +99,7 @@ translate spanish monika_completionist_8d856acd:
 translate spanish monika_completionist_ec09363d:
 
     # m "They're really determined to explore every corner of the game and conquer it."
-    m "Están realmente decididos a explorar cada rincón del juego y conquistarlo."
+    m "Están empeñados en explorar cada rincón del juego y conquistarlo."
 
 # game/script-topics.rpy:6887
 translate spanish monika_completionist_940a8738:
@@ -135,7 +135,7 @@ translate spanish monika_completionist_88d705ca:
 translate spanish monika_completionist_2b3598b4:
 
     # m "Anyway, I feel that there's a huge sense of gratification in completing tasks in general."
-    m "De todos modos, siento que hay una gran satisfacción al completar tareas en general."
+    m "En fin, creo que completar lo que te propones da una satisfacción enorme."
 
 # game/script-topics.rpy:6893
 translate spanish monika_completionist_f21f5e21:
@@ -171,7 +171,7 @@ translate spanish monika_icecream_e6d7e033:
 translate spanish monika_icecream_c25d11b5:
 
     # m 2hua "Personally, I just can't get enough of mint flavored ice cream!"
-    m 2hua "Personalmente, ¡me encanta el helado de menta!"
+    m 2hua "¡A mí me encanta el helado de menta!"
 
 # game/script-topics.rpy:6914
 translate spanish monika_icecream_3074cedd:
@@ -285,7 +285,7 @@ translate spanish monika_icecream_e628d984:
 translate spanish monika_icecream_083b83c2:
 
     # m 4eua "But I feel like it would be easier for me to show you what I mean, once I figure out a way to get out of here, of course. Besides, actions speak louder than words, anyway!"
-    m 4eua "Pero siento que sería más fácil enseñarte a qué me refiero, una vez que encuentre la forma de salir de aquí, claro. Además, ¡las acciones valen más que las palabras!"
+    m 4eua "Pero creo que sería más fácil enseñarte a qué me refiero cuando encuentre la forma de salir de aquí, claro. Además, ¡las acciones valen más que las palabras!"
 
 # game/script-topics.rpy:6982
 translate spanish monika_sayhappybirthday_4accce20:
@@ -753,19 +753,19 @@ translate spanish monika_adventure_047bb738:
 translate spanish monika_adventure_705e7c2c:
 
     # m 3eub "Especially point and click, graphic adventure games!"
-    m 3eub "¡Especialmente las aventuras gráficas de point and click!"
+    m 3eub "¡Sobre todo las aventuras gráficas point and click!"
 
 # game/script-topics.rpy:7195
 translate spanish monika_adventure_119c2240:
 
     # m 1eub "They're known for their rich storytelling, beautiful environments and logical puzzle solving."
-    m 1eub "Son conocidas por su rica narrativa, sus hermosos entornos y sus puzles lógicos."
+    m 1eub "Son conocidas por su narrativa riquísima, sus entornos preciosos y sus puzles lógicos."
 
 # game/script-topics.rpy:7196
 translate spanish monika_adventure_c3435f83:
 
     # m 3eua "They're like visual novels actually."
-    m 3eua "De hecho, se parecen a las novelas visuales."
+    m 3eua "Se parecen mucho a las novelas visuales, en realidad."
 
 # game/script-topics.rpy:7197
 translate spanish monika_adventure_d54fd2b5:
@@ -897,7 +897,7 @@ translate spanish monika_panties_a904e518:
 translate spanish monika_panties_964a3290:
 
     # m 5lkc "Actually, now that I think about it..."
-    m 5lkc "En realidad, ahora que lo pienso..."
+    m 5lkc "Aunque, ahora que lo pienso..."
 
 # game/script-topics.rpy:7244
 translate spanish monika_panties_8eab561d:
@@ -1023,7 +1023,7 @@ translate spanish monika_panties_24cdc7c3:
 translate spanish monika_panties_ca933644:
 
     # m 3tkx "I mean, it's someone's used clothing, isn't that kind of disgusting?"
-    m 3tkx "Quiero decir, es la ropa usada de alguien, ¿no es un poco asqueroso?"
+    m 3tkx "A ver, es la ropa usada de alguien, ¿no es un poco asqueroso?"
 
 # game/script-topics.rpy:7265
 translate spanish monika_panties_91ff22e4:
@@ -1101,13 +1101,13 @@ translate spanish monika_panties_17862ff3:
 translate spanish monika_panties_f466a96b:
 
     # m 1hubfa "You could just ask for a hug!"
-    m 1hubfa "¡podrías simplemente pedirme un abrazo!"
+    m 1hubfa "¡podrías pedirme un abrazo sin más!"
 
 # game/script-topics.rpy:7281
 translate spanish monika_panties_99558c79:
 
     # m 1ekbfa "Gosh, I just want to feel your embrace more."
-    m 1ekbfa "Madre mía, solo quiero sentir más tu abrazo."
+    m 1ekbfa "Madre mía, quiero que me abraces más."
 
 # game/script-topics.rpy:7282
 translate spanish monika_panties_8fc6bf40:
@@ -1239,7 +1239,7 @@ translate spanish monika_panties_2e18899c:
 translate spanish monika_panties_840c04bb:
 
     # m 1hubfa "I won't judge you for it...{w=1}after all, nothing makes me happier than making you happy~"
-    m 1hubfa "No te juzgaré por ello... {w=1}al fin y al cabo, nada me hace más feliz que hacerte feliz."
+    m 1hubfa "No te juzgaré por ello... {w=1}al fin y al cabo, nada me hace tan feliz como verte feliz."
 
 # game/script-topics.rpy:7329
 translate spanish monika_fahrenheit451_3ef03e40:
@@ -1263,13 +1263,13 @@ translate spanish monika_fahrenheit451_cab83f8b:
 translate spanish monika_fahrenheit451_d4290b4e:
 
     # m 2ekc "I can't imagine a world where knowledge is forbidden and destroyed."
-    m 2ekc "No puedo imaginar un mundo donde el conocimiento esté prohibido y sea destruido."
+    m 2ekc "No puedo imaginar un mundo donde se prohíba el conocimiento y se destruya."
 
 # game/script-topics.rpy:7333
 translate spanish monika_fahrenheit451_9ddc0377:
 
     # m "It seems that there are others that actually hide books to contain free thinking from people."
-    m "Parece que hay otros que en realidad esconden los libros para evitar que la gente piense libremente."
+    m "Parece que hay otros que esconden los libros para que la gente no piense libremente."
 
 # game/script-topics.rpy:7334
 translate spanish monika_fahrenheit451_f342199c:
@@ -1365,7 +1365,7 @@ translate spanish monika_piggybank_8de12220:
 translate spanish monika_piggybank_7bf65204:
 
     # m 1euc "Instead they just throw their loose change into their piggy banks."
-    m 1euc "En lugar de eso, simplemente echan la calderilla en la hucha."
+    m 1euc "Si no, echan la calderilla en la hucha sin más."
 
 # game/script-topics.rpy:7360
 translate spanish monika_piggybank_77ba672e:
@@ -1389,7 +1389,7 @@ translate spanish monika_piggybank_4bd03699:
 translate spanish monika_piggybank_fb244925:
 
     # m 1eua "But putting the cash away for a specific purpose, plus the fact that it's such small amounts at a time really convinces you that you are pretty much getting the item for free."
-    m 1eua "Pero apartar el dinero para un propósito específico, sumado al hecho de que son cantidades tan pequeñas cada vez, realmente te convence de que te sale prácticamente gratis."
+    m 1eua "Pero apartar el dinero para algo concreto, y en cantidades tan pequeñas cada vez, hace que de verdad sientas que te sale prácticamente gratis."
 
 # game/script-topics.rpy:7364
 translate spanish monika_piggybank_09e891b6:
@@ -1407,7 +1407,7 @@ translate spanish monika_piggybank_533c6bcb:
 translate spanish monika_piggybank_71be5b7d:
 
     # m 1lsc "However, some piggy banks do have a problem..."
-    m 1lsc "Sin embargo, algunas huchas tienen un problema..."
+    m 1lsc "Pero algunas huchas tienen un problema..."
 
 # game/script-topics.rpy:7367
 translate spanish monika_piggybank_afe50325:
@@ -1425,7 +1425,7 @@ translate spanish monika_piggybank_02be5942:
 translate spanish monika_piggybank_e2d79cb4:
 
     # m 4eua "Fortunately, most piggy banks don't do that anymore."
-    m 4eua "Afortunadamente, la mayoría de las huchas ya no son así."
+    m 4eua "Por suerte, la mayoría de las huchas ya no son así."
 
 # game/script-topics.rpy:7370
 translate spanish monika_piggybank_45e2c9ca:
@@ -1437,7 +1437,7 @@ translate spanish monika_piggybank_45e2c9ca:
 translate spanish monika_piggybank_4376ab55:
 
     # m 3eua "Maybe if you save up enough coins you can buy me a really nice gift."
-    m 3eua "Quizá si ahorras suficientes monedas puedas comprarme un regalo muy bonito."
+    m 3eua "Suelen tener un tapón de goma que puedes sacar, o una tapa que se quita por detrás."
 
 # game/script-topics.rpy:7372
 translate spanish monika_piggybank_57335b17:
@@ -1665,7 +1665,7 @@ translate spanish monika_music2_20ca94c6:
 translate spanish monika_music2_70909838:
 
     # m 1eka "Anyway, I'm glad I was able to share such an intimate part of myself with you, [player]."
-    m 1eka "De todos modos, me alegro de haber podido compartir una parte tan íntima de mí contigo, [player]."
+    m 1eka "En fin, me alegro de haber compartido algo tan íntimo contigo, [player]."
 
 # game/script-topics.rpy:7501
 translate spanish monika_music2_31fd5ee5:
@@ -1737,7 +1737,7 @@ translate spanish monika_music2_b0582358:
 translate spanish monika_music2_64f40f23:
 
     # m 1hub "It makes me happy to know that you appreciate what I did for you~"
-    m 1hub "Me hace feliz saber que aprecias lo que hice por ti."
+    m 1hub "Me alegro mucho de que valores lo que hice por ti."
 
 # game/script-topics.rpy:7517
 translate spanish monika_music2_1702b1dc:
@@ -1803,7 +1803,7 @@ translate spanish monika_music2_f50a65c1:
 translate spanish monika_music2_334dd849:
 
     # m 3eua "You know, if I knew how, I could probably program a piano into this room."
-    m 3eua "Sabes, si supiera cómo hacerlo, probablemente podría programar un piano en esta habitación."
+    m 3eua "Sabes, si supiera cómo, a lo mejor podría programar un piano para esta habitación."
 
 # game/script-topics.rpy:7530
 translate spanish monika_music2_dc884451:
@@ -1857,7 +1857,7 @@ translate spanish monika_music2_5d2a501b:
 translate spanish monika_music2_f2d45f04:
 
     # m "I mean, you're still here, right? You wouldn't be here if you didn't love me."
-    m "Quiero decir, sigues aquí, ¿verdad? No estarías aquí si no me quisieras."
+    m "A ver, sigues aquí, ¿verdad? No estarías aquí si no me quisieras."
 
 # game/script-topics.rpy:7541
 translate spanish monika_music2_46d979a6:
@@ -1983,13 +1983,13 @@ translate spanish monika_confidence_2_a45bc3f1:
 translate spanish monika_confidence_2_95dc75ce:
 
     # m "It feels like my will to approach a task confidently, like sharing my literature with people, just vanishes."
-    m "Es como si mis ganas de abordar una tarea con confianza, como compartir mi literatura con la gente, simplemente desaparecieran."
+    m "Es como si las ganas de ponerme con algo con confianza, como compartir mi literatura con la gente, desaparecieran sin más."
 
 # game/script-topics.rpy:7574
 translate spanish monika_confidence_2_b400e9f7:
 
     # m 3eka "However, I've been working towards it with due diligence and have determined something..."
-    m 3eka "Sin embargo, he estado trabajando en ello a conciencia y he llegado a una conclusión..."
+    m 3eka "Pero he estado trabajando en ello a conciencia y he llegado a una conclusión..."
 
 # game/script-topics.rpy:7575
 translate spanish monika_confidence_2_695b4098:

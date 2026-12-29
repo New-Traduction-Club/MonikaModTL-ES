@@ -51,7 +51,7 @@ translate spanish mas_pong_dlg_winner_b7fb763f:
 translate spanish mas_pong_dlg_winner_2dd452cd:
 
     # m 3eka "I do appreciate the gesture though~"
-    m 3eka "Aun así aprecio el gesto."
+    m 3eka "Aun así, te lo agradezco."
 
 # game/pong.rpy:626
 translate spanish mas_pong_dlg_winner_da20386e:
@@ -63,7 +63,7 @@ translate spanish mas_pong_dlg_winner_da20386e:
 translate spanish mas_pong_dlg_winner_64e06039:
 
     # m 5ekbfa "Thanks, [mas_get_player_nickname(regex_replace_with_nullstr='my ')]. I appreciate it~"
-    m 5ekbfa "Gracias, [mas_get_player_nickname(regex_replace_with_nullstr='my ')]. Lo aprecio mucho."
+    m 5ekbfa "Gracias, [mas_get_player_nickname(regex_replace_with_nullstr='my ')]. Te lo agradezco mucho."
 
 # game/pong.rpy:637
 translate spanish mas_pong_dlg_winner_7cf10329:
@@ -195,7 +195,7 @@ translate spanish mas_pong_dlg_winner_19428ff1:
 translate spanish mas_pong_dlg_winner_b7695e48:
 
     # m 2tsb "Didn't I tell you I would win this time?"
-    m 2tsb "¿Acaso no te he dicho que iba a ganar esta vez?"
+    m 2tsb "¿No te dije que iba a ganar esta vez?"
 
 # game/pong.rpy:715
 translate spanish mas_pong_dlg_winner_70d04449:
@@ -237,7 +237,7 @@ translate spanish mas_pong_dlg_winner_991f1800:
 translate spanish mas_pong_dlg_winner_8fafe292:
 
     # m 2hksdlb "Sorry about that, [mas_get_player_nickname(regex_replace_with_nullstr='my ')]!"
-    m 2hksdlb "¡Perdóname por eso, [mas_get_player_nickname(regex_replace_with_nullstr='my ')]!"
+    m 2hksdlb "¡Perdona, [mas_get_player_nickname(regex_replace_with_nullstr='my ')]!"
 
 # game/pong.rpy:733
 translate spanish mas_pong_dlg_winner_96bf9846:
@@ -375,7 +375,7 @@ translate spanish mas_pong_dlg_winner_34945dc4:
 translate spanish mas_pong_dlg_winner_5fd8aa55:
 
     # m 1hksdlb "Sorry about that, [player]!"
-    m 1hksdlb "¡Lo siento mucho por eso, [player]!"
+    m 1hksdlb "¡Perdona, [player]!"
 
 # game/pong.rpy:789
 translate spanish mas_pong_dlg_winner_1603c2e8:
@@ -393,7 +393,7 @@ translate spanish mas_pong_dlg_winner_f0687bb3:
 translate spanish mas_pong_dlg_winner_b7171ce0:
 
     # m 1eub "You can do it, [mas_get_player_nickname(regex_replace_with_nullstr='my ')]!"
-    m 1eub "¡Tú puedes hacerlo, [mas_get_player_nickname(regex_replace_with_nullstr='my ')]!"
+    m 1eub "¡Tú puedes, [mas_get_player_nickname(regex_replace_with_nullstr='my ')]!"
 
 # game/pong.rpy:800
 translate spanish mas_pong_dlg_winner_ad5ff691:
@@ -441,13 +441,13 @@ translate spanish mas_pong_dlg_winner_3772217d_1:
 translate spanish mas_pong_dlg_winner_7a7846ac:
 
     # m 2tsb "Am I playing too well for you?"
-    m 2tsb "¿Acaso estoy jugando demasiado bien para ti?"
+    m 2tsb "¿Qué pasa, juego demasiado bien para ti?"
 
 # game/pong.rpy:824
 translate spanish mas_pong_dlg_winner_cf404618:
 
     # m 1tsu "I'm just kidding, [player]."
-    m 1tsu "Solo estoy bromeando, [player]."
+    m 1tsu "Es broma, [player]."
 
 # game/pong.rpy:825
 translate spanish mas_pong_dlg_winner_cd2f18bc:
@@ -507,7 +507,7 @@ translate spanish mas_pong_dlg_winner_ddec24b4:
 translate spanish mas_pong_dlg_winner_65ac6f87:
 
     # m 2hub "This time, the win is mine!"
-    m 2hub "¡Esta vez, la victoria es mía!"
+    m 2hub "¡Esta vez gano yo!"
 
 # game/pong.rpy:854
 translate spanish mas_pong_dlg_winner_c097d97f:
@@ -519,7 +519,7 @@ translate spanish mas_pong_dlg_winner_c097d97f:
 translate spanish mas_pong_dlg_sorry_assuming_db4d1c9a:
 
     # m 3eka "Alright."
-    m 3eka "De acuerdo."
+    m 3eka "Vale."
 
 # game/pong.rpy:864
 translate spanish mas_pong_dlg_sorry_assuming_8148f4e1:
@@ -543,7 +543,7 @@ translate spanish mas_pong_dlg_sorry_assuming_d8384ddb:
 translate spanish mas_pong_dlg_sorry_assuming_7ea48a2f:
 
     # m 1eka "Alright, [player].{w=0.3} {nw}"
-    m 1eka "De acuerdo, [player].{w=0.3} {nw}"
+    m 1eka "Vale, [player].{w=0.3} {nw}"
 
 # game/pong.rpy:876
 translate spanish mas_pong_dlg_sorry_assuming_b561f74f:
@@ -771,7 +771,7 @@ translate spanish mas_pong_dlg_loser_1161d388:
 translate spanish mas_pong_dlg_loser_e2f3e632:
 
     # m 4eub "You're really good!"
-    m 4eub "¡Eres realmente buen[end_letter_gender]!"
+    m 4eub "¡Eres buenísim[end_letter_gender] de verdad!"
 
 # game/pong.rpy:1000
 translate spanish mas_pong_dlg_loser_7c60149f:
@@ -891,13 +891,13 @@ translate spanish mas_pong_dlg_loser_2b4131f9:
 translate spanish mas_pong_dlg_loser_48556ce6:
 
     # m 3eua "You're really good, [player]."
-    m 3eua "Eres realmente buen[end_letter_gender], [player]."
+    m 3eua "Eres buenísim[end_letter_gender] de verdad, [player]."
 
 # game/pong.rpy:1065
 translate spanish mas_pong_dlg_loser_76e718a8:
 
     # m 1hub "I love playing Pong with you!"
-    m 1hub "¡Adoro echarme unas partidas de Pong contigo!"
+    m 1hub "¡Me encanta echarme unas partidas de Pong contigo!"
 
 # game/pong.rpy:1067
 translate spanish mas_pong_dlg_loser_f9aeeff9:
@@ -945,7 +945,7 @@ translate spanish mas_pong_dlg_loser_end_f64703da:
 translate spanish mas_pong_dlg_loser_end_d2e1a7c2:
 
     # m 1eua "You must have really been practicing to get so good."
-    m 1eua "Seguro que has estado practicando mucho para alcanzar este nivel de habilidad."
+    m 1eua "Seguro que has practicado un montón para llegar a este nivel."
 
 # game/pong.rpy:1095
 translate spanish mas_pong_dlg_loser_end_d6677b26:
@@ -963,13 +963,13 @@ translate spanish mas_pong_dlg_loser_end_7219f520:
 translate spanish mas_pong_dlg_winner_end_d5b8a9ec:
 
     # m 4tku "I can't really get excited for a game this simple..."
-    m 4tku "La verdad es que no me emociona mucho un juego tan simple..."
+    m 4tku "La verdad es que no me llama mucho un juego tan simple..."
 
 # game/pong.rpy:1102
 translate spanish mas_pong_dlg_winner_end_8bbfefee:
 
     # m 1eua "But at least it's still fun to play."
-    m 1eua "Pero debo admitir que, aun así, es divertido jugar."
+    m 1eua "Pero bueno, aun así me divierto jugando."
 
 # game/pong.rpy:1103
 translate spanish mas_pong_dlg_winner_end_f1c79f23:

@@ -21,7 +21,7 @@ translate spanish mas_piano_songchoice_7f0f2a55:
 translate spanish mas_piano_songchoice_c6757143:
 
     # m "Which song would you like to play?" nointeract
-    m "¿Qué canción te gustaría tocar?" nointeract
+    m "¿Qué canción quieres tocar?" nointeract
 
 # game/zz_pianokeys.rpy:140
 translate spanish mas_piano_songchoice_10a53abc:
@@ -33,19 +33,19 @@ translate spanish mas_piano_songchoice_10a53abc:
 translate spanish mas_piano_songchoice_9cc4d00d:
 
     # m 1eua "Then play for me, [player]~"
-    m 1eua "Entonces toca para mí, [player]."
+    m 1eua "Pues toca para mí, [player]."
 
 # game/zz_pianokeys.rpy:203
 translate spanish mas_piano_setupstart_52b51855:
 
     # m 1eua "Would you like to play again?{nw}"
-    m 1eua "¿Te gustaría tocar otra vez?{nw}"
+    m 1eua "¿Quieres tocar otra vez?{nw}"
 
 # game/zz_pianokeys.rpy:206
 translate spanish mas_piano_setupstart_32d0248c:
 
     # m "Would you like to play again?{fast}" nointeract
-    m "¿Te gustaría tocar otra vez?{fast}" nointeract
+    m "¿Quieres tocar otra vez?{fast}" nointeract
 
 # game/zz_pianokeys.rpy:220
 translate spanish mas_piano_result_default_c9afedae:
@@ -87,7 +87,7 @@ translate spanish mas_piano_def_win_47b90b65:
 translate spanish mas_piano_def_win_d70f3474:
 
     # m 2eub "Good job, [player]."
-    m 2eub "Buen trabajo, [player]."
+    m 2eub "¡Muy bien, [player]!"
 
 # game/zz_pianokeys.rpy:240
 translate spanish mas_piano_def_fail_bc96da2a:
@@ -111,7 +111,7 @@ translate spanish mas_piano_def_fc_4c999446:
 translate spanish mas_piano_def_fc_8341ba60:
 
     # m 1hub "Maybe we should play together sometime!"
-    m 1hub "¡Quizá deberíamos tocar junt[end_letter_gender]s alguna vez!"
+    m 1hub "¡Algún día tenemos que tocar junt[end_letter_gender]s!"
 
 # game/zz_pianokeys.rpy:252
 translate spanish mas_piano_def_prac_64c605d0:
@@ -123,7 +123,7 @@ translate spanish mas_piano_def_prac_64c605d0:
 translate spanish mas_piano_def_prac_fa0a49ca:
 
     # m 1eka "Make sure to practice often!"
-    m 1eka "¡Procura practicar a menudo!"
+    m 1eka "¡Practica a menudo, eh!"
 
 # game/zz_pianokeys.rpy:260
 translate spanish mas_piano_hb_win_47b90b65:
@@ -135,19 +135,19 @@ translate spanish mas_piano_hb_win_47b90b65:
 translate spanish mas_piano_hb_win_82d6a914:
 
     # m 3hub "That's so cool being able to sing along while you play that on our birthday, [player]!"
-    m 3hub "¡Es genial poder cantar mientras tocas esa canción en nuestro cumpleaños, [player]!"
+    m 3hub "¡Qué guay poder cantar mientras tocas esa canción en nuestro cumpleaños, [player]!"
 
 # game/zz_pianokeys.rpy:267
 translate spanish mas_piano_hb_win_169de6ba:
 
     # m 1hua "Thanks for playing that for me on my birthday, [player]."
-    m 1hua "Gracias por tocar eso para mí en mi cumpleaños, [player]."
+    m 1hua "Gracias por tocarla para mí en mi cumpleaños, [player]."
 
 # game/zz_pianokeys.rpy:268
 translate spanish mas_piano_hb_win_e54f56a8:
 
     # m 1hubfb "I'm so happy we can spend this special day sharing our love of music!"
-    m 1hubfb "¡Me hace tan feliz que podamos pasar este día especial compartiendo nuestro amor por la música!"
+    m 1hubfb "¡Me alegra muchísimo poder pasar este día especial compartiendo nuestro amor por la música!"
 
 # game/zz_pianokeys.rpy:270
 translate spanish mas_piano_hb_win_281aa92c:
@@ -159,25 +159,25 @@ translate spanish mas_piano_hb_win_281aa92c:
 translate spanish mas_piano_hb_win_c15312ab:
 
     # m 1hua "It's always nice to have a little music to sing along with!"
-    m 1hua "¡Siempre es agradable tener un poco de música para cantar!"
+    m 1hua "¡Siempre viene bien un poco de música para cantar encima!"
 
 # game/zz_pianokeys.rpy:273
 translate spanish mas_piano_hb_win_d70f3474:
 
     # m 2eub "Good job, [player]."
-    m 2eub "Buen trabajo, [player]."
+    m 2eub "¡Muy bien, [player]!"
 
 # game/zz_pianokeys.rpy:274
 translate spanish mas_piano_hb_win_a4cce50d:
 
     # m 3eub "Make sure you keep practicing. I'm sure you'll play it perfectly next time!"
-    m 3eub "Procura seguir practicando. ¡Seguro que la próxima vez te sale perfecta!"
+    m 3eub "Sigue practicando, eh. ¡Seguro que la próxima vez te sale perfecta!"
 
 # game/zz_pianokeys.rpy:284
 translate spanish mas_piano_hb_fail_f2e08031:
 
     # m 1dsd "Well, if you wanted to play this on [our] birthday..."
-    m 1dsd "Bueno, si querías tocar esto en [our] cumpleaños..."
+    m 1dsd "A ver, si querías tocar esto en [our] cumpleaños..."
 
 # game/zz_pianokeys.rpy:285
 translate spanish mas_piano_hb_fail_acce927d:
@@ -207,7 +207,7 @@ translate spanish mas_piano_hb_fail_1c553166:
 translate spanish mas_piano_hb_fail_8470dd56:
 
     # m 1lksdla "I appreciate the thought, [player]."
-    m 1lksdla "Aprecio el detalle, [player]."
+    m 1lksdla "Me ha hecho mucha ilusión el detalle, [player]."
 
 # game/zz_pianokeys.rpy:292
 translate spanish mas_piano_hb_fail_08312ef9:
@@ -267,7 +267,7 @@ translate spanish mas_piano_hb_fc_38815ebe:
 translate spanish mas_piano_hb_fc_fdd6f9b8:
 
     # m 1hua "I can't imagine a better way of sharing our special day~"
-    m 1hua "No puedo imaginar una forma mejor de compartir nuestro día especial."
+    m 1hua "No se me ocurre una forma mejor de compartir nuestro día especial."
 
 # game/zz_pianokeys.rpy:313
 translate spanish mas_piano_hb_fc_37c9f909:
@@ -291,7 +291,7 @@ translate spanish mas_piano_hb_fc_c90d328d:
 translate spanish mas_piano_hb_fc_8dd16e2c:
 
     # m 1hub "I'm happy that I got to enjoy this with you~"
-    m 1hub "Me hace feliz haber podido compartir esto contigo."
+    m 1hub "Me alegra mucho haber podido compartir esto contigo."
 
 # game/zz_pianokeys.rpy:317
 translate spanish mas_piano_hb_fc_d5f45dbb:
@@ -315,7 +315,7 @@ translate spanish mas_piano_hb_fc_281aa92c:
 translate spanish mas_piano_hb_fc_c15312ab:
 
     # m 1hua "It's always nice to have a little music to sing along with!"
-    m 1hua "¡Siempre es agradable tener un poco de música para cantar!"
+    m 1hua "¡Siempre viene bien un poco de música para cantar encima!"
 
 # game/zz_pianokeys.rpy:324
 translate spanish mas_piano_hb_fc_94163349:
@@ -345,7 +345,7 @@ translate spanish mas_piano_hb_prac_ae921fa3:
 translate spanish mas_piano_hb_prac_04fa6f79:
 
     # m 3hua "Keep trying, I know you can do it!"
-    m 3hua "¡Sigue intentándolo, sé que puedes hacerlo!"
+    m 3hua "¡Sigue intentándolo, sé que puedes!"
 
 # game/zz_pianokeys.rpy:335
 translate spanish mas_piano_hb_prac_e1d86d39:
@@ -357,7 +357,7 @@ translate spanish mas_piano_hb_prac_e1d86d39:
 translate spanish mas_piano_hb_prac_8ea6fd6e:
 
     # m 1hub "I appreciate your effort!"
-    m 1hub "¡Aprecio tu esfuerzo!"
+    m 1hub "¡Gracias por el esfuerzo!"
 
 # game/zz_pianokeys.rpy:338
 translate spanish mas_piano_hb_prac_f2ab4fe8:
@@ -369,7 +369,7 @@ translate spanish mas_piano_hb_prac_f2ab4fe8:
 translate spanish mas_piano_hb_prac_04fa6f79_1:
 
     # m 3hua "Keep trying, I know you can do it!"
-    m 3hua "¡Sigue intentándolo, sé que puedes hacerlo!"
+    m 3hua "¡Sigue intentándolo, sé que puedes!"
 
 # game/zz_pianokeys.rpy:341
 translate spanish mas_piano_hb_prac_7b5a388c:
@@ -381,7 +381,7 @@ translate spanish mas_piano_hb_prac_7b5a388c:
 translate spanish mas_piano_hb_prac_2393a951:
 
     # m 3hua "I know you can do it, [player]!"
-    m 3hua "¡Sé que puedes hacerlo, [player]!"
+    m 3hua "¡Sé que puedes, [player]!"
 
 # game/zz_pianokeys.rpy:351
 translate spanish mas_piano_yr_win_522db508:
@@ -411,7 +411,7 @@ translate spanish mas_piano_yr_win_3ac76cef:
 translate spanish mas_piano_yr_fc_5606b262:
 
     # m 1sub "That was wonderful, [player]!"
-    m 1sub "¡Ha sonado maravilloso, [player]!"
+    m 1sub "¡Ha sonado de maravilla, [player]!"
 
 # game/zz_pianokeys.rpy:361
 translate spanish mas_piano_yr_fc_5afc4a98:
@@ -423,7 +423,7 @@ translate spanish mas_piano_yr_fc_5afc4a98:
 translate spanish mas_piano_yr_fc_8341ba60:
 
     # m 1hub "Maybe we should play together sometime!"
-    m 1hub "¡Quizá deberíamos tocar junt[end_letter_gender]s alguna vez!"
+    m 1hub "¡Algún día tenemos que tocar junt[end_letter_gender]s!"
 
 # game/zz_pianokeys.rpy:367
 translate spanish mas_piano_yr_fail_8018692b:
@@ -453,7 +453,7 @@ translate spanish mas_piano_yr_prac_3f724d44:
 translate spanish mas_piano_yr_prac_a6618476:
 
     # m 3eua "With some more practice, you'll be able to play my song perfectly."
-    m 3eua "Con un poco más de práctica, tocarás mi canción a la perfección."
+    m 3eua "Con un poco más de práctica, mi canción te saldrá perfecta."
 
 # game/zz_pianokeys.rpy:376
 translate spanish mas_piano_yr_prac_7ad9e4fb:

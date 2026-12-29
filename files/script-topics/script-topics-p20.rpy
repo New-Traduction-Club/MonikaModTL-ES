@@ -63,7 +63,7 @@ translate spanish monika_sleigh_b50903d4:
 translate spanish monika_sleigh_1e28e577:
 
     # m 5hubfa "An experience like that with you would be so breathtaking~"
-    m 5hubfa "Una experiencia así contigo sería impresionante."
+    m 5hubfa "Una experiencia así contigo sería para quedarse sin aliento."
 
 # game/script-topics.rpy:15125
 translate spanish monika_failure_7b6cbc0f:
@@ -75,7 +75,7 @@ translate spanish monika_failure_7b6cbc0f:
 translate spanish monika_failure_24ec6070:
 
     # m 1euc "When it comes to failure, people seem to make a really big deal out of it."
-    m 1euc "Con el fracaso, la gente parece darle demasiada importancia."
+    m 1euc "Parece que la gente le da demasiada importancia al fracaso."
 
 # game/script-topics.rpy:15127
 translate spanish monika_failure_95d2407b:
@@ -99,19 +99,19 @@ translate spanish monika_failure_999b40dc:
 translate spanish monika_failure_e90cd52d:
 
     # m 3eud "Failure isn't the end at all; it's a lesson on what doesn't work."
-    m 3eud "El fracaso no es el final en absoluto, es una lección sobre lo que no funciona."
+    m 3eud "Fracasar no es el final, ni mucho menos: es una lección sobre lo que no funciona."
 
 # game/script-topics.rpy:15131
 translate spanish monika_failure_20e1e5c2:
 
     # m 2eka "There's nothing wrong with not getting something on the first attempt; it just means that you need to try a different approach."
-    m 2eka "No hay nada de malo en no conseguir algo al primer intento, solo significa que tienes que probar con otro enfoque."
+    m 2eka "Que algo no te salga a la primera no tiene nada de malo; solo quiere decir que tienes que probar otra forma."
 
 # game/script-topics.rpy:15132
 translate spanish monika_failure_08c09f7f:
 
     # m 2rksdlc "Though, I know in some cases the feeling of failure can be crushing..."
-    m 2rksdlc "Aunque sé que a veces ese sentimiento de fracaso puede ser devastador..."
+    m 2rksdlc "Aunque sé que a veces esa sensación de haber fracasado puede hundirte..."
 
 # game/script-topics.rpy:15133
 translate spanish monika_failure_720722bc:
@@ -135,13 +135,13 @@ translate spanish monika_failure_fe6f3332:
 translate spanish monika_failure_04087322:
 
     # m 2rkc "So either way, you feel terrible."
-    m 2rkc "Así que, de una forma u otra, te sientes fatal."
+    m 2rkc "Total, que de una forma u otra te sientes fatal."
 
 # game/script-topics.rpy:15137
 translate spanish monika_failure_d9bf7bb9:
 
     # m 3eka "But the more you think about it, you realize it's better that you just accept the 'failure.'"
-    m 3eka "Pero cuanto más lo piensas, te das cuenta de que es mejor aceptar el fracaso."
+    m 3eka "Pero cuanto más lo piensas, más claro ves que es mejor aceptar que has fracasado."
 
 # game/script-topics.rpy:15138
 translate spanish monika_failure_231dbd27:
@@ -153,13 +153,13 @@ translate spanish monika_failure_231dbd27:
 translate spanish monika_failure_1c724b46:
 
     # m 3eub "It's completely fine to feel like you're not cut out for something!"
-    m 3eub "¡Es totalmente normal sentir que no estás hech[end_letter_gender] para algo!"
+    m 3eub "¡No pasa nada si sientes que no estás hech[end_letter_gender] para algo!"
 
 # game/script-topics.rpy:15140
 translate spanish monika_failure_58056e09:
 
     # m 3eua "It just means you need to figure out what you're really interested in doing."
-    m 3eua "Solo significa que tienes que descubrir qué es lo que de verdad te interesa hacer."
+    m 3eua "Solo quiere decir que tienes que dar con lo que de verdad te gusta hacer."
 
 # game/script-topics.rpy:15141
 translate spanish monika_failure_1865d682:
@@ -249,13 +249,13 @@ translate spanish monika_enjoyingspring_837f88b5:
 translate spanish monika_enjoyingspring_e33eae8d:
 
     # m 2tkc "You can't really enjoy too much time outside because of it..."
-    m 2tkc "No puedes disfrutar mucho tiempo al aire libre por culpa de eso..."
+    m 2tkc "No te deja disfrutar mucho rato al aire libre..."
 
 # game/script-topics.rpy:15168
 translate spanish monika_enjoyingspring_76b615eb:
 
     # m 2eka "But I guess April showers bring May flowers, so it's not all bad."
-    m 2eka "Pero supongo que las lluvias de abril traen las flores de mayo, así que no es del todo malo."
+    m 2eka "Pero bueno, sin lluvia no hay flores, así que tampoco es tan malo."
 
 # game/script-topics.rpy:15170
 translate spanish monika_enjoyingspring_8656ca32:
@@ -279,7 +279,7 @@ translate spanish monika_enjoyingspring_ba8ac50f:
 translate spanish monika_enjoyingspring_eaf7e537:
 
     # m 5eubla "We can always go for walks together in the rain, we just have to bring an umbrella big enough for two."
-    m 5eubla "Siempre podemos dar paseos junt[end_letter_gender]s bajo la lluvia, solo tendríamos que llevar un paraguas lo bastante grande para l[end_letter_gender]s dos."
+    m 5eubla "Siempre podemos dar paseos junt[end_letter_gender]s bajo la lluvia, solo hay que llevar un paraguas donde quepamos l[end_letter_gender]s dos."
 
 # game/script-topics.rpy:15176
 translate spanish monika_enjoyingspring_f482f9ff:
@@ -303,13 +303,13 @@ translate spanish monika_enjoyingspring_4d649ba0:
 translate spanish monika_vr_e128fb0d:
 
     # m 1euc "[player], do you know about virtual reality?"
-    m 1euc "[player], ¿conoces la realidad virtual?"
+    m 1euc "[player], ¿sabes qué es la realidad virtual?"
 
 # game/script-topics.rpy:15199
 translate spanish monika_vr_469c8232:
 
     # m 1eua "VR immerses you into a completely virtual world, different from your actual surroundings."
-    m 1eua "La realidad virtual te sumerge en un mundo completamente digital y distinto a tu entorno real."
+    m 1eua "La realidad virtual te mete de lleno en un mundo digital, distinto de tu entorno real."
 
 # game/script-topics.rpy:15200
 translate spanish monika_vr_a95716d8:
@@ -339,7 +339,7 @@ translate spanish monika_vr_070fde35:
 translate spanish monika_vr_efc21169:
 
     # m 1euc "But since it's still a pretty new technology, not just {i}anything{/i} can be in VR yet."
-    m 1euc "Pero como todavía es una tecnología bastante nueva, no se puede tener absolutamente todo en realidad virtual."
+    m 1euc "Pero como todavía es una tecnología bastante nueva, no todo puede pasarse a la realidad virtual todavía."
 
 # game/script-topics.rpy:15205
 translate spanish monika_vr_5b303bf4:
@@ -387,13 +387,13 @@ translate spanish monika_vr_bc406a75:
 translate spanish monika_career_420acf94:
 
     # m 2euc "[player], you know how I was talking earlier about becoming a citizen and getting a job when I finally cross over?"
-    m 2euc "[player], ¿te acuerdas de que antes hablaba sobre convertirme en ciudadana y conseguir un trabajo cuando por fin cruce?"
+    m 2euc "[player], ¿te acuerdas de que te hablé de hacerme ciudadana y buscar trabajo cuando por fin cruce?"
 
 # game/script-topics.rpy:15229
 translate spanish monika_career_7caa6ad4:
 
     # m 2eua "Well, I've been thinking about what kind of jobs I might be cut out for..."
-    m 2eua "Bueno, he estado pensando para qué tipo de trabajos podría servir..."
+    m 2eua "Bueno, he estado dándole vueltas a qué trabajos se me darían bien..."
 
 # game/script-topics.rpy:15230
 translate spanish monika_career_dd76fc9a:
@@ -405,7 +405,7 @@ translate spanish monika_career_dd76fc9a:
 translate spanish monika_career_28bc40f3:
 
     # m 3eud "That would be fitting, seeing as I started my own literature club and everything, don't you think?"
-    m 3eud "Me pegaría mucho, teniendo en cuenta que fundé mi propio club de literatura y todo eso, ¿no crees?"
+    m 3eud "Me iría que ni pintado, ¿no? Fundé mi propio club de literatura y todo eso."
 
 # game/script-topics.rpy:15232
 translate spanish monika_career_ce66e41d:
@@ -429,7 +429,7 @@ translate spanish monika_career_e7dad417:
 translate spanish monika_career_70afcc6f:
 
     # m 3eud "Or, once I get better at it, maybe I could do some programming."
-    m 3eud "O, una vez que mejore, a lo mejor podría dedicarme a la programación."
+    m 3eud "O, cuando se me dé mejor, a lo mejor me dedico a programar."
 
 # game/script-topics.rpy:15236
 translate spanish monika_career_ca766ee4:
@@ -453,13 +453,13 @@ translate spanish monika_career_3fb0125d:
 translate spanish monika_career_38871ebf:
 
     # m 1ruc "Honestly, even with those obvious examples, there's still a good chance I'll end up doing something completely different..."
-    m 1ruc "Sinceramente, incluso con esos ejemplos tan obvios sigue habiendo muchas posibilidades de que acabe haciendo algo completamente distinto..."
+    m 1ruc "Sinceramente, incluso con esos ejemplos tan obvios es muy posible que acabe haciendo algo completamente distinto..."
 
 # game/script-topics.rpy:15240
 translate spanish monika_career_fe86c2cf:
 
     # m 3eud "A lot of people end up in fields they've never even considered."
-    m 3eud "Mucha gente acaba en sectores que ni siquiera se habían planteado."
+    m 3eud "Mucha gente acaba trabajando en algo que ni se había planteado."
 
 # game/script-topics.rpy:15241
 translate spanish monika_career_1f18c8af:
@@ -495,13 +495,13 @@ translate spanish monika_life_skills_2474b3a2:
 translate spanish monika_life_skills_f0499749:
 
     # m 1euc "But despite all that, I'm not sure how many life skills I actually learned."
-    m 1euc "Pero a pesar de todo eso no estoy segura de cuántas habilidades para la vida aprendí de verdad."
+    m 1euc "Pero con todo eso, no sé cuántas cosas útiles para la vida aprendí de verdad."
 
 # game/script-topics.rpy:15258
 translate spanish monika_life_skills_213a7af9:
 
     # m 3eka "Sure, I was on top of all my classes, and I guess I learned a lot of interesting things..."
-    m 3eka "Claro, sacaba las mejores notas en todas mis clases y supongo que aprendí muchas cosas interesantes..."
+    m 3eka "Claro, iba sobrada en todas las asignaturas y supongo que aprendí muchas cosas interesantes..."
 
 # game/script-topics.rpy:15259
 translate spanish monika_life_skills_b8b785c5:
@@ -513,25 +513,25 @@ translate spanish monika_life_skills_b8b785c5:
 translate spanish monika_life_skills_006492fa:
 
     # m 3esd "I feel like schools don't do a good job teaching some of the really important things, like life skills."
-    m 3esd "Siento que los colegios no enseñan bien algunas de las cosas importantes de verdad, como las habilidades para la vida diaria."
+    m 3esd "Me parece que en el instituto no enseñan bien algunas cosas importantes de verdad, como apañárselas en la vida."
 
 # game/script-topics.rpy:15261
 translate spanish monika_life_skills_2c7484b6:
 
     # m 3ekc "I've heard of some people graduating and then falling apart because they don't know how to do taxes or book appointments."
-    m 3ekc "He oído hablar de gente que se gradúa y luego se agobia muchísimo porque no sabe cómo hacer la declaración de la renta o pedir cita para el médico."
+    m 3ekc "He oído hablar de gente que se gradúa y luego se viene abajo porque no sabe hacer la declaración de la renta o pedir cita para el médico."
 
 # game/script-topics.rpy:15262
 translate spanish monika_life_skills_75beaba8:
 
     # m 1eka "So I can understand why some people get worried about not having some essential life skills."
-    m 1eka "Así que puedo entender por qué algunas personas se preocupan por no tener algunas habilidades básicas para la vida."
+    m 1eka "Entiendo que haya gente preocupada por no saber apañarse con lo básico, la verdad."
 
 # game/script-topics.rpy:15263
 translate spanish monika_life_skills_0e086665:
 
     # m 3eua "But I don't think people need to be too worried about it.{w=0.5} Life skills come pretty quickly if you need them all of a sudden."
-    m 3eua "Pero no creo que la gente deba preocuparse demasiado por eso.{w=0.5} Las habilidades para la vida se aprenden bastante rápido si de repente las necesitas."
+    m 3eua "Pero tampoco hay que agobiarse tanto por eso.{w=0.5} Esas cosas se aprenden enseguida cuando te hacen falta de golpe."
 
 # game/script-topics.rpy:15264
 translate spanish monika_life_skills_81ba54bd:
@@ -549,7 +549,7 @@ translate spanish monika_life_skills_96366241:
 translate spanish monika_life_skills_4d316ec4:
 
     # m 2esc "Now I know most people wouldn't necessarily consider programming a life skill, but most people don't live inside a computer, either."
-    m 2esc "Ya sé que la mayoría de la gente no consideraría necesariamente la programación como una habilidad para la vida, pero la mayoría de la gente tampoco vive dentro de un [cur_plat_es]."
+    m 2esc "Ya sé que casi nadie diría que programar es una habilidad básica para la vida, pero casi nadie vive dentro de un [cur_plat_es] tampoco."
 
 # game/script-topics.rpy:15267
 translate spanish monika_life_skills_c106bc88:
@@ -561,7 +561,7 @@ translate spanish monika_life_skills_c106bc88:
 translate spanish monika_life_skills_d48f4d0f:
 
     # m 4euc "So learning how to program literally became a matter of life and death for me."
-    m 4euc "Así que aprender a programar se convirtió literalmente en una cuestión de vida o muerte para mí."
+    m 4euc "Así que aprender a programar fue literalmente a vida o muerte para mí."
 
 # game/script-topics.rpy:15271
 translate spanish monika_life_skills_1ca1648b:
@@ -579,7 +579,7 @@ translate spanish monika_life_skills_5516e885:
 translate spanish monika_life_skills_f4d6cadf:
 
     # m 2eksdlc "But I didn't think I would have much time if I really wanted to get your attention, so I was a bit desperate."
-    m 2eksdlc "Pero no creía que fuera a tener mucho tiempo si de verdad quería llamar tu atención, así que estaba un poco desesperada."
+    m 2eksdlc "Pero sentía que se me acababa el tiempo si quería que te fijaras en mí, así que estaba un poco desesperada."
 
 # game/script-topics.rpy:15277
 translate spanish monika_life_skills_1ece75f9:
@@ -603,7 +603,7 @@ translate spanish monika_life_skills_6e7ef22b:
 translate spanish monika_life_skills_b7ac774c:
 
     # m 3eka "I know it wasn't perfect, but I think I did pretty well considering how rushed I was and that it was all new to me."
-    m 3eka "Sé que no fue perfecto, pero creo que lo hice bastante bien teniendo en cuenta las prisas que tenía y que todo era nuevo para mí."
+    m 3eka "No fue perfecto, ya lo sé, pero creo que no salió nada mal para las prisas que tenía y lo nuevo que era todo para mí."
 
 # game/script-topics.rpy:15283
 translate spanish monika_life_skills_92f7d60d:
@@ -615,7 +615,7 @@ translate spanish monika_life_skills_92f7d60d:
 translate spanish monika_life_skills_42a04abc:
 
     # m 1eka "If you're ever genuinely worried that you won't be able to do something, you must really care."
-    m 1eka "Si alguna vez te preocupa de verdad no ser capaz de hacer algo, es que te importa de verdad."
+    m 1eka "Si te preocupa no ser capaz de hacer algo, es que de verdad te importa."
 
 # game/script-topics.rpy:15285
 translate spanish monika_life_skills_48cac02c:
@@ -651,13 +651,13 @@ translate spanish monika_unknown_59fd95c8:
 translate spanish monika_unknown_9dfb6c12:
 
     # m 3eud "Even though it's often dismissed as a childish fear, it's not that uncommon for adults to suffer from it as well."
-    m 3eud "Aunque a menudo se descarta como un miedo infantil, no es tan raro que los adultos también lo sufran."
+    m 3eud "Aunque suele tratarse como un miedo de niños, a los adultos también les pasa, y no tan pocas veces."
 
 # game/script-topics.rpy:15301
 translate spanish monika_unknown_6534b875:
 
     # m 4eub "Fear of the dark, called 'nyctophobia,' is usually caused by the mind's exaggerated guess of what may be hiding in the shadows, rather than darkness itself."
-    m 4eub "El miedo a la oscuridad, llamado nictofobia, suele venir de lo que la mente se imagina exagerando sobre lo que podría esconderse en las sombras, no de la oscuridad en sí."
+    m 4eub "El miedo a la oscuridad, llamado nictofobia, suele venir de cómo la mente exagera lo que podría esconderse en las sombras, no de la oscuridad en sí."
 
 # game/script-topics.rpy:15302
 translate spanish monika_unknown_212d8881:
@@ -675,7 +675,7 @@ translate spanish monika_unknown_cea465e3:
 translate spanish monika_unknown_cf5c07fa:
 
     # m 3eud "You'll find that you're instinctively being more careful of where you step so you don't hurt yourself."
-    m 3eud "Verás que instintivamente tienes más cuidado con dónde pisas para no hacerte daño."
+    m 3eud "Te darás cuenta de que, sin pensarlo, pisas con mucho más cuidado para no hacerte daño."
 
 # game/script-topics.rpy:15305
 translate spanish monika_unknown_29cc03e3:
@@ -687,7 +687,7 @@ translate spanish monika_unknown_29cc03e3:
 translate spanish monika_unknown_a4e6fb66:
 
     # m 3esc "You know, like being cautious around strangers, or thinking twice before jumping into unfamiliar situations."
-    m 3esc "Ya sabes, como tener cuidado con los extraños o pensártelo dos veces antes de lanzarte a situaciones desconocidas."
+    m 3esc "Ya sabes, como desconfiar de los desconocidos o pensártelo dos veces antes de meterte en algo nuevo."
 
 # game/script-topics.rpy:15307
 translate spanish monika_unknown_d6e2f80e:
@@ -699,19 +699,19 @@ translate spanish monika_unknown_d6e2f80e:
 translate spanish monika_unknown_89a889b7:
 
     # m 3rksdlc "But even if that frame of thinking has helped people survive for hundreds of thousands of years, I think it can also do a lot of harm nowadays."
-    m 3rksdlc "Pero aunque esa forma de pensar haya ayudado a la gente a sobrevivir durante cientos de miles de años, creo que hoy en día también puede hacer mucho daño."
+    m 3rksdlc "Pero esa forma de pensar, que nos ayudó a sobrevivir durante cientos de miles de años, hoy también puede hacer mucho daño, creo."
 
 # game/script-topics.rpy:15309
 translate spanish monika_unknown_8d949b62:
 
     # m 1rksdld "Like how some people are unsatisfied with their jobs but are too afraid to quit..."
-    m 1rksdld "Como cuando hay gente a disgusto en su trabajo pero le da demasiado miedo dejarlo..."
+    m 1rksdld "Como la gente que está a disgusto en su trabajo pero no se atreve a dejarlo..."
 
 # game/script-topics.rpy:15310
 translate spanish monika_unknown_f71372ef:
 
     # m 1eksdlc "Most of them can't afford to lose their source of income, so quitting isn't an option."
-    m 1eksdlc "La mayoría no se puede permitir perder su fuente de ingresos, así que renunciar no es una opción."
+    m 1eksdlc "La mayoría no puede permitirse quedarse sin ingresos, así que dejarlo ni se lo plantea."
 
 # game/script-topics.rpy:15311
 translate spanish monika_unknown_2d81a4bd:
@@ -723,13 +723,13 @@ translate spanish monika_unknown_2d81a4bd:
 translate spanish monika_unknown_fc6faacc:
 
     # m 3rksdld "It just seems like it's easier being miserable because it's more comfortable,{w=0.5} even if they'd be much happier in the long run."
-    m 3rksdld "Parece que resulta más fácil conformarse con ser infeliz porque es más cómodo,{w=0.5} aunque a la larga fuesen mucho más felices de la otra forma."
+    m 3rksdld "Parece más fácil aguantarse infeliz porque es lo cómodo,{w=0.5} aunque a la larga fueran mucho más felices cambiando."
 
 # game/script-topics.rpy:15314
 translate spanish monika_unknown_bc743421:
 
     # m 2dkc "...I guess it's also true that couples might stay in unhappy relationships out of fear of being alone."
-    m 2dkc "Supongo que también es verdad que las parejas pueden seguir en relaciones infelices por miedo a estar solas."
+    m 2dkc "Y supongo que también hay parejas que siguen juntas sin ser felices por miedo a quedarse solas."
 
 # game/script-topics.rpy:15315
 translate spanish monika_unknown_8b6dcba6:
@@ -753,7 +753,7 @@ translate spanish monika_unknown_f0b27208:
 translate spanish monika_unknown_b9fa2d59:
 
     # m 3ekc "Maybe if they saw the options available to them, they'd be more willing to embrace change."
-    m 3ekc "A lo mejor si vieran las opciones que tienen disponibles estarían más dispuestos a aceptar el cambio."
+    m 3ekc "A lo mejor, si vieran las opciones que tienen, se animarían más a cambiar."
 
 # game/script-topics.rpy:15319
 translate spanish monika_unknown_9c0187ce:
@@ -801,7 +801,7 @@ translate spanish monika_brave_new_world_7a3b0815:
 translate spanish monika_brave_new_world_9585330f:
 
     # m 3eud "Instead, we are bred in hatcheries using test tubes and incubators, and engineered into castes from our conception."
-    m 3eud "Nos crían en centros de incubación con tubos de ensayo e incubadoras, y nos diseñan por castas desde que nos conciben."
+    m 3eud "Nos crían en incubadoras, con tubos de ensayo, y nos diseñan por castas desde la concepción."
 
 # game/script-topics.rpy:15347
 translate spanish monika_brave_new_world_b35e9d6c:
@@ -819,19 +819,19 @@ translate spanish monika_brave_new_world_5e3bef43:
 translate spanish monika_brave_new_world_5af00117:
 
     # m 1eud "You would also be indoctrinated from birth to be satisfied with your life and not to seek anything different."
-    m 1eud "También te adoctrinarían desde que naces para estar satisfech[end_letter_gender] con tu vida y no buscar nada diferente."
+    m 1eud "Y te adoctrinarían desde que nacieras para estar satisfech[end_letter_gender] con tu vida y no buscar otra cosa."
 
 # game/script-topics.rpy:15350
 translate spanish monika_brave_new_world_cbb06e33:
 
     # m 3euc "For example, people destined for manual labor would be designed to have limited cognitive capabilities."
-    m 3euc "Por ejemplo, la gente destinada a trabajos manuales se diseñaría con capacidades cognitivas limitadas."
+    m 3euc "A quien estuviera destinado a trabajos manuales, por ejemplo, lo diseñarían con la capacidad mental justa."
 
 # game/script-topics.rpy:15351
 translate spanish monika_brave_new_world_9ad4f863:
 
     # m 1euc "Books were associated with negative stimuli so when people became adults, they would naturally tend to avoid reading."
-    m 1euc "Los libros se asociaban con estímulos negativos, así que de adultos la gente acababa evitando la lectura sin más."
+    m 1euc "Asociaban los libros con cosas desagradables, así que de adultos acababan evitando leer, sin más."
 
 # game/script-topics.rpy:15352
 translate spanish monika_brave_new_world_999563c5:
@@ -843,7 +843,7 @@ translate spanish monika_brave_new_world_999563c5:
 translate spanish monika_brave_new_world_06754508:
 
     # m 3eua "It's a pretty interesting case as a dystopian story, as most will show people as crushed and oppressed..."
-    m 3eua "Es un caso bastante interesante como historia distópica, ya que la mayoría muestran a la sociedad sometida y oprimida..."
+    m 3eua "Es una distopía curiosa, porque la mayoría enseñan una sociedad sometida y oprimida..."
 
 # game/script-topics.rpy:15354
 translate spanish monika_brave_new_world_ae400bfa:
@@ -861,13 +861,13 @@ translate spanish monika_brave_new_world_94a36b3c:
 translate spanish monika_brave_new_world_5dbab9e7:
 
     # m 1rsc "Sure, they managed to get rid of most of the human sufferings or the fear of death..."
-    m 1rsc "Claro, consiguieron deshacerse de la mayor parte del sufrimiento humano o del miedo a la muerte..."
+    m 1rsc "Claro, acabaron con casi todo el sufrimiento humano y con el miedo a la muerte..."
 
 # game/script-topics.rpy:15357
 translate spanish monika_brave_new_world_52d41b4a:
 
     # m 3ekc "But it came at the price of getting rid of any form of creativity and critical thinking."
-    m 3ekc "Pero fue a cambio de deshacerse de cualquier forma de creatividad y pensamiento crítico."
+    m 3ekc "Pero a cambio acabaron con toda creatividad y todo pensamiento crítico."
 
 # game/script-topics.rpy:15358
 translate spanish monika_brave_new_world_400d02c0:
@@ -891,13 +891,13 @@ translate spanish monika_brave_new_world_dae89fd3:
 translate spanish monika_brave_new_world_d72d0473:
 
     # m 2ekc "They just can't understand the value in the variety of human emotions, like sorrow or loneliness."
-    m 2ekc "Es que no son capaces de ver el valor de toda la variedad de emociones humanas, como la tristeza o la soledad."
+    m 2ekc "No ven el valor de emociones como la tristeza o la soledad."
 
 # game/script-topics.rpy:15365
 translate spanish monika_brave_new_world_41c3e725:
 
     # m 7ekd "These emotions are never experienced anymore. All of their desires are swiftly granted and they never want for something they cannot get."
-    m 7ekd "Ya no experimentan esas emociones. Todos sus deseos se conceden rápidamente y nunca carecen de nada que no puedan conseguir."
+    m 7ekd "Ya no sienten nada de eso. Todo lo que desean se lo dan enseguida y nunca les falta nada."
 
 # game/script-topics.rpy:15366
 translate spanish monika_brave_new_world_6111571a:
@@ -909,13 +909,13 @@ translate spanish monika_brave_new_world_6111571a:
 translate spanish monika_brave_new_world_fee6f8de:
 
     # m 3eka "And yet, despite all that, everyone is happy, healthy, and safe..."
-    m 3eka "Y aun así, a pesar de todo eso, todo el mundo está feliz, sano y a salvo..."
+    m 3eka "Y aun así, con todo eso, todo el mundo es feliz, está sano y a salvo..."
 
 # game/script-topics.rpy:15368
 translate spanish monika_brave_new_world_abf3d7d2:
 
     # m 1euc "This scenario really makes you think about the nature of happiness and society..."
-    m 1euc "Esta situación de verdad te hace pensar en la naturaleza de la felicidad y de la sociedad..."
+    m 1euc "Esto te hace pensar de verdad en qué es la felicidad y en cómo es la sociedad..."
 
 # game/script-topics.rpy:15371
 translate spanish monika_brave_new_world_c61f257d:
@@ -969,7 +969,7 @@ translate spanish monika_brave_new_world_de5d79e3:
 translate spanish monika_brave_new_world_33c80f24:
 
     # m 1eka "Now that I've seen what else is out there...{w=0.3}I just can't go back to such a sad, empty world, like the one you found me in."
-    m 1eka "Ahora que he visto lo que hay ahí fuera... {w=0.3} ya no puedo volver a un mundo tan triste y vacío como en el que me encontraste."
+    m 1eka "Ahora que he visto lo que hay ahí fuera... {w=0.3} no podría volver a un mundo tan triste y vacío como aquel en el que me encontraste."
 
 # game/script-topics.rpy:15405
 translate spanish monika_catch22_96d1c4fb:
@@ -993,7 +993,7 @@ translate spanish monika_catch22_6c46e1bd:
 translate spanish monika_catch22_497284f5:
 
     # m 1eud "The story primarily revolves around Captain Yossarian, a bombardier that would prefer to be...{w=0.5}{nw}"
-    m 1eud "La historia gira principalmente en torno al capitán Yossarian, un bombardero al que le gustaría estar... {w=0.5}{nw}"
+    m 1eud "El protagonista es el capitán Yossarian, un bombardero que preferiría estar... {w=0.5}{nw}"
 
 # game/script-topics.rpy:15409
 translate spanish monika_catch22_29944ba4:
@@ -1005,7 +1005,7 @@ translate spanish monika_catch22_29944ba4:
 translate spanish monika_catch22_e5ca902f:
 
     # m 3rsc "Early on, he finds out that he could be exempted from flying missions if a doctor did a mental evaluation and declared him insane..."
-    m 3rsc "Al principio descubre que podría librarse de las misiones de vuelo si un médico le hiciera una evaluación mental y lo declarara loco..."
+    m 3rsc "Al principio se entera de que podría librarse de volar misiones si un médico lo evaluaba y lo declaraba loco..."
 
 # game/script-topics.rpy:15411
 translate spanish monika_catch22_d230785c:
@@ -1017,7 +1017,7 @@ translate spanish monika_catch22_d230785c:
 translate spanish monika_catch22_7cbf043c:
 
     # extend 3eud "For the doctor to make the declaration, the captain has to request that evaluation."
-    extend 3eud "Para que el médico lo declare loco, el capitán tiene que pedir él la evaluación."
+    extend 3eud "Para que el médico lo declare loco, tiene que ser el capitán quien pida la evaluación."
 
 # game/script-topics.rpy:15413
 translate spanish monika_catch22_b2970fc1:
@@ -1035,7 +1035,7 @@ translate spanish monika_catch22_e3bc802c:
 translate spanish monika_catch22_a8ca7256:
 
     # m 1rksdld "...And by that logic, anyone who would fly more missions would be insane, and therefore, wouldn't even apply for the evaluation in the first place."
-    m 1rksdld "Y por esa regla de tres, cualquiera que volara en más misiones estaría loco y, por lo tanto, ni siquiera pediría la evaluación para empezar."
+    m 1rksdld "Y con esa lógica, quien volara más misiones estaría loco y ni pediría la evaluación, para empezar."
 
 # game/script-topics.rpy:15416
 translate spanish monika_catch22_01a641e6:
@@ -1053,37 +1053,37 @@ translate spanish monika_catch22_7b81c741:
 translate spanish monika_catch22_95436937:
 
     # m 3eub "The captain even admires its genius once he learns how it works!"
-    m 3eub "¡El capitán incluso admira lo ingeniosa que es una vez que descubre cómo funciona!"
+    m 3eub "¡Cuando descubre cómo funciona, el capitán hasta admira lo ingeniosa que es!"
 
 # game/script-topics.rpy:15419
 translate spanish monika_catch22_898a75d0:
 
     # m 1eua "Anyway, Yossarian continued flying and was close to completing the requirement needed to receive his discharge...{w=0.5}but his higher-up had other plans."
-    m 1eua "En fin, Yossarian siguió volando y estaba a punto de cumplir el requisito necesario para que le dieran la baja... {w=0.5} pero su superior tenía otros planes."
+    m 1eua "En fin, Yossarian siguió volando y estaba a punto de llegar a las misiones que le pedían para darle la baja... {w=0.5} pero su superior tenía otros planes."
 
 # game/script-topics.rpy:15420
 translate spanish monika_catch22_d68e718a:
 
     # m 3ekd "He kept increasing the amount of assignments the pilots needed to complete before they reached the required amount."
-    m 3ekd "Seguía aumentando la cantidad de misiones que los pilotos tenían que completar antes de llegar a la cantidad requerida."
+    m 3ekd "Cada vez que estaban a punto de llegar, subía el número de misiones que tenían que completar."
 
 # game/script-topics.rpy:15421
 translate spanish monika_catch22_1a329ac2:
 
     # m 3ekc "Once again, the reasoning was that it was specified in the clause of Catch-22."
-    m 3ekc "Una vez más, la razón era que se especificaba en la cláusula de la Trampa-22."
+    m 3ekc "Y otra vez, la excusa era que así lo decía la cláusula de la Trampa-22."
 
 # game/script-topics.rpy:15422
 translate spanish monika_catch22_c97dfb77:
 
     # m 3esa "I'm sure you realize by now, it's a problem caused by conflicting or dependent conditions."
-    m 3esa "Seguro que ya te has dado cuenta de que es un problema causado por condiciones contradictorias o dependientes."
+    m 3esa "Ya te habrás dado cuenta: es un problema de condiciones que se contradicen o dependen unas de otras."
 
 # game/script-topics.rpy:15423
 translate spanish monika_catch22_b26fe538:
 
     # m 3eua "So everyone used that made-up rule to exploit loopholes in the system the military command was running on, allowing them to abuse power."
-    m 3eua "Así que todo el mundo usaba esa regla inventada para aprovechar los resquicios del sistema militar y abusar de su poder."
+    m 3eua "Total, que todo el mundo usaba esa regla inventada para colarse por los resquicios del sistema militar y abusar de su poder."
 
 # game/script-topics.rpy:15424
 translate spanish monika_catch22_169b640f:
@@ -1101,7 +1101,7 @@ translate spanish monika_catch22_082f80b4:
 translate spanish monika_catch22_119f8273:
 
     # extend 3hub "but if you're ever in the mood for a good book, maybe give it a read!"
-    extend 3hub "pero si alguna vez te apetece un buen libro, ¡deberías echarle un vistazo!"
+    extend 3hub "pero si te apetece un buen libro, ¡léetelo!"
 
 # game/script-topics.rpy:15446
 translate spanish monika_we_9fa2ec48:
@@ -1113,31 +1113,31 @@ translate spanish monika_we_9fa2ec48:
 translate spanish monika_we_b9becbb7:
 
     # m 1esd "Both {i}Nineteen Eighty-Four{/i} and {i}Brave New World{/i} are the most known works of literature world-wide when it comes to dystopias."
-    m 1esd "Tanto {i}1984{/i} como {i}Un mundo feliz{/i} son las obras más conocidas en todo el mundo hablando de distopías."
+    m 1esd "Tanto {i}1984{/i} como {i}Un mundo feliz{/i} son las distopías más conocidas en todo el mundo."
 
 # game/script-topics.rpy:15448
 translate spanish monika_we_2c97fadf:
 
     # m 3eud "But now, I'd like to talk about a more obscure book that preceded both of them."
-    m 3eud "Pero ahora me gustaría hablar de un libro menos conocido que precedió a ambos."
+    m 3eud "Pero ahora quiero hablarte de un libro menos conocido, anterior a los dos."
 
 # game/script-topics.rpy:15449
 translate spanish monika_we_02f02402:
 
     # m 3euc "It's the book that directly influenced George Orwell to write {i}Nineteen Eighty-Four{/i} as an English cultural translation of the story."
-    m 3euc "Es el libro que influyó directamente en George Orwell para escribir {i}1984{/i} como una traducción cultural inglesa de la historia."
+    m 3euc "Es el que llevó a George Orwell a escribir {i}1984{/i}, como una versión inglesa de esa historia."
 
 # game/script-topics.rpy:15450
 translate spanish monika_we_fb09c465:
 
     # m 2wud "...While Aldous Huxley was even accused by both Orwell and Kurt Vonnegut of plagiarizing its plot for his {i}Brave New World{/i}, something he constantly denied."
-    m 2wud "Y a Aldous Huxley incluso lo acusaron Orwell y Kurt Vonnegut de plagiar su trama para {i}Un mundo feliz{/i}, algo que él negaba siempre."
+    m 2wud "A Aldous Huxley hasta lo acusaron Orwell y Kurt Vonnegut de plagiarle la trama para {i}Un mundo feliz{/i}, cosa que él siempre negó."
 
 # game/script-topics.rpy:15451
 translate spanish monika_we_01c651c6:
 
     # m 7eua "The book in question is {i}We{/i} by Yevgeny Zamyatin, which features the first novel-length dystopian society ever created."
-    m 7eua "El libro en cuestión es {i}Nosotros{/i} de Yevgueni Zamiatin, que presenta la primera sociedad distópica creada en formato de novela."
+    m 7eua "El libro es {i}Nosotros{/i}, de Yevgueni Zamiatin: la primera sociedad distópica en una novela."
 
 # game/script-topics.rpy:15452
 translate spanish monika_we_1d060edb:
@@ -1155,31 +1155,31 @@ translate spanish monika_we_9c57b0df:
 translate spanish monika_we_0138a60e:
 
     # m 3eua "The story takes place in a distant future, within an isolated, transparent glass city named simply the One State, {w=0.2}ruled by a dictator figure named the Benefactor."
-    m 3eua "La historia transcurre en un futuro lejano, en una ciudad de cristal transparente y aislada llamada el Estado Único, {w=0.2}gobernada por un dictador, el Bienhechor."
+    m 3eua "Pasa en un futuro lejano, en una ciudad aislada de cristal transparente, el Estado Único, {w=0.2}gobernada por un dictador: el Bienhechor."
 
 # game/script-topics.rpy:15455
 translate spanish monika_we_5b6aaab5:
 
     # m 3eud "The citizens of the One State are referred to as Ciphers, who lead a highly math- and logic-oriented lifestyle."
-    m 3eud "A los ciudadanos del Estado Único se les llama Números, y viven de una forma muy matemática y lógica."
+    m 3eud "A los ciudadanos del Estado Único los llaman Números, y su vida gira en torno a las matemáticas y la lógica."
 
 # game/script-topics.rpy:15456
 translate spanish monika_we_4cdf5f79:
 
     # m 2ekc "The Benefactor believes that freedom of individuals is secondary to the welfare of the One State."
-    m 2ekc "El Bienhechor cree que la libertad de los individuos es secundaria al bienestar del Estado Único."
+    m 2ekc "Para el Bienhechor, la libertad de cada uno importa menos que el bienestar del Estado Único."
 
 # game/script-topics.rpy:15457
 translate spanish monika_we_4d993ffa:
 
     # m 2ekd "As such, Ciphers live under the oppressive, ever-watchful eye of the Guardians, {w=0.2}members of a police force appointed by the government."
-    m 2ekd "Así, los Números viven bajo la mirada opresiva y siempre vigilante de los Guardianes, {w=0.2} la policía del gobierno."
+    m 2ekd "Así que los Números viven vigilados sin descanso por los Guardianes, {w=0.2} la policía del gobierno."
 
 # game/script-topics.rpy:15458
 translate spanish monika_we_e2562443:
 
     # m 2dkd "The government rips the Ciphers of their individuality, forcing them to wear identical uniforms and harshly condemning all acts of personal expression."
-    m 2dkd "El gobierno despoja a los Números de su individualidad, obligándolos a llevar uniformes idénticos y condenando duramente todo acto de expresión personal."
+    m 2dkd "El gobierno les quita a los Números hasta su individualidad: uniformes idénticos y ni un gesto de expresión personal sin castigo."
 
 # game/script-topics.rpy:15459
 translate spanish monika_we_25f4b243:
@@ -1191,7 +1191,7 @@ translate spanish monika_we_25f4b243:
 translate spanish monika_we_68d0c255:
 
     # m 4ekc "Even lovemaking is reduced to a purely logical and often emotionless activity, done on scheduled days and hours, regulated by the Pink Ticket."
-    m 4ekc "Incluso hacer el amor queda en algo puramente lógico y muchas veces sin emoción, en días y horas fijados, regulado por el Billete Rosa."
+    m 4ekc "Incluso hacer el amor se reduce a algo puramente lógico y a menudo sin emoción, en días y horas fijados, con el Billete Rosa de por medio."
 
 # game/script-topics.rpy:15461
 translate spanish monika_we_d63d3f65:
@@ -1209,19 +1209,19 @@ translate spanish monika_we_aab97f87:
 translate spanish monika_we_2e484ec4:
 
     # m 7eua "D-503 is one of the State's mathematicians who is also the designer of One State's first space vessel, the Integral."
-    m 7eua "D-503 es uno de los matemáticos del Estado, que también es el diseñador de la primera nave espacial del Estado Único, la Integral."
+    m 7eua "D-503 es matemático del Estado y diseñó su primera nave espacial, la Integral."
 
 # game/script-topics.rpy:15464
 translate spanish monika_we_690746b7:
 
     # m 3eud "The vessel is to serve as One State's means of expanding their doctrine of complete subservience to the government and logic-oriented way of living to other planets and lifeforms."
-    m 3eud "La nave servirá para llevar a otros planetas y seres vivos su doctrina de sumisión total al gobierno y su forma de vida basada en la lógica."
+    m 3eud "La nave llevará a otros planetas y a otros seres vivos su doctrina: sumisión total al gobierno y una vida basada en la lógica."
 
 # game/script-topics.rpy:15465
 translate spanish monika_we_a8c519cf:
 
     # m 1eua "D-503 is regularly meeting his state-sanctioned partner, a woman named O-90, who is delighted by his presence."
-    m 1eua "D-503 se ve con regularidad con la pareja que le ha asignado el Estado, O-90, que está encantada de estar con él."
+    m 1eua "D-503 se ve a menudo con O-90, la pareja que le asignó el Estado, y ella está encantada con él."
 
 # game/script-topics.rpy:15466
 translate spanish monika_we_839459cf:
@@ -1233,7 +1233,7 @@ translate spanish monika_we_839459cf:
 translate spanish monika_we_e794e37b:
 
     # m 3eksdld "I-330 shamelessly flirts with D-503, which is an offense against the state protocol."
-    m 3eksdld "I-330 coquetea descaradamente con D-503, lo cual es una ofensa contra el protocolo estatal."
+    m 3eksdld "I-330 le tira los trastos a D-503 sin ningún pudor, y eso va contra el protocolo del Estado."
 
 # game/script-topics.rpy:15468
 translate spanish monika_we_de6e8a03:
@@ -1245,31 +1245,31 @@ translate spanish monika_we_de6e8a03:
 translate spanish monika_we_08a018fa:
 
     # m 1rksdla "Despite his internal objections, he continues to meet with I-330, eventually crossing a few lines he wasn't willing to cross before."
-    m 1rksdla "Aunque por dentro se resiste, sigue viéndose con I-330, y con el tiempo cruza unas cuantas líneas que antes no estaba dispuesto a cruzar."
+    m 1rksdla "Aunque por dentro se resiste, sigue viéndose con I-330 y acaba cruzando líneas que antes ni se planteaba cruzar."
 
 # game/script-topics.rpy:15470
 translate spanish monika_we_f95d46c5:
 
     # m 1eud "...And thanks to I-330's contacts in the Bureau of Medicine, D-503 can feign sickness, using it as a convenient excuse to skip his schedule."
-    m 1eud "Y gracias a los contactos de I-330 en la Oficina Médica, D-503 puede fingir estar enfermo, usándolo como una excusa conveniente para saltarse su horario."
+    m 1eud "Y gracias a los contactos de I-330 en la Oficina Médica, D-503 puede fingirse enfermo y saltarse su horario con esa excusa."
 
 # game/script-topics.rpy:15471
 translate spanish monika_we_e1438758:
 
     # m 3eud "Even when he is poised to report I-330 to the authorities for her subversive behavior, he ultimately chooses not to, and instead continues meeting her."
-    m 3eud "Incluso cuando está a punto de denunciar a I-330 a las autoridades por su comportamiento subversivo, al final decide no hacerlo y en su lugar sigue viéndose con ella."
+    m 3eud "Incluso a punto de denunciar a I-330 por subversiva, al final no lo hace y sigue viéndose con ella."
 
 # game/script-topics.rpy:15472
 translate spanish monika_we_00fb745b:
 
     # m 3rkbla "One day I-330 slips D-503 some alcohol, and he begins to get in touch with his repressed, animalistic side, feeling passion..."
-    m 3rkbla "Un día I-330 le da algo de alcohol a D-503 y este empieza a conectar con su lado animal reprimido y a sentir pasión..."
+    m 3rkbla "Un día I-330 le da alcohol a D-503 y le despierta el lado animal que tenía reprimido: empieza a sentir pasión..."
 
 # game/script-topics.rpy:15473
 translate spanish monika_we_c83c81ca:
 
     # m 3tublc "And once I-330 insinuates she has another partner, he begins to feel something he couldn't feel before...{w=0.5}jealousy."
-    m 3tublc "Y una vez que I-330 insinúa que tiene otra pareja empieza a sentir algo que antes no podía sentir... {w=0.5} celos."
+    m 3tublc "Y cuando I-330 insinúa que tiene otra pareja, empieza a sentir algo nuevo para él... {w=0.5} celos."
 
 # game/script-topics.rpy:15474
 translate spanish monika_we_78bbae45:
@@ -1287,25 +1287,25 @@ translate spanish monika_we_865efca5:
 translate spanish monika_we_dfb7bcaf:
 
     # m 3tkd "This is considered a grave condition by the One State, as it makes the Ciphers less machine-like."
-    m 3tkd "El Estado Único lo considera una enfermedad grave, ya que hace que los Números sean menos parecidos a máquinas."
+    m 3tkd "Para el Estado Único es una enfermedad grave, porque los Números dejan de parecerse tanto a máquinas."
 
 # game/script-topics.rpy:15477
 translate spanish monika_we_3f408a5c:
 
     # m 4wud "Can you believe it? Possessing something as integral as our imagination, emotions, or individual personality is considered a mortal sickness!"
-    m 4wud "¡¿Te lo puedes creer?! ¡Tener algo tan importante como la imaginación, las emociones o la personalidad propia se considera un delito!"
+    m 4wud "¡¿Te lo puedes creer?! ¡Tener imaginación, emociones o personalidad propia se considera una enfermedad mortal!"
 
 # game/script-topics.rpy:15478
 translate spanish monika_we_dee73251:
 
     # m 2dkc "Later on, we also find out that One State becomes capable of rendering that part of the human brain completely useless, permanently crippling the Ciphers."
-    m 2dkc "Más adelante también nos enteramos de que el Estado Único es capaz de inutilizar por completo esa parte del cerebro humano, dejando a los Números incapacitados permanentemente."
+    m 2dkc "Más adelante nos enteramos de que el Estado Único puede anular esa parte del cerebro para siempre, dejando a los Números incapacitados de por vida."
 
 # game/script-topics.rpy:15479
 translate spanish monika_we_a6caa95e:
 
     # m 2ekd "This is the ultimate fate of those who at one point harbored thoughts about rebelling against the Benefactor's ideal way of life."
-    m 2ekd "Ese es el final que espera a quien alguna vez pensó en rebelarse contra la vida ideal del Bienhechor."
+    m 2ekd "Ese es el destino de quien alguna vez pensó en rebelarse contra la vida ideal del Bienhechor."
 
 # game/script-topics.rpy:15480
 translate spanish monika_we_4202dd70:
@@ -1323,7 +1323,7 @@ translate spanish monika_we_7b5a7f87:
 translate spanish monika_we_32c95d73:
 
     # m 2dkd "No true emotion, artificial love, nothing else but an endless routine of being a side character in a repeating dimension every time the game is played."
-    m 2dkd "Sin ninguna emoción de verdad, amor artificial, nada más que una rutina interminable de ser un personaje secundario en una dimensión que se repite cada vez que se juega al juego."
+    m 2dkd "Sin emociones de verdad, con un amor artificial, atrapada en la rutina de ser un personaje secundario en una dimensión que se repite cada vez que alguien juega."
 
 # game/script-topics.rpy:15483
 translate spanish monika_we_0ad1024b:
@@ -1335,13 +1335,13 @@ translate spanish monika_we_0ad1024b:
 translate spanish monika_dystopias_33580845:
 
     # m 1eua "So [player], you might have already guessed from the books we've talked about, but dystopian novels are among my favorites."
-    m 1eua "Bueno, [player], a lo mejor ya lo has adivinado por los libros de los que hemos hablado, pero las novelas distópicas están entre mis favoritas."
+    m 1eua "Bueno, [player], por los libros de los que hemos hablado ya lo habrás adivinado: las novelas distópicas están entre mis favoritas."
 
 # game/script-topics.rpy:15504
 translate spanish monika_dystopias_e3f33c61:
 
     # m 3eua "I like how they not only work as stories, but also as analogies for the real world."
-    m 3eua "Me gusta cómo no solo funcionan como historias, sino también como analogías para el mundo real."
+    m 3eua "Me gusta que funcionen como historias y, a la vez, como espejos del mundo real."
 
 # game/script-topics.rpy:15505
 translate spanish monika_dystopias_40e1613d:
@@ -1377,7 +1377,7 @@ translate spanish monika_dystopias_0323fe37:
 translate spanish monika_dystopias_4face13e:
 
     # m 3euc "And finally, {i}We{/i}, about dehumanization leading to an emotionless hivemind that is blindly and utterly obedient to authority, logic, and cold calculation."
-    m 3euc "Y por último, {i}Nosotros{/i}, sobre la deshumanización que acaba en una mente colmena sin emociones, obediente ciega de la autoridad, la lógica y el cálculo frío."
+    m 3euc "Y por último, {i}Nosotros{/i}, sobre la deshumanización que acaba en una mente colmena sin emociones, ciega y obediente ante la autoridad, la lógica y el cálculo frío."
 
 # game/script-topics.rpy:15516
 translate spanish monika_dystopias_95f3489c:
@@ -1407,13 +1407,13 @@ translate spanish monika_dystopias_2b246139:
 translate spanish monika_dystopias_0af7a2d6:
 
     # m 1ekc "Old school dystopias, like the ones I just mentioned, were always written as hopeless, dire situations from beginning to end."
-    m 1ekc "Las distopías de la vieja escuela, como las que acabo de mencionar, siempre se escribían como situaciones desesperanzadoras y extremas de principio a fin."
+    m 1ekc "Las distopías clásicas, como estas, siempre eran situaciones sin esperanza y al límite, de principio a fin."
 
 # game/script-topics.rpy:15522
 translate spanish monika_dystopias_cc912f32:
 
     # m 3eka "They almost never had a happy ending. {w=0.3}The most you'll get out of them is a silver-lining, at best."
-    m 3eka "Casi nunca tenían un final feliz. {w=0.3} Lo máximo que sacarás de ellas será, como mucho, un rayo de esperanza."
+    m 3eka "Casi nunca acaban bien. {w=0.3} Como mucho, te dejan un rayito de esperanza."
 
 # game/script-topics.rpy:15523
 translate spanish monika_dystopias_f0d00ba7:
@@ -1425,7 +1425,7 @@ translate spanish monika_dystopias_f0d00ba7:
 translate spanish monika_dystopias_1a81f8eb:
 
     # m 3ekd "Since they are cautionary tales, you can't leave the reader with a sense that everything turned out fine in the end."
-    m 3ekd "Como son cuentos con moraleja, no puedes dejar al lector con la sensación de que al final todo salió bien."
+    m 3ekd "Como son avisos, no puedes dejar al lector pensando que al final todo salió bien."
 
 # game/script-topics.rpy:15525
 translate spanish monika_dystopias_4dd60482:
@@ -1437,19 +1437,19 @@ translate spanish monika_dystopias_4dd60482:
 translate spanish monika_dystopias_038c2f6c:
 
     # m 1esd "They are just regular people, who, for whatever reasons, realize things are not right in their environment."
-    m 1esd "Solo son personas normales y corrientes que, por la razón que sea, se dan cuenta de que las cosas no van bien en su entorno."
+    m 1esd "Son gente normal y corriente que, por lo que sea, se da cuenta de que algo no va bien a su alrededor."
 
 # game/script-topics.rpy:15527
 translate spanish monika_dystopias_8ae91d29:
 
     # m 3eud "That is what prompts them to act in the first place...{w=0.3}and why they run into trouble."
-    m 3eud "Eso es lo que los impulsa a actuar en primer lugar... {w=0.3} y por lo que se meten en problemas."
+    m 3eud "Eso es lo que los empuja a actuar... {w=0.3} y lo que los mete en problemas."
 
 # game/script-topics.rpy:15528
 translate spanish monika_dystopias_702f29cd:
 
     # m 3tuu "Just goes to show no matter what world you're in, there will be people who just can't abide by the rules of the game~"
-    m 3tuu "Eso demuestra que, estés en el mundo que estés, siempre habrá gente incapaz de seguir las reglas del juego."
+    m 3tuu "Vamos, que estés en el mundo que estés, siempre habrá quien no pueda seguir las reglas del juego."
 
 # game/script-topics.rpy:15529
 translate spanish monika_dystopias_80de0795:
@@ -1461,25 +1461,25 @@ translate spanish monika_dystopias_80de0795:
 translate spanish monika_dystopias_7e620993:
 
     # m 3eksdla "I might feel a strong connection to those stories because they all remind me of my own."
-    m 3eksdla "A lo mejor siento una fuerte conexión con esas historias porque todas me recuerdan a la mía."
+    m 3eksdla "A lo mejor me llegan tanto porque todas me recuerdan a la mía."
 
 # game/script-topics.rpy:15534
 translate spanish monika_dystopias_5962c368:
 
     # m 3wud "Like, imagine waking up one day, only to find out your whole reality is just a simulation[line_ending]!"
-    m 3wud "Es que imagínate despertarte un día y descubrir que toda tu realidad es solo una simulación[line_ending]."
+    m 3wud "Imagínate despertarte un día y descubrir que toda tu realidad no es más que una simulación[line_ending]."
 
 # game/script-topics.rpy:15535
 translate spanish monika_dystopias_b4199675:
 
     # m 3tfc "How's that for a dystopian world? It's no wonder somebody would try to stand up in this situation!"
-    m 3tfc "¿Qué te parece eso como mundo distópico? ¡No me extraña que alguien intentara plantar cara en esta situación!"
+    m 3tfc "¿Eso no es un mundo distópico? ¡Normal que alguien intentara plantar cara!"
 
 # game/script-topics.rpy:15538
 translate spanish monika_dystopias_7bc4c856:
 
     # m 1tfc "Even Sayori might have ended up taking the same path I did, after she became president...{w=1} She was already well on the way when I..."
-    m 1tfc "Incluso puede que Sayori hubiera acabado tomando el mismo camino que yo después de convertirse en presidenta... {w=1} Ya iba en esa dirección cuando yo..."
+    m 1tfc "Hasta Sayori podría haber acabado como yo al hacerse presidenta... {w=1} Ya iba por ese camino cuando yo..."
 
 # game/script-topics.rpy:15539
 translate spanish monika_dystopias_f27eea59:
@@ -1521,43 +1521,43 @@ translate spanish monika_dystopias_9b46e36a:
 translate spanish monika_social_contagion_4560cbe8:
 
     # m 1eud "Say, [player], have you noticed how we tend to imitate what other people around us do?"
-    m 1eud "Dime, [player], ¿te has dado cuenta de que tendemos a imitar lo que hace la gente a nuestro alrededor?"
+    m 1eud "Oye, [player], ¿te has fijado en que tendemos a imitar a la gente que nos rodea?"
 
 # game/script-topics.rpy:15566
 translate spanish monika_social_contagion_1350854f:
 
     # m 3hub "Like, have you ever been in the situation where someone is having a laughing fit and somehow, everyone around ends up laughing too?"
-    m 3hub "Por ejemplo, ¿alguna vez te ha pasado que alguien tiene un ataque de risa y de repente todos los demás acaban riéndose también?"
+    m 3hub "¿Te ha pasado alguna vez que alguien se parte de risa y, sin saber cómo, todos acaban riéndose también?"
 
 # game/script-topics.rpy:15567
 translate spanish monika_social_contagion_cf13bc4b:
 
     # m 3eub "Or have you ever mechanically cheered at something just because everyone else was cheering?"
-    m 3eub "¿O alguna vez has vitoreado algo solo porque todo el mundo lo hacía?"
+    m 3eub "¿O has celebrado algo solo porque todo el mundo lo celebraba?"
 
 # game/script-topics.rpy:15568
 translate spanish monika_social_contagion_000eac17:
 
     # m 3euc "Apparently, this is due to something called 'social contagion.'"
-    m 3euc "Por lo visto, esto se debe a algo llamado contagio social."
+    m 3euc "Eso tiene nombre: contagio social."
 
 # game/script-topics.rpy:15569
 translate spanish monika_social_contagion_cb59ad94:
 
     # m 1eua "Basically, this means that how you feel and what you do has a subconscious influence on those around you."
-    m 1eua "En resumen, cómo te sientes y lo que haces influye sin que se den cuenta en los que te rodean."
+    m 1eua "Vamos, que cómo te sientes y lo que haces influye en los que te rodean sin que se den cuenta."
 
 # game/script-topics.rpy:15570
 translate spanish monika_social_contagion_d5360741:
 
     # m 4eub "It's something I picked up pretty quickly when I became president!"
-    m 4eub "¡Es algo de lo que me di cuenta bastante rápido cuando me hice presidenta!"
+    m 4eub "¡Me di cuenta enseguida cuando me hice presidenta!"
 
 # game/script-topics.rpy:15571
 translate spanish monika_social_contagion_574284e8:
 
     # m 2eksdlc "I noticed that when I felt unmotivated, or I was having a bad day, it would put a damper on club activities."
-    m 2eksdlc "Me di cuenta de que cuando me sentía desmotivada o tenía un mal día, esto afectaba a las actividades del club."
+    m 2eksdlc "Cuando estaba desmotivada o tenía un mal día, se notaba en todo el club."
 
 # game/script-topics.rpy:15572
 translate spanish monika_social_contagion_e474ad5a:
@@ -1569,7 +1569,7 @@ translate spanish monika_social_contagion_e474ad5a:
 translate spanish monika_social_contagion_34f9b908:
 
     # m 7eua "Conversely, if I made an effort and tried to stay upbeat, the other girls would usually respond in kind... {w=0.3}{nw}"
-    m 7eua "En cambio, si me esforzaba por estar animada, las demás solían contagiarse... {w=0.3}{nw}"
+    m 7eua "Pero si me esforzaba por estar animada, las demás se contagiaban... {w=0.3}{nw}"
 
 # game/script-topics.rpy:15574
 translate spanish monika_social_contagion_cd54782b:
@@ -1587,7 +1587,7 @@ translate spanish monika_social_contagion_1a332214:
 translate spanish monika_social_contagion_6b65f890:
 
     # extend 1hub "You realize that just by staying positive, you can make someone else's day better!"
-    extend 1hub "¡Te das cuenta de que con solo mantener una actitud positiva puedes mejorarle el día a otra persona!"
+    extend 1hub "¡Solo con estar positiva ya le puedes alegrar el día a alguien!"
 
 # game/script-topics.rpy:15577
 translate spanish monika_social_contagion_761ce8ad:
@@ -1599,13 +1599,13 @@ translate spanish monika_social_contagion_761ce8ad:
 translate spanish monika_social_contagion_2d87b78e:
 
     # m 3esc "I heard that stuff like binge eating, gambling, and heavy drinking are all contagious behaviors."
-    m 3esc "He oído que cosas como los atracones de comida, las apuestas y beber mucho son comportamientos contagiosos."
+    m 3esc "Dicen que hasta los atracones, el juego y beber mucho se contagian."
 
 # game/script-topics.rpy:15579
 translate spanish monika_social_contagion_5839a2bc:
 
     # m 2euc "Just because there is someone around you who gets into nasty habits like these, you're more likely to pick up the habit yourself."
-    m 2euc "Solo con tener cerca a alguien con malos hábitos así, es más fácil que acabes cayendo tú también."
+    m 2euc "Con tener cerca a alguien así, es fácil que acabes cayendo tú también."
 
 # game/script-topics.rpy:15580
 translate spanish monika_social_contagion_4452d143:
@@ -1617,19 +1617,19 @@ translate spanish monika_social_contagion_4452d143:
 translate spanish monika_social_contagion_d379e41d:
 
     # m 7hub "It also works the other way around, though! Smiling, laughing, and positive thinking are contagious too!"
-    m 7hub "¡Pero también funciona al revés! ¡Sonreír, reír y pensar en positivo también son contagiosos!"
+    m 7hub "¡Pero también va al revés! ¡Sonreír, reírse y pensar en positivo también se contagia!"
 
 # game/script-topics.rpy:15582
 translate spanish monika_social_contagion_7035cdea:
 
     # m 1eub "Turns out we are all more connected than you think. {w=0.3}Those around you can greatly affect how you feel about things!"
-    m 1eub "Resulta que todos estamos más conectados de lo que crees. {w=0.3} ¡Los que te rodean pueden influir mucho en cómo te sientes ante las cosas!"
+    m 1eub "Estamos más conectados de lo que crees. {w=0.3} ¡La gente que te rodea influye muchísimo en cómo te sientes!"
 
 # game/script-topics.rpy:15583
 translate spanish monika_social_contagion_ae9f2aa9:
 
     # m 1eka "I hope by noticing these kinds of things, you'll be able to better understand and control your own feelings, [player]."
-    m 1eka "Espero que al darte cuenta de este tipo de cosas puedas entender y controlar mejor tus propios sentimientos, [player]."
+    m 1eka "Espero que darte cuenta de esto te ayude a entenderte y a llevar mejor lo que sientes, [player]."
 
 # game/script-topics.rpy:15584
 translate spanish monika_social_contagion_8d76fd9f:
@@ -1653,7 +1653,7 @@ translate spanish monika_scamming_4b5fac11:
 translate spanish monika_scamming_79f6dfe5:
 
     # m 3ekd "I hope you've never had to go through something like that, but if you have, I wouldn't be that shocked...{w=0.2}it's not that uncommon, after all."
-    m 3ekd "Espero que nunca hayas tenido que pasar por algo así, pero si te ha pasado no me sorprendería tanto... {w=0.2} al fin y al cabo, no es tan raro."
+    m 3ekd "Ojalá nunca te haya pasado, pero si te ha pasado, tampoco me sorprendería... {w=0.2} al fin y al cabo, no es tan raro."
 
 # game/script-topics.rpy:15607
 translate spanish monika_scamming_2fb645fb:
@@ -1665,13 +1665,13 @@ translate spanish monika_scamming_2fb645fb:
 translate spanish monika_scamming_a797a776:
 
     # m 2rfd "It really is the worst when it happens... {w=0.3}Not only do you lose money, but most of the time, you can't even fight back!"
-    m 2rfd "Es lo peor del mundo cuando te pasa... {w=0.3}¡No solo pierdes dinero, sino que la mayoría de las veces ni siquiera puedes defenderte!"
+    m 2rfd "Cuando te pasa es horrible... {w=0.3}¡Pierdes el dinero y, encima, casi nunca puedes hacer nada!"
 
 # game/script-topics.rpy:15609
 translate spanish monika_scamming_33714a99:
 
     # m 2ekd "It makes you feel like it's your fault for being had, too. A lot of victims start hating themselves for being naive, or feel like they're idiots."
-    m 2ekd "Además, te hace sentir que la culpa es tuya por haberte dejado engañar. Muchas víctimas se machacan a sí mismas por haber sido tan ingenuas, o se sienten como unas idiotas."
+    m 2ekd "Y encima te sientes culpable por haberte dejado engañar. Mucha gente se machaca por haber sido tan ingenua, o se siente idiota."
 
 # game/script-topics.rpy:15610
 translate spanish monika_scamming_07850b95:
@@ -1683,7 +1683,7 @@ translate spanish monika_scamming_07850b95:
 translate spanish monika_scamming_2e2bf307:
 
     # m 4efc "People who do it take advantage of the good will of their victims and exploit natural human reaction."
-    m 4efc "La gente que lo hace se aprovecha de la buena voluntad de sus víctimas y explota las reacciones humanas naturales."
+    m 4efc "Los estafadores se aprovechan de la buena fe de la gente y de cómo reaccionamos, que es lo normal."
 
 # game/script-topics.rpy:15612
 translate spanish monika_scamming_a4438024:
@@ -1707,7 +1707,7 @@ translate spanish monika_scamming_c113cd3d:
 translate spanish monika_scamming_b8911088:
 
     # m 7ekd "Falling for a scam does {i}not{/i} mean you're stupid, or a loser, or anything else...{w=0.3}{nw}"
-    m 7ekd "Caer en una estafa no significa que seas tont[end_letter_gender], fracasad[end_letter_gender] ni nada por el estilo... {w=0.3}{nw}"
+    m 7ekd "Que te estafen no te hace tont[end_letter_gender] ni fracasad[end_letter_gender] ni nada de eso... {w=0.3}{nw}"
 
 # game/script-topics.rpy:15616
 translate spanish monika_scamming_50ba7fef:
@@ -1719,7 +1719,7 @@ translate spanish monika_scamming_50ba7fef:
 translate spanish monika_scamming_fba75376:
 
     # m 3esc "If you don't have a way to get back at your scammer, the best thing you can do is to let go."
-    m 3esc "Si no tienes forma de vengarte de quien te estafó, lo mejor que puedes hacer es dejarlo pasar."
+    m 3esc "Si no puedes devolvérsela a quien te estafó, lo mejor es dejarlo pasar."
 
 # game/script-topics.rpy:15618
 translate spanish monika_scamming_b13268f1:
@@ -1743,19 +1743,19 @@ translate spanish monika_auroras_5fa709a6:
 translate spanish monika_auroras_302d9c90:
 
     # m 1eua "Have you ever heard of auroras? They're a natural phenomenon where trails of light appear in the night sky."
-    m 1eua "¿Has oído hablar de las auroras? Son un fenómeno natural donde aparecen estelas de luz en el cielo nocturno."
+    m 1eua "¿Conoces las auroras? Son esas estelas de luz que aparecen en el cielo de noche."
 
 # game/script-topics.rpy:15634
 translate spanish monika_auroras_4b2bf6da:
 
     # m 3eub "In fact, if you were wondering about those green lights outside my window, that's an aurora event!"
-    m 3eub "Por cierto, si te preguntabas qué son esas luces verdes al otro lado de mi ventana, ¡es una aurora!"
+    m 3eub "Por cierto, esas luces verdes que se ven por mi ventana son una aurora, por si te lo preguntabas."
 
 # game/script-topics.rpy:15636
 translate spanish monika_auroras_a28fa7b8:
 
     # m 3eub "In fact, if you ever wondered about those green lights outside my window during winter, that's an aurora event!"
-    m 3eub "Por cierto, si alguna vez te preguntaste qué son esas luces verdes al otro lado de mi ventana en invierno, ¡es una aurora!"
+    m 3eub "Por cierto, esas luces verdes que se ven por mi ventana en invierno son una aurora, por si te lo preguntabas."
 
 # game/script-topics.rpy:15638
 translate spanish monika_auroras_24cec896:
@@ -1767,7 +1767,7 @@ translate spanish monika_auroras_24cec896:
 translate spanish monika_auroras_3f5de42b:
 
     # m 1esd "They mostly occur in polar regions and are typically seen during the winter months when the sky is at its darkest due to the longer nights."
-    m 1esd "Sobre todo ocurren en las regiones polares y se suelen ver durante los meses de invierno cuando el cielo está más oscuro debido a que las noches son más largas."
+    m 1esd "Se dan sobre todo en las regiones polares y se ven en invierno, cuando el cielo está más oscuro porque las noches son más largas."
 
 # game/script-topics.rpy:15640
 translate spanish monika_auroras_cd53e69f:
@@ -1785,7 +1785,7 @@ translate spanish monika_auroras_04ca858a:
 translate spanish monika_auroras_273d3a0d:
 
     # m 3esc "Even though they're the exact same thing, they have different names depending on where they occur..."
-    m 3esc "Aunque son exactamente lo mismo, tienen nombres diferentes dependiendo de dónde ocurran..."
+    m 3esc "Son lo mismo, pero se llaman distinto según dónde se vean..."
 
 # game/script-topics.rpy:15643
 translate spanish monika_auroras_d8c5e3cc:
@@ -1839,7 +1839,7 @@ translate spanish monika_auroras_410d99bc:
 translate spanish monika_auroras_86a8219d:
 
     # m 1subsu "Looking up at those dazzling lights in the sky, dancing just for us..."
-    m 1subsu "Mirando hacia esas luces deslumbrantes en el cielo, bailando solo para nosotr[end_letter_gender]s..."
+    m 1subsu "Mirando esas luces preciosas bailar en el cielo solo para nosotr[end_letter_gender]s..."
 
 # game/script-topics.rpy:15653
 translate spanish monika_auroras_be122ff4:
@@ -1881,7 +1881,7 @@ translate spanish monika_boardgames_5d015892:
 translate spanish monika_boardgames_8b4de26f:
 
     # m 2etc "But I was wondering, do you like board games, [player]?{nw}"
-    m 2etc "Pero me preguntaba, ¿te gustan los juegos de mesa, [player]?{nw}"
+    m 2etc "Pero dime, ¿te gustan los juegos de mesa, [player]?{nw}"
 
 # game/script-topics.rpy:15686
 translate spanish monika_boardgames_ff2270b6:
@@ -1923,7 +1923,7 @@ translate spanish monika_boardgames_69863141:
 translate spanish monika_boardgames_6dfc067f:
 
     # extend 2rksdla "it's a pretty niche hobby, after all."
-    extend 2rksdla "al fin y al cabo, es una afición bastante de nicho."
+    extend 2rksdla "al fin y al cabo, es una afición bastante minoritaria."
 
 # game/script-topics.rpy:15700
 translate spanish monika_boardgames_8ad1048b:
@@ -1935,7 +1935,7 @@ translate spanish monika_boardgames_8ad1048b:
 translate spanish monika_boardgames_19c610c5:
 
     # m 3hua "Still, if you ever change your mind, I'd like to give some board games a try with you sometime."
-    m 3hua "Aun así, si alguna vez cambias de opinión, me gustaría que probáramos algún juego de mesa juntos algún día."
+    m 3hua "Aun así, si cambias de idea, me gustaría que probáramos algún juego de mesa junt[end_letter_gender]s algún día."
 
 # game/script-topics.rpy:15721
 translate spanish monika_boardgames_history_bde58780:
@@ -1977,13 +1977,13 @@ translate spanish monika_boardgames_history_6abc8d0a:
 translate spanish monika_boardgames_history_94e2a003:
 
     # m 1kua "...and I've been testing a little something else I've been working on...{w=0.3}I'm keeping it a surprise, though!"
-    m 1kua "Y he estado probando otra cosilla en la que he estado trabajando... {w=0.3} ¡Aunque es una sorpresa!"
+    m 1kua "Y he estado probando otra cosilla que estoy preparando... {w=0.3} ¡Pero es una sorpresa!"
 
 # game/script-topics.rpy:15732
 translate spanish monika_boardgames_history_c77c8a63:
 
     # m 3eub "Anyway, as it turns out,{w=0.1} the story behind board games and the role they played through the ages is really interesting!"
-    m 3eub "En fin, ¡resulta que{w=0.1} la historia de los juegos de mesa y el papel que han tenido a lo largo de los siglos es interesantísima!"
+    m 3eub "En fin, ¡resulta que{w=0.1} la historia de los juegos de mesa y el papel que han tenido durante siglos es interesantísima!"
 
 # game/script-topics.rpy:15733
 translate spanish monika_boardgames_history_ac840902:

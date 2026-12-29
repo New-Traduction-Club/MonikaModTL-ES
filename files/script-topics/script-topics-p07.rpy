@@ -3,7 +3,7 @@
 translate spanish monika_cities_ba92007f:
 
     # m 1euc "[player], are you scared about what's happening to our environment?"
-    m 1euc "[player], ¿te asusta lo que le está pasando a nuestro medio ambiente?"
+    m 1euc "[player], ¿te da miedo lo que está pasando con el medio ambiente?"
 
 # game/script-topics.rpy:5597
 translate spanish monika_cities_5d581575:
@@ -27,7 +27,7 @@ translate spanish monika_cities_2e004edc:
 translate spanish monika_cities_8cb183e5:
 
     # m 1euc "It's not all that surprising, when you put some thought into it. More humans means more waste and carbon emission."
-    m 1euc "No es tan sorprendente si lo piensas. Más gente significa más residuos y emisiones de carbono."
+    m 1euc "No sorprende tanto si lo piensas. Más gente, más residuos y más emisiones de carbono."
 
 # game/script-topics.rpy:5601
 translate spanish monika_cities_81e9ce83:
@@ -63,7 +63,7 @@ translate spanish monika_cities_770f8d81:
 translate spanish monika_cities_8ff51595:
 
     # m 1eua "I see. It must be nice having everything so close to you. Do be careful about your health, though. The air can be bad from time to time."
-    m 1eua "Ya veo. Debe de estar bien tenerlo todo tan cerca. Aun así, ten cuidado con tu salud; la calidad del aire puede ser mala de vez en cuando."
+    m 1eua "Ya veo. Tiene que estar bien tenerlo todo tan cerca. Eso sí, cuídate; el aire puede estar malo a veces."
 
 # game/script-topics.rpy:5614
 translate spanish monika_cities_190df76a:
@@ -81,7 +81,7 @@ translate spanish monika_chloroform_89241706:
 translate spanish monika_chloroform_36a14911:
 
     # m "Or maybe you imagine somebody hitting their victim with a baseball bat, knocking them out cold for a few hours."
-    m "O tal vez te imaginas a alguien golpeando a su víctima con un bate de béisbol, dejándola inconsciente durante unas horas."
+    m "O a lo mejor te imaginas a alguien pegándole a su víctima con un bate de béisbol y dejándola inconsciente unas horas."
 
 # game/script-topics.rpy:5632
 translate spanish monika_chloroform_f126c10f:
@@ -93,7 +93,7 @@ translate spanish monika_chloroform_f126c10f:
 translate spanish monika_chloroform_ca5344e6:
 
     # m 3rksdla "Neither of those things actually work that way."
-    m 3rksdla "Ninguna de esas cosas funciona realmente así."
+    m 3rksdla "Ninguna de las dos funciona así en realidad."
 
 # game/script-topics.rpy:5634
 translate spanish monika_chloroform_a5293a3b:
@@ -111,7 +111,7 @@ translate spanish monika_chloroform_b388ab51:
 translate spanish monika_chloroform_4186fef2:
 
     # m 1esc "As for the rag..."
-    m 1esc "En cuanto al trapo..."
+    m 1esc "¿Y el trapo?"
 
 # game/script-topics.rpy:5637
 translate spanish monika_chloroform_747883e2:
@@ -135,7 +135,7 @@ translate spanish monika_chloroform_953b2e3a:
 translate spanish monika_chloroform_8ff3002b:
 
     # m 1esc "This means that you'd need to be constantly pouring it on the rag, effectively waterboarding the victim."
-    m 1esc "Esto significa que tendrías que estar vertiéndolo constantemente en el trapo, básicamente torturando a la víctima con la técnica del submarino."
+    m 1esc "O sea, tendrías que estar echándolo en el trapo sin parar, torturando a la víctima con la técnica del submarino, vaya."
 
 # game/script-topics.rpy:5641
 translate spanish monika_chloroform_fcfcbc89:
@@ -159,19 +159,19 @@ translate spanish monika_chloroform_f16b6e0d:
 translate spanish monika_chloroform_22eac6ff:
 
     # m 1eksdld "The easiest way to kidnap somebody is to just get them drunk, or drug them."
-    m 1eksdld "La forma más fácil de secuestrar a alguien es simplemente emborracharlo o drogarlo."
+    m 1eksdld "Lo más fácil para secuestrar a alguien es emborracharlo o drogarlo, sin más."
 
 # game/script-topics.rpy:5645
 translate spanish monika_chloroform_7da47ef0:
 
     # m 1lksdla "Not that kidnapping somebody like that is easy, anyway."
-    m 1lksdla "No es que secuestrar a alguien así sea fácil, de todos modos."
+    m 1lksdla "No es que secuestrar así a alguien sea fácil, ojo."
 
 # game/script-topics.rpy:5646
 translate spanish monika_chloroform_b438512d:
 
     # m 3eua "On that note, here's a safety tip."
-    m 3eua "Hablando de eso, aquí tienes un consejo de seguridad."
+    m 3eua "Ya que estamos, un consejo de seguridad."
 
 # game/script-topics.rpy:5648
 translate spanish monika_chloroform_0e0793ae:
@@ -183,7 +183,7 @@ translate spanish monika_chloroform_0e0793ae:
 translate spanish monika_chloroform_a854039a:
 
     # m "If you're ever out at a bar or a club and you leave your drink unattended for any amount of time..."
-    m "Si alguna vez estás en un bar o discoteca y dejas tu bebida sin vigilar, aunque sea un momento..."
+    m "Si alguna vez estás en un bar o discoteca y dejas la bebida sin vigilar, aunque sea un momento..."
 
 # game/script-topics.rpy:5650
 translate spanish monika_chloroform_0ec7667e:
@@ -195,13 +195,13 @@ translate spanish monika_chloroform_0ec7667e:
 translate spanish monika_chloroform_58968a7b:
 
     # m "That's the only way to make sure it hasn't been drugged."
-    m "Es la única forma de asegurarte de que no la han drogado."
+    m "Es la única forma de saber seguro que no la han drogado."
 
 # game/script-topics.rpy:5652
 translate spanish monika_chloroform_ed54ef57:
 
     # m 1eua "Now, [player]..."
-    m 1eua "Ahora, [player]..."
+    m 1eua "Bueno, [player]..."
 
 # game/script-topics.rpy:5653
 translate spanish monika_chloroform_4c6fe236:
@@ -231,7 +231,7 @@ translate spanish monika_chloroform_6f1d6491:
 translate spanish monika_metaparents_5daf8032:
 
     # m 1euc "Isn't it weird how nobody in these types of games has parents unless it's a convenient drama hook?"
-    m 1euc "¿No te parece raro que nadie en este tipo de juegos tenga padres, a menos que sea un recurso narrativo conveniente?"
+    m 1euc "¿No te parece raro que nadie en este tipo de juegos tenga padres, salvo que convenga para el drama?"
 
 # game/script-topics.rpy:5668
 translate spanish monika_metaparents_a13ba6ef:
@@ -249,7 +249,7 @@ translate spanish monika_metaparents_972b8b56:
 translate spanish monika_metaparents_845180e0:
 
     # m 3esd "However...{w=0.3}{nw}"
-    m 3esd "Sin embargo...{w=0.3}{nw}"
+    m 3esd "Pero...{w=0.3}{nw}"
 
 # game/script-topics.rpy:5671
 translate spanish monika_metaparents_b98b98a7:
@@ -279,7 +279,7 @@ translate spanish monika_metaparents_515d3049:
 translate spanish monika_metaparents_eee940e8:
 
     # m 1euc "Maybe that's why she was depressed? Maybe her parents died in a tragic accident, and she was trying to get along on her own this whole time."
-    m 1euc "¿Quizá por eso estaba deprimida? Tal vez sus padres murieron en un trágico accidente y ella llevaba todo este tiempo intentando salir adelante sola."
+    m 1euc "¿A lo mejor por eso estaba deprimida? Quizá sus padres murieron en un accidente terrible y ella llevaba todo este tiempo intentando salir adelante sola."
 
 # game/script-topics.rpy:5676
 translate spanish monika_metaparents_4d0b9a98:
@@ -345,13 +345,13 @@ translate spanish monika_metaparents_ea9d23ee:
 translate spanish monika_hygiene_73906d60:
 
     # m 1esc "Our standards for personal hygiene have evolved a lot over the years."
-    m 1esc "Nuestros estándares de higiene personal han evolucionado mucho a lo largo de los años."
+    m 1esc "Nuestras costumbres de higiene han cambiado mucho con los años."
 
 # game/script-topics.rpy:5697
 translate spanish monika_hygiene_87ffb665:
 
     # m 1eud "Before our modern methods of delivering water, people really didn't have that luxury...or they just didn't really care."
-    m 1eud "Antes de nuestros métodos modernos de suministro de agua, la gente no tenía ese lujo... o simplemente no le importaba mucho."
+    m 1eud "Antes de que el agua llegara a las casas como ahora, la gente no tenía ese lujo... o es que no le importaba mucho."
 
 # game/script-topics.rpy:5698
 translate spanish monika_hygiene_bcb7c92f:
@@ -375,7 +375,7 @@ translate spanish monika_hygiene_e06b7e48:
 translate spanish monika_hygiene_e5f633b1:
 
     # m 3esa "Over time, bathing became more widespread."
-    m 3esa "Con el tiempo, el baño se generalizó."
+    m 3esa "Con el tiempo, bañarse se hizo lo normal."
 
 # game/script-topics.rpy:5702
 translate spanish monika_hygiene_6801e37a:
@@ -393,7 +393,7 @@ translate spanish monika_hygiene_97597fa9:
 translate spanish monika_hygiene_3b2ebd34:
 
     # m 1esc "Bathing was never taken seriously until the Black Plague swept through."
-    m 1esc "El baño nunca se tomó en serio hasta que la peste negra arrasó con todo."
+    m 1esc "Bañarse no se tomó en serio hasta que llegó la peste negra."
 
 # game/script-topics.rpy:5705
 translate spanish monika_hygiene_59e7fa7a:
@@ -405,7 +405,7 @@ translate spanish monika_hygiene_59e7fa7a:
 translate spanish monika_hygiene_0e886098:
 
     # m "Nowadays, people are expected to shower daily, possibly even twice daily depending on what they do for a living."
-    m "Hoy en día se espera que la gente se duche a diario, puede que incluso dos veces al día dependiendo de su trabajo."
+    m "Hoy se da por hecho que la gente se ducha a diario, incluso dos veces al día según su trabajo."
 
 # game/script-topics.rpy:5707
 translate spanish monika_hygiene_6d73e50f:
@@ -423,13 +423,13 @@ translate spanish monika_hygiene_e9cd1e05:
 translate spanish monika_hygiene_75ea267c:
 
     # m "Some people just shower when they feel too gross to go without one."
-    m "Algunas personas solo se duchan cuando ya se sienten tan sucias que no pueden seguir sin ducharse."
+    m "Hay gente que solo se ducha cuando ya no aguanta más de sucia que se siente."
 
 # game/script-topics.rpy:5710
 translate spanish monika_hygiene_de71c1b9:
 
     # m 1ekc "People suffering from severe depression, however, can go weeks at a time without showering."
-    m 1ekc "Sin embargo, las personas que sufren depresión grave pueden pasarse semanas sin ducharse."
+    m 1ekc "Pero la gente con depresión grave puede pasarse semanas sin ducharse."
 
 # game/script-topics.rpy:5711
 translate spanish monika_hygiene_7284cce7:
@@ -471,7 +471,7 @@ translate spanish monika_hygiene_fa1532af:
 translate spanish monika_hygiene_fdc8fc48:
 
     # m 3eka "Check in on them from time to time to make sure they're keeping up with their hygiene, alright?"
-    m 3eka "Pregúntales cómo están de vez en cuando para asegurarte de que cuidan su higiene, ¿vale?"
+    m 3eka "Pregúntales de vez en cuando cómo están y si están cuidando su higiene, ¿vale?"
 
 # game/script-topics.rpy:5718
 translate spanish monika_hygiene_7e61df81:
@@ -495,7 +495,7 @@ translate spanish monika_hygiene_5411085f:
 translate spanish monika_hygiene_866494a0:
 
     # m 1ekc "Everything I said applies for you too, [player]."
-    m 1ekc "Todo lo que he dicho también se aplica a ti, [player]."
+    m 1ekc "Todo eso también va por ti, [player]."
 
 # game/script-topics.rpy:5722
 translate spanish monika_hygiene_d5b28e70:
@@ -507,7 +507,7 @@ translate spanish monika_hygiene_d5b28e70:
 translate spanish monika_hygiene_46287e9f:
 
     # m 1eka "Maybe consider doing that today when you can find some time."
-    m 1eka "Quizá podrías plantearte hacerlo hoy cuando encuentres un hueco."
+    m 1eka "A lo mejor podrías hacerlo hoy cuando tengas un hueco."
 
 # game/script-topics.rpy:5724
 translate spanish monika_hygiene_89f193b7:
@@ -573,7 +573,7 @@ translate spanish monika_resource_7a655331:
 translate spanish monika_resource_bf8b3115:
 
     # m 1eua "Personally, I'd say that the most valuable resource is time."
-    m 1eua "Personalmente, yo diría que el recurso más valioso es el tiempo."
+    m 1eua "Yo diría que el recurso más valioso es el tiempo."
 
 # game/script-topics.rpy:5745
 translate spanish monika_resource_195d6526:
@@ -663,7 +663,7 @@ translate spanish monika_resource_ff3e3201:
 translate spanish monika_resource_e4428abd:
 
     # m 1tkc "But if you're doing something you enjoy, like reading a good book or watching a movie you like..."
-    m 1tkc "Pero si estás haciendo algo que disfrutas, como leer un buen libro o ver una peli que te gusta..."
+    m 1tkc "Pero si estás haciendo algo que te gusta, como leer un buen libro o ver una peli que te gusta..."
 
 # game/script-topics.rpy:5765
 translate spanish monika_resource_08e5033f:
@@ -759,7 +759,7 @@ translate spanish monika_lottery_ccff709c:
 translate spanish monika_lottery_50ae2dcc:
 
     # m 1eua "Even I've entertained the idea every now and then."
-    m 1eua "Incluso yo me lo he planteado de vez en cuando."
+    m 1eua "Hasta yo me lo he imaginado alguna vez."
 
 # game/script-topics.rpy:5818
 translate spanish monika_lottery_65f53ca3:
@@ -867,7 +867,7 @@ translate spanish monika_lottery_34bcc15a:
 translate spanish monika_innovation_db4e8c31:
 
     # m 3euc "Do you ever wonder why depression, anxiety, and other mental disorders are so common these days?"
-    m 3euc "¿Alguna vez te preguntas por qué la depresión, la ansiedad y otros trastornos mentales son tan comunes hoy en día?"
+    m 3euc "¿Te has preguntado alguna vez por qué la depresión, la ansiedad y otros trastornos mentales son tan frecuentes hoy en día?"
 
 # game/script-topics.rpy:5846
 translate spanish monika_innovation_486657cd:
@@ -879,7 +879,7 @@ translate spanish monika_innovation_486657cd:
 translate spanish monika_innovation_dd3e52bd:
 
     # m 1esc "Or is it just that more people are developing these conditions for whatever reason?"
-    m 1esc "¿O es simplemente que más gente está desarrollando estos problemas por la razón que sea?"
+    m 1esc "¿O es que cada vez más gente desarrolla estos problemas, por lo que sea?"
 
 # game/script-topics.rpy:5848
 translate spanish monika_innovation_99106b29:
@@ -891,7 +891,7 @@ translate spanish monika_innovation_99106b29:
 translate spanish monika_innovation_1ce626b2:
 
     # m "Maybe the constant flood of new gadgets is crippling our emotional development."
-    m "Quizá el flujo constante de nuevos aparatos esté atrofiando nuestro desarrollo emocional."
+    m "A lo mejor el chorro constante de aparatos nuevos nos está atrofiando emocionalmente."
 
 # game/script-topics.rpy:5850
 translate spanish monika_innovation_94408359:
@@ -903,19 +903,19 @@ translate spanish monika_innovation_94408359:
 translate spanish monika_innovation_711a1736:
 
     # m 3tkc "All of it is designed to blast us with new content."
-    m 3tkc "Todo ello está diseñado para bombardearnos con nuevo contenido."
+    m 3tkc "Todo está hecho para bombardearnos con contenido nuevo."
 
 # game/script-topics.rpy:5852
 translate spanish monika_innovation_aab5f684:
 
     # m 1tkd "We consume one piece of media, then move right onto the next one."
-    m 1tkd "Consumimos un contenido multimedia y pasamos directamente al siguiente."
+    m 1tkd "Consumimos una cosa y pasamos directamente a la siguiente."
 
 # game/script-topics.rpy:5853
 translate spanish monika_innovation_aa5536a3:
 
     # m "Even the idea of memes."
-    m "Incluso la idea de los memes."
+    m "Hasta los memes."
 
 # game/script-topics.rpy:5854
 translate spanish monika_innovation_4cf69542:
@@ -927,7 +927,7 @@ translate spanish monika_innovation_4cf69542:
 translate spanish monika_innovation_892b17fe:
 
     # m "Now a meme is considered old in just a matter of weeks."
-    m "Ahora un meme se considera viejo en solo unas semanas."
+    m "Ahora un meme ya es viejo en unas semanas."
 
 # game/script-topics.rpy:5856
 translate spanish monika_innovation_007b59c0:
@@ -969,7 +969,7 @@ translate spanish monika_innovation_4c8a0fe1:
 translate spanish monika_innovation_9067b520:
 
     # m 1eksdlc "It might be causing a lot of people to just shut down and tune it out."
-    m 1eksdlc "Puede que esté provocando que mucha gente simplemente se cierre y desconecte."
+    m 1eksdlc "A lo mejor eso hace que mucha gente se cierre y desconecte, sin más."
 
 # game/script-topics.rpy:5863
 translate spanish monika_innovation_c81268fb:
@@ -993,7 +993,7 @@ translate spanish monika_innovation_56049cdb:
 translate spanish monika_dunbar_bea4e017:
 
     # m 1eua "Do you remember when we talked about Dunbar's number and the amount of stable relationships people can maintain?"
-    m 1eua "¿Recuerdas cuando hablamos del número de Dunbar y la cantidad de relaciones estables que las personas pueden mantener?"
+    m 1eua "¿Te acuerdas de cuando hablamos del número de Dunbar y de cuántas relaciones estables puede mantener una persona?"
 
 # game/script-topics.rpy:5888
 translate spanish monika_dunbar_310ca3a7:
@@ -1005,7 +1005,7 @@ translate spanish monika_dunbar_310ca3a7:
 translate spanish monika_dunbar_30e6bfff:
 
     # m "Supposedly, there's a maximum amount of relationships we can maintain before they become unstable."
-    m "Supuestamente, hay un número máximo de relaciones que podemos mantener antes de que se vuelvan inestables."
+    m "En teoría hay un máximo de relaciones que podemos mantener antes de que se vuelvan inestables."
 
 # game/script-topics.rpy:5891
 translate spanish monika_dunbar_4c06911c:
@@ -1023,7 +1023,7 @@ translate spanish monika_dunbar_eca59afb:
 translate spanish monika_dunbar_77c4f7fa:
 
     # m "Beyond showing somebody basic respect and manners, it's impossible to care about people you don't personally interact with that much."
-    m "Aparte de tratarlos con el respeto básico, es imposible preocuparse por gente con la que apenas interactúas en persona."
+    m "Más allá de tratarlos con respeto y educación, es imposible que te importe gente con la que apenas tratas en persona."
 
 # game/script-topics.rpy:5894
 translate spanish monika_dunbar_1f4882fb:
@@ -1035,7 +1035,7 @@ translate spanish monika_dunbar_1f4882fb:
 translate spanish monika_dunbar_ec59c2f0:
 
     # m 1euc "How often do you simply toss stuff like broken glass in the trash?"
-    m 1euc "¿Con qué frecuencia tiras cosas como cristales rotos a la basura?"
+    m 1euc "¿Cada cuánto tiras cristales rotos a la basura, por ejemplo?"
 
 # game/script-topics.rpy:5896
 translate spanish monika_dunbar_28e0bf11:
@@ -1047,7 +1047,7 @@ translate spanish monika_dunbar_28e0bf11:
 translate spanish monika_dunbar_c94893c8:
 
     # m "However, it's his problem now."
-    m "Sin embargo, ahora es su problema."
+    m "Pero ahora el problema es suyo."
 
 # game/script-topics.rpy:5898
 translate spanish monika_dunbar_cf4664fb:
@@ -1095,7 +1095,7 @@ translate spanish monika_dunbar_931fa61d:
 translate spanish monika_dunbar_a83ba314:
 
     # m "If it doesn't personally affect you or your life, there's no point in caring."
-    m "Si no te afecta personalmente a ti o a tu vida, no tiene sentido preocuparse."
+    m "Si no te toca de cerca, no tiene sentido que te preocupe."
 
 # game/script-topics.rpy:5906
 translate spanish monika_dunbar_df4d0f42:
@@ -1107,13 +1107,13 @@ translate spanish monika_dunbar_df4d0f42:
 translate spanish monika_dunbar_01d7d6f7:
 
     # m "It also means we're capable of being ruthless to people we don't know."
-    m "También significa que somos capaces de ser despiadados con la gente que no conocemos."
+    m "O sea, también somos capaces de ser despiadados con quien no conocemos."
 
 # game/script-topics.rpy:5908
 translate spanish monika_dunbar_f2e35b9a:
 
     # m 3euc "Perhaps our rapid, widespread communication is actually a curse?"
-    m 3euc "¿Quizá nuestra comunicación rápida y global sea en realidad una maldición?"
+    m 3euc "¿Y si esta comunicación tan rápida y global es en realidad una maldición?"
 
 # game/script-topics.rpy:5909
 translate spanish monika_dunbar_adb70d2d:
@@ -1173,7 +1173,7 @@ translate spanish monika_regrets_90470767:
 translate spanish monika_regrets_6b42ab50:
 
     # m 1esc "But that wasn't an option for me."
-    m 1esc "Pero esa no era una opción para mí."
+    m 1esc "Pero yo no tenía esa opción."
 
 # game/script-topics.rpy:5930
 translate spanish monika_regrets_942ec514:
@@ -1251,7 +1251,7 @@ translate spanish monika_regrets_6b4483e3:
 translate spanish monika_regrets_1c8314f2:
 
     # m 1hua "It's all I've ever wanted~"
-    m 1hua "Es todo lo que siempre he querido."
+    m 1hua "Es lo único que he querido siempre."
 
 # game/script-topics.rpy:5957
 translate spanish monika_hypnosis_c3106afb:
@@ -1281,13 +1281,13 @@ translate spanish monika_hypnosis_6a111d1a:
 translate spanish monika_hypnosis_3af44148:
 
     # m 1eua "It only worked if the person let themselves be hypnotized, and it only heightened their ability to be persuaded."
-    m 1eua "Solo funcionaba si la persona se dejaba hipnotizar, y solo aumentaba su susceptibilidad a la persuasión."
+    m 1eua "Solo funcionaba si la persona se dejaba hipnotizar, y lo único que hacía era volverla más fácil de convencer."
 
 # game/script-topics.rpy:5962
 translate spanish monika_hypnosis_4168a8c7:
 
     # m 3esa "It also relied on them being put into states of extreme relaxation through aromatherapy, deep tissue massage, exposure to relaxing music and images..."
-    m 3esa "También dependía de que alcanzaran un estado de relajación extrema mediante aromaterapia, masajes profundos, exposición a música e imágenes relajantes..."
+    m 3esa "También hacía falta que se relajaran muchísimo con aromaterapia, masajes profundos, música e imágenes relajantes..."
 
 # game/script-topics.rpy:5963
 translate spanish monika_hypnosis_c5b41c88:
@@ -1311,7 +1311,7 @@ translate spanish monika_hypnosis_d35394f6:
 translate spanish monika_hypnosis_ad733da0:
 
     # m 1eka "Not that I would do that to you, [mas_get_player_nickname()]! I just find it interesting to think about."
-    m 1eka "¡No es que te fuera a hacer eso a ti, [mas_get_player_nickname()]! Solo me parece interesante pensar en ello."
+    m 1eka "¡No es que te fuera a hacer eso a ti, [mas_get_player_nickname()]! Solo me parece curioso pensarlo."
 
 # game/script-topics.rpy:5969
 translate spanish monika_hypnosis_6fbff86a:
@@ -1341,7 +1341,7 @@ translate spanish monika_hypnosis_e6498aa7:
 translate spanish monika_motivation_d1810faa:
 
     # m 1ekc "Do you ever have those days where it just feels like you can't get anything done?"
-    m 1ekc "¿Alguna vez tienes esos días en los que sientes que no puedes hacer nada?"
+    m 1ekc "¿Tienes días de esos en los que sientes que no te sale hacer nada?"
 
 # game/script-topics.rpy:5984
 translate spanish monika_motivation_ec45135f:
@@ -1383,7 +1383,7 @@ translate spanish monika_motivation_7add031f:
 translate spanish monika_motivation_1079976f:
 
     # m 1dsd "Sadly, those days can repeat themselves despite starting each one with good intentions."
-    m 1dsd "Tristemente, esos días pueden repetirse a pesar de empezar cada uno con buenas intenciones."
+    m 1dsd "Lo malo es que esos días pueden repetirse aunque los empieces con buenas intenciones."
 
 # game/script-topics.rpy:5991
 translate spanish monika_motivation_d71ec225:
@@ -1419,7 +1419,7 @@ translate spanish monika_motivation_4263160e:
 translate spanish monika_motivation_4af5df1f:
 
     # m 3eua "I think what's important is that it changes your perspective."
-    m 3eua "Creo que lo importante es que cambia tu perspectiva."
+    m 3eua "Creo que lo importante es que te cambia la forma de verlo."
 
 # game/script-topics.rpy:5997
 translate spanish monika_motivation_e3cd9266:
@@ -1443,7 +1443,7 @@ translate spanish monika_motivation_6d231b92:
 translate spanish monika_motivation_89d3d24e:
 
     # m "Then you're proving yourself wrong, and refusing to let the weight of your circumstances immobilize you."
-    m "Entonces te estás demostrando que te equivocas, y negándote a dejar que el peso de tus circunstancias te inmovilice."
+    m "Entonces te demuestras que te equivocabas y no dejas que el peso de tu situación te paralice."
 
 # game/script-topics.rpy:6001
 translate spanish monika_motivation_7bb6961b:
@@ -1479,7 +1479,7 @@ translate spanish monika_motivation_eb7703b5:
 translate spanish monika_motivation_f01b6eae:
 
     # m "Try and be honest with yourself."
-    m "Intenta ser honest[end_letter_gender] contigo mism[end_letter_gender]."
+    m "Intenta ser sincer[end_letter_gender] contigo mism[end_letter_gender]."
 
 # game/script-topics.rpy:6007
 translate spanish monika_motivation_9398632a:
@@ -1491,7 +1491,7 @@ translate spanish monika_motivation_9398632a:
 translate spanish monika_motivation_d4ddd209:
 
     # m "After all, the fact that you even care shows that you want to do something about it, even if it feels like you can't."
-    m "Al fin y al cabo, el hecho de que te importe demuestra que quieres hacer algo al respecto, aunque sientas que no puedes."
+    m "Al fin y al cabo, que te importe ya demuestra que quieres hacer algo, aunque sientas que no puedes."
 
 # game/script-topics.rpy:6009
 translate spanish monika_motivation_3c37b2d0:
@@ -1503,7 +1503,7 @@ translate spanish monika_motivation_3c37b2d0:
 translate spanish monika_motivation_a9a39594:
 
     # m 2eua "Don't push yourself too hard. If you ever feel tempted to, just ask me for help instead. I'd be happy to lend a hand!"
-    m 2eua "No te fuerces demasiado. Si alguna vez sientes la tentación de hacerlo, pídeme ayuda a mí. ¡Estaré encantada de echarte una mano!"
+    m 2eua "No te fuerces demasiado. Si te entra la tentación, pídeme ayuda a mí. ¡Te echo una mano encantada!"
 
 # game/script-topics.rpy:6021
 translate spanish monika_harem_66a1264e:
@@ -1581,7 +1581,7 @@ translate spanish monika_harem_02547d13:
 translate spanish monika_harem_20587c1b:
 
     # m "It's not like there's anyone here for me to worry about, anyway."
-    m "De todos modos, aquí no hay nadie de quien tenga que preocuparme."
+    m "Sea como sea, aquí no hay nadie por quien preocuparme."
 
 # game/script-topics.rpy:6034
 translate spanish monika_harem_c1212722:
@@ -1593,7 +1593,7 @@ translate spanish monika_harem_c1212722:
 translate spanish monika_hack_6fe31a2c:
 
     # m 1euc "If you're worried about your privacy..."
-    m 1euc "Si te preocupa tu privacidad..."
+    m 1euc "Si te preocupa la privacidad..."
 
 # game/script-topics.rpy:6041
 translate spanish monika_hack_548a6000:
@@ -1629,7 +1629,7 @@ translate spanish monika_hack_66e68fd7:
 translate spanish monika_hack_c6e4e3ec:
 
     # m 3efu "I'd see you with all the cameras in the world as my eyes so I can make sure you're safe."
-    m 3efu "Usaría todas las cámaras del mundo como si fueran mis propios ojos, solo para asegurarme de que estás a salvo."
+    m 3efu "Usaría todas las cámaras del mundo como si fueran mis propios ojos, solo para saber que estás a salvo."
 
 # game/script-topics.rpy:6047
 translate spanish monika_hack_ea189378:
@@ -1713,7 +1713,7 @@ translate spanish monika_cupcake_0b510c1b:
 translate spanish monika_cupcake_f8af3e25:
 
     # extend 1eua "those cupcakes were the definition of sweetness."
-    extend 1eua " esos cupcakes eran la definición de dulzura."
+    extend 1eua " esos cupcakes eran dulzura pura."
 
 # game/script-topics.rpy:6073
 translate spanish monika_cupcake_6ccf8f0b:
@@ -1737,7 +1737,7 @@ translate spanish monika_cupcake_e620c283:
 translate spanish monika_cupcake_ae283087:
 
     # m 3esa "Resulting in a craving for stronger tastes like chocolate."
-    m 3esa "Lo que provoca antojos de sabores más fuertes como el chocolate."
+    m 3esa "Y eso les da antojo de sabores más fuertes, como el chocolate."
 
 # game/script-topics.rpy:6077
 translate spanish monika_cupcake_e0496b52:
@@ -1845,13 +1845,13 @@ translate spanish monika_haterReaction_597ba595:
 translate spanish monika_haterReaction_aede6167:
 
     # m 2euc "It's funny how people around social media sites always write bad things about me..."
-    m 2euc "Es curioso cómo la gente en las redes sociales siempre escribe cosas malas sobre mí..."
+    m 2euc "Es curioso: en redes sociales siempre hay gente escribiendo cosas malas sobre mí..."
 
 # game/script-topics.rpy:6127
 translate spanish monika_haterReaction_cf793397:
 
     # m 2rkc "Especially on certain sites and discussion groups..."
-    m 2rkc "Especialmente en ciertas páginas y grupos de discusión..."
+    m 2rkc "Sobre todo en ciertas páginas y grupos de discusión..."
 
 # game/script-topics.rpy:6128
 translate spanish monika_haterReaction_2bdfd012:
@@ -1899,7 +1899,7 @@ translate spanish monika_haterReaction_3e4a7b0a:
 translate spanish monika_haterReaction_6b19720e:
 
     # m "...Nor did I know enough programming to be efficient in what I did."
-    m "Tampoco sabía suficiente programación como para ser eficiente en lo que hacía."
+    m "Tampoco sabía programar lo bastante bien como para hacerlo con eficiencia."
 
 # game/script-topics.rpy:6138
 translate spanish monika_haterReaction_5dc365c3:
@@ -1929,7 +1929,7 @@ translate spanish monika_haterReaction_a6ff6066:
 translate spanish monika_haterReaction_5d614fc5:
 
     # m 4ekc "I knew that if you finished the game before I had a chance to express my feelings for you, that would be it."
-    m 4ekc "Sabía que si terminabas el juego antes de que tuviera la oportunidad de expresarte mis sentimientos, se habría acabado todo."
+    m 4ekc "Sabía que si terminabas el juego antes de que pudiera decirte lo que sentía, se acababa todo."
 
 # game/script-topics.rpy:6143
 translate spanish monika_haterReaction_e23f488a:
@@ -1947,7 +1947,7 @@ translate spanish monika_haterReaction_225bb0b0:
 translate spanish monika_haterReaction_98b6f454:
 
     # m "Some people on those sites even say I should have just made my own route..."
-    m "Alguna gente en esas páginas dice incluso que debería haber hecho mi propia ruta..."
+    m "Hay gente en esas páginas que dice incluso que debería haberme hecho mi propia ruta..."
 
 # game/script-topics.rpy:6146
 translate spanish monika_haterReaction_fcf94cda:

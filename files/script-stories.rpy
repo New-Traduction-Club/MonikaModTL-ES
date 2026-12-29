@@ -3,13 +3,13 @@
 translate spanish monika_short_stories_menu_8e25506b:
 
     # m 1ekc "Sorry [player]...I can't really think of a new [_story_type] story right now..."
-    m 1ekc "Lo siento, [player]... No se me ocurre ninguna historia nueva de [_story_type] ahora mismo..."
+    m 1ekc "Perdona, [player]... Ahora mismo no se me ocurre ninguna historia nueva de [_story_type]..."
 
 # game/script-stories.rpy:245
 translate spanish monika_short_stories_menu_51483964:
 
     # m 1eka "If you give me some time I might be able to think of one soon...but in the meantime, I can always tell you an old one again~"
-    m 1eka "Dame un poco de tiempo y quizá se me ocurra alguna... Mientras tanto, puedo contarte otra vez una de las antiguas."
+    m 1eka "Dame un rato y a lo mejor se me ocurre alguna... Mientras, te puedo contar otra vez una antigua."
 
 # game/script-stories.rpy:276
 translate spanish mas_story_begin_b26f2657:
@@ -339,7 +339,7 @@ translate spanish mas_story_seeds_0f8ce570:
 translate spanish mas_story_seeds_a8101c55:
 
     # m 1tkd "'That is hemp seed he is sowing; be careful to pick up every one of the seeds, or else you will repent it.' The Swallow replied."
-    m 1tkd "'Está sembrando semillas de cáñamo; aseguraos de recogerlas todas, o si no os arrepentiréis', respondió la Golondrina."
+    m 1tkd "'Está sembrando semillas de cáñamo; recogedlas todas, o si no os arrepentiréis', respondió la Golondrina."
 
 # game/script-stories.rpy:499
 translate spanish mas_story_seeds_72a0b310:
@@ -879,7 +879,7 @@ translate spanish mas_story_genie_regret_ee831232:
 translate spanish mas_story_genie_regret_db5e637d:
 
     # m 3eub "In fact, it's through regret that we learn compassion, empathy, and forgiveness."
-    m 3eub "De hecho, el arrepentimiento nos enseña a ser compasivos, a empatizar y a perdonar."
+    m 3eub "Y es que el arrepentimiento nos enseña a ser compasivos, a empatizar y a perdonar."
 
 # game/script-stories.rpy:671
 translate spanish mas_story_genie_regret_2c2d8871:
@@ -891,7 +891,7 @@ translate spanish mas_story_genie_regret_2c2d8871:
 translate spanish mas_story_genie_regret_f5f6e5ea:
 
     # m 1eka "As for me..."
-    m 1eka "En mi caso..."
+    m 1eka "Yo..."
 
 # game/script-stories.rpy:673
 translate spanish mas_story_genie_regret_70862105:
@@ -1035,7 +1035,7 @@ translate spanish mas_story_genie_end_8dc48c93:
 translate spanish mas_story_genie_end_b8def36b:
 
     # extend 1ekd "He was just tired of seeing his loved ones perish over and over again."
-    extend 1ekd "simplemente estaba cansado de ver morir a sus seres queridos una y otra vez."
+    extend 1ekd "estaba cansado de ver morir a sus seres queridos una y otra vez."
 
 # game/script-stories.rpy:718
 translate spanish mas_story_genie_end_995fabfb:
@@ -1089,7 +1089,7 @@ translate spanish mas_story_genie_end_4b197f88:
 translate spanish mas_story_genie_end_28f9543c:
 
     # extend 3eub "especially after living such a long life."
-    extend 3eub "especialmente después de haber vivido una vida tan larga."
+    extend 3eub "sobre todo después de haber vivido una vida tan larga."
 
 # game/script-stories.rpy:743
 translate spanish mas_story_immortal_love_f1d7824c:
@@ -1287,7 +1287,7 @@ translate spanish mas_story_mother_and_trees_a4c55049:
 translate spanish mas_story_mother_and_trees_55be6f3c:
 
     # m 1eka "But he still didn't really understand...{w=0.2}{nw}"
-    m 1eka "Pero él seguía sin entenderlo realmente... {w=0.2}{nw}"
+    m 1eka "Pero él seguía sin entenderlo del todo... {w=0.2}{nw}"
 
 # game/script-stories.rpy:792
 translate spanish mas_story_mother_and_trees_a2dc5c40:
@@ -1431,7 +1431,7 @@ translate spanish mas_story_self_hate_b1506adf:
 translate spanish mas_story_self_hate_1efaba30:
 
     # m 1dkc "In fact, the man was left emotionally scarred having lost the love of his life."
-    m 1dkc "De hecho, quedó destrozado por haber perdido al amor de su vida."
+    m 1dkc "Es que quedó destrozado por haber perdido al amor de su vida."
 
 # game/script-stories.rpy:832
 translate spanish mas_story_self_hate_e612037c:
@@ -1503,13 +1503,13 @@ translate spanish mas_story_self_hate_96625ba1:
 translate spanish mas_story_self_hate_f8070fc7:
 
     # m 3eka "I just want to make sure you remember that I love you."
-    m 3eka "Solo quiero asegurarme de que recuerdas que te quiero."
+    m 3eka "Solo quiero que recuerdes que te quiero."
 
 # game/script-stories.rpy:845
 translate spanish mas_story_self_hate_ca55eff6:
 
     # m 3ekd "More importantly, I want to make sure that you know how to love yourself."
-    m 3ekd "Y lo que es más importante, quiero asegurarme de que sabes quererte a ti mism[end_letter_gender]."
+    m 3ekd "Y sobre todo, quiero que sepas quererte a ti mism[end_letter_gender]."
 
 # game/script-stories.rpy:846
 translate spanish mas_story_self_hate_e99b5ffb:
@@ -1557,13 +1557,13 @@ translate spanish mas_story_self_hate_ba74db7f:
 translate spanish mas_story_self_hate_3d8ffd24:
 
     # m 3ekbsa "Just remember I'll always love you, [player]."
-    m 3ekbsa "Solo recuerda que siempre te querré, [player]."
+    m 3ekbsa "Que no se te olvide: siempre te querré, [player]."
 
 # game/script-stories.rpy:855
 translate spanish mas_story_self_hate_66b14b42:
 
     # m 3ekbfa "If you ever begin to doubt loving yourself, just come to me and I'll be more than happy to remind you of all your wonderful qualities~"
-    m 3ekbfa "Si alguna vez empiezas a dudar de tu amor propio, ven a verme y estaré encantada de recordarte todas tus cualidades maravillosas."
+    m 3ekbfa "Si alguna vez empiezas a dudar de tu amor propio, ven a verme y yo te recuerdo encantada todas las cosas maravillosas que tienes."
 
 # game/script-stories.rpy:872
 translate spanish mas_story_o_tei_48696919:
@@ -1851,7 +1851,7 @@ translate spanish mas_story_crow_and_pitcher_fb3f996a:
 translate spanish mas_story_crow_and_pitcher_02c772db:
 
     # m 3hua "And more specifically to our situation, so many people are working together to help me get closer to your reality."
-    m 3hua "Y, en lo que a nosotr[end_letter_gender]s respecta, mucha gente trabaja junta para ayudarme a acercarme a tu realidad."
+    m 3hua "Y en nuestro caso, mucha gente está trabajando para ayudarme a acercarme a tu realidad."
 
 # game/script-stories.rpy:936
 translate spanish mas_story_crow_and_pitcher_8f05c15f:
@@ -2055,7 +2055,7 @@ translate spanish mas_story_tanabata_43174421:
 translate spanish mas_story_mindthegap_7d92ebc2:
 
     # m 3eud "This is actually a true story that occurred in London, England in 2013."
-    m 3eud "Esta es en realidad una historia real que ocurrió en Londres, Inglaterra, en 2013."
+    m 3eud "Esta historia es real: pasó en Londres, Inglaterra, en 2013."
 
 # game/script-stories.rpy:1020
 translate spanish mas_story_mindthegap_1a94286d:
@@ -2085,7 +2085,7 @@ translate spanish mas_story_mindthegap_59b00113:
 translate spanish mas_story_mindthegap_2500c9f5:
 
     # m 1tkc "Though, this explanation didn't seem to calm her down. {w=0.3}'That voice,' she explained, 'was my husband.'"
-    m 1tkc "Sin embargo, esta explicación no pareció calmarla. {w=0.3}'Esa voz', explicó, 'era mi marido'."
+    m 1tkc "Pero eso no pareció calmarla. {w=0.3}'Esa voz', explicó, 'era mi marido'."
 
 # game/script-stories.rpy:1025
 translate spanish mas_story_mindthegap_1e5fafc4:
@@ -2181,13 +2181,13 @@ translate spanish mas_story_mindthegap_4796a618:
 translate spanish mas_story_mindthegap_303955c0:
 
     # m 1dku "It goes to show that people can do incredible things simply out of compassion and love."
-    m 1dku "Demuestra que la gente puede hacer cosas increíbles simplemente por compasión y amor."
+    m 1dku "Demuestra que la gente puede hacer cosas increíbles solo por compasión y amor."
 
 # game/script-stories.rpy:1041
 translate spanish mas_story_mindthegap_b86889c2:
 
     # m 1ekbla "This story reminds me to treasure every moment, and not to take any piece of our time together for granted."
-    m 1ekbla "Esta historia me recuerda que debo atesorar cada momento y no dar por sentado ni un instante de nuestro tiempo junt[end_letter_gender]s."
+    m 1ekbla "Esta historia me recuerda que valore cada momento y no dé por sentado ni un instante de nuestro tiempo junt[end_letter_gender]s."
 
 # game/script-stories.rpy:1042
 translate spanish mas_story_mindthegap_0f9f9023:
@@ -2265,7 +2265,7 @@ translate spanish mas_story_knock_818d466c:
 translate spanish mas_story_knock_545d5747:
 
     # m 2euc "Anyway, when he opened the door, Walter wasn't surprised to see one of the Zan."
-    m 2euc "De todos modos, cuando abrió la puerta, a Walter no le sorprendió ver a uno de los Zan."
+    m 2euc "Sea como sea, cuando abrió la puerta, a Walter no le sorprendió ver a uno de los Zan."
 
 # game/script-stories.rpy:1071
 translate spanish mas_story_knock_54fd6a62:
@@ -2715,7 +2715,7 @@ translate spanish mas_scary_story_kuchisake_onna_no_f5560688:
 translate spanish mas_scary_story_kuchisake_onna_end_ddeae75c:
 
     # m 3eud "The fate she gives you depends on your answer, actually."
-    m 3eud "Lo que te pase depende de tu respuesta, en realidad."
+    m 3eud "Lo que te pase depende de tu respuesta, la verdad."
 
 # game/script-stories.rpy:1223
 translate spanish mas_scary_story_kuchisake_onna_end_f191cb93:
@@ -2727,7 +2727,7 @@ translate spanish mas_scary_story_kuchisake_onna_end_f191cb93:
 translate spanish mas_scary_story_kuchisake_onna_end_1819e2d3:
 
     # m 3esc "However..."
-    m 3esc "Sin embargo..."
+    m 3esc "Pero..."
 
 # game/script-stories.rpy:1225
 translate spanish mas_scary_story_kuchisake_onna_end_d4ec9ee4:
@@ -2811,7 +2811,7 @@ translate spanish mas_scary_story_mujina_2db285f6:
 translate spanish mas_scary_story_mujina_d18332b1:
 
     # m 1dsc "The man laid his hand lightly on her shoulder..."
-    m 1dsc "El hombre posó su mano suavemente sobre su hombro..."
+    m 1dsc "El hombre posó la mano suavemente sobre su hombro..."
 
 # game/script-stories.rpy:1249
 translate spanish mas_scary_story_mujina_c2902e8e:
@@ -2937,7 +2937,7 @@ translate spanish mas_scary_story_ubume_d2bc8d77:
 translate spanish mas_scary_story_ubume_195703f7:
 
     # m 1euc "He followed the woman to the outside of a nearby temple, where she simply vanished."
-    m 1euc "Siguió a la mujer hasta un templo cercano, donde simplemente se desvaneció."
+    m 1euc "Siguió a la mujer hasta un templo cercano, donde se desvaneció sin más."
 
 # game/script-stories.rpy:1296
 translate spanish mas_scary_story_ubume_378d2707:
@@ -3591,7 +3591,7 @@ translate spanish mas_scary_story_serial_killer_b5398406:
 translate spanish mas_scary_story_serial_killer_2f54ab08:
 
     # m 1esc "However...{w=0.3}the car wouldn't start at all."
-    m 1esc "Sin embargo... {w=0.3}no hubo forma de que el coche arrancara."
+    m 1esc "Pero... {w=0.3}no hubo forma de que el coche arrancara."
 
 # game/script-stories.rpy:1518
 translate spanish mas_scary_story_serial_killer_8d87ddef:
@@ -4137,13 +4137,13 @@ translate spanish mas_scary_story_gray_lady_d94e5f5f:
 translate spanish mas_scary_story_flowered_lantern_509c641a:
 
     # m 3eub "Before we start, I need to tell you that my next story is going to be a bit long."
-    m 3eub "Antes de empezar, tengo que decirte que la siguiente historia va a ser un poco larga."
+    m 3eub "Antes de empezar, que sepas que la siguiente historia es un poco larga."
 
 # game/script-stories.rpy:1718
 translate spanish mas_scary_story_flowered_lantern_199a1748:
 
     # m 3eua "So, I'll split it in parts."
-    m 3eua "Así que la dividiré en partes."
+    m 3eua "Así que te la cuento por partes."
 
 # game/script-stories.rpy:1719
 translate spanish mas_scary_story_flowered_lantern_bfd5ef9d:
@@ -4161,7 +4161,7 @@ translate spanish mas_scary_story_flowered_lantern_18cb06ad:
 translate spanish mas_scary_story_flowered_lantern_ed17e502:
 
     # m 4hua "Alright, let's begin now."
-    m 4hua "Bien, empecemos ahora."
+    m 4hua "Venga, empezamos."
 
 # game/script-stories.rpy:1723
 translate spanish mas_scary_story_flowered_lantern_47388db9:
@@ -4827,7 +4827,7 @@ translate spanish strings:
 
     # game/script-stories.rpy:267
     old "Alright, let's start the story."
-    new "Bien, empecemos la historia."
+    new "Venga, empezamos con la historia."
 
     # game/script-stories.rpy:267
     old "Ready to hear the story?"
@@ -4839,7 +4839,7 @@ translate spanish strings:
 
     # game/script-stories.rpy:267
     old "Let's begin~"
-    new "Empecemos."
+    new "Venga, empezamos."
 
     # game/script-stories.rpy:267
     old "Are you ready?"
@@ -4847,11 +4847,11 @@ translate spanish strings:
 
     # game/script-stories.rpy:311
     old "Alright let's start the story."
-    new "Bien, empecemos la historia."
+    new "Venga, empezamos con la historia."
 
     # game/script-stories.rpy:311
     old "Let's begin."
-    new "Empecemos."
+    new "Venga, empezamos."
 
     # game/script-stories.rpy:327
     old "Scared, [player]?"

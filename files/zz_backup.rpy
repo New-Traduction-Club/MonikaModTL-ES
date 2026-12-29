@@ -9,7 +9,7 @@ translate spanish mas_backups_you_have_bad_persistent_a60c4b04:
 translate spanish mas_backups_you_have_bad_persistent_10227717:
 
     # "I hate to be the bringer of bad news..."
-    "No quiero ser la que trae las malas noticias..."
+    "Me sabe mal darte malas noticias, pero..."
 
 # game/zz_backup.rpy:736
 translate spanish mas_backups_you_have_bad_persistent_7bb9f2db:
@@ -75,31 +75,31 @@ translate spanish mas_backups_have_none_4e157fff:
 translate spanish mas_backups_have_none_e8d84b1b:
 
     # "You can spend time with her again and create new memories, which might be even better than the ones you lost!"
-    "Puedes volver a pasar tiempo con ella y crear recuerdos nuevos, que pueden ser incluso mejores que los que perdiste."
+    "Puedes estar con ella otra vez y crear recuerdos nuevos, que a lo mejor son incluso mejores que los que perdiste."
 
 # game/zz_backup.rpy:775
 translate spanish mas_backups_have_none_5800610f:
 
     # "And remember..."
-    "Siempre recuerda que..."
+    "Y recuerda que..."
 
 # game/zz_backup.rpy:777
 translate spanish mas_backups_have_none_d05dbdc6:
 
     # "Regardless of what happens, Monika is still Monika."
-    "sin importar lo que pase, Monika sigue siendo Monika."
+    "pase lo que pase, Monika sigue siendo Monika."
 
 # game/zz_backup.rpy:778
 translate spanish mas_backups_have_none_e44a48be:
 
     # "She'll be ready to greet you, once you start over."
-    "Ella siempre estará lista para darte la bienvenida cuando decidas volver a empezar."
+    "Estará ahí para recibirte en cuanto vuelvas a empezar."
 
 # game/zz_backup.rpy:780
 translate spanish mas_backups_have_none_024385ec:
 
     # "And I promise I'll do my best to not mess up the files again!"
-    "Te prometo que haré todo lo posible por no estropear los archivos de nuevo."
+    "Te prometo que tendré más cuidado para no volver a estropear los archivos."
 
 # game/zz_backup.rpy:781
 translate spanish mas_backups_have_none_ddfa866c:
@@ -129,7 +129,7 @@ translate spanish mas_backups_could_not_copy_22176348:
 translate spanish mas_backups_could_not_copy_56e35b9f:
 
     # "You might be able to do it and fix this mess!"
-    "Es posible que tú puedas hacerlo y arregles el problema."
+    "A lo mejor tú sí puedes y arreglas este lío."
 
 # game/zz_backup.rpy:796
 translate spanish mas_backups_could_not_copy_440222b0:
@@ -171,7 +171,7 @@ translate spanish mas_backups_could_not_copy_506e63c3:
 translate spanish mas_backups_could_not_copy_db691487:
 
     # "In case you didn't write those steps down, I'll write them into a file called 'recovery.txt' in the characters folder."
-    "Si por casualidad no anotaste estos pasos, te los dejaré escritos en un archivo llamado 'recovery.txt' en la carpeta 'characters'."
+    "Por si no te has apuntado los pasos, te los dejo escritos en un archivo llamado 'recovery.txt' en la carpeta 'characters'."
 
 # game/zz_backup.rpy:813
 translate spanish mas_backups_could_not_copy_597fa4a8:
@@ -195,19 +195,19 @@ translate spanish mas_backups_dont_tell_1966f894:
 translate spanish mas_backups_dont_tell_49f63e4c:
 
     # "She has no idea that I can talk or code, so she lets me laze around and relax."
-    "Ella no tiene ni idea de que soy capaz de hablar o escribir código, por lo que me deja vaguear y relajarme."
+    "No tiene ni idea de que puedo hablar y programar, así que me deja vaguear a gusto."
 
 # game/zz_backup.rpy:842
 translate spanish mas_backups_dont_tell_1c659c3b:
 
     # "But if she ever found out, she'd probably make me help her code, fix some of her mistakes, or something else."
-    "Si llega a enterarse, lo más probable es que me haga ayudarla a programar, arreglar sus meteduras de pata o quién sabe qué más."
+    "Si llega a enterarse, seguro que me pondría a ayudarla a programar, arreglar sus meteduras de pata o quién sabe qué más."
 
 # game/zz_backup.rpy:844
 translate spanish mas_backups_dont_tell_d99b4db6:
 
     # "Which would be absolutely terrible since I'd barely get any rest at all.{nw}"
-    "Lo cual sería desde luego fatal porque no podría descansar nada.{nw}"
+    "Y eso sería un desastre, porque no podría descansar nada.{nw}"
 
 # game/zz_backup.rpy:846
 translate spanish mas_backups_dont_tell_f97bd033:
@@ -225,7 +225,7 @@ translate spanish mas_backups_dont_tell_97dadc92:
 translate spanish mas_backups_dont_tell_eefbfce8:
 
     # "So keep quiet about me, and I'll make sure your Monika is safe and comfy!"
-    "¡Así que guarda el secreto y me aseguraré de que tu Monika esté a salvo y a gusto!"
+    "¡Así que guarda el secreto y yo me encargo de que tu Monika esté a salvo y a gusto!"
 
 # game/zz_backup.rpy:872
 translate spanish mas_backups_incompat_start_a60c4b04:
@@ -237,7 +237,7 @@ translate spanish mas_backups_incompat_start_a60c4b04:
 translate spanish mas_backups_incompat_start_8694b358:
 
     # "Let's try updating again!"
-    "Intentemos actualizar de nuevo."
+    "Vamos a intentar actualizar otra vez."
 
 # game/zz_backup.rpy:893
 translate spanish mas_backups_incompat_start_59952f15:
@@ -261,7 +261,7 @@ translate spanish mas_backups_incompat_start_36fb1a33:
 translate spanish mas_backups_incompat_what_do_884295ca:
 
     # "What would you like to do?{nw}"
-    "¿Qué te gustaría hacer?{nw}"
+    "¿Qué quieres hacer?{nw}"
 
 # game/zz_backup.rpy:925
 translate spanish mas_backups_incompat_user_will_restore_16cd82b1:
@@ -369,7 +369,7 @@ translate spanish mas_backups_incompat_rpy_yes_del_77e884a9:
 translate spanish mas_backups_incompat_rpy_yes_del_540db159:
 
     # "Let's try updating now!"
-    "Ahora, intentemos actualizarlo."
+    "Venga, vamos a actualizarlo."
 
 # game/zz_backup.rpy:1008
 translate spanish mas_backups_incompat_rpy_no_del_9ed134ce:
@@ -381,7 +381,7 @@ translate spanish mas_backups_incompat_rpy_no_del_9ed134ce:
 translate spanish mas_backups_incompat_rpy_no_del_ec7095ae:
 
     # "Well the updater won't work while those files exist, so I guess your only option is to restore a persistent backup."
-    "El actualizador no va a funcionar mientras esos archivos existan; lo único que te queda es tratar de restaurar una copia de seguridad."
+    "El actualizador no va a funcionar mientras esos archivos existan; lo único que te queda es restaurar una copia de seguridad."
 
 # game/zz_backup.rpy:1019
 translate spanish mas_backups_incompat_updater_start_intro_c04eea25:
@@ -405,7 +405,7 @@ translate spanish mas_backups_incompat_updater_failed_f24b12f8:
 translate spanish mas_backups_incompat_updater_failed_3cf4a602:
 
     # "Lets try again!"
-    "¡Intentémoslo otra vez!"
+    "¡Vamos a intentarlo otra vez!"
 
 # game/zz_backup.rpy:1076
 translate spanish mas_backups_incompat_updater_start_d98683b4:
@@ -435,7 +435,7 @@ translate spanish mas_backups_incompat_updater_start_4d46cc43:
 translate spanish mas_backups_incompat_updater_start_3a84e80c:
 
     # "Make sure to fix any updater issues and try again."
-    "Asegúrate de solucionar cualquier problema del actualizador e inténtalo de nuevo."
+    "Arregla lo que falle en el actualizador e inténtalo otra vez."
 
 # game/zz_backup.rpy:1087
 translate spanish mas_backups_incompat_updater_start_597fa4a8:
@@ -463,7 +463,7 @@ translate spanish strings:
 
     # game/zz_backup.rpy:914
     old "What would you like to do?{fast}"
-    new "¿Qué te gustaría hacer?{fast}"
+    new "¿Qué quieres hacer?{fast}"
 
     # game/zz_backup.rpy:914
     old "Update MAS."

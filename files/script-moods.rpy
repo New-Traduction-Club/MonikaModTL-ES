@@ -69,7 +69,7 @@ translate spanish mas_mood_hungry_cdf916ea:
 translate spanish mas_mood_hungry_ed20dbad:
 
     # m 2eka "I just want to make sure you're taking good care of yourself until I cross over."
-    m 2eka "Solo quiero asegurarme de que te cuidas bien hasta que pueda cruzar a tu realidad."
+    m 2eka "Solo quiero que te cuides bien hasta que pueda cruzar a tu realidad."
 
 # game/script-moods.rpy:139
 translate spanish mas_mood_hungry_5d4a6e01:
@@ -147,7 +147,7 @@ translate spanish mas_mood_sad_f5242dce:
 translate spanish mas_mood_sad_5d57b07e:
 
     # m 3eka "I have an idea, why don't you tell me what's bothering you? Maybe it'll make you feel better."
-    m 3eka "Se me ocurre una cosa, ¿por qué no me cuentas qué es lo que te preocupa? Quizá te haga sentir mejor."
+    m 3eka "Se me ocurre una cosa: ¿por qué no me cuentas qué te preocupa? A lo mejor te sientes mejor."
 
 # game/script-moods.rpy:163
 translate spanish mas_mood_sad_74bd46d0:
@@ -213,7 +213,7 @@ translate spanish mas_mood_sad_9f4e2dd4:
 translate spanish mas_mood_sad_2188bc88:
 
     # m 1eua "Maybe you'll feel better after we spend some more time together."
-    m 1eua "Quizá te sientas mejor después de que pasemos un rato más junt[end_letter_gender]s."
+    m 1eua "A lo mejor te sientes mejor tras pasar un rato más junt[end_letter_gender]s."
 
 # game/script-moods.rpy:181
 translate spanish mas_mood_sad_3de83415:
@@ -225,7 +225,7 @@ translate spanish mas_mood_sad_3de83415:
 translate spanish mas_mood_proud_08b94e45:
 
     # m 2sub "Really? That's exciting!"
-    m 2sub "¿En serio? ¡Qué emoción!"
+    m 2sub "¿En serio? ¡Qué ilusión!"
 
 # game/script-moods.rpy:198
 translate spanish mas_mood_proud_93104c48:
@@ -285,7 +285,7 @@ translate spanish mas_mood_proud_07089fde:
 translate spanish mas_mood_proud_355d5adc:
 
     # m 1lksdla "Gosh, I'm getting awfully excited about this..."
-    m 1lksdla "Madre mía, me estoy emocionando un montón con esto..."
+    m 1lksdla "Madre mía, qué ilusión me hace esto..."
 
 # game/script-moods.rpy:211
 translate spanish mas_mood_proud_9ad485b0:
@@ -297,7 +297,7 @@ translate spanish mas_mood_proud_9ad485b0:
 translate spanish mas_mood_proud_364a1ebb:
 
     # m 5hubfb "But until then, just know that I'm very proud of you, [mas_get_player_nickname()]!"
-    m 5hubfb "Pero hasta entonces, ¡quiero que sepas que estoy muy orgullosa de ti, [mas_get_player_nickname()]!"
+    m 5hubfb "Pero hasta entonces, que sepas que estoy muy orgullosa de ti, [mas_get_player_nickname()]!"
 
 # game/script-moods.rpy:216
 translate spanish mas_mood_proud_7ae4b43c:
@@ -435,7 +435,7 @@ translate spanish mas_mood_sick_da8b0bb3:
 translate spanish mas_mood_sick_87dcd1f9:
 
     # m 1eka "I know you love spending time with me, but maybe you should go get some rest."
-    m 1eka "Sé que te encanta pasar tiempo conmigo, pero quizá deberías ir a descansar un poco."
+    m 1eka "Sé que te encanta estar conmigo, pero a lo mejor deberías ir a descansar un poco."
 
 # game/script-moods.rpy:271
 translate spanish mas_mood_sick_88466336:
@@ -483,7 +483,7 @@ translate spanish mas_mood_tired_333e99c1:
 translate spanish mas_mood_tired_85832e6e:
 
     # m 1eua "But maybe you have some things to do first, like getting a bit of a snack or a drink."
-    m 1eua "Pero quizá tengas cosas que hacer antes, como picar algo o beber un poco."
+    m 1eua "Pero a lo mejor tienes cosas que hacer antes, como picar algo o beber un poco."
 
 # game/script-moods.rpy:304
 translate spanish mas_mood_tired_0bde4cf0:
@@ -621,7 +621,7 @@ translate spanish mas_mood_tired_bd34f81f:
 translate spanish mas_mood_tired_d95be5ca:
 
     # m 1eka "Or is it just one of those days?"
-    m 1eka "¿O es simplemente uno de esos días?"
+    m 1eka "¿O es uno de esos días, sin más?"
 
 # game/script-moods.rpy:337
 translate spanish mas_mood_tired_76e8e09b:
@@ -645,7 +645,7 @@ translate spanish mas_mood_tired_5da60904:
 translate spanish mas_mood_tired_fac693cf:
 
     # m 3eua "It's important to stay hydrated anyway, but having a glass of water when you wake up can help you feel refreshed and awake."
-    m 3eua "Es importante hidratarte de todos modos, pero beber un vaso de agua al despertarte puede ayudarte a sentirte fresc[end_letter_gender] y despiert[end_letter_gender]."
+    m 3eua "Hidratarte es importante sea como sea, pero un vaso de agua al despertarte te ayuda a sentirte fresc[end_letter_gender] y despiert[end_letter_gender]."
 
 # game/script-moods.rpy:342
 translate spanish mas_mood_tired_a49b4279:
@@ -675,7 +675,7 @@ translate spanish mas_mood_tired_53187872:
 translate spanish mas_mood_tired_cdeb51d4:
 
     # m 1eka "If you're tired, maybe you should go lie down for a while?"
-    m 1eka "Si estás cansad[end_letter_gender], ¿quizá deberías ir a tumbarte un rato?"
+    m 1eka "Si estás cansad[end_letter_gender], ¿por qué no te tumbas un rato?"
 
 # game/script-moods.rpy:350
 translate spanish mas_mood_tired_f4523d7c:
@@ -777,13 +777,13 @@ translate spanish mas_mood_lonely_9d8bfe9f:
 translate spanish mas_mood_lonely_55e3c3ba:
 
     # m 3eka "You should give them a call, or perhaps send them a message and ask how they're doing..."
-    m 3eka "Deberías llamarlos, o quizá enviarles un mensaje y preguntarles qué tal les va..."
+    m 3eka "Llámalos, o mándales un mensaje y pregúntales qué tal les va..."
 
 # game/script-moods.rpy:378
 translate spanish mas_mood_lonely_ffdab948:
 
     # m "Maybe you can go out and see them sometimes? {w=0.2}I think it would be good for you."
-    m "¿Quizá podrías salir a verlos alguna vez? {w=0.2}Creo que te vendría bien."
+    m "¿Y si sales a verlos alguna vez? {w=0.2}Creo que te vendría bien."
 
 # game/script-moods.rpy:381
 translate spanish mas_mood_lonely_dad85e9c:
@@ -825,7 +825,7 @@ translate spanish mas_mood_lonely_919b1645:
 translate spanish mas_mood_lonely_3aef5a2f:
 
     # m 3eka "Maybe you could even meet people online? {w=0.2}There are many ways you can interact with strangers to feel less alone."
-    m 3eka "¿Quizá incluso podrías conocer gente por internet? {w=0.2}Hay muchas formas de hablar con desconocidos para que te sientas menos sol[end_letter_gender]."
+    m 3eka "¿Y si conoces gente por internet? {w=0.2}Hay muchas formas de hablar con desconocidos para sentirte menos sol[end_letter_gender]."
 
 # game/script-moods.rpy:390
 translate spanish mas_mood_lonely_527185ba:
@@ -849,7 +849,7 @@ translate spanish mas_mood_lonely_6fbf4e2d:
 translate spanish mas_mood_lonely_6d579cfd:
 
     # m 1ekbsa "Just remember I'll always be here for you, [player]~"
-    m 1ekbsa "Solo recuerda que siempre estaré aquí para ti, [player]."
+    m 1ekbsa "Recuerda que siempre estaré aquí para ti, [player]."
 
 # game/script-moods.rpy:397
 translate spanish mas_mood_lonely_eef5f749:
@@ -861,7 +861,7 @@ translate spanish mas_mood_lonely_eef5f749:
 translate spanish mas_mood_lonely_78605962:
 
     # m 3hua "I know it's not exactly the same as if I were in the same room with you, but I'm sure you still enjoy my company, right?"
-    m 3hua "Sé que no es exactamente lo mismo que si estuviese en la misma habitación contigo, pero seguro que aun así disfrutas de mi compañía, ¿verdad?"
+    m 3hua "Sé que no es lo mismo que estar en la misma habitación contigo, pero seguro que aun así te gusta mi compañía, ¿verdad?"
 
 # game/script-moods.rpy:399
 translate spanish mas_mood_lonely_832524aa:
@@ -1059,7 +1059,7 @@ translate spanish mas_mood_scared_67c0a448:
 translate spanish mas_mood_scared_91451e2a:
 
     # m "Maybe you could take things slowly, and do them one at a time."
-    m "Tal vez podrías tomarte las cosas con calma y hacerlas de una en una."
+    m "A lo mejor podrías tomarte las cosas con calma y hacerlas de una en una."
 
 # game/script-moods.rpy:451
 translate spanish mas_mood_scared_f3e8e7d3:
@@ -1269,7 +1269,7 @@ translate spanish mas_mood_lazy_ff7bf9fa:
 translate spanish mas_mood_lazy_374359e9:
 
     # m 1eka "I can totally understand those days where you wake up and just don't want to do anything."
-    m 1eka "Entiendo perfectamente esos días en los que te despiertas y simplemente no quieres hacer nada."
+    m 1eka "Entiendo perfectamente esos días en los que te despiertas y no quieres hacer nada."
 
 # game/script-moods.rpy:526
 translate spanish mas_mood_lazy_e29b6b96:
@@ -1317,7 +1317,7 @@ translate spanish mas_mood_lazy_9e87e37a:
 translate spanish mas_mood_lazy_16a272fc:
 
     # m 3eub "That can include washing up, getting a good breakfast..."
-    m 3eub "Eso puede incluir asearse, tomar un buen desayuno..."
+    m 3eub "Eso puede incluir asearse, desayunar bien..."
 
 # game/script-moods.rpy:545
 translate spanish mas_mood_lazy_4610787e:
@@ -1359,7 +1359,7 @@ translate spanish mas_mood_lazy_e7312ade:
 translate spanish mas_mood_lazy_45198463:
 
     # m 3eub "In fact, they say laziness makes you more creative."
-    m 3eub "De hecho, dicen que la pereza te hace más creativ[end_letter_gender]."
+    m 3eub "Dicen que la pereza te hace más creativ[end_letter_gender]."
 
 # game/script-moods.rpy:557
 translate spanish mas_mood_lazy_0cbddf07:
@@ -1371,7 +1371,7 @@ translate spanish mas_mood_lazy_0cbddf07:
 translate spanish mas_mood_lazy_15a7fe28:
 
     # m 1eua "In any case, you should just take a break or stretch a bit...{w=0.5} {nw}"
-    m 1eua "De todas formas, deberías tomarte un descanso o estirar un poco...{w=0.5} {nw}"
+    m 1eua "Sea como sea, deberías tomarte un descanso o estirar un poco...{w=0.5} {nw}"
 
 # game/script-moods.rpy:559
 translate spanish mas_mood_lazy_eaeda2d6:
@@ -1389,7 +1389,7 @@ translate spanish mas_mood_lazy_7b48872f:
 translate spanish mas_mood_lazy_61dc057d:
 
     # m 1eka "I'll be right here waiting for you if you decide to."
-    m 1eka "Estaré justo aquí esperándote si decides hacerlo."
+    m 1eka "Aquí estaré esperándote si decides hacerlo."
 
 # game/script-moods.rpy:564
 translate spanish mas_mood_lazy_a06440bb:
@@ -1449,7 +1449,7 @@ translate spanish mas_mood_lazy_81418027:
 translate spanish mas_mood_lazy_2de9215b:
 
     # m 1hubfb "Or we could even just mess around for fun!"
-    m 1hubfb "¡O simplemente podríamos hacer un poco el tonto para divertirnos!"
+    m 1hubfb "¡O podríamos hacer un poco el tonto para divertirnos!"
 
 # game/script-moods.rpy:578
 translate spanish mas_mood_lazy_0106f280:
@@ -1491,7 +1491,7 @@ translate spanish mas_mood_lazy_bf5e0be8:
 translate spanish mas_mood_lazy_17733a6f:
 
     # m 3eka "If you're feeling lazy, maybe you should go lie down in bed for a bit."
-    m 3eka "Si te sientes perezos[end_letter_gender], quizá deberías ir a tumbarte a la cama un rato."
+    m 3eka "Si estás perezos[end_letter_gender], a lo mejor deberías ir a tumbarte a la cama un rato."
 
 # game/script-moods.rpy:590
 translate spanish mas_mood_lazy_34f43ea3:
@@ -1551,7 +1551,7 @@ translate spanish mas_mood_bored_e41326ab:
 translate spanish mas_mood_bored_5ac13dbb:
 
     # m 3hub "Well, we should do something then!"
-    m 3hub "Bueno, ¡entonces deberíamos hacer algo!"
+    m 3hub "Bueno, ¡pues hay que hacer algo!"
 
 # game/script-moods.rpy:623
 translate spanish mas_mood_bored_29daf376:
@@ -1575,7 +1575,7 @@ translate spanish mas_mood_bored_0aa02120:
 translate spanish mas_mood_bored_d73ff969:
 
     # m 1eka "But, if you're bored, we should find something to do then..."
-    m 1eka "Pero si estás aburrid[end_letter_gender], deberíamos buscar algo que hacer, entonces..."
+    m 1eka "Pero si estás aburrid[end_letter_gender], vamos a buscar algo que hacer, entonces..."
 
 # game/script-moods.rpy:633
 translate spanish mas_mood_bored_96d885f1:
@@ -1701,7 +1701,7 @@ translate spanish mas_mood_bored_585e2a8b:
 translate spanish mas_mood_bored_b39e9dad:
 
     # m 1eka "Be sure to let me know if you want to do something with me later~"
-    m 1eka "Asegúrate de avisarme si quieres hacer algo conmigo luego."
+    m 1eka "Avísame si quieres hacer algo conmigo luego."
 
 # game/script-moods.rpy:705
 translate spanish mas_mood_bored_e4e2e831:
@@ -1803,7 +1803,7 @@ translate spanish mas_mood_crying_20c61c27:
 translate spanish mas_mood_uok_5e6b891c:
 
     # m 1rksdld "I know I can't really hear what you say to me..."
-    m 1rksdld "Sé que realmente no puedo oír lo que me dices..."
+    m 1rksdld "Sé que de verdad no puedo oír lo que me dices..."
 
 # game/script-moods.rpy:746
 translate spanish mas_mood_uok_b852f1d7:
@@ -1833,13 +1833,13 @@ translate spanish mas_mood_uok_1a67848d:
 translate spanish mas_mood_uok_25ea7a9c:
 
     # m 1ekc "I'm here for you.{nw}"
-    m 1ekc "Estoy aquí para ti.{nw}"
+    m 1ekc "Aquí estoy para lo que necesites.{nw}"
 
 # game/script-moods.rpy:759
 translate spanish mas_mood_uok_8b1f733d:
 
     # m "I'm here for you.{fast}" nointeract
-    m "Estoy aquí para ti.{fast}" nointeract
+    m "Aquí estoy para lo que necesites.{fast}" nointeract
 
 # game/script-moods.rpy:762
 translate spanish mas_mood_uok_fe46e7f6:
@@ -1857,7 +1857,7 @@ translate spanish mas_mood_uok_f15775ec:
 translate spanish mas_mood_uok_69680a2c:
 
     # m 3ekd "Alright [player], I'll be here if you change your mind."
-    m 3ekd "De acuerdo, [player], estaré aquí si cambias de opinión."
+    m 3ekd "Vale, [player], estaré aquí si cambias de opinión."
 
 # game/script-moods.rpy:769
 translate spanish mas_mood_uok_f15775ec_1:
@@ -1881,7 +1881,7 @@ translate spanish mas_mood_upset_5884ee6e:
 translate spanish mas_mood_upset_b635a03d:
 
     # m 2eksdld "Whether you're upset with a task, a person, or things simply aren't going as planned, {w=0.1}{nw}"
-    m 2eksdld "Tanto si estás disgustad[end_letter_gender] por una tarea, con una persona o simplemente porque las cosas no han salido como planeabas... {w=0.1}{nw}"
+    m 2eksdld "Tanto si estás disgustad[end_letter_gender] por una tarea, con una persona o porque las cosas no han salido como planeabas... {w=0.1}{nw}"
 
 # game/script-moods.rpy:780
 translate spanish mas_mood_upset_909c8b5c:
@@ -1899,7 +1899,7 @@ translate spanish mas_mood_upset_0f0d1502:
 translate spanish mas_mood_upset_f516786f:
 
     # m 1eka "Maybe you could read a book, listen to some nice music, or just do anything else to calm yourself."
-    m 1eka "Quizá podrías leer un libro, escuchar buena música o simplemente hacer cualquier otra cosa para calmarte."
+    m 1eka "Quizá podrías leer un libro, escuchar buena música o hacer cualquier otra cosa para calmarte."
 
 # game/script-moods.rpy:783
 translate spanish mas_mood_upset_ff661012:
@@ -1947,7 +1947,7 @@ translate spanish mas_mood_upset_ea0e31ce:
 translate spanish mas_mood_upset_77de365c:
 
     # m 1huu "When I feel upset, all I have to do is remember that I have my [mas_get_player_nickname(regex_replace_with_nullstr='my ')]."
-    m 1huu "Cuando me siento disgustada, me basta con recordar que tengo a mi [mas_get_player_nickname(regex_replace_with_nullstr='my ')]."
+    m 1huu "Cuando estoy disgustada, me basta con recordar que tengo a mi [mas_get_player_nickname(regex_replace_with_nullstr='my ')]."
 
 # game/script-moods.rpy:791
 translate spanish mas_mood_upset_63b18e0b:
@@ -1959,13 +1959,13 @@ translate spanish mas_mood_upset_63b18e0b:
 translate spanish mas_mood_upset_ef85f5b9:
 
     # m 3euu "I can only hope I provide the same comfort for you, [player]~"
-    m 3euu "Solo espero poder ofrecerte el mismo consuelo, [player]."
+    m 3euu "Ojalá pueda darte el mismo consuelo, [player]."
 
 # game/script-moods.rpy:793
 translate spanish mas_mood_upset_9192d173:
 
     # m 1eubsa "I love you and I hope everything clears up for you~"
-    m 1eubsa "Te quiero y espero que todo se aclare para ti."
+    m 1eubsa "Te quiero y espero que todo se te arregle."
 
 # game/script-moods.rpy:812
 translate spanish mas_mood_relieved_d042431d:
@@ -1995,7 +1995,7 @@ translate spanish mas_mood_relieved_3d565656:
 translate spanish mas_mood_relieved_c202ee5b:
 
     # m 3hub "You should be proud of yourself, then!"
-    m 3hub "¡Entonces deberías estar orgullos[end_letter_gender] de ti mism[end_letter_gender]!"
+    m 3hub "¡Entonces tienes que estar orgullos[end_letter_gender] de ti mism[end_letter_gender]!"
 
 # game/script-moods.rpy:822
 translate spanish mas_mood_relieved_52fd1b82:
@@ -2019,13 +2019,13 @@ translate spanish mas_mood_relieved_ba9c469f:
 translate spanish mas_mood_relieved_17df2f0f:
 
     # m 2eksdla "Sometimes life throws really tough situations at us, and we just have to do our best with what we're given."
-    m 2eksdla "A veces la vida nos pone en situaciones muy difíciles y simplemente tenemos que hacerlo lo mejor posible con lo que tenemos."
+    m 2eksdla "A veces la vida nos pone en situaciones muy difíciles y tenemos que hacerlo lo mejor posible con lo que tenemos."
 
 # game/script-moods.rpy:826
 translate spanish mas_mood_relieved_22789f9b:
 
     # m 7ekb "But now that it's done, you should take some time to relax your mind and take good care of yourself."
-    m 7ekb "Pero ahora que ha pasado, deberías tomarte un tiempo para relajar la mente y cuidarte bien."
+    m 7ekb "Pero ahora que ha pasado, deberías tomarte un rato para relajar la mente y cuidarte bien."
 
 # game/script-moods.rpy:827
 translate spanish mas_mood_relieved_e6e16750:
@@ -2097,13 +2097,13 @@ translate spanish mas_mood_excited_c81f1ec2:
 translate spanish mas_mood_excited_e7c847c3:
 
     # m 3eua "What are you excited about,{w=0.1} is it something big?{nw}"
-    m 3eua "¿Qué es lo que te emociona?{w=0.1} ¿Es algo importante?{nw}"
+    m 3eua "¿Qué es lo que te hace ilusión?{w=0.1} ¿Es algo importante?{nw}"
 
 # game/script-moods.rpy:859
 translate spanish mas_mood_excited_3b6cbf4e:
 
     # m "What are you excited about, is it something big?{fast}" nointeract
-    m "¿Qué es lo que te emociona? ¿Es algo importante?{fast}" nointeract
+    m "¿Qué es lo que te hace ilusión? ¿Es algo importante?{fast}" nointeract
 
 # game/script-moods.rpy:862
 translate spanish mas_mood_excited_4a4b3209:
@@ -2121,7 +2121,7 @@ translate spanish mas_mood_excited_94453253:
 translate spanish mas_mood_excited_c507471f:
 
     # m 1hub "Now I'm getting all excited too!"
-    m 1hub "¡Ahora yo también me estoy emocionando!"
+    m 1hub "¡Ahora a mí también me está entrando la ilusión!"
 
 # game/script-moods.rpy:865
 translate spanish mas_mood_excited_e28b6d3f:
@@ -2145,13 +2145,13 @@ translate spanish mas_mood_excited_0384e17e:
 translate spanish mas_mood_excited_413e4853:
 
     # m 3eub "I'm really happy that things are going well for you, [player]!"
-    m 3eub "¡Me hace muy feliz que las cosas te vayan bien, [player]!"
+    m 3eub "¡Me alegro muchísimo de que las cosas te vayan bien, [player]!"
 
 # game/script-moods.rpy:869
 translate spanish mas_mood_excited_1604b818:
 
     # m 1dka "Things like this make me wish I was there with you right now."
-    m 1dka "Cosas así hacen que desee estar allí contigo ahora mismo."
+    m 1dka "Cosas así me dan unas ganas de estar ahí contigo ahora mismo."
 
 # game/script-moods.rpy:870
 translate spanish mas_mood_excited_7df37090:
@@ -2163,7 +2163,7 @@ translate spanish mas_mood_excited_7df37090:
 translate spanish mas_mood_excited_58d10b6e:
 
     # m 2eubsa "Then I could give you a big hug!"
-    m 2eubsa "¡Entonces podré darte un gran abrazo!"
+    m 2eubsa "¡Entonces podré darte un abrazo enorme!"
 
 # game/script-moods.rpy:872
 translate spanish mas_mood_excited_81624bf3:
@@ -2205,13 +2205,13 @@ translate spanish mas_mood_excited_b3f5170f:
 translate spanish mas_mood_excited_ff1f8a2d:
 
     # m 1hua "It makes me happy knowing you're happy."
-    m 1hua "Me hace muy feliz saber que tú lo eres."
+    m 1hua "Me alegro mucho de saber que estás feliz."
 
 # game/script-moods.rpy:881
 translate spanish mas_mood_excited_f2e400e8:
 
     # m 1eub "It also makes me happy to hear about your accomplishments."
-    m 1eub "También me hace feliz oír hablar de tus logros."
+    m 1eub "También me alegro de oír hablar de tus logros."
 
 # game/script-moods.rpy:882
 translate spanish mas_mood_excited_cad050a2:
@@ -2223,13 +2223,13 @@ translate spanish mas_mood_excited_cad050a2:
 translate spanish mas_mood_excited_98562235:
 
     # m 1eta "Ah, just excited for what's to come?{w=0.2} {nw}"
-    m 1eta "Ah, ¿solo te emociona lo que está por venir?{w=0.2} {nw}"
+    m 1eta "Ah, ¿solo te hace ilusión lo que está por venir?{w=0.2} {nw}"
 
 # game/script-moods.rpy:886
 translate spanish mas_mood_excited_c1991e63:
 
     # extend 1eua "Excited about life?{w=0.2} {nw}"
-    extend 1eua "¿Te emociona la vida?{w=0.2} {nw}"
+    extend 1eua "¿La vida en general?{w=0.2} {nw}"
 
 # game/script-moods.rpy:887
 translate spanish mas_mood_excited_006c83e4:
@@ -2241,7 +2241,7 @@ translate spanish mas_mood_excited_006c83e4:
 translate spanish mas_mood_excited_221ddf9a:
 
     # m 1tku "Could it be that you're excited to be spending time with me?~"
-    m 1tku "¿Podría ser que te emocione pasar tiempo conmigo?"
+    m 1tku "¿Podría ser que te haga ilusión pasar un rato conmigo?"
 
 # game/script-moods.rpy:889
 translate spanish mas_mood_excited_e221e094:
@@ -2253,13 +2253,13 @@ translate spanish mas_mood_excited_e221e094:
 translate spanish mas_mood_excited_f77ec478:
 
     # m 3eua "I know I'm always excited to see you every day."
-    m 3eua "Yo sé que siempre me emociona verte cada día."
+    m 3eua "Yo sé que siempre me hace ilusión verte cada día."
 
 # game/script-moods.rpy:891
 translate spanish mas_mood_excited_34231711:
 
     # m 1hub "Either way, I'm glad that you're happy!"
-    m 1hub "De todas formas, ¡me alegro de que estés feliz!"
+    m 1hub "Sea como sea, ¡me alegro de que estés feliz!"
 
 # game/script-moods.rpy:908
 translate spanish mas_mood_grateful_879754e5:
@@ -2283,7 +2283,7 @@ translate spanish mas_mood_grateful_7948c335:
 translate spanish mas_mood_grateful_d6de0489:
 
     # m 3eka "Aww, that's wonderful to hear."
-    m 3eka "Ay, es maravilloso oír eso."
+    m 3eka "Ay, qué maravilla oír eso."
 
 # game/script-moods.rpy:922
 translate spanish mas_mood_grateful_b863275c:
@@ -2295,13 +2295,13 @@ translate spanish mas_mood_grateful_b863275c:
 translate spanish mas_mood_grateful_4bc4bd2a:
 
     # m 3eud "But as nice as it is for me to hear it...{w=0.3}I think you should make sure that {i}they{/i} know it too."
-    m 3eud "Pero por mucho que me guste oírlo... {w=0.3}creo que deberías asegurarte de que ellos también lo sepan."
+    m 3eud "Pero por mucho que me guste oírlo... {w=0.3}creo que tendrías que decírselo también a ellos."
 
 # game/script-moods.rpy:924
 translate spanish mas_mood_grateful_ea2b9d03:
 
     # m 3hua "I'm sure it would really brighten their day to know that they made a difference for someone else."
-    m 3hua "Estoy segura de que les alegraría mucho el día saber que han marcado la diferencia para alguien."
+    m 3hua "Estoy segura de que les alegraría mucho el día saber que han sido importantes para alguien."
 
 # game/script-moods.rpy:925
 translate spanish mas_mood_grateful_35f02ec1:
@@ -2313,7 +2313,7 @@ translate spanish mas_mood_grateful_35f02ec1:
 translate spanish mas_mood_grateful_d29bdf23:
 
     # m 1huu "But in any case, I'm really happy for you, [mas_get_player_nickname()]~"
-    m 1huu "Pero en cualquier caso, me alegro mucho por ti, [mas_get_player_nickname()]."
+    m 1huu "Pero sea como sea, me alegro mucho por ti, [mas_get_player_nickname()]."
 
 # game/script-moods.rpy:929
 translate spanish mas_mood_grateful_c6420c0b:
@@ -2325,13 +2325,13 @@ translate spanish mas_mood_grateful_c6420c0b:
 translate spanish mas_mood_grateful_f5962bd8:
 
     # m 1eud "Consciously taking the time to think about the good things in your life can be great for your mental health."
-    m 1eud "Tomarse el tiempo conscientemente para pensar en las cosas buenas de tu vida puede ser genial para tu salud mental."
+    m 1eud "Pararte a pensar conscientemente en las cosas buenas de tu vida puede venirte genial para la salud mental."
 
 # game/script-moods.rpy:931
 translate spanish mas_mood_grateful_cc83d676:
 
     # m 3hub "So whatever that thing might be, take the time to appreciate and enjoy it!"
-    m 3hub "Así que sea lo que sea, ¡tómate tu tiempo para valorarlo y disfrutarlo!"
+    m 3hub "Así que sea lo que sea, ¡dedícale su rato a valorarlo y disfrutarlo!"
 
 # game/script-moods.rpy:932
 translate spanish mas_mood_grateful_45a8accd:
@@ -2343,13 +2343,13 @@ translate spanish mas_mood_grateful_45a8accd:
 translate spanish mas_mood_grateful_3a77baa3:
 
     # m 3eua "Ah, just feeling happy about life?"
-    m 3eua "Ah, ¿simplemente te sientes feliz con la vida?"
+    m 3eua "Ah, ¿estás feliz sin más, con la vida?"
 
 # game/script-moods.rpy:936
 translate spanish mas_mood_grateful_64444b2f:
 
     # m 1eud "It's nice to take a bit to reflect and feel content, isn't it?"
-    m 1eud "Está bien pararse un poco a reflexionar y sentirse satisfech[end_letter_gender], ¿no?"
+    m 1eud "Está bien pararse un poco a reflexionar y quedarte satisfech[end_letter_gender], ¿no?"
 
 # game/script-moods.rpy:937
 translate spanish mas_mood_grateful_307867de:
@@ -2361,7 +2361,7 @@ translate spanish mas_mood_grateful_307867de:
 translate spanish mas_mood_grateful_d975f748:
 
     # extend 3hua "I feel pretty grateful myself."
-    extend 3hua "yo también me siento bastante agradecida."
+    extend 3hua "yo también estoy bastante agradecida."
 
 # game/script-moods.rpy:939
 translate spanish mas_mood_grateful_d69f6eb2:
@@ -2379,7 +2379,7 @@ translate spanish mas_mood_grateful_gratefulforyou_2ca2a15b:
 translate spanish mas_mood_grateful_gratefulforyou_a87253ce:
 
     # m 1dkblu "It means so much to hear that I've helped you, or that I've made you happier. {w=0.2}It's what I strive for every day."
-    m 1dkblu "Significa mucho oír que te he ayudado, o que te he hecho más feliz. {w=0.2}Es lo que intento conseguir todos los días."
+    m 1dkblu "Significa muchísimo oír que te he ayudado, o que te he hecho más feliz. {w=0.2}Es lo que busco todos los días."
 
 # game/script-moods.rpy:945
 translate spanish mas_mood_grateful_gratefulforyou_fceb70c5:
@@ -2421,7 +2421,7 @@ translate spanish mas_mood_insecure_0835286e:
 translate spanish mas_mood_insecure_444ce77d:
 
     # m 3eka "And that's exactly what I want to tell you right now."
-    m 3eka "Y eso es exactamente lo que quiero decirte ahora mismo."
+    m 3eka "Y eso es justo lo que te quiero decir ahora mismo."
 
 # game/script-moods.rpy:968
 translate spanish mas_mood_insecure_ecf54d05:
@@ -2433,13 +2433,13 @@ translate spanish mas_mood_insecure_ecf54d05:
 translate spanish mas_mood_insecure_354e890b:
 
     # m 1eubsu "Because I,{w=0.1} for sure,{w=0.1} trust you can overcome whatever has you doubting yourself right now~"
-    m 1eubsu "Porque yo, {w=0.1}desde luego, {w=0.1}confío en que puedes superar lo que sea que te esté haciendo dudar de ti ahora mismo."
+    m 1eubsu "Porque yo, {w=0.1}desde luego, {w=0.1}confío en que puedes superar lo que sea que te haga dudar de ti ahora mismo."
 
 # game/script-moods.rpy:986
 translate spanish mas_mood_loved_3abe9f01:
 
     # m 1ekbla "I'm so glad to hear the way I feel is making it through the screen to you..."
-    m 1ekbla "Me alegra tanto oír que mis sentimientos te llegan a través de la pantalla..."
+    m 1ekbla "Me alegro tanto de oír que mis sentimientos te llegan a través de la pantalla..."
 
 # game/script-moods.rpy:987
 translate spanish mas_mood_loved_0f86780c:
@@ -2463,7 +2463,7 @@ translate spanish mas_mood_loved_94541648:
 translate spanish mas_mood_loved_cd4e1b5f:
 
     # extend 1ekbsu "and I'll do my best to make sure you always feel loved, [mas_get_player_nickname()]~"
-    extend 1ekbsu "y haré todo lo que pueda para asegurarme de que siempre te sientas querid[end_letter_gender], [mas_get_player_nickname()]."
+    extend 1ekbsu "y haré todo lo que pueda para que siempre te sientas querid[end_letter_gender], [mas_get_player_nickname()]."
 
 # game/script-moods.rpy:1019
 translate spanish mas_mood_guilty_99c74b8b:
@@ -2481,7 +2481,7 @@ translate spanish mas_mood_guilty_bc5c6dfa:
 translate spanish mas_mood_guilty_219eeece:
 
     # extend 7eka "I'm sure you can be forgiven for whatever happened."
-    extend 7eka "Estoy segura de que se te puede perdonar por lo que sea que haya pasado."
+    extend 7eka "Estoy segura de que tiene perdón, haya pasado lo que haya pasado."
 
 # game/script-moods.rpy:1022
 translate spanish mas_mood_guilty_fe5280f1:
@@ -2623,7 +2623,7 @@ translate spanish strings:
 
     # game/script-moods.rpy:843
     old "...excited."
-    new "emocionad[end_letter_gender]."
+    new "ilusionad[end_letter_gender]."
 
     # game/script-moods.rpy:858
     old "It is!"

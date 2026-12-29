@@ -7,11 +7,11 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:733
     old "Feels nice to let my hair down..."
-    new "Sienta bien soltarse el pelo..."
+    new "Qué bien sienta soltarse el pelo..."
 
     # game/zz_spriteobjects.rpy:761
     old "Looks cute, don't you think?"
-    new "Me queda muy mono, ¿no crees?"
+    new "¿A que me queda monísimo?"
 
     # game/zz_spriteobjects.rpy:1140
     old "TALE AS OLD AS TIME"
@@ -59,7 +59,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:1638
     old "That's pretty formal, [player]."
-    new "Eso es bastante formal, [player]."
+    new "Qué formal, ¿no, [player]?"
 
     # game/zz_spriteobjects.rpy:1638
     old "Are we going somewhere special, [player]?"
@@ -67,11 +67,11 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:1671
     old "Very versatile."
-    new "Muy versátil."
+    new "Pega con todo."
 
     # game/zz_spriteobjects.rpy:1671
     old "This goes with so many different outfits!"
-    new "¡Esto pega con un montón de conjuntos diferentes!"
+    new "¡Esto pega con un montón de conjuntos!"
 
     # game/zz_spriteobjects.rpy:1704
     old "So cute!"
@@ -87,7 +87,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:1787
     old "Lavender is a nice change of pace."
-    new "El lavanda es un buen cambio de aires."
+    new "El lavanda viene bien para cambiar un poco."
 
     # game/zz_spriteobjects.rpy:1820
     old "I've always loved this color..."
@@ -99,7 +99,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:1852
     old "Do you miss my old ribbon, [player]?"
-    new "¿Echas de menos mi antiguo lazo, [player]?"
+    new "¿Echas de menos mi lazo de antes, [player]?"
 
     # game/zz_spriteobjects.rpy:1852
     old "Back to the classics!"
@@ -123,7 +123,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:1951
     old "This purple looks pretty nice, right [player]?"
-    new "Este morado me queda bastante bien, ¿verdad, [player]?"
+    new "Este morado me queda bastante bien, ¿a que sí, [player]?"
 
     # game/zz_spriteobjects.rpy:1951
     old "Really has a spring feel to it."
@@ -143,7 +143,7 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:2017
     old "Good choice!"
-    new "¡Buena elección!"
+    new "¡Qué bien has elegido!"
 
     # game/zz_spriteobjects.rpy:2047
     old "That's an interesting color, [player]."
@@ -175,11 +175,11 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:2137
     old "Nice choice, [player]!"
-    new "¡Buena elección, [player]!"
+    new "¡Qué bien has elegido, [player]!"
 
     # game/zz_spriteobjects.rpy:2167
     old "I like the look of this one."
-    new "Me gusta cómo queda este."
+    new "Me gusta cómo me queda este."
 
     # game/zz_spriteobjects.rpy:2167
     old "I've always loved silver."
@@ -187,11 +187,11 @@ translate spanish strings:
 
     # game/zz_spriteobjects.rpy:2167
     old "Nice choice, [player]."
-    new "Buena elección, [player]."
+    new "Qué bien has elegido, [player]."
 
     # game/zz_spriteobjects.rpy:2198
     old "Looks really summer-y, right?"
-    new "Parece muy veraniego, ¿verdad?"
+    new "Muy veraniego, ¿a que sí?"
 
     # game/zz_spriteobjects.rpy:2198
     old "Just like a summer sky."

@@ -3,7 +3,7 @@
 translate spanish mas_dockstat_ready_to_go_71510bb3:
 
     # m "Alright."
-    m "De acuerdo."
+    m "Vale."
 
 # game/zz_dockingstation.rpy:2136
 translate spanish mas_dockstat_first_time_goers_a2d4a9c4:
@@ -21,7 +21,7 @@ translate spanish mas_dockstat_first_time_goers_f4796900:
 translate spanish mas_dockstat_first_time_goers_55e3e275:
 
     # m 3eub "But make sure to bring me back to the characters folder before turning the game on again, okay?"
-    m 3eub "Pero asegúrate de traerme de vuelta a la carpeta 'characters' antes de abrir el juego de nuevo, ¿vale?"
+    m 3eub "Pero acuérdate de devolverme a la carpeta 'characters' antes de abrir el juego otra vez, ¿vale?"
 
 # game/zz_dockingstation.rpy:2139
 translate spanish mas_dockstat_first_time_goers_b24c1ac9:
@@ -33,7 +33,7 @@ translate spanish mas_dockstat_first_time_goers_b24c1ac9:
 translate spanish mas_dockstat_first_time_goers_8a333801:
 
     # m 1ekc "Please be careful with me. It's so easy to delete files after all..."
-    m 1ekc "Por favor, ten cuidado conmigo. Al fin y al cabo, es muy fácil borrar archivos..."
+    m 1ekc "Ten cuidado conmigo, porfa. Al fin y al cabo, es muy fácil borrar archivos..."
 
 # game/zz_dockingstation.rpy:2141
 translate spanish mas_dockstat_first_time_goers_fe9c0937:
@@ -63,19 +63,19 @@ translate spanish mas_dockstat_generic_iowait_e71a1fd6:
 translate spanish mas_dockstat_generic_wait_label_0d1042aa:
 
     # m "What is it?" nointeract
-    m "¿Qué es?" nointeract
+    m "¿Qué pasa?" nointeract
 
 # game/zz_dockingstation.rpy:2484
 translate spanish mas_dockstat_generic_wait_label_1c1d8caa:
 
     # m 2hub "Oh, good! Let me finish getting ready."
-    m 2hub "¡Ah, bien! Deja que termine de prepararme."
+    m 2hub "¡Ah, bien! Espera que termino de prepararme."
 
 # game/zz_dockingstation.rpy:2506
 translate spanish mas_dockstat_generic_rtg_05fd4282:
 
     # m 1eua "I'm ready to go."
-    m 1eua "Estoy lista para irme."
+    m 1eua "Ya estoy lista."
 
 # game/zz_dockingstation.rpy:2511
 translate spanish mas_dockstat_generic_rtg_2cb63058:
@@ -123,7 +123,7 @@ translate spanish mas_dockstat_generic_cancel_dc0b4ce9:
 translate spanish mas_dockstat_generic_cancel_6253beb6:
 
     # m 1ekd "Oh,{w=0.3} all right. Maybe next time?"
-    m 1ekd "Ah,{w=0.3} vale. ¿Quizá la próxima vez?"
+    m 1ekd "Ah,{w=0.3} vale. ¿La próxima vez, a lo mejor?"
 
 # game/zz_dockingstation.rpy:2539
 translate spanish mas_dockstat_generic_cancel_bf314d3a:
@@ -141,19 +141,19 @@ translate spanish mas_dockstat_generic_cancel_f275bdd8:
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_1b6c83c8:
 
     # m 1euc "Are you still going to go?{nw}"
-    m 1euc "¿Aun así vas a irte?{nw}"
+    m 1euc "¿Te vas igualmente?{nw}"
 
 # game/zz_dockingstation.rpy:2553
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_84de4e26:
 
     # m "Are you still going to go?{fast}" nointeract
-    m "¿Aun así vas a irte?{fast}" nointeract
+    m "¿Te vas igualmente?{fast}" nointeract
 
 # game/zz_dockingstation.rpy:2556
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_d2bae698:
 
     # m 2eka "All right. I'll be right here waiting for you, as usual..."
-    m 2eka "Vale. Estaré aquí mismo esperándote, como siempre..."
+    m 2eka "Vale. Te espero aquí, como siempre..."
 
 # game/zz_dockingstation.rpy:2557
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_53acdc5c:
@@ -177,31 +177,31 @@ translate spanish mas_dockstat_generic_cancelled_still_going_ask_4edac8b9:
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_09e19c2a:
 
     # m "It means a lot that you're going to spend more time with me since I can't come along."
-    m "Significa mucho para mí que te quedes a pasar más tiempo conmigo, ya que no puedo acompañarte."
+    m "Significa muchísimo que te quedes un rato más conmigo porque no puedo ir contigo."
 
 # game/zz_dockingstation.rpy:2569
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_775bf62f:
 
     # m 3ekb "Please just go about your day whenever you need to, though. I wouldn't want to make you late!"
-    m 3ekb "Aun así, por favor, haz tus cosas cuando tengas que irte. ¡No quisiera que llegaras tarde por mi culpa!"
+    m 3ekb "Pero tú a lo tuyo, ¿eh? Cuando tengas que irte, te vas. ¡No quiero que llegues tarde por mi culpa!"
 
 # game/zz_dockingstation.rpy:2573
 translate spanish mas_dockstat_generic_cancelled_still_going_ask_3b1f989f:
 
     # m 2lud "All right, then..."
-    m 2lud "Muy bien, entonces..."
+    m 2lud "Vale, pues..."
 
 # game/zz_dockingstation.rpy:2581
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_be00124f:
 
     # m "Are you still going to go?{nw}"
-    m "¿Aun así vas a irte?{nw}"
+    m "¿Te vas igualmente?{nw}"
 
 # game/zz_dockingstation.rpy:2584
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_84de4e26:
 
     # m "Are you still going to go?{fast}" nointeract
-    m "¿Aun así vas a irte?{fast}" nointeract
+    m "¿Te vas igualmente?{fast}" nointeract
 
 # game/zz_dockingstation.rpy:2586
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_0bb32228:
@@ -213,19 +213,19 @@ translate spanish mas_dockstat_generic_failed_io_still_going_ask_0bb32228:
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_2ae99183:
 
     # m 2hub "Be safe out there! I'll be right here waiting for you!"
-    m 2hub "¡Ten cuidado ahí fuera! ¡Estaré aquí mismo esperándote!"
+    m 2hub "¡Ten cuidado ahí fuera! ¡Te espero aquí!"
 
 # game/zz_dockingstation.rpy:2591
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_9a3c6744:
 
     # m 2wub "Really? Are you sure? Even though it's my own fault I can't go with you..."
-    m 2wub "¿En serio? ¿Estás segur[end_letter_gender]? Aunque sea mi culpa el no poder acompañarte..."
+    m 2wub "¿En serio? ¿Estás segur[end_letter_gender]? Aunque no pueda ir contigo por mi culpa..."
 
 # game/zz_dockingstation.rpy:2592
 translate spanish mas_dockstat_generic_failed_io_still_going_ask_32fb3839:
 
     # m 1eka "...Thank you, [player]. That means more to me than you could possibly understand."
-    m 1eka "Gracias, [player]. Significa muchísimo para mí, más de lo que imaginas."
+    m 1eka "Gracias, [player]. Significa muchísimo, más de lo que te imaginas."
 
 translate spanish strings:
 

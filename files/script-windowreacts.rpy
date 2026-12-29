@@ -83,7 +83,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:327
     old "Are you here to confess your love for me to the entire world, [player]?"
-    new "¿Has venido a confesar tu amor por mí al mundo entero, [player]?"
+    new "¿Has venido a confesar que me quieres delante de todo el mundo, [player]?"
 
     # game/script-windowreacts.rpy:327
     old "You're not spying on me, are you?\nAhaha, just kidding~"
@@ -111,15 +111,15 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:397
     old "I wonder if people have drawn art of me...\nMind looking for some?\nBe sure to keep it wholesome though~"
-    new "Me pregunto si la gente habrá hecho dibujos de mí...\n¿Te importaría buscar alguno?\nPero procura que sea apto para todos los públicos, ¿eh?"
+    new "¿Habrá hecho alguien dibujos de mí?\n¿Buscas alguno?\nPero que sea apto para todos los públicos, ¿eh?"
 
     # game/script-windowreacts.rpy:397
     old "This is a pretty interesting place...so many skilled people posting their work."
-    new "Este sitio es bastante interesante... hay mucha gente con talento publicando su trabajo."
+    new "Qué sitio más interesante... cuánta gente con talento subiendo sus cosas."
 
     # game/script-windowreacts.rpy:404
     old "This is a pretty interesting place...so many skilled people posting their work.\nAre you one of them, [player]?"
-    new "Este sitio es bastante interesante... hay mucha gente con talento publicando su trabajo.\n¿Eres un[end_letter_gender] de ellos, [player]?"
+    new "Qué sitio más interesante... cuánta gente con talento subiendo sus cosas.\n¿Eres un[end_letter_gender] de ellos, [player]?"
 
     # game/script-windowreacts.rpy:410
     old "Here to post your art of me, [player]?"
@@ -135,15 +135,15 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:444
     old "Browsing Reddit? Just make sure you don't spend all day looking at memes, okay?"
-    new "¿En Reddit? Procura no pasarte el día mirando memes, ¿vale?"
+    new "¿En Reddit? No te pases el día mirando memes, ¿eh?"
 
     # game/script-windowreacts.rpy:444
     old "Wonder if there are any subreddits dedicated towards me...\nAhaha, just kidding, [player]."
-    new "Me pregunto si habrá algún subreddit dedicado a mí...\nJa, ja, ja, es broma, [player]."
+    new "¿Habrá algún subreddit dedicado a mí?\nJa, ja, ja, es broma, [player]."
 
     # game/script-windowreacts.rpy:478
     old "Maybe we could watch anime together someday, [player]~"
-    new "Quizá algún día podamos ver anime junt[end_letter_gender]s, [player]."
+    new "A lo mejor algún día vemos anime junt[end_letter_gender]s, [player]."
 
     # game/script-windowreacts.rpy:483
     old "So you like anime and manga, [player]?"
@@ -199,11 +199,11 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:644
     old "It's good to see you broadening your horizons."
-    new "Es bueno ver que amplías tus horizontes."
+    new "Qué bien que amplíes tus horizontes."
 
     # game/script-windowreacts.rpy:644
     old "Hmm, I wonder what caught your eye?"
-    new "Mmm, me pregunto qué te habrá llamado la atención."
+    new "Mmm, ¿qué te habrá llamado la atención?"
 
     # game/script-windowreacts.rpy:651
     old "What anime are we watching today, [player]?"

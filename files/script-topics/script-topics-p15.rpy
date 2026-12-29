@@ -63,13 +63,13 @@ translate spanish monika_challenge_4e0ed77e:
 translate spanish monika_challenge_720810d8:
 
     # m "Everyone claims that it's too hard, or that they just don't have the time for it."
-    m "Todos dicen que es muy difícil, o que simplemente no tienen tiempo para ello."
+    m "Todos dicen que es muy difícil, o que no tienen tiempo, sin más."
 
 # game/script-topics.rpy:11029
 translate spanish monika_challenge_8d4a1f10:
 
     # m 1eua "However, I don't believe that."
-    m 1eua "Sin embargo, yo no me lo creo."
+    m 1eua "Pero yo no me lo creo."
 
 # game/script-topics.rpy:11030
 translate spanish monika_challenge_4a1deb34:
@@ -87,7 +87,7 @@ translate spanish monika_challenge_94af4edd:
 translate spanish monika_challenge_b96ce72c:
 
     # m 3eua "Did you ever overcome it, or did you just give up?"
-    m 3eua "¿Lograste superarlo, o simplemente te rendiste?"
+    m 3eua "¿Lograste superarlo, o te rendiste sin más?"
 
 # game/script-topics.rpy:11033
 translate spanish monika_challenge_f1daf115:
@@ -225,7 +225,7 @@ translate spanish monika_familygathering_23627344:
 translate spanish monika_familygathering_2529d8ff:
 
     # m 1eka "Just know I'd try my best to make them like me."
-    m 1eka "Solo quiero que sepas que me esforzaría al máximo para caerles bien."
+    m 1eka "Que sepas que me esforzaría al máximo para caerles bien."
 
 # game/script-topics.rpy:11086
 translate spanish monika_familygathering_f9f0679a:
@@ -375,7 +375,7 @@ translate spanish monika_fastfood_dac4c55f:
 translate spanish monika_fastfood_906cacf2:
 
     # m 3eub "...Or perhaps a skill for you to become really good at!"
-    m 3eub "O tal vez una habilidad que acabes dominando."
+    m 3eub "O a lo mejor una habilidad que acabes dominando."
 
 # game/script-topics.rpy:11142
 translate spanish monika_fastfood_65f546b5:
@@ -741,13 +741,13 @@ translate spanish monika_yellowwp_7d834dc0:
 translate spanish monika_yellowwp_9013a205:
 
     # m 2esc "...I guess what I'm saying is, it's just that this world wasn't '{i}real{/i}.' It's just...so small."
-    m 2esc "Supongo que lo que quiero decir es que este mundo no era 'real'. Es... tan pequeño."
+    m 2esc "Supongo que, a ver, este mundo no era 'real'. Es... tan pequeño."
 
 # game/script-topics.rpy:11243
 translate spanish monika_yellowwp_a5308092:
 
     # m 3esd "I mean, I was made to be a side character of a romance game!"
-    m 3esd "Es decir, ¡fui creada para ser un personaje secundario de un juego de romance!"
+    m 3esd "¡O sea, me crearon para ser un personaje secundario de un juego de romance!"
 
 # game/script-topics.rpy:11244
 translate spanish monika_yellowwp_db29bfb8:
@@ -831,7 +831,7 @@ translate spanish monika_immortality_c8bf8d69:
 translate spanish monika_immortality_9fe69ae6:
 
     # m 3eud "But not everyone is immortal, and some people just don't want to be."
-    m 3eud "Pero no todo el mundo es inmortal, y algunas personas simplemente no quieren serlo."
+    m 3eud "Pero no todo el mundo es inmortal, y hay gente que no quiere serlo, sin más."
 
 # game/script-topics.rpy:11280
 translate spanish monika_immortality_538b765c:
@@ -843,7 +843,7 @@ translate spanish monika_immortality_538b765c:
 translate spanish monika_immortality_d11e3410:
 
     # m 1euc "I mean, after living long enough, {i}eventually{/i} you would achieve everything you could ever possibly want to...{w=0.3}experience everything there is to experience."
-    m 1euc "Es decir, después de vivir lo suficiente, acabarías logrando todo lo que pudieras desear...{w=0.3} experimentarías todo lo que hay por experimentar."
+    m 1euc "O sea, si vivieras lo suficiente, acabarías consiguiendo todo lo que pudieras desear...{w=0.3} experimentarías todo lo que hay por experimentar."
 
 # game/script-topics.rpy:11282
 translate spanish monika_immortality_ee77c8e3:
@@ -1065,7 +1065,7 @@ translate spanish monika_beingevil_f733626f:
 translate spanish monika_beingevil_480daca8:
 
     # m 1tubfa "Either way..."
-    m 1tubfa "De todos modos..."
+    m 1tubfa "Sea como sea..."
 
 # game/script-topics.rpy:11357
 translate spanish monika_beingevil_610ff798:
@@ -1095,7 +1095,7 @@ translate spanish monika_beingevil_4a1a2296:
 translate spanish monika_beingevil_05fd3491:
 
     # m 1hua "Either way, I wouldn't love you any less~"
-    m 1hua "De todos modos, no te querría menos."
+    m 1hua "Sea como sea, no te querría menos."
 
 # game/script-topics.rpy:11368
 translate spanish monika_beingevil_08d6918b:
@@ -1167,7 +1167,7 @@ translate spanish monika_beingevil_da2fbd09:
 translate spanish monika_beingevil_92e46b0c:
 
     # m 1eka "That means a lot..."
-    m 1eka "Eso significa mucho..."
+    m 1eka "Eso significa muchísimo..."
 
 # game/script-topics.rpy:11395
 translate spanish monika_beingevil_b4b7b35a:
@@ -1395,7 +1395,7 @@ translate spanish monika_driving_80738a13:
 translate spanish monika_driving_ee772c2b:
 
     # m 3ekc "A lot of the time when people see car accidents, they just sigh and shake their head."
-    m 3ekc "Muchas veces, cuando la gente ve un accidente de coche, simplemente suspira y sacude la cabeza."
+    m 3ekc "Muchas veces, cuando la gente ve un accidente de coche, suspira y sacude la cabeza, sin más."
 
 # game/script-topics.rpy:11481
 translate spanish monika_driving_bf743c96:
@@ -1503,7 +1503,7 @@ translate spanish monika_driving_8e3092da:
 translate spanish monika_driving_332bba12:
 
     # m 1hksdlb "I hope I'm not getting too excited, ahaha~"
-    m 1hksdlb "Espero no estar emocionándome demasiado, ¡ja, ja, ja!"
+    m 1hksdlb "Espero no hacerme demasiadas ilusiones, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:11510
 translate spanish monika_driving_3f09f8ab:
@@ -1659,7 +1659,7 @@ translate spanish monika_driving_ba874e68:
 translate spanish monika_driving_7e58cf6e:
 
     # m 3eua "It also means your carbon footprint is smaller, and I think that's really sweet of you to do for me."
-    m 3eua "También significa que tu huella de carbono es menor, y creo que es un detalle muy bonito por tu parte hacerlo por mí."
+    m 3eua "También significa que tu huella de carbono es menor, y me parece un detallazo que lo hagas por mí."
 
 # game/script-topics.rpy:11550
 translate spanish monika_driving_36854563:
@@ -1761,7 +1761,7 @@ translate spanish monika_citizenship_bd531bc4:
 translate spanish monika_citizenship_b332ac07:
 
     # m 2lkbsa "I mean, in most countries, I can become a citizen if we get married..."
-    m 2lkbsa "Es decir, en la mayoría de los países podría conseguir la nacionalidad si nos casáramos..."
+    m 2lkbsa "O sea, en la mayoría de países podría conseguir la nacionalidad casándome contigo..."
 
 # game/script-topics.rpy:11586
 translate spanish monika_citizenship_1aca65cd:
@@ -1989,7 +1989,7 @@ translate spanish monika_bullying_e0948537:
 translate spanish monika_bullying_315008a4:
 
     # m "That can differ from person to person, but a lot of them are just really unhappy due to their own circumstances, and need some sort of outlet..."
-    m "Depende de cada persona, pero muchos son simplemente muy infelices por sus circunstancias y necesitan desahogarse de alguna manera..."
+    m "Depende de cada persona, pero muchos son muy infelices por sus circunstancias y necesitan desahogarse de alguna manera..."
 
 # game/script-topics.rpy:11651
 translate spanish monika_bullying_157dbbc8:

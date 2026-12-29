@@ -153,7 +153,7 @@ translate spanish mas_chess_start_chess_4fc7f6cc:
 translate spanish mas_chess_start_chess_8d8da5bc:
 
     # m 3ekb "It really means a lot to me that you keep playing if you do~"
-    m 3ekb "Significa mucho para mí que sigas jugando aunque te frustres."
+    m 3ekb "Significa muchísimo que sigas jugando aunque te frustres."
 
 # game/chess.rpy:1073
 translate spanish mas_chess_start_chess_ff4c9b5d:
@@ -309,13 +309,13 @@ translate spanish mas_chess_start_chess_fe9c0937_2:
 translate spanish mas_chess_start_chess_673bb300:
 
     # m 1eua "Would you like to save this game?{nw}"
-    m 1eua "¿Te gustaría guardar esta partida?{nw}"
+    m 1eua "¿Quieres que guardemos esta partida?{nw}"
 
 # game/chess.rpy:1190
 translate spanish mas_chess_start_chess_922efe72:
 
     # m "Would you like to save this game?{fast}" nointeract
-    m "¿Te gustaría guardar esta partida?{fast}" nointeract
+    m "¿Quieres que guardemos esta partida?{fast}" nointeract
 
 # game/chess.rpy:1201
 translate spanish mas_chess_play_again_ask_52b51855:
@@ -411,13 +411,13 @@ translate spanish mas_chess_savegame_pgn_explain_0c85f20b:
 translate spanish mas_chess_savegame_pgn_explain_e897b6e6:
 
     # m 1tku "Right, [player]?{nw}"
-    m 1tku "¿No es así, [player]?{nw}"
+    m 1tku "¿A que no, [player]?{nw}"
 
 # game/chess.rpy:1332
 translate spanish mas_chess_savegame_pgn_explain_a013343e:
 
     # m "Right, [player]?{fast}" nointeract
-    m "¿No es así, [player]?{fast}" nointeract
+    m "¿A que no, [player]?{fast}" nointeract
 
 # game/chess.rpy:1335
 translate spanish mas_chess_savegame_pgn_explain_c46167fd:
@@ -459,7 +459,7 @@ translate spanish mas_chess_cannot_work_embarrassing_4bdc0c42:
 translate spanish mas_chess_cannot_work_embarrassing_a605df73:
 
     # m 1ekc "Sorry about that, [player]."
-    m 1ekc "Perdóname por eso, [player]."
+    m 1ekc "Perdona, [player]."
 
 # game/chess.rpy:1353
 translate spanish mas_chess_cannot_work_embarrassing_48c7dc74:
@@ -555,7 +555,7 @@ translate spanish mas_chess_save_multi_dlg_6be9d23e:
 translate spanish mas_chess_save_multi_dlg_a29fd4bb:
 
     # m 2eua "In that case, please take your time."
-    m 2eua "En ese caso, tómate tu tiempo."
+    m 2eua "Vale, tómate el tiempo que necesites."
 
 # game/chess.rpy:1440
 translate spanish mas_chess_save_multi_dlg_c739d190:
@@ -567,7 +567,7 @@ translate spanish mas_chess_save_multi_dlg_c739d190:
 translate spanish mas_chess_save_multi_dlg_0f026494:
 
     # m 1eua "Alright."
-    m 1eua "De acuerdo."
+    m 1eua "Vale."
 
 # game/chess.rpy:1472
 translate spanish mas_chess_dlg_quicksave_lost_53ee25dd:
@@ -711,7 +711,7 @@ translate spanish mas_chess_dlg_quickfile_lost_deleted_ad363a17:
 translate spanish mas_chess_dlg_quickfile_lost_deleted_0f2b82a7:
 
     # m 1rsc "I guess you just deleted it by mistake then."
-    m 1rsc "Entonces, creo que la eliminaste por error."
+    m 1rsc "Ah, entonces la borraste sin querer."
 
 # game/chess.rpy:1539
 translate spanish mas_chess_dlg_quickfile_lost_deleted_19a3e417:
@@ -735,7 +735,7 @@ translate spanish mas_chess_dlg_quickfile_lost_ofcoursenot_575df7d4:
 translate spanish mas_chess_dlg_quickfile_lost_ofcoursenot_87a07ff4:
 
     # m 2dsc "Nevermind."
-    m 2dsc "No importa."
+    m 2dsc "Déjalo."
 
 # game/chess.rpy:1552
 translate spanish mas_chess_dlg_quickfile_lost_ofcoursenot_16a2e1d9:
@@ -1029,13 +1029,13 @@ translate spanish mas_chess_dlg_quickfile_edited_yes_19b04a78:
 translate spanish mas_chess_dlg_quickfile_edited_yes_eb17b3ec:
 
     # m 1eua "Luckily, I still remember a little bit of the last game, so we can continue it from there."
-    m 1eua "Por fortuna, todavía recuerdo un poco la última partida, así que podemos continuar desde ahí."
+    m 1eua "Por suerte, todavía recuerdo un poco la última partida, así que podemos continuar desde ahí."
 
 # game/chess.rpy:1741
 translate spanish mas_chess_dlg_quickfile_edited_yes_game_ruined_59588614:
 
     # m 1lfc "Since that game's been ruined, let's just play a new game."
-    m 1lfc "Dado que esa partida se ha estropeado, mejor empecemos una nueva."
+    m 1lfc "Como esa partida se ha estropeado, mejor empecemos una nueva."
 
 # game/chess.rpy:1748
 translate spanish mas_chess_dlg_quickfile_edited_yes_game_ruined_1698f73d:
@@ -1053,7 +1053,7 @@ translate spanish mas_chess_dlg_quickfile_edited_yes_game_ruined_aa12a669:
 translate spanish mas_chess_dlg_quickfile_edited_yes_game_ruined_33d9446e:
 
     # m 2dsc "I'm not surprised..."
-    m 2dsc "En verdad no me sorprende..."
+    m 2dsc "La verdad, no me sorprende..."
 
 # game/chess.rpy:1757
 translate spanish mas_chess_dlg_quickfile_edited_yes_game_ruined_7d5b4099:
@@ -1272,15 +1272,15 @@ translate spanish strings:
 
     # game/chess.rpy:1129
     old "It makes me really happy to see you win~"
-    new "Me hace muy feliz verte ganar."
+    new "Me alegro muchísimo de verte ganar."
 
     # game/chess.rpy:1129
     old "I'm happy to see you win!"
-    new "Verte ganar me pone muy feliz."
+    new "Me alegro mucho de verte ganar."
 
     # game/chess.rpy:1129
     old "No matter the outcome, I'll always enjoy playing with you."
-    new "No importa quién gane, disfruto mucho jugando contigo."
+    new "Da igual quién gane, siempre disfruto jugando contigo."
 
     # game/chess.rpy:1189
     old "Yes."
@@ -1317,7 +1317,7 @@ translate spanish strings:
 
     # game/chess.rpy:1507
     old "Maybe..."
-    new "Tal vez..."
+    new "A lo mejor..."
 
     # game/chess.rpy:1507
     old "Of course not!"
@@ -1333,7 +1333,7 @@ translate spanish strings:
 
     # game/chess.rpy:1727
     old "I'm sorry."
-    new "Lo lamento mucho."
+    new "Lo siento mucho."
 
     # game/chess.rpy:1916
     old "Select piece to promote to"
@@ -1417,7 +1417,7 @@ translate spanish strings:
 
     # game/chess.rpy:3445
     old "You'd like to continue later?"
-    new "¿Te gustaría seguir con esto más tarde?"
+    new "¿Quieres que sigamos luego?"
 
     # game/chess.rpy:3460
     old "Are you sure you want to give up?"

@@ -9,7 +9,7 @@ translate spanish mas_selector_generic_sidebar_select_acs_3dd0f7cb:
 translate spanish mas_selector_generic_sidebar_select_acs_bd2a5f73:
 
     # m 1eka "Oh, alright."
-    m 1eka "Ah, de acuerdo."
+    m 1eka "Ah, vale."
 
 # game/zz_selector.rpy:3989
 translate spanish monika_clothes_select_74680220:
@@ -21,7 +21,7 @@ translate spanish monika_clothes_select_74680220:
 translate spanish monika_clothes_select_bd2a5f73:
 
     # m 1eka "Oh, alright."
-    m 1eka "Ah, de acuerdo."
+    m 1eka "Ah, vale."
 
 # game/zz_selector.rpy:4096
 translate spanish monika_event_clothes_select_74680220:
@@ -33,7 +33,7 @@ translate spanish monika_event_clothes_select_74680220:
 translate spanish monika_event_clothes_select_bd2a5f73:
 
     # m 1eka "Oh, alright."
-    m 1eka "Ah, de acuerdo."
+    m 1eka "Ah, vale."
 
 # game/zz_selector.rpy:4146
 translate spanish monika_hair_select_74680220:
@@ -45,7 +45,7 @@ translate spanish monika_hair_select_74680220:
 translate spanish monika_hair_select_bd2a5f73:
 
     # m 1eka "Oh, alright."
-    m 1eka "Ah, de acuerdo."
+    m 1eka "Ah, vale."
 
 # game/zz_selector.rpy:4226
 translate spanish monika_ribbon_select_13d1eccf:
@@ -57,7 +57,7 @@ translate spanish monika_ribbon_select_13d1eccf:
 translate spanish monika_ribbon_select_bd2a5f73:
 
     # m 1eka "Oh, alright."
-    m 1eka "Ah, de acuerdo."
+    m 1eka "Ah, vale."
 
 # game/zz_selector.rpy:4304
 translate spanish monika_hairflower_select_13d1eccf:
@@ -69,13 +69,13 @@ translate spanish monika_hairflower_select_13d1eccf:
 translate spanish monika_hairflower_select_bd2a5f73:
 
     # m 1eka "Oh, alright."
-    m 1eka "Ah, de acuerdo."
+    m 1eka "Ah, vale."
 
 translate spanish strings:
 
     # game/zz_selector.rpy:693
     old "Good choice, [player]!"
-    new "¡Buena elección, [player]!"
+    new "¡Qué bien has elegido, [player]!"
 
     # game/zz_selector.rpy:693
     old "I was thinking the same thing, [player]!"
@@ -83,7 +83,7 @@ translate spanish strings:
 
     # game/zz_selector.rpy:693
     old "Great choice, [player]!"
-    new "¡Qué buena elección, [player]!"
+    new "¡Qué bien has elegido, [player]!"
 
     # game/zz_selector.rpy:693
     old "What do you think, [player]?"
@@ -119,7 +119,7 @@ translate spanish strings:
 
     # game/zz_selector.rpy:710
     old "I think this hairstyle works better with a different outfit."
-    new "Creo que este peinado queda mejor con otro conjunto."
+    new "Este peinado queda mejor con otro conjunto."
 
     # game/zz_selector.rpy:710
     old "That doesn't really work with my hair."
@@ -131,11 +131,11 @@ translate spanish strings:
 
     # game/zz_selector.rpy:710
     old "This might work with a different hairstyle."
-    new "Esto podría quedar bien con un peinado diferente."
+    new "Con otro peinado, esto quedaría bien."
 
     # game/zz_selector.rpy:710
     old "I don't really think this goes with my hair."
-    new "La verdad es que no creo que esto pegue con mi pelo."
+    new "Esto no pega con mi pelo, la verdad."
 
     # game/zz_selector.rpy:3187
     old "Filter"
@@ -160,7 +160,7 @@ translate spanish strings:
 
     # game/zz_selector.rpy:3981
     old "Which clothes would you like me to wear?"
-    new "¿Qué ropa te gustaría que me pusiera?"
+    new "¿Qué ropa quieres que me ponga?"
 
     # game/zz_selector.rpy:4065
     old "Do you want me to change?"
@@ -168,19 +168,19 @@ translate spanish strings:
 
     # game/zz_selector.rpy:4137
     old "Which hairstyle would you like me to wear?"
-    new "¿Qué peinado te gustaría que llevara?"
+    new "¿Qué peinado quieres que lleve?"
 
     # game/zz_selector.rpy:4217
     old "Which hair tie would you like me to use?"
-    new "¿Qué coletero te gustaría que usara?"
+    new "¿Qué coletero quieres que use?"
 
     # game/zz_selector.rpy:4261
     old "Which hairclip would you like me to wear?"
-    new "¿Qué pasador te gustaría que me pusiera?"
+    new "¿Qué pasador quieres que me ponga?"
 
     # game/zz_selector.rpy:4299
     old "Which flower would you like me to put in my hair?"
-    new "¿Qué flor te gustaría que me pusiera en el pelo?"
+    new "¿Qué flor quieres que me ponga en el pelo?"
 
 
     # game/zz_selector.rpy:41

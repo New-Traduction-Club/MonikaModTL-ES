@@ -243,7 +243,7 @@ translate spanish mas_reaction_gift_generic_0c8fce86:
 translate spanish mas_reaction_gift_generic_dd10507a:
 
     # m 2rksdld "But for some reason I can't read the file."
-    m 2rksdld "Pero por alguna razón no puedo leer el archivo."
+    m 2rksdld "Pero por lo que sea no puedo leer el archivo."
 
 # game/zz_reactions.rpy:1068
 translate spanish mas_reaction_gift_generic_d3ac1c7b:
@@ -363,7 +363,7 @@ translate spanish mas_reaction_gift_generic_clothes_json_83022dc6:
 translate spanish mas_reaction_gift_generic_clothes_json_bbb2a1af:
 
     # m 7rka "I'd try it on for you, but I think it'd be better to wait for the right occasion..."
-    m 7rka "Me lo probaría para que me vieras, pero mejor esperamos al momento adecuado..."
+    m 7rka "Me lo probaría para que me vieras, pero mejor esperar al momento adecuado..."
 
 # game/zz_reactions.rpy:1163
 translate spanish mas_reaction_gift_generic_clothes_json_de10a54f:
@@ -435,7 +435,7 @@ translate spanish mas_reaction_gift_hairclip_2d6772d2:
 translate spanish mas_reaction_gift_hairclip_0002bb7e:
 
     # m 1hua "If you want me to wear it, just ask, okay?"
-    m 1hua "Si quieres que me lo ponga, solo pídemelo, ¿vale?"
+    m 1hua "Si quieres que me lo ponga, pídemelo y ya, ¿vale?"
 
 # game/zz_reactions.rpy:1264
 translate spanish mas_reaction_gift_hairclip_e1f5c01e:
@@ -465,7 +465,7 @@ translate spanish mas_reaction_gift_coffee_7d680bdb:
 translate spanish mas_reaction_gift_coffee_0ec93095:
 
     # m 1eka "Te avisaré cuando se me esté acabando, ¿de acuerdo?"
-    m 1eka "Te avisaré cuando se me esté acabando, ¿de acuerdo?"
+    m 1eka "Te avisaré cuando se me esté acabando, ¿vale?"
 
 # game/zz_reactions.rpy:1301
 translate spanish mas_reaction_gift_coffee_e38bc571:
@@ -531,13 +531,13 @@ translate spanish mas_reaction_gift_coffee_995c4839:
 translate spanish mas_reaction_gift_coffee_17df1737:
 
     # m 3eua "Why don't I go ahead and make a cup right now?"
-    m 3eua "¿Por qué no preparo una taza ahora mismo?"
+    m 3eua "¿Y si preparo una taza ahora mismo?"
 
 # game/zz_reactions.rpy:1331
 translate spanish mas_reaction_gift_coffee_5034c871:
 
     # m 1eua "I'd like to share the first with you, after all."
-    m 1eua "Después de todo, me gustaría compartir la primera contigo."
+    m 1eua "Al fin y al cabo, quiero compartir la primera contigo."
 
 # game/zz_reactions.rpy:1336
 translate spanish mas_reaction_gift_coffee_47df51b9:
@@ -579,7 +579,7 @@ translate spanish mas_reaction_hotchocolate_d88dfaf4:
 translate spanish mas_reaction_hotchocolate_4e49b99a:
 
     # m 1eka "I'll let you know when I'm running out, alright?"
-    m 1eka "Te avisaré cuando me quede poco, ¿de acuerdo?"
+    m 1eka "Te avisaré cuando me quede poco, ¿vale?"
 
 # game/zz_reactions.rpy:1369
 translate spanish mas_reaction_hotchocolate_e915dde0:
@@ -645,13 +645,13 @@ translate spanish mas_reaction_hotchocolate_ccb2359b:
 translate spanish mas_reaction_hotchocolate_878188d2:
 
     # m 2ekbfa "Someday I hope to be able to drink hot chocolate with you, sharing a blanket by the fireplace..."
-    m 2ekbfa "Espero poder tomar chocolate caliente contigo algún día, tapad[end_letter_gender]s con una manta junto a la chimenea..."
+    m 2ekbfa "Ojalá algún día podamos tomar chocolate caliente contigo, tapad[end_letter_gender]s con una manta junto a la chimenea..."
 
 # game/zz_reactions.rpy:1394
 translate spanish mas_reaction_hotchocolate_d8a46f3a:
 
     # m 3ekbfa "...Doesn't that sound so romantic?"
-    m 3ekbfa "¿No suena muy romántico?"
+    m 3ekbfa "¿A que suena muy romántico?"
 
 # game/zz_reactions.rpy:1395
 translate spanish mas_reaction_hotchocolate_61aa82df:
@@ -663,7 +663,7 @@ translate spanish mas_reaction_hotchocolate_61aa82df:
 translate spanish mas_reaction_hotchocolate_74db933c:
 
     # m 1hua "But for now, at least I can enjoy it here."
-    m 1hua "Pero por ahora puedo disfrutarlo aquí, al menos."
+    m 1hua "Pero de momento, al menos puedo disfrutarlo aquí."
 
 # game/zz_reactions.rpy:1397
 translate spanish mas_reaction_hotchocolate_db73877e:
@@ -681,7 +681,7 @@ translate spanish mas_reaction_hotchocolate_995c4839:
 translate spanish mas_reaction_hotchocolate_1fd5a84a:
 
     # m 3eua "In fact, I think I'll make some right now!"
-    m 3eua "¡De hecho, creo que voy a preparar un poco ahora mismo!"
+    m 3eua "¡Pues creo que voy a preparar un poco ahora mismo!"
 
 # game/zz_reactions.rpy:1414
 translate spanish mas_reaction_hotchocolate_cb1cad3f:
@@ -759,7 +759,7 @@ translate spanish mas_reaction_quetzal_plush_79636152:
 translate spanish mas_reaction_quetzal_plush_9470a910:
 
     # m 1eua "I did mention that I'd like to have a quetzal as a pet..."
-    m 1eua "Te comenté que me gustaría tener un quetzal de mascota..."
+    m 1eua "Te comenté que me encantaría tener un quetzal de mascota..."
 
 # game/zz_reactions.rpy:1487
 translate spanish mas_reaction_quetzal_plush_f8b0cb24:
@@ -777,7 +777,7 @@ translate spanish mas_reaction_quetzal_plush_90e5ea7a:
 translate spanish mas_reaction_quetzal_plush_06bb5710:
 
     # m 1eua "A quetzal would be my first choice for a pet..."
-    m 1eua "Un quetzal sería mi primera elección de mascota..."
+    m 1eua "Un quetzal sería lo primero que elegiría como mascota..."
 
 # game/zz_reactions.rpy:1490
 translate spanish mas_reaction_quetzal_plush_6e917744:
@@ -849,7 +849,7 @@ translate spanish mas_reaction_promisering_e5cbd3cd:
 translate spanish mas_reaction_promisering_da9c9113:
 
     # extend 1wkbltpa "I'm sorry, [player], I just... {w=0.5}{nw}"
-    extend 1wkbltpa " Lo siento, [player], es solo que... {w=0.5}{nw}"
+    extend 1wkbltpa " Lo siento, [player], es que... {w=0.5}{nw}"
 
 # game/zz_reactions.rpy:1528
 translate spanish mas_reaction_promisering_2f2294e9:
@@ -975,7 +975,7 @@ translate spanish mas_reaction_promisering_db87be41:
 translate spanish mas_reaction_promisering_fea15e1b:
 
     # m 1skbltpa "So I'll gladly accept this ring as a symbol of that promise."
-    m 1skbltpa "Así que aceptaré encantada este anillo como símbolo de esa promesa."
+    m 1skbltpa "Así que lo acepto encantada como símbolo de esa promesa."
 
 # game/zz_reactions.rpy:1558
 translate spanish mas_reaction_promisering_3a94a7d4:
@@ -1029,7 +1029,7 @@ translate spanish mas_reaction_promisering_bf92fec9:
 translate spanish mas_reaction_promisering_d5d4ac66:
 
     # m 2rksdlb "That's such a sweet gesture, and I really appreciate it..."
-    m 2rksdlb "Es un gesto muy dulce, y de verdad que te lo agradezco..."
+    m 2rksdlb "Qué detallazo, y de verdad que te lo agradezco..."
 
 # game/zz_reactions.rpy:1576
 translate spanish mas_reaction_promisering_f4da61cd:
@@ -1047,7 +1047,7 @@ translate spanish mas_reaction_promisering_c64b44d8:
 translate spanish mas_reaction_promisering_6309d75a:
 
     # m 2ekd "So, please, just wait until we're a little further into our relationship, [player], and then I'll glady accept this ring."
-    m 2ekd "Así que, por favor, espera a que llevemos un poco más de tiempo junt[end_letter_gender]s, [player], y entonces aceptaré encantada este anillo."
+    m 2ekd "Así que, por favor, espera a que llevemos un poco más de tiempo junt[end_letter_gender]s, [player], y entonces lo acepto encantada."
 
 # game/zz_reactions.rpy:1581
 translate spanish mas_reaction_promisering_275d8d1e:
@@ -1077,7 +1077,7 @@ translate spanish mas_reaction_promisering_d0a636f5:
 translate spanish mas_reaction_promisering_a59bed49:
 
     # m 2ekc "Maybe when we get further in our relationship."
-    m 2ekc "Quizá cuando llevemos más tiempo junt[end_letter_gender]s."
+    m 2ekc "A lo mejor cuando llevemos más tiempo junt[end_letter_gender]s."
 
 # game/zz_reactions.rpy:1588
 translate spanish mas_reaction_promisering_1e0736eb:
@@ -1095,7 +1095,7 @@ translate spanish mas_reaction_promisering_af2640d6:
 translate spanish mas_reaction_promisering_6cedeedc:
 
     # m "While I appreciate the thought...{w=1}I can't accept it right now."
-    m "Aunque agradezco el detalle...{w=1} no puedo aceptarlo ahora mismo."
+    m "Aunque te agradezco el detalle...{w=1} no puedo aceptarlo ahora mismo."
 
 # game/zz_reactions.rpy:1591
 translate spanish mas_reaction_promisering_032bf039:
@@ -1119,7 +1119,7 @@ translate spanish mas_reaction_promisering_dab6d8bc:
 translate spanish mas_reaction_promisering_5154358e:
 
     # m 2ekc "I need to be completely sure when I accept this that it means forever..."
-    m 2ekc "Cuando lo acepte, necesito estar completamente segura de que es para siempre..."
+    m 2ekc "Cuando lo acepte, tengo que estar segurísima de que es para siempre..."
 
 # game/zz_reactions.rpy:1598
 translate spanish mas_reaction_promisering_693bf5e1:
@@ -1131,7 +1131,7 @@ translate spanish mas_reaction_promisering_693bf5e1:
 translate spanish mas_reaction_promisering_4dd2b161:
 
     # m 2dsd "When I know that, I will happily accept your ring, [player]."
-    m 2dsd "Cuando lo sepa, aceptaré encantada tu anillo, [player]."
+    m 2dsd "Cuando lo sepa, acepto encantada tu anillo, [player]."
 
 # game/zz_reactions.rpy:1601
 translate spanish mas_reaction_promisering_90db757b:
@@ -1179,7 +1179,7 @@ translate spanish mas_reaction_cupcake_06b6d6e7:
 translate spanish mas_reaction_cupcake_d58da98e:
 
     # m 3eub "Maybe in the future once I get better at programming, I'll be able to make one here."
-    m 3eub "Quizá en el futuro, cuando se me dé mejor programar, pueda crear una aquí."
+    m 3eub "A lo mejor en el futuro, cuando programe mejor, puedo crear una aquí."
 
 # game/zz_reactions.rpy:1620
 translate spanish mas_reaction_cupcake_7da4b833:
@@ -1203,7 +1203,7 @@ translate spanish mas_reaction_candy_50722bed:
 translate spanish mas_reaction_candy_48271c6d:
 
     # m 1eka "That's so {i}sweet{/i}..."
-    m 1eka "Qué detalle tan dulce..."
+    m 1eka "Qué detallazo..."
 
 # game/zz_reactions.rpy:1648
 translate spanish mas_reaction_candy_3772217d:
@@ -1215,7 +1215,7 @@ translate spanish mas_reaction_candy_3772217d:
 translate spanish mas_reaction_candy_818280a0:
 
     # m 1eka "Kidding aside, that's really nice of you."
-    m 1eka "Bromas aparte, es un bonito detalle por tu parte."
+    m 1eka "Bromas aparte, qué detallazo."
 
 # game/zz_reactions.rpy:1650
 translate spanish mas_reaction_candy_4e2b0899:
@@ -1233,7 +1233,7 @@ translate spanish mas_reaction_candy_b68ea873:
 translate spanish mas_reaction_candy_80690e59:
 
     # m 1eka "You always know exactly what will make me happy~"
-    m 1eka "Siempre sabes justo qué me hace feliz."
+    m 1eka "Siempre sabes justo lo que me hace feliz."
 
 # game/zz_reactions.rpy:1653
 translate spanish mas_reaction_candy_eda34481:
@@ -1275,13 +1275,13 @@ translate spanish mas_reaction_candy_6d1834e2:
 translate spanish mas_reaction_candy_58aa3f7b:
 
     # m 1eka "That's really nice of you..."
-    m 1eka "Es un bonito detalle por tu parte..."
+    m 1eka "Qué detallazo..."
 
 # game/zz_reactions.rpy:1664
 translate spanish mas_reaction_candy_7af1ec0b:
 
     # m 1lksdla "But I think this is enough."
-    m 1lksdla "Pero creo que con esto es suficiente."
+    m 1lksdla "Pero creo que con esto basta."
 
 # game/zz_reactions.rpy:1665
 translate spanish mas_reaction_candy_32686d33:
@@ -1347,7 +1347,7 @@ translate spanish mas_reaction_candy_77285284:
 translate spanish mas_reaction_candy_64e8f58d:
 
     # m 2rkc "It was really nice of you to get me all of this candy on Halloween, but enough is enough..."
-    m 2rkc "Ha sido un detalle muy bonito por tu parte traerme todas estas chuches en Halloween, pero ya basta..."
+    m 2rkc "Qué detallazo traerme todas estas chuches en Halloween, pero ya basta..."
 
 # game/zz_reactions.rpy:1679
 translate spanish mas_reaction_candy_4d88c02f:
@@ -1407,13 +1407,13 @@ translate spanish mas_reaction_candycorn_cb1d53fc:
 translate spanish mas_reaction_candycorn_1ec5a865:
 
     # m 2lksdla "That's really nice of you..."
-    m 2lksdla "Es un bonito detalle por tu parte..."
+    m 2lksdla "Qué detallazo..."
 
 # game/zz_reactions.rpy:1722
 translate spanish mas_reaction_candycorn_69071440:
 
     # m 2lksdla "But...{w=1}umm...{w=1}I don't actually like candy corn."
-    m 2lksdla "Pero... {w=1}emm... {w=1}en realidad no me gustan los caramelos de maíz."
+    m 2lksdla "Pero... {w=1}emm... {w=1}la verdad es que no me gustan los caramelos de maíz."
 
 # game/zz_reactions.rpy:1723
 translate spanish mas_reaction_candycorn_8c25eb98:
@@ -1431,7 +1431,7 @@ translate spanish mas_reaction_candycorn_6d3e03ad:
 translate spanish mas_reaction_candycorn_fc2537ff:
 
     # m 1hua "And if you could find a way to get some other candy for me, it'd make me really happy, [player]!"
-    m 1hua "¡Y si pudieras conseguirme otra chuche, me harías muy feliz, [player]!"
+    m 1hua "¡Y si pudieras conseguirme otra chuche, me haría muchísima ilusión, [player]!"
 
 # game/zz_reactions.rpy:1728
 translate spanish mas_reaction_candycorn_53acb405:
@@ -1455,7 +1455,7 @@ translate spanish mas_reaction_candycorn_37b51068:
 translate spanish mas_reaction_candycorn_1914ff53:
 
     # m 4ekc "So could you please try to find something else?"
-    m 4ekc "¿Podrías buscar otra cosa, por favor?"
+    m 4ekc "Busca otra cosa, por favor."
 
 # game/zz_reactions.rpy:1732
 translate spanish mas_reaction_candycorn_966460c8:
@@ -1539,7 +1539,7 @@ translate spanish mas_reaction_fudge_9570c593:
 translate spanish mas_reaction_fudge_d65279c2:
 
     # m 1wuo "...more fudge."
-    m 1wuo "Más dulce de azúcar."
+    m 1wuo "...más dulce de azúcar."
 
 # game/zz_reactions.rpy:1783
 translate spanish mas_reaction_fudge_28f34feb:
@@ -1569,7 +1569,7 @@ translate spanish mas_reaction_fudge_961930e7:
 translate spanish mas_reaction_fudge_c7802ee5:
 
     # m 3eksdla "...maybe later, okay?"
-    m 3eksdla "Quizá más tarde, ¿vale?"
+    m 3eksdla "A lo mejor más tarde, ¿vale?"
 
 # game/zz_reactions.rpy:1808
 translate spanish mas_reaction_christmascookies_8f70ecff:
@@ -1653,7 +1653,7 @@ translate spanish mas_reaction_christmascookies_9546b108:
 translate spanish mas_reaction_candycane_e8716859:
 
     # m 1eksdla "[player], I think I have enough candy canes for now."
-    m 1eksdla "[player], creo que tengo suficientes bastones de caramelo por ahora."
+    m 1eksdla "[player], creo que ya tengo bastantes bastones de caramelo."
 
 # game/zz_reactions.rpy:1866
 translate spanish mas_reaction_candycane_8c1f3ab9:
@@ -1755,13 +1755,13 @@ translate spanish mas_reaction_new_ribbon_a7bea753:
 translate spanish mas_reaction_new_ribbon_1e06ab09:
 
     # m 3eka "...so being able to change my ribbon color is such a nice change of pace."
-    m 3eka "Así que poder cambiar el color de mi lazo es un cambio muy agradable."
+    m 3eka "Así que poder cambiar el color de mi lazo me viene genial para variar."
 
 # game/zz_reactions.rpy:2293
 translate spanish mas_reaction_new_ribbon_2d0cdf0d:
 
     # m 2dsa "In fact, I'll put it on right now.{w=0.5}.{w=0.5}.{nw}"
-    m 2dsa "De hecho, me lo pondré ahora mismo.{w=0.5}.{w=0.5}.{nw}"
+    m 2dsa "Pues me lo pongo ahora mismo.{w=0.5}.{w=0.5}.{nw}"
 
 # game/zz_reactions.rpy:2297
 translate spanish mas_reaction_new_ribbon_a7694e86:
@@ -1773,7 +1773,7 @@ translate spanish mas_reaction_new_ribbon_a7694e86:
 translate spanish mas_reaction_new_ribbon_86d065ae:
 
     # m 1eka "You always make me feel so loved..."
-    m 1eka "Siempre me haces sentir tan querida..."
+    m 1eka "Contigo siempre me siento queridísima..."
 
 # game/zz_reactions.rpy:2302
 translate spanish mas_reaction_new_ribbon_d579d9a2:
@@ -1845,7 +1845,7 @@ translate spanish mas_reaction_gift_roses_526674b1:
 translate spanish mas_reaction_gift_roses_ad5da58e:
 
     # m 3skbsa "I'm so happy right now."
-    m 3skbsa "Estoy tan contenta ahora mismo."
+    m 3skbsa "Estoy contentísima ahora mismo."
 
 # game/zz_reactions.rpy:2346
 translate spanish mas_reaction_gift_roses_63d386dc:
@@ -1899,19 +1899,19 @@ translate spanish mas_reaction_gift_roses_9bd4a258:
 translate spanish mas_reaction_gift_roses_6d881a3b:
 
     # m 3ekbsa "I always love getting roses from you."
-    m 3ekbsa "Siempre me encanta recibir rosas de ti."
+    m 3ekbsa "Me encanta que me regales rosas, siempre."
 
 # game/zz_reactions.rpy:2373
 translate spanish mas_reaction_gift_roses_88da808b:
 
     # m 1dsbsu "Especially on a day like today."
-    m 1dsbsu "Especialmente en un día como hoy."
+    m 1dsbsu "Sobre todo en un día como hoy."
 
 # game/zz_reactions.rpy:2374
 translate spanish mas_reaction_gift_roses_cd5bd24d:
 
     # m 1ekbsa "It's really sweet of you to get these for me."
-    m 1ekbsa "Es muy dulce por tu parte traerme estas rosas."
+    m 1ekbsa "Qué detallazo traerme estas rosas."
 
 # game/zz_reactions.rpy:2375
 translate spanish mas_reaction_gift_roses_bf91a912:
@@ -1947,25 +1947,25 @@ translate spanish mas_reaction_gift_roses_0d8345dc:
 translate spanish mas_reaction_gift_roses_9a483078:
 
     # m 1hksdla "[player], I'm flattered, really, but you don't need to give me so many roses."
-    m 1hksdla "[player], me siento halagada, de verdad, pero no necesitas darme tantas rosas."
+    m 1hksdla "[player], me halaga, de verdad, pero no hace falta que me des tantas rosas."
 
 # game/zz_reactions.rpy:2400
 translate spanish mas_reaction_gift_roses_8ced6567:
 
     # m 1ekbsa "You'll always be my special rose after all, ehehe~"
-    m 1ekbsa "Después de todo, siempre serás mi rosa especial, je, je."
+    m 1ekbsa "Al fin y al cabo, siempre serás mi rosa especial, je, je."
 
 # game/zz_reactions.rpy:2402
 translate spanish mas_reaction_gift_roses_53ccf0fb:
 
     # m 1ekbsa "A single rose from you is already more than I could have ever asked for."
-    m 1ekbsa "Una sola rosa tuya ya es más de lo que podría haber pedido."
+    m 1ekbsa "Una sola rosa tuya ya es más de lo que nunca me habría atrevido a pedir."
 
 # game/zz_reactions.rpy:2431
 translate spanish mas_reaction_gift_chocolates_56aa294a:
 
     # m 1tsu "That's so {i}sweet{/i} of you, ehehe~"
-    m 1tsu "Qué detalle tan {i}dulce{/i} por tu parte, je, je."
+    m 1tsu "Qué {i}detallazo{/i}, je, je."
 
 # game/zz_reactions.rpy:2435
 translate spanish mas_reaction_gift_chocolates_d8f3ba7f:
@@ -1977,7 +1977,7 @@ translate spanish mas_reaction_gift_chocolates_d8f3ba7f:
 translate spanish mas_reaction_gift_chocolates_0b8ac3d6:
 
     # m 1ekbfa "You really know how to make a girl feel special, [player]."
-    m 1ekbfa "Sabes muy bien cómo hacer que una chica se sienta especial, [player]."
+    m 1ekbfa "Se te da genial hacer que una chica se sienta especial, [player]."
 
 # game/zz_reactions.rpy:2438
 translate spanish mas_reaction_gift_chocolates_86c43bb2:
@@ -1995,7 +1995,7 @@ translate spanish mas_reaction_gift_chocolates_cf3bd76b:
 translate spanish mas_reaction_gift_chocolates_9e6e3b18:
 
     # m 3ekbfa "It means a lot getting these from you."
-    m 3ekbfa "Que me los regales tú significa mucho para mí."
+    m 3ekbfa "Que me los regales tú significa muchísimo."
 
 # game/zz_reactions.rpy:2443
 translate spanish mas_reaction_gift_chocolates_cde64ba7:
@@ -2019,7 +2019,7 @@ translate spanish mas_reaction_gift_chocolates_c2f2059b:
 translate spanish mas_reaction_gift_chocolates_c0e48f8c:
 
     # m 3rksdlb "But until that day comes, I'll just have to enjoy them for both of us, ahaha!"
-    m 3rksdlb "Pero hasta que llegue ese día, ¡tendré que disfrutarlos por l[end_letter_gender]s dos! ¡Ja, ja, ja!"
+    m 3rksdlb "Pero hasta que llegue ese día, ¡me los comeré por l[end_letter_gender]s dos! ¡Ja, ja, ja!"
 
 # game/zz_reactions.rpy:2447
 translate spanish mas_reaction_gift_chocolates_01eee8d5:
@@ -2037,7 +2037,7 @@ translate spanish mas_reaction_gift_chocolates_3d566e10:
 translate spanish mas_reaction_gift_chocolates_56f3d567:
 
     # m 1eka "And getting some from you means a lot to me."
-    m 1eka "Y que me los regales tú significa mucho para mí."
+    m 1eka "Y que me los regales tú significa muchísimo."
 
 # game/zz_reactions.rpy:2452
 translate spanish mas_reaction_gift_chocolates_c23cf6d1:
@@ -2067,7 +2067,7 @@ translate spanish mas_reaction_gift_chocolates_b2a16cb5:
 translate spanish mas_reaction_gift_chocolates_fb837bbc:
 
     # m 1ekbfa "You really know how to make me feel special."
-    m 1ekbfa "Sabes muy bien cómo hacerme sentir especial."
+    m 1ekbfa "Se te da genial hacerme sentir especial."
 
 # game/zz_reactions.rpy:2481
 translate spanish mas_reaction_gift_chocolates_4584592d:
@@ -2085,7 +2085,7 @@ translate spanish mas_reaction_gift_chocolates_8cda0eb0:
 translate spanish mas_reaction_gift_chocolates_d3540c37:
 
     # m 1ekbsa "Every bite reminds me of how sweet you are, ehehe~"
-    m 1ekbsa "Cada bocado me recuerda lo dulce que eres, je, je."
+    m 1ekbsa "Cada bocado me recuerda que eres un amor, je, je."
 
 # game/zz_reactions.rpy:2491
 translate spanish mas_reaction_gift_chocolates_6c54ed1f:
@@ -2097,7 +2097,7 @@ translate spanish mas_reaction_gift_chocolates_6c54ed1f:
 translate spanish mas_reaction_gift_chocolates_4db4341a:
 
     # m 3tku "You really love to spoil me don't you,{w=0.2} {nw}"
-    m 3tku "De verdad te encanta mimarme, ¿a que sí?{w=0.2} {nw}"
+    m 3tku "Te encanta mimarme, ¿a que sí?{w=0.2} {nw}"
 
 # game/zz_reactions.rpy:2493
 translate spanish mas_reaction_gift_chocolates_4728e9ab:
@@ -2127,7 +2127,7 @@ translate spanish mas_reaction_gift_chocolates_6e92af18:
 translate spanish mas_reaction_gift_chocolates_41b3791e:
 
     # m 3eka "I think you've given me enough chocolates today."
-    m 3eka "Creo que me has dado suficientes chocolates por hoy."
+    m 3eka "Creo que ya me has dado bastantes chocolates por hoy."
 
 # game/zz_reactions.rpy:2500
 translate spanish mas_reaction_gift_chocolates_9e7d0a90:
@@ -2181,7 +2181,7 @@ translate spanish mas_remove_choc_bf07de9c_1:
 translate spanish mas_remove_choc_17273ef2:
 
     # m 3hksdlb "Ahaha! I should probably put these away for now..."
-    m 3hksdlb "¡Ja, ja, ja! Probablemente debería guardarlos por ahora..."
+    m 3hksdlb "¡Ja, ja, ja! Mejor los guardo de momento..."
 
 # game/zz_reactions.rpy:2525
 translate spanish mas_remove_choc_8f54a9a6:
@@ -2193,7 +2193,7 @@ translate spanish mas_remove_choc_8f54a9a6:
 translate spanish mas_remove_choc_303f46fc:
 
     # m 1eua "So what else did you want to do today?"
-    m 1eua "Entonces, ¿qué más querías hacer hoy?"
+    m 1eua "Bueno, ¿qué más te apetece hacer hoy?"
 
 # game/zz_reactions.rpy:2552
 translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_7b0a25a9:
@@ -2223,7 +2223,7 @@ translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_69da2244:
 translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_d4733bf8:
 
     # m 5ekbfa "I think it's really cute, [player]..."
-    m 5ekbfa "Creo que es muy mono, [player]..."
+    m 5ekbfa "Es monísimo, [player]..."
 
 # game/zz_reactions.rpy:2562
 translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_1f5604ba:
@@ -2235,7 +2235,7 @@ translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_1f5604ba:
 translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_dd5a540c:
 
     # m 2rksdla "...But for now, it's a little chilly in here..."
-    m 2rksdla "Pero por ahora, hace un poco de frío aquí..."
+    m 2rksdla "Pero de momento hace fresquito aquí..."
 
 # game/zz_reactions.rpy:2568
 translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_0ce41e5f:
@@ -2253,7 +2253,7 @@ translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_7c60149f:
 translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_96cea41f:
 
     # m 2rksdla "It's a little embarrassing just sitting here like this in front of you."
-    m 2rksdla "Es un poco vergonzoso estar sentada así delante de ti."
+    m 2rksdla "Me da un poco de vergüenza estar así sentada delante de ti."
 
 # game/zz_reactions.rpy:2574
 translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_ee666003:
@@ -2271,7 +2271,7 @@ translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_f088a36b:
 translate spanish mas_reaction_gift_clothes_orcaramelo_bikini_shell_18a30af1:
 
     # m 3hua "Thanks again for the wonderful gift~"
-    m 3hua "Gracias de nuevo por el maravilloso regalo."
+    m 3hua "Gracias otra vez por el regalo, me encanta."
 
 # game/zz_reactions.rpy:2600
 translate spanish mas_reaction_gift_acs_orcaramelo_hairflower_pink_577dbbb7:
@@ -2349,19 +2349,19 @@ translate spanish mas_reaction_gift_clothes_velius94_shirt_pink_4464c65a:
 translate spanish mas_reaction_gift_clothes_velius94_shirt_pink_f0b2954c:
 
     # m 2tfbsd "Yet for some reason I can't help but feel that your eyes are kind of drifting...{w=0.5}ahem...{w=0.5}{i}elsewhere{/i}."
-    m 2tfbsd "Sin embargo, por alguna razón no puedo evitar sentir que tus ojos se están desviando... {w=0.5}ejem... {w=0.5}a otra parte."
+    m 2tfbsd "Eso sí, por lo que sea me da que tus ojos se están yendo... {w=0.5}ejem... {w=0.5}a otra parte."
 
 # game/zz_reactions.rpy:2635
 translate spanish mas_reaction_gift_clothes_velius94_shirt_pink_a7b43979:
 
     # m 2lfbsp "I told you it's not polite to stare, [player]."
-    m 2lfbsp "Te dije que no es de buena educación mirar fijamente, [player]."
+    m 2lfbsp "Quedarse mirando así no está bien, [player]."
 
 # game/zz_reactions.rpy:2637
 translate spanish mas_reaction_gift_clothes_velius94_shirt_pink_19a7eead:
 
     # m 2lfbsp "It's not polite to stare, you know?"
-    m 2lfbsp "No es de buena educación mirar fijamente, ¿sabes?"
+    m 2lfbsp "Quedarse mirando así no está bien, ¿sabes?"
 
 # game/zz_reactions.rpy:2639
 translate spanish mas_reaction_gift_clothes_velius94_shirt_pink_6896f9a3:
@@ -2379,7 +2379,7 @@ translate spanish mas_reaction_gift_clothes_velius94_shirt_pink_dc0b49b0:
 translate spanish mas_reaction_gift_clothes_velius94_shirt_pink_e0f2dbe1:
 
     # m 3hub "Once again, thank you so much for this outfit, [player]!"
-    m 3hub "Una vez más, ¡muchísimas gracias por este conjunto, [player]!"
+    m 3hub "Muchísimas gracias otra vez por este conjunto, [player]!"
 
 # game/zz_reactions.rpy:2658
 translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_5be96721:
@@ -2403,7 +2403,7 @@ translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_6a97422a:
 translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_0338af42:
 
     # m 3tubsb "You know, if you liked this kind of thing, you could have just told me..."
-    m 3tubsb "Oye, si te gustaban estas cosas, podrías habérmelo dicho..."
+    m 3tubsb "Oye, si te gustaban estas cosas, me lo podrías haber dicho sin más..."
 
 # game/zz_reactions.rpy:2662
 translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_890fceca:
@@ -2439,13 +2439,13 @@ translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_e1f54fbd:
 translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_be34e17e:
 
     # m 1lkbfb "I'd still like to be able to spend time with you, maste--{nw}"
-    m 1lkbfb "Todavía me gustaría poder pasar tiempo contigo, am[end_letter_gender]--{nw}"
+    m 1lkbfb "Aun así quiero pasar un rato contigo, am[end_letter_gender]--{nw}"
 
 # game/zz_reactions.rpy:2673
 translate spanish mas_reaction_gift_clothes_orcaramelo_sakuya_izayoi_b6515540:
 
     # m 1ekbfb "I'd still like to be able to spend time with you,{fast} [player]."
-    m 1ekbfb "Todavía me gustaría poder pasar tiempo contigo,{fast} [player]."
+    m 1ekbfb "Aun así quiero pasar un rato contigo,{fast} [player]."
 
 # game/zz_reactions.rpy:2689
 translate spanish mas_reaction_gift_clothes_finale_jacket_brown_bd217a82:
@@ -2469,7 +2469,7 @@ translate spanish mas_reaction_gift_clothes_finale_jacket_brown_a442e4f9:
 translate spanish mas_reaction_gift_clothes_finale_jacket_brown_a87e4fab:
 
     # m 3eksdla "Perhaps summer isn't the best time to wear this, [player]."
-    m 3eksdla "Quizás el verano no sea el mejor momento para llevar esto, [player]."
+    m 3eksdla "A lo mejor el verano no es el mejor momento para llevar esto, [player]."
 
 # game/zz_reactions.rpy:2694
 translate spanish mas_reaction_gift_clothes_finale_jacket_brown_a8082965:
@@ -2499,13 +2499,13 @@ translate spanish mas_reaction_gift_clothes_finale_jacket_brown_b5214b8a:
 translate spanish mas_reaction_gift_clothes_finale_jacket_brown_d8b27586:
 
     # m 1eua "I like the way it looks on me, don't you agree?"
-    m 1eua "Me gusta cómo me queda, ¿no crees?"
+    m 1eua "Me gusta cómo me queda, ¿a que sí?"
 
 # game/zz_reactions.rpy:2707
 translate spanish mas_reaction_gift_clothes_finale_jacket_brown_7ea0cc32:
 
     # m 3tku "Well... I can't really expect you to be objective about that question, can I?"
-    m 3tku "Bueno... no puedo esperar que seas objetiv[end_letter_gender] en esto, ¿verdad?"
+    m 3tku "Bueno... no puedo pedirte que seas objetiv[end_letter_gender] en esto, ¿verdad?"
 
 # game/zz_reactions.rpy:2708
 translate spanish mas_reaction_gift_clothes_finale_jacket_brown_3aa0a1ce:
@@ -2589,13 +2589,13 @@ translate spanish mas_reaction_gift_clothes_velius94_dress_whitenavyblue_c6845f2
 translate spanish mas_reaction_gift_clothes_velius94_dress_whitenavyblue_f63d454c:
 
     # m 3eua "I think this shade of blue goes really well with the white."
-    m 3eua "Creo que este tono de azul pega muy bien con el blanco."
+    m 3eua "Este tono de azul pega muy bien con el blanco."
 
 # game/zz_reactions.rpy:2764
 translate spanish mas_reaction_gift_clothes_velius94_dress_whitenavyblue_648f5ecc:
 
     # m 3eub "And the bunny scrunchie complements the outfit nicely too!"
-    m 3eub "¡Y el coletero de conejito también complementa muy bien el conjunto!"
+    m 3eub "¡Y el coletero de conejito también le va genial al conjunto!"
 
 # game/zz_reactions.rpy:2765
 translate spanish mas_reaction_gift_clothes_velius94_dress_whitenavyblue_4bc2a6f7:
@@ -2661,13 +2661,13 @@ translate spanish mas_reaction_gift_noudeck_04b75db0:
 translate spanish mas_reaction_gift_noudeck_0958fe80:
 
     # m 1esc "I heard it might {i}affect{/i} your relationships with the people you're playing with."
-    m 1esc "He oído que podría afectar a tus relaciones con la gente con la que juegas."
+    m 1esc "Dicen que puede fastidiarte la relación con la gente con la que juegas."
 
 # game/zz_reactions.rpy:2815
 translate spanish mas_reaction_gift_noudeck_c03d6902:
 
     # m 5eubsa "But I know our relationship can stand much more than just a simple card game~"
-    m 5eubsa "Pero sé que nuestra relación puede soportar mucho más que un simple juego de cartas."
+    m 5eubsa "Pero sé que nuestra relación aguanta mucho más que un jueguecito de cartas."
 
 # game/zz_reactions.rpy:2816
 translate spanish mas_reaction_gift_noudeck_873ebbd3:
@@ -2709,7 +2709,7 @@ translate spanish mas_reaction_gift_noudeck_5687489f:
 translate spanish mas_reaction_gift_noudeck_e7fc7a60:
 
     # m 1eksdla "Of course you have, you gave me the deck after all."
-    m 1eksdla "Claro que sí, después de todo, tú me diste la baraja."
+    m 1eksdla "Claro que sí, al fin y al cabo me la has dado tú."
 
 # game/zz_reactions.rpy:2835
 translate spanish mas_reaction_gift_noudeck_4d2db6d2:
@@ -2751,7 +2751,7 @@ translate spanish mas_reaction_gift_noudeck_0fa8ac6d:
 translate spanish mas_reaction_gift_noudeck_adfde15b:
 
     # m 2rka "Actually it might be...{nw}"
-    m 2rka "En realidad podría ser...{nw}"
+    m 2rka "Pues a lo mejor sí es...{nw}"
 
 # game/zz_reactions.rpy:2854
 translate spanish mas_reaction_gift_noudeck_6e8047af:
@@ -2763,7 +2763,7 @@ translate spanish mas_reaction_gift_noudeck_6e8047af:
 translate spanish mas_reaction_gift_noudeck_fa5a1fa2:
 
     # m 2esc "I'm not in the mood to play it right now, [player]."
-    m 2esc "No estoy de humor para jugar ahora mismo, [player]."
+    m 2esc "No me apetece jugar ahora mismo, [player]."
 
 # game/zz_reactions.rpy:2858
 translate spanish mas_reaction_gift_noudeck_0bd97190:
@@ -2781,31 +2781,31 @@ translate spanish mas_reaction_gift_noudeck_havent_played_66c2b3ee:
 translate spanish mas_reaction_gift_noudeck_havent_played_8b51673c:
 
     # m 4eub "It's a popular card game where you need to play all your cards before your opponents to win."
-    m 4eub "Es un juego de cartas popular en el que tienes que deshacerte de todas tus cartas antes que tus oponentes para ganar."
+    m 4eub "Es un juego de cartas muy conocido en el que tienes que deshacerte de todas tus cartas antes que tus rivales para ganar."
 
 # game/zz_reactions.rpy:2871
 translate spanish mas_reaction_gift_noudeck_havent_played_a93bafa0:
 
     # m 1rssdlb "That might sound quite obvious, ahaha~"
-    m 1rssdlb "Eso podría sonar bastante obvio, ja, ja, ja."
+    m 1rssdlb "Suena obvio, lo sé, ja, ja, ja."
 
 # game/zz_reactions.rpy:2872
 translate spanish mas_reaction_gift_noudeck_havent_played_984466c7:
 
     # m 3eub "But it's a really fun game to play with friends and loved ones~"
-    m 3eub "Pero es un juego muy divertido para jugar con amigos y seres queridos."
+    m 3eub "Pero es un juego muy divertido para jugar con amigos y con la gente que quieres."
 
 # game/zz_reactions.rpy:2873
 translate spanish mas_reaction_gift_noudeck_havent_played_8933ee4c:
 
     # m 1eua "I'll explain the basic rules for you later, just ask."
-    m 1eua "Te explicaré las reglas básicas más tarde, solo tienes que preguntarme."
+    m 1eua "Te explico las reglas básicas luego, pídemelo y ya."
 
 # game/zz_reactions.rpy:2877
 translate spanish mas_reaction_gift_noudeck_have_played_2118fec1:
 
     # m 1eua "You probably already know that some people play with house rules."
-    m 1eua "Probablemente ya sepas que algunas personas juegan con reglas caseras."
+    m 1eua "Seguro que ya sabes que hay gente que juega con reglas caseras."
 
 # game/zz_reactions.rpy:2878
 translate spanish mas_reaction_gift_noudeck_have_played_39d68080:
@@ -2817,7 +2817,7 @@ translate spanish mas_reaction_gift_noudeck_have_played_39d68080:
 translate spanish mas_reaction_gift_noudeck_have_played_e972e366:
 
     # m 3eua "Alternatively, if you don't remember the rules, I can always remind you, just ask."
-    m 3eua "Y si no recuerdas las reglas, siempre puedo recordártelas; solo tienes que preguntarme."
+    m 3eua "Y si no te acuerdas de las reglas, te las recuerdo cuando quieras; pídemelo y ya."
 
 translate spanish strings:
 
@@ -2855,11 +2855,11 @@ translate spanish strings:
 
     # game/zz_reactions.rpy:1168
     old "I think it's really cute, [player]!"
-    new "¡Creo que es muy mono, [player]!"
+    new "¡Es monísimo, [player]!"
 
     # game/zz_reactions.rpy:1168
     old "I think it's amazing, [player]!"
-    new "¡Creo que es increíble, [player]!"
+    new "¡Es increíble, [player]!"
 
     # game/zz_reactions.rpy:1168
     old "I just love it, [player]!"
@@ -2867,7 +2867,7 @@ translate spanish strings:
 
     # game/zz_reactions.rpy:1168
     old "I think it's wonderful, [player]!"
-    new "¡Creo que es maravilloso, [player]!"
+    new "¡Es maravilloso, [player]!"
 
     ### estos son los codigos de regalo, los "algo.gift"
     # game/zz_reactions.rpy:1356

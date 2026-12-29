@@ -9,7 +9,7 @@ translate spanish mas_extra_menu_firsttime_9e6aa5dc:
 translate spanish mas_extra_menu_firsttime_e050d088:
 
     # m 1eua "This is where I'll add things that aren't games, like special interactions you can do with your mouse."
-    m 1eua "Aquí es donde añadiré cosas que no son juegos, como interacciones especiales que puedes hacer con el ratón."
+    m 1eua "Aquí iré metiendo cosas que no son juegos, como interacciones especiales con el ratón."
 
 # game/zz_extrasmenu.rpy:142
 translate spanish mas_extra_menu_firsttime_5f2b2c7d:
@@ -21,19 +21,19 @@ translate spanish mas_extra_menu_firsttime_5f2b2c7d:
 translate spanish mas_extra_menu_firsttime_cdc4a4da:
 
     # m 1hua "Look forward to some neat things in this menu!"
-    m 1hua "¡Estate atent[end_letter_gender] a las cosas chulas que habrá en este menú!"
+    m 1hua "¡Estate atent[end_letter_gender], que ya verás qué cosas más chulas iré metiendo en este menú!"
 
 # game/zz_extrasmenu.rpy:162
 translate spanish mas_extra_menu_zoom_intro_bae8d6be:
 
     # m 1eua "One thing I added is a way for you to adjust your field of view, so now you can sit closer or farther away from me."
-    m 1eua "He añadido una opción para que ajustes tu campo de visión, así que ahora puedes sentarte más cerca o más lejos de mí."
+    m 1eua "También he añadido una forma de ajustar el campo de visión, para que puedas sentarte más cerca o más lejos de mí."
 
 # game/zz_extrasmenu.rpy:163
 translate spanish mas_extra_menu_zoom_intro_08492bea:
 
     # m 1eub "You can adjust this using the slider in the 'Zoom' section of the Extras menu."
-    m 1eub "Puedes ajustarlo usando el control deslizante en la sección 'Zoom' del menú de Extras."
+    m 1eub "Se ajusta con el deslizador de la sección 'Zoom' del menú de Extras."
 
 # game/zz_extrasmenu.rpy:209
 translate spanish mas_extra_menu_zoom_out_first_time_d3589dd2:
@@ -45,7 +45,7 @@ translate spanish mas_extra_menu_zoom_out_first_time_d3589dd2:
 translate spanish mas_extra_menu_zoom_out_first_time_e75cb38e:
 
     # m "Or maybe you just want to see the top of my head?"
-    m "¿O tal vez solo quieres verme la coronilla?"
+    m "¿O es que solo quieres verme la coronilla?"
 
 # game/zz_extrasmenu.rpy:211
 translate spanish mas_extra_menu_zoom_out_first_time_19428ff1:

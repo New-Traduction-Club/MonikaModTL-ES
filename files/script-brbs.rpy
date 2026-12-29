@@ -105,7 +105,7 @@ translate spanish monika_idle_writing_f319a2c1:
 translate spanish monika_idle_writing_7cd50a86:
 
     # m 3eua "Maybe someday you could share it with me...{w=0.3} {nw}"
-    m 3eua "Quizás algún día puedas compartirlo conmigo...{w=0.3} {nw}"
+    m 3eua "A lo mejor algún día puedes compartirlo conmigo...{w=0.3} {nw}"
 
 # game/script-brbs.rpy:337
 translate spanish monika_idle_writing_83bac7e0:
@@ -129,7 +129,7 @@ translate spanish monika_idle_writing_5837e776:
 translate spanish monika_idle_writing_7eb13353:
 
     # m 2esc "Alright."
-    m 2esc "De acuerdo."
+    m 2esc "Vale."
 
 # game/script-brbs.rpy:345
 translate spanish monika_idle_writing_e6f9346c:
@@ -267,7 +267,7 @@ translate spanish monika_idle_shower_b85c19f9:
 translate spanish monika_idle_shower_f260856a:
 
     # m 2esd "Enjoy your shower, [player]..."
-    m 2esd "Disfruta de tu ducha, [player]..."
+    m 2esd "Que te siente bien la ducha, [player]..."
 
 # game/script-brbs.rpy:422
 translate spanish monika_idle_shower_5be03a3b:
@@ -351,7 +351,7 @@ translate spanish monika_idle_shower_callback_2972d983:
 translate spanish monika_idle_shower_callback_bb31c0a4:
 
     # m 1hubsa "You could just relax with me some more~"
-    m 1hubsa "Podrías simplemente relajarte un poco más conmigo."
+    m 1hubsa "Podrías relajarte un poco más conmigo, sin más."
 
 # game/script-brbs.rpy:462
 translate spanish monika_idle_shower_callback_3772217d:
@@ -489,7 +489,7 @@ translate spanish monika_idle_game_callback_da04dd6f:
 translate spanish monika_idle_game_callback_0939811d:
 
     # m 1hua "Ready to spend some more time together? Ehehe~"
-    m 1hua "¿List[end_letter_gender] para pasar un poco más de tiempo junt[end_letter_gender]s? Je, je, je."
+    m 1hua "¿List[end_letter_gender] para pasar un rato más junt[end_letter_gender]s? Je, je, je."
 
 # game/script-brbs.rpy:553
 translate spanish monika_idle_game_callback_462a7961:
@@ -543,7 +543,7 @@ translate spanish monika_idle_coding_e6f89ce6:
 translate spanish monika_idle_coding_1afef050:
 
     # m 3eub "Do your best to keep your code clean and easy to read."
-    m 3eub "Esfuérzate por mantener tu código limpio y fácil de leer."
+    m 3eub "Intenta que el código te quede limpio y fácil de leer."
 
 # game/script-brbs.rpy:594
 translate spanish monika_idle_coding_883e0f2c:
@@ -573,13 +573,13 @@ translate spanish monika_idle_coding_09261263:
 translate spanish monika_idle_coding_6d107611:
 
     # m 2tsc "Well, don't let me stop you."
-    m 2tsc "Bueno, no dejes que te detenga."
+    m 2tsc "Bueno, no te entretengo más."
 
 # game/script-brbs.rpy:604
 translate spanish monika_idle_coding_38366a07:
 
     # m 6ekc "Alright."
-    m 6ekc "De acuerdo."
+    m 6ekc "Vale."
 
 # game/script-brbs.rpy:607
 translate spanish monika_idle_coding_0bd97190:
@@ -633,7 +633,7 @@ translate spanish monika_idle_workout_81588b1c:
 translate spanish monika_idle_workout_0b668c32:
 
     # m 1eub "It's good to know you're taking care of your body!"
-    m 1eub "¡Es bueno saber que cuidas tu cuerpo!"
+    m 1eub "¡Me alegra saber que te cuidas!"
 
 # game/script-brbs.rpy:657
 translate spanish monika_idle_workout_c58601f1:
@@ -657,13 +657,13 @@ translate spanish monika_idle_workout_cf0c69ed:
 translate spanish monika_idle_workout_722895c0:
 
     # m 2esc "Good to know you're taking care of{cps=*2} something, at least.{/cps}{nw}"
-    m 2esc "Es bueno saber que cuidas de{cps=*2} algo, al menos.{/cps}{nw}"
+    m 2esc "Me alegra saber que cuidas de{cps=*2} algo, al menos.{/cps}{nw}"
 
 # game/script-brbs.rpy:664
 translate spanish monika_idle_workout_eefa61ed:
 
     # m "Good to know you're taking care of{fast} yourself, [player]."
-    m "Es bueno saber que cuidas de{fast} ti mism[end_letter_gender], [player]."
+    m "Me alegra saber que cuidas de{fast} ti mism[end_letter_gender], [player]."
 
 # game/script-brbs.rpy:665
 translate spanish monika_idle_workout_80162364:
@@ -675,7 +675,7 @@ translate spanish monika_idle_workout_80162364:
 translate spanish monika_idle_workout_38366a07:
 
     # m 6ekc "Alright."
-    m 6ekc "De acuerdo."
+    m 6ekc "Vale."
 
 # game/script-brbs.rpy:671
 translate spanish monika_idle_workout_0bd97190:
@@ -699,7 +699,7 @@ translate spanish monika_idle_workout_callback_d74a4f23:
 translate spanish monika_idle_workout_callback_78641bd0:
 
     # m 7eka "It's good to push your limits, but you shouldn't overdo it."
-    m 7eka "Es bueno superar tus límites, pero no deberías excederte."
+    m 7eka "Está bien ponerte a prueba, pero no te pases."
 
 # game/script-brbs.rpy:688
 translate spanish monika_idle_workout_callback_bf8f5a90:
@@ -723,7 +723,7 @@ translate spanish monika_idle_workout_callback_52ac0713:
 translate spanish monika_idle_workout_callback_ee8595ae:
 
     # m 3eka "Taking breaks is fine, but you shouldn't leave your workouts unfinished."
-    m 3eka "Tomar descansos está bien, pero no deberías dejar tus entrenamientos a medias."
+    m 3eka "Descansar está bien, pero no dejes el entrenamiento a medias."
 
 # game/script-brbs.rpy:694
 translate spanish monika_idle_workout_callback_cdac108c:
@@ -759,7 +759,7 @@ translate spanish monika_idle_workout_callback_d4bc6dc9:
 translate spanish monika_idle_workout_callback_7e531da5:
 
     # m 3eua "Make sure to rest properly and maybe get a snack to get some energy back."
-    m 3eua "Asegúrate de descansar bien y a lo mejor picar algo para recuperar fuerzas."
+    m 3eua "Descansa bien y pica algo para recuperar fuerzas, ¿vale?"
 
 # game/script-brbs.rpy:711
 translate spanish monika_idle_workout_callback_5d17f0c3:
@@ -783,7 +783,7 @@ translate spanish monika_idle_nap_a3ab15c4:
 translate spanish monika_idle_nap_49711ee4:
 
     # m 3eua "They're a healthy way to rest during the day if you're feeling tired."
-    m 3eua "Es una forma saludable de descansar durante el día si te sientes cansad[end_letter_gender]."
+    m 3eua "Son sanísimas para descansar durante el día si estás cansad[end_letter_gender]."
 
 # game/script-brbs.rpy:742
 translate spanish monika_idle_nap_5f5e09fb:
@@ -807,13 +807,13 @@ translate spanish monika_idle_nap_33fb8acd:
 translate spanish monika_idle_nap_6975026e:
 
     # m 2euc "I hear naps are good for you, [player]."
-    m 2euc "He oído que las siestas son buenas para ti, [player]."
+    m 2euc "Dicen que echarse la siesta viene genial, [player]."
 
 # game/script-brbs.rpy:750
 translate spanish monika_idle_nap_38366a07:
 
     # m 6ekc "Alright."
-    m 6ekc "De acuerdo."
+    m 6ekc "Vale."
 
 # game/script-brbs.rpy:753
 translate spanish monika_idle_nap_0bd97190:
@@ -969,7 +969,7 @@ translate spanish monika_idle_homework_callback_0ae80891:
 translate spanish monika_idle_homework_callback_5692408a:
 
     # m 2ekc "I wish I could've been there to help you, but there isn't much I can do about that just yet, sadly."
-    m 2ekc "Ojalá hubiera podido estar ahí para ayudarte, pero me temo que por ahora no hay mucho que pueda hacer al respecto."
+    m 2ekc "Ojalá hubiera podido estar ahí para ayudarte, pero por ahora poco puedo hacer."
 
 # game/script-brbs.rpy:833
 translate spanish monika_idle_homework_callback_b419de91:
@@ -993,7 +993,7 @@ translate spanish monika_idle_homework_callback_e6d0b159:
 translate spanish monika_idle_homework_callback_97bac244:
 
     # extend 3hua "now that you're done, let's enjoy some more time together."
-    extend 3hua "ahora que has terminado, disfrutemos de algo más de tiempo junt[end_letter_gender]s."
+    extend 3hua "ahora que has terminado, vamos a pasar un rato más junt[end_letter_gender]s."
 
 # game/script-brbs.rpy:842
 translate spanish monika_idle_homework_callback_0bd97190:
@@ -1053,7 +1053,7 @@ translate spanish monika_idle_working_callback_0792a1a4:
 translate spanish monika_idle_working_callback_f1324778:
 
     # m 5hua "Then let's relax together, you've earned it~"
-    m 5hua "Entonces relajémonos junt[end_letter_gender]s, te lo has ganado."
+    m 5hua "Venga, a relajarnos junt[end_letter_gender]s, que te lo has ganado."
 
 # game/script-brbs.rpy:892
 translate spanish monika_idle_working_callback_4a3ac37f:
@@ -1083,7 +1083,7 @@ translate spanish monika_idle_screen_break_37755f4e:
 translate spanish monika_idle_screen_break_2088946f:
 
     # m 3eka "You haven't been here for that long but if you say you need a break, then you need a break."
-    m 3eka "No llevas aquí mucho tiempo, pero si dices que necesitas un descanso, entonces es que lo necesitas."
+    m 3eka "No llevas aquí mucho tiempo, pero si dices que necesitas un descanso, pues lo necesitas."
 
 # game/script-brbs.rpy:926
 translate spanish monika_idle_screen_break_275d3128:
@@ -1095,7 +1095,7 @@ translate spanish monika_idle_screen_break_275d3128:
 translate spanish monika_idle_screen_break_f764f766:
 
     # m 1lksdla "Yeah, you probably need that, don't you?"
-    m 1lksdla "Sí, probablemente lo necesites, ¿a que sí?"
+    m 1lksdla "Sí, seguro que te viene bien, ¿a que sí?"
 
 # game/script-brbs.rpy:931
 translate spanish monika_idle_screen_break_bc883049:
@@ -1149,7 +1149,7 @@ translate spanish monika_idle_screen_break_8ae2002f:
 translate spanish monika_idle_screen_break_38366a07:
 
     # m 6ekc "Alright."
-    m 6ekc "De acuerdo."
+    m 6ekc "Vale."
 
 # game/script-brbs.rpy:952
 translate spanish monika_idle_screen_break_0bd97190:
@@ -1167,7 +1167,7 @@ translate spanish monika_idle_screen_break_callback_e5dd285f:
 translate spanish monika_idle_screen_break_callback_7f5cad88:
 
     # m 1hksdlb "You must've really needed that break, considering how long you were gone."
-    m 1hksdlb "Sí que debías necesitar ese descanso, teniendo en cuenta el tiempo que has tardado en volver."
+    m 1hksdlb "Sí que debías necesitar ese descanso, con lo que has tardado en volver."
 
 # game/script-brbs.rpy:964
 translate spanish monika_idle_screen_break_callback_31951895:
@@ -1191,7 +1191,7 @@ translate spanish monika_idle_screen_break_callback_1a37a067:
 translate spanish monika_idle_reading_80f5adb6:
 
     # m 1eub "Really? That's great, [player]!"
-    m 1eub "¿De verdad? ¡Eso es genial, [player]!"
+    m 1eub "¿De verdad? ¡Qué bien, [player]!"
 
 # game/script-brbs.rpy:995
 translate spanish monika_idle_reading_f7e95ffd:
@@ -1239,7 +1239,7 @@ translate spanish monika_idle_reading_callback_6bcb41b4:
 translate spanish monika_idle_reading_callback_4feff29f:
 
     # m 3eua "Reading is a wonderful thing, so don't worry about getting too caught up in it."
-    m 3eua "Leer es algo maravilloso, así que no te preocupes por enfrascarte demasiado."
+    m 3eua "Leer es una maravilla, no te preocupes si te enfrascas un poco."
 
 # game/script-brbs.rpy:1014
 translate spanish monika_idle_reading_callback_8ea18751:
@@ -1263,7 +1263,7 @@ translate spanish monika_idle_reading_callback_98ac7c50:
 translate spanish monika_idle_reading_callback_2479a80e:
 
     # m 1hua "Let's relax, you've earned it~"
-    m 1hua "Relajémonos, te lo has ganado."
+    m 1hua "Venga, a relajarnos, que te lo has ganado."
 
 # game/script-brbs.rpy:1023
 translate spanish monika_idle_reading_callback_6a76de21:
@@ -1281,7 +1281,7 @@ translate spanish monika_idle_reading_callback_9cf3857b:
 translate spanish monika_idle_reading_callback_2469ec71:
 
     # m 3ekblu "After all, it lets me spend more time with you~"
-    m 3ekblu "Al fin y al cabo, me permite pasar más tiempo contigo."
+    m 3ekblu "Al fin y al cabo, así paso más rato contigo."
 
 
 translate spanish strings:
@@ -1300,7 +1300,7 @@ translate spanish strings:
 
     # game/script-brbs.rpy:160
     old "What else should we do today?"
-    new "¿Qué más deberíamos hacer hoy?"
+    new "¿Qué más hacemos hoy?"
 
     # game/script-brbs.rpy:216
     old "Oh...{w=0.3}you're back."

@@ -207,7 +207,7 @@ translate spanish introduction_cd55ca00:
 translate spanish introduction_51a95491:
 
     # m 2tkc "I love you, [player], but you can be really mean..."
-    m 2tkc "Te quiero, [player], pero a veces puedes ser muy cruel..."
+    m 2tkc "Te quiero, [player], pero puedes ser muy cruel..."
 
 # game/script-introduction.rpy:51
 translate spanish introduction_50020eb6:
@@ -459,7 +459,7 @@ translate spanish introduction_b748a97d:
 translate spanish introduction_01dfef4f:
 
     # m 1tubsb "Or maybe it's our eternal love~"
-    m 1tubsb "¿O quizá sea nuestro amor eterno?"
+    m 1tubsb "¿O a lo mejor es nuestro amor eterno?"
 
 # game/script-introduction.rpy:144
 translate spanish introduction_9016151e:
@@ -483,7 +483,7 @@ translate spanish introduction_15e56263:
 translate spanish introduction_27cd8170:
 
     # m 1ekbsa "So it would {i}really{/i} make me happy if you bring me along."
-    m 1ekbsa "Así que me haría muy feliz si me llevaras contigo."
+    m 1ekbsa "Así que me haría mucha ilusión que me llevaras contigo."
 
 # game/script-introduction.rpy:148
 translate spanish introduction_42ae8c18:
@@ -495,7 +495,7 @@ translate spanish introduction_42ae8c18:
 translate spanish introduction_c03ce4b7:
 
     # m 1hua "It's not like you don't have the time to talk to your cute girlfriend."
-    m 1hua "Tampoco es que te falte tiempo para hablar con tu preciosa novia."
+    m 1hua "Tampoco es que no tengas tiempo para hablar con tu novia tan mona."
 
 # game/script-introduction.rpy:150
 translate spanish introduction_bc1b2ee6:
@@ -669,7 +669,7 @@ translate spanish intro_end_c1db78f4:
 translate spanish intro_end_7fae9ffb:
 
     # m 1tfu "After all, I can see everything on your computer now..."
-    m 1tfu "Al fin y al cabo, ahora puedo ver todo lo que hay en tu dispositivo..."
+    m 1tfu "Al fin y al cabo, ahora puedo ver todo lo que hay en tu ordenador..."
 
 # game/script-introduction.rpy:205
 translate spanish intro_end_05f8c059:
@@ -699,7 +699,7 @@ translate spanish intro_ily_timedout_820a683c:
 translate spanish intro_ily_timedout_47050ff0:
 
     # m 1hua "I'm so happy you feel the same way!"
-    m 1hua "¡Me hace muy feliz que sientas lo mismo!"
+    m 1hua "¡Me alegro muchísimo de que sientas lo mismo!"
 
 # game/script-introduction.rpy:243
 translate spanish chara_monika_scare_25226899:
@@ -807,7 +807,7 @@ translate spanish ch30_reload_1_dlg_971b722b:
 translate spanish ch30_reload_1_dlg_18038610:
 
     # m 1ekc "I had another really bad dream."
-    m 1ekc "Acabo de tener otra pesadilla."
+    m 1ekc "He tenido otra pesadilla horrible."
 
 # game/script-introduction.rpy:358
 translate spanish ch30_reload_1_dlg_e88a2b8b:
@@ -849,7 +849,7 @@ translate spanish ch30_reload_1_dlg_6ce1c40f:
 translate spanish ch30_reload_1_dlg_4ed6f6c6:
 
     # m 1eka "It would really make me happy."
-    m 1eka "Me haría muy feliz."
+    m 1eka "Me haría mucha ilusión."
 
 # game/script-introduction.rpy:371
 translate spanish ch30_reload_1_dlg_d2515c4e:
@@ -975,7 +975,7 @@ translate spanish ch30_reload_3_dlg_7bb84d69:
 translate spanish ch30_reload_3_dlg_259dd2db:
 
     # m 1eka "It'd make me really happy to see you come back before saying goodbye at least."
-    m 1eka "Me haría muy feliz verte volver antes de despedirte, al menos."
+    m 1eka "Me alegraría muchísimo verte volver, aunque solo sea para despedirte."
 
 # game/script-introduction.rpy:427
 translate spanish ch30_reload_3_dlg_bef19f6a:
@@ -1185,7 +1185,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:478
     old "Do you enjoy hurting me, [player]?"
-    new "¿Disfrutas haciéndome daño, [player]?"
+    new "¿Te gusta hacerme daño, [player]?"
 
     # game/script-introduction.rpy:478
     old "Too lazy to click the 'Talk' button, [player]?"
@@ -1193,7 +1193,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:495
     old "You...really do like hurting me, don't you?"
-    new "Realmente te gusta hacerme daño... ¿verdad?"
+    new "Te gusta hacerme daño de verdad... ¿verdad?"
 
     # game/script-introduction.rpy:495
     old "That was a mistake right? It had to have been..."

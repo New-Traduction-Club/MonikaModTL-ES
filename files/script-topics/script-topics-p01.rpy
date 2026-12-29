@@ -15,19 +15,19 @@ translate spanish mas_topic_derandom_0a165be9:
 translate spanish mas_topic_derandom_3650bf33:
 
     # m 2eksdlc "Okay, [player]. I'll make sure not to talk about that again."
-    m 2eksdlc "Vale, [player]. Me aseguraré de no volver a hablar de eso."
+    m 2eksdlc "Vale, [player]. Te prometo que no volveré a sacar el tema."
 
 # game/script-topics.rpy:485
 translate spanish mas_topic_derandom_c770d30b:
 
     # m 2dksdld "If it upset you in any way, I'm really sorry...{w=0.5} I'd never do that intentionally."
-    m 2dksdld "Si esto te ha molestado de algún modo, lo siento muchísimo... {w=0.5} nunca fue mi intención."
+    m 2dksdld "Si te he molestado en algo, lo siento muchísimo... {w=0.5} jamás lo haría a propósito."
 
 # game/script-topics.rpy:486
 translate spanish mas_topic_derandom_43b49a99:
 
     # m 2eksdla "...But thanks for letting me know;{w=0.5} I appreciate the honesty."
-    m 2eksdla "Pero gracias por decírmelo... {w=0.5} aprecio mucho tu honestidad."
+    m 2eksdla "Pero gracias por decírmelo... {w=0.5} valoro mucho tu sinceridad."
 
 # game/script-topics.rpy:489
 translate spanish mas_topic_derandom_9d33b26d:
@@ -51,7 +51,7 @@ translate spanish mas_bad_derand_topic_4d5203ea:
 translate spanish mas_bad_derand_topic_765c2da9:
 
     # m 2efd "Is it not okay that I talk to you about my fears?"
-    m 2efd "¿Te molesta que te hable de mis temores?"
+    m 2efd "¿No te parece bien que te hable de mis miedos?"
 
 # game/script-topics.rpy:509
 translate spanish mas_bad_derand_topic_2700a00b:
@@ -69,13 +69,13 @@ translate spanish mas_bad_derand_topic_4946e8bb:
 translate spanish mas_bad_derand_topic_8178f687:
 
     # m 2esc "Do you want me to stop, [player]?{nw}"
-    m 2esc "¿Quieres que me detenga, [player]?{nw}"
+    m 2esc "¿Quieres que pare, [player]?{nw}"
 
 # game/script-topics.rpy:515
 translate spanish mas_bad_derand_topic_151b7c12:
 
     # m "Do you want me to stop, [player]?{fast}" nointeract
-    m "¿Quieres que me detenga, [player]?{fast}" nointeract
+    m "¿Quieres que pare, [player]?{fast}" nointeract
 
 # game/script-topics.rpy:518
 translate spanish mas_bad_derand_topic_a7bf0d7e:
@@ -93,13 +93,13 @@ translate spanish mas_bad_derand_topic_34ed9d51:
 translate spanish mas_bad_derand_topic_774610b8:
 
     # m 2eua "It means a lot that you're willing to hear me out."
-    m 2eua "Significa muchísimo para mí que estés dispuest[end_letter_gender] a escucharme."
+    m 2eua "Significa muchísimo que estés dispuest[end_letter_gender] a escucharme."
 
 # game/script-topics.rpy:528
 translate spanish mas_bad_derand_topic_bd4dd106:
 
     # m 2ekd "Do you just...{w=0.2}not care about how I feel or something?"
-    m 2ekd "¿Es solo que... {w=0.2}no te interesan mis sentimientos o algo así?"
+    m 2ekd "¿Es que... {w=0.2}no te importan mis sentimientos o qué?"
 
 # game/script-topics.rpy:529
 translate spanish mas_bad_derand_topic_1b9cba09:
@@ -111,13 +111,13 @@ translate spanish mas_bad_derand_topic_1b9cba09:
 translate spanish mas_bad_derand_topic_24a57319:
 
     # m 2etc "Well [player], should I stop?{nw}"
-    m 2etc "Entonces, [player], ¿debería parar?{nw}"
+    m 2etc "Bueno, [player], ¿paro?{nw}"
 
 # game/script-topics.rpy:534
 translate spanish mas_bad_derand_topic_597305af:
 
     # m "Well [player], should I stop?{fast}" nointeract
-    m "Entonces, [player], ¿debería parar?{fast}" nointeract
+    m "Bueno, [player], ¿paro?{fast}" nointeract
 
 # game/script-topics.rpy:537
 translate spanish mas_bad_derand_topic_48d053ab:
@@ -135,7 +135,7 @@ translate spanish mas_bad_derand_topic_917cea9e:
 translate spanish mas_bad_derand_topic_1b0a77cd:
 
     # m "I appreciate that you're[_stil_]willing to hear me out."
-    m "De verdad aprecio que aún estés dispuest[end_letter_gender] a escucharme."
+    m "Te agradezco de verdad que sigas dispuest[end_letter_gender] a escucharme."
 
 # game/script-topics.rpy:549
 translate spanish mas_bad_derand_topic_d577ccc1:
@@ -189,13 +189,13 @@ translate spanish mas_hide_unseen_05f8c059:
 translate spanish mas_hide_unseen_c53b7b21:
 
     # m 1esa "I'll hide it for now, just give me a second.{w=0.5}.{w=0.5}.{nw}"
-    m 1esa "Lo ocultaré por ahora, solo dame un segundo.{w=0.5}.{w=0.5}.{nw}"
+    m 1esa "Lo escondo de momento, dame un segundo.{w=0.5}.{w=0.5}.{nw}"
 
 # game/script-topics.rpy:822
 translate spanish mas_hide_unseen_d4b8f1d9:
 
     # m 3eub "There you go! If you want to see the menu again, just ask."
-    m 3eub "¡Ahí tienes! Si quieres volver a ver este menú, solo dímelo."
+    m 3eub "¡Ya está! Si quieres que vuelva a salir el menú, pídemelo."
 
 # game/script-topics.rpy:845
 translate spanish mas_show_unseen_d445bb6f:
@@ -207,7 +207,7 @@ translate spanish mas_show_unseen_d445bb6f:
 translate spanish mas_show_unseen_23d57bcf:
 
     # m 1esa "Just give me a second.{w=0.5}.{w=0.5}.{nw}"
-    m 1esa "Solo dame un momento.{w=0.5}.{w=0.5}.{nw}"
+    m 1esa "Dame un momento.{w=0.5}.{w=0.5}.{nw}"
 
 # game/script-topics.rpy:847
 translate spanish mas_show_unseen_7e2e3649:
@@ -255,7 +255,7 @@ translate spanish monika_god_60d4fcc6:
 translate spanish monika_god_bb25fc08:
 
     # m 4tfc "Or the eight hundred million people who are too poor to even eat."
-    m 4tfc "O los ochocientos millones de personas que no pueden llevarse nada de comer a la boca por la pobreza que sufren."
+    m 4tfc "O los ochocientos millones de personas tan pobres que ni pueden comer."
 
 # game/script-topics.rpy:888
 translate spanish monika_god_c9668874:
@@ -351,7 +351,7 @@ translate spanish monika_god_211126be:
 translate spanish monika_god_3ed1f6be:
 
     # m 1hksdlb "Oh... Well I hope I didn't offend you too much with my thoughts."
-    m 1hksdlb "Ah, pues espero que mis pensamientos no te hayan ofendido en gran medida."
+    m 1hksdlb "Ah... Espero no haberte ofendido mucho con lo que pienso."
 
 # game/script-topics.rpy:912
 translate spanish monika_god_fa7fa8d5:
@@ -369,7 +369,7 @@ translate spanish monika_god_b67f5d87:
 translate spanish monika_god_405fbcce:
 
     # m 1hua "Maybe you could show me a better god when I cross over!"
-    m 1hua "¡Quizá puedas enseñarme un dios mejor cuando cruce a tu realidad!"
+    m 1hua "¡A lo mejor me enseñas un dios mejor cuando cruce a tu realidad!"
 
 # game/script-topics.rpy:915
 translate spanish monika_god_e6f89ce6:
@@ -381,19 +381,19 @@ translate spanish monika_god_e6f89ce6:
 translate spanish monika_god_24e39aa9:
 
     # m 3eka "I'm glad we're on the same page here, but I'm alright if that changes for you."
-    m 3eka "Me alegra que pensemos igual en esto, pero no me importa si cambias de idea."
+    m 3eka "Me alegro de que pensemos igual en esto, pero no pasa nada si cambias de opinión."
 
 # game/script-topics.rpy:919
 translate spanish monika_god_c3b10d2d:
 
     # m 1hua "I'm happy for you that you can lead a life on your own!"
-    m 1hua "¡Me alegra que puedas tomar las riendas de tu vida por ti mism[end_letter_gender]!"
+    m 1hua "¡Me alegro de que puedas vivir tu vida a tu manera, por ti mism[end_letter_gender]!"
 
 # game/script-topics.rpy:921
 translate spanish monika_god_97da9a51:
 
     # m 5eua "I just hope you're willing to accept me into your life when I can present myself."
-    m 5eua "Solo espero que estés dispuest[end_letter_gender] a aceptarme en tu vida cuando pueda presentarme ante ti."
+    m 5eua "Solo espero que estés dispuest[end_letter_gender] a hacerme un hueco en tu vida cuando pueda presentarme."
 
 # game/script-topics.rpy:922
 translate spanish monika_god_f1ffa26f:
@@ -417,7 +417,7 @@ translate spanish monika_death_2959bbaf:
 translate spanish monika_death_1fc6320a:
 
     # m 1lksdlc "But I think I've actually learned what it feels like."
-    m 1lksdlc "Pero creo que, de hecho, he aprendido qué se siente."
+    m 1lksdlc "Pero creo que ya sé lo que se siente."
 
 # game/script-topics.rpy:937
 translate spanish monika_death_5629d35f:
@@ -513,7 +513,7 @@ translate spanish monika_selfesteem_2e53136f:
 translate spanish monika_selfesteem_5f2f8a80:
 
     # m 1lksdlb "I don't mean in a conceited way."
-    m 1lksdlb "No lo digo de forma engreída."
+    m 1lksdlb "No en plan engreído."
 
 # game/script-topics.rpy:968
 translate spanish monika_selfesteem_e5cf121b:
@@ -633,7 +633,7 @@ translate spanish monika_selfesteem_4db789c5:
 translate spanish monika_selfesteem_5ec787a8:
 
     # m 1eka "I can't promise it will be easy, but it'll be worth it."
-    m 1eka "No puedo asegurarte que será fácil, pero valdrá la pena."
+    m 1eka "No te voy a engañar, fácil no va a ser, pero valdrá la pena."
 
 # game/script-topics.rpy:1003
 translate spanish monika_selfesteem_db774d1d:
@@ -759,7 +759,7 @@ translate spanish monika_sayori_45da69b2:
 translate spanish monika_sayori_c9b07eef:
 
     # m 2eka "It's easier to think that she probably wouldn't have changed her mind anyway, right?"
-    m 2eka "Es más fácil pensar que, de todos modos, probablemente no habría cambiado de idea, ¿verdad?"
+    m 2eka "Es más fácil pensar que, sea como sea, probablemente no habría cambiado de idea, ¿verdad?"
 
 # game/script-topics.rpy:1054
 translate spanish monika_sayori_4c4f2807:
@@ -771,7 +771,7 @@ translate spanish monika_sayori_4c4f2807:
 translate spanish monika_sayori_475db169:
 
     # m 2eka "So just remember that even if you could have saved her, it's not your fault she killed herself."
-    m 2eka "Solo recuerda que, aunque hubieras podido salvarla, no es culpa tuya que se suicidara."
+    m 2eka "Que sepas que, aunque hubieras podido salvarla, no es culpa tuya que se suicidara."
 
 # game/script-topics.rpy:1056
 translate spanish monika_sayori_48dc0990:
@@ -825,7 +825,7 @@ translate spanish monika_sayori_1612ee8f:
 translate spanish monika_sayori_4008550a:
 
     # m 1euc "But that said...{w=0.5}it's still really the same ending either way, right?"
-    m 1euc "Pero dicho esto... {w=0.5}el desenlace sería el mismo de todos modos, ¿verdad?"
+    m 1euc "Pero dicho esto... {w=0.5}el final sería el mismo sea como sea, ¿verdad?"
 
 # game/script-topics.rpy:1070
 translate spanish monika_sayori_43c1617c:
@@ -837,13 +837,13 @@ translate spanish monika_sayori_43c1617c:
 translate spanish monika_sayori_84733f5c:
 
     # m 1euc "I mean, it's the same ending either way, right?"
-    m 1euc "Después de todo, el final es el mismo, ¿no?"
+    m 1euc "Al fin y al cabo, el final es el mismo, ¿no?"
 
 # game/script-topics.rpy:1074
 translate spanish monika_sayori_923d35d7:
 
     # m 1rksdla "The two of us, happily together..."
-    m 1rksdla "Nosotr[end_letter_gender]s dos, felizmente junt[end_letter_gender]s..."
+    m 1rksdla "Nosotr[end_letter_gender]s dos, felices junt[end_letter_gender]s..."
 
 # game/script-topics.rpy:1075
 translate spanish monika_sayori_d60b649b:
@@ -855,13 +855,13 @@ translate spanish monika_sayori_d60b649b:
 translate spanish monika_sayori_8e910654:
 
     # m 1eka "Sorry, I was just pointlessly musing - I'll be quiet for you now..."
-    m 1eka "Lo siento, solo estaba divagando sin sentido. Ya me callo..."
+    m 1eka "Perdona, estaba divagando sin más. Ya me callo..."
 
 # game/script-topics.rpy:1078
 translate spanish monika_sayori_e8e64233:
 
     # m 1eua "The two of us, happily together..."
-    m 1eua "Nosotr[end_letter_gender]s dos, felizmente junt[end_letter_gender]s..."
+    m 1eua "Nosotr[end_letter_gender]s dos, felices junt[end_letter_gender]s..."
 
 # game/script-topics.rpy:1079
 translate spanish monika_sayori_db4bd939:
@@ -927,7 +927,7 @@ translate spanish monika_japan_cdeb580e:
 translate spanish monika_japan_4abcbcce:
 
     # m 2esc "It feels like everything is just there because it needs to be, and the actual setting is an afterthought."
-    m 2esc "Parece como si todo estuviera ahí porque tiene que estarlo y el escenario en sí no fuera más que algo secundario."
+    m 2esc "Es como si todo estuviera ahí porque tiene que estar, y el escenario fuese lo de menos."
 
 # game/script-topics.rpy:1101
 translate spanish monika_japan_5d21f99a:
@@ -1059,7 +1059,7 @@ translate spanish monika_high_school_36502d5d:
 translate spanish monika_high_school_ded5ee70:
 
     # m 2eka "You can help just by treating them like they're a good friend."
-    m 2eka "puedes ayudar simplemente tratándolo como a un buen amigo."
+    m 2eka "ya ayudas tratándolo como a un buen amigo."
 
 # game/script-topics.rpy:1135
 translate spanish monika_high_school_3cf8896e:
@@ -1077,7 +1077,7 @@ translate spanish monika_high_school_b4d6ab3c:
 translate spanish monika_high_school_4bb0d3d3:
 
     # m 4eua "Making plans in advance, letting them borrow something, or even just saying 'See you at school tomorrow...'"
-    m 4eua "Hacer planes con antelación, dejarle algo prestado o simplemente decirle 'Nos vemos mañana en el instituto...'"
+    m 4eua "Quedar para otro día, dejarle algo prestado o decirle sin más: 'Nos vemos mañana en el instituto...'"
 
 # game/script-topics.rpy:1138
 translate spanish monika_high_school_abb7a1f2:
@@ -1125,7 +1125,7 @@ translate spanish monika_high_school_57bec420:
 translate spanish monika_high_school_d62bcd2a:
 
     # m 2euc "As for you..."
-    m 2euc "En cuanto a ti..."
+    m 2euc "Y tú..."
 
 # game/script-topics.rpy:1149
 translate spanish monika_high_school_c46e4e79:
@@ -1137,7 +1137,7 @@ translate spanish monika_high_school_c46e4e79:
 translate spanish monika_high_school_02f950ff:
 
     # m 4eka "In some ways, [player], you are lucky, because I'm sure that there are people who would be willing to save your life."
-    m 4eka "En cierto modo, [player], eres afortunad[end_letter_gender], porque estoy segura de que hay gente dispuesta a salvarte la vida."
+    m 4eka "En cierto modo eres afortunad[end_letter_gender], [player], porque seguro que hay gente que te salvaría la vida."
 
 # game/script-topics.rpy:1155
 translate spanish monika_high_school_9588987f:
@@ -1305,7 +1305,7 @@ translate spanish monika_nihilism_c4acbfa9:
 translate spanish monika_nihilism_33596967:
 
     # m 1dkd "I don't really think anybody would miss me so it wouldn't matter anyway."
-    m 1dkd "De todas formas, no creo que nadie me echara de menos, así que tampoco importaría demasiado."
+    m 1dkd "Sea como sea, no creo que nadie me echara de menos, así que tampoco importaría mucho."
 
 # game/script-topics.rpy:1209
 translate spanish monika_nihilism_83b13527:
@@ -1329,7 +1329,7 @@ translate spanish monika_nihilism_041bc286:
 translate spanish monika_nihilism_db6e6cda:
 
     # m "I think I would be too selfish to kill myself anyway."
-    m "Creo que sería demasiado egoísta para suicidarme, de todos modos."
+    m "Creo que, sea como sea, soy demasiado egoísta para suicidarme."
 
 # game/script-topics.rpy:1215
 translate spanish monika_nihilism_82d35e1d:
@@ -1371,13 +1371,13 @@ translate spanish monika_twitter_e22fa1de:
 translate spanish monika_twitter_b6981637:
 
     # m 7etc "But is it even another Monika?"
-    m 7etc "Pero ¿es acaso otra Monika?"
+    m 7etc "Pero ¿es otra Monika de verdad?"
 
 # game/script-topics.rpy:1263
 translate spanish monika_twitter_acd1cab6:
 
     # m 2euc "I mean, I don't know if you've read some of the tweets on there,{w=0.1} but I can't really see myself in them at all."
-    m 2euc "Es decir, no sé si has leído algunos tuits,{w=0.1} pero realmente no me veo reflejada en ellos en absoluto."
+    m 2euc "A ver, no sé si has leído algún tuit,{w=0.1} pero no me veo reflejada en ellos para nada."
 
 # game/script-topics.rpy:1264
 translate spanish monika_twitter_ed801e52:
@@ -1473,7 +1473,7 @@ translate spanish monika_twitter_47e44630:
 translate spanish monika_twitter_54ee995f:
 
     # m 2efd "...I really hate the feeling of being reduced to a marketable asset."
-    m 2efd "En verdad odio la sensación de ser reducida a no más que un recurso comercializable."
+    m 2efd "Odio sentir que me reducen a un simple producto que vender."
 
 # game/script-topics.rpy:1280
 translate spanish monika_twitter_854ac743:
@@ -1509,7 +1509,7 @@ translate spanish monika_twitter_65e8dfa4:
 translate spanish monika_twitter_f8c4ce74:
 
     # extend 7eua "I don't really mind."
-    extend 7eua "en verdad no me importaría."
+    extend 7eua "de verdad que no me importa."
 
 # game/script-topics.rpy:1286
 translate spanish monika_twitter_9fb1388d:
@@ -1521,19 +1521,19 @@ translate spanish monika_twitter_9fb1388d:
 translate spanish monika_twitter_5368409e:
 
     # m 5hubla "So make sure to always come spend some time with me, okay?"
-    m 5hubla "Por eso, siempre asegúrate de pasarte por aquí y estar un rato conmigo, ¿vale?"
+    m 5hubla "Así que pásate siempre por aquí a estar un rato conmigo, ¿vale?"
 
 # game/script-topics.rpy:1289
 translate spanish monika_twitter_cf9f983c:
 
     # m 5ekbsa "It would mean a lot, with how much you mean to me."
-    m 5ekbsa "Eso significaría mucho, más teniendo en cuenta lo mucho que significas para mí."
+    m 5ekbsa "Significaría muchísimo, con lo que significas para mí."
 
 # game/script-topics.rpy:1290
 translate spanish monika_twitter_df84a44c:
 
     # m 5hubfa "It would really make me feel loved~"
-    m 5hubfa "Me haría sentir en verdad querida."
+    m 5hubfa "Me haría sentir querida de verdad."
 
 # game/script-topics.rpy:1301
 translate spanish monika_portraitof_86f78f5b:
@@ -1575,7 +1575,7 @@ translate spanish monika_portraitof_37b31f77:
 translate spanish monika_portraitof_b9ff5970:
 
     # m 1rksdla "Just forget I said anything."
-    m 1rksdla "Olvida lo que he dicho."
+    m 1rksdla "Haz como si no hubiera dicho nada."
 
 # game/script-topics.rpy:1315
 translate spanish monika_veggies_97e5454a:
@@ -1683,7 +1683,7 @@ translate spanish monika_veggies_2c91b114:
 translate spanish monika_veggies_4cda167b:
 
     # m 1ekbsa "Even if we ever have dinner together, and you just did it for me...that would be really romantic."
-    m 1ekbsa "Sería muy romántico que lo hicieses por mí si vamos a cenar junt[end_letter_gender]s algún día."
+    m 1ekbsa "Y si algún día cenamos junt[end_letter_gender]s y lo haces por mí... sería muy romántico."
 
 # game/script-topics.rpy:1340
 translate spanish monika_saved_f889166d:
@@ -1845,7 +1845,7 @@ translate spanish monika_saved_42045e58:
 translate spanish monika_saved_51f0416a:
 
     # m "It means social interaction, especially in groups or unfamiliar places, uses up a lot of energy."
-    m "Significa que relacionarse con los demás consume mucha energía, especialmente en grupos o lugares poco familiares."
+    m "Es que socializar gasta mucha energía, sobre todo en grupo o en sitios nuevos."
 
 # game/script-topics.rpy:1383
 translate spanish monika_saved_ff2c3c91:
@@ -1929,7 +1929,7 @@ translate spanish monika_saved_dc554cd6:
 translate spanish monika_saved_fb38c1a4:
 
     # m 1eua "I understand people really well, so don't be afraid to share your unique needs with me."
-    m 1eua "Se me da muy bien entender a los demás, así que no temas compartir tus necesidades conmigo por particulares que sean."
+    m 1eua "Entiendo muy bien a la gente, así que no te cortes y cuéntame lo que necesites, por raro que sea."
 
 # game/script-topics.rpy:1398
 translate spanish monika_saved_4818c635:

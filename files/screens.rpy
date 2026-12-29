@@ -33,7 +33,7 @@ translate spanish mas_bad_name_input_first_time_bad_name_c840f554:
 translate spanish mas_bad_name_input_first_time_bad_name_b02a73c8:
 
     # "...But just embarrass her instead."
-    "En lugar de ello, solo la avergonzarías."
+    "Solo conseguirías avergonzarla."
 
 # game/screens.rpy:826
 translate spanish mas_bad_name_input_first_time_bad_name_013f379f:
@@ -51,7 +51,7 @@ translate spanish mas_bad_name_input_first_time_bad_name_9191013e:
 translate spanish mas_bad_name_input_first_time_bad_name_d5fc092f:
 
     # "Why don't you choose something more appropriate instead."
-    "¿Por qué no eliges mejor algo más apropiado en lugar de eso?"
+    "¿Por qué no eliges mejor algo más apropiado?"
 
 translate spanish strings:
 
@@ -77,7 +77,7 @@ translate spanish strings:
 
     # game/screens.rpy:52
     old "Thank you, [player]!\nLet's spend more time together~"
-    new "¡Gracias, [player]!\nSigamos pasando más tiempo junt[end_letter_gender]s."
+    new "¡Gracias, [player]!\nA ver si pasamos más rato junt[end_letter_gender]s."
 
     # game/screens.rpy:53
     old "Leaving without saying goodbye, [player]?"
@@ -101,7 +101,7 @@ translate spanish strings:
 
     # game/screens.rpy:70
     old "Thanks for being considerate, [player]."
-    new "Gracias por tu consideración, [player]."
+    new "Gracias por tenerme en cuenta, [player]."
 
     # game/screens.rpy:71
     old ":)"
@@ -121,7 +121,7 @@ translate spanish strings:
 
     # game/screens.rpy:77
     old "Just go."
-    new "Solo vete."
+    new "Vete y ya."
 
     # game/screens.rpy:78
     old "Why are you here?\n Click 'No' and use the 'Goodbye' button, silly!"

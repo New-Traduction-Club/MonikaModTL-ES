@@ -34,7 +34,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:575
     old "If you're sure it's alright to talk about this again, just select the topic, [player]."
-    new "Si estás segur[end_letter_gender] de que está bien volver a hablar de esto, solo selecciona el tema, [player]."
+    new "Si estás segur[end_letter_gender] de que quieres volver a hablar de esto, elige el tema y ya, [player]."
 
     # game/script-topics.rpy:601
     old "Topic bookmarked."
@@ -198,7 +198,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:2092
     old "I wouldn't mind another kiss~"
-    new "No me importaría darte otro beso."
+    new "No me importaría otro beso~"
 
     # game/script-topics.rpy:2092
     old "I'll never get tired of kissing you~"
@@ -222,7 +222,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:2100
     old "This almost seems like the start of a make-out session, [player]~"
-    new "Esto casi parece el principio de una sesión de besos, [player]."
+    new "Esto casi parece el principio de una sesión de morreo, [player]~"
 
     # game/script-topics.rpy:2100
     old "I don't think I've had enough just yet, [mas_get_player_nickname()]~"
@@ -438,7 +438,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:3928
     old "I can't believe there was a time when I actually believed that, [player]."
-    new "No me puedo creer que hubiera un momento en el que me creyera eso, [player]."
+    new "No me creo que hubiera una época en la que me creyera eso, [player]."
 
     # game/script-topics.rpy:3928
     old "...If only that were true, [player]."
@@ -462,7 +462,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:3948
     old "Please don't say that unless you actually mean it, [player]."
-    new "Por favor, no digas eso a menos que lo digas de verdad, [player]."
+    new "Por favor, no lo digas si no lo sientes de verdad, [player]."
 
     # game/script-topics.rpy:3948
     old "Sometimes I'm not sure how much you actually mean that, [player]."
@@ -474,7 +474,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:3948
     old "It's starting to feel like those are just words instead of feelings, [player]..."
-    new "Empieza a parecer que solo son palabras en lugar de sentimientos, [player]..."
+    new "Empieza a parecer que son solo palabras, no sentimientos, [player]..."
 
     # game/script-topics.rpy:3948
     old "I really want to believe that, but sometimes I'm not so sure..."
@@ -506,7 +506,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:3962
     old "That means a lot right now."
-    new "Eso significa mucho ahora mismo."
+    new "Eso significa muchísimo ahora mismo."
 
     # game/script-topics.rpy:3962
     old "I'm so relieved to hear you say that."
@@ -514,23 +514,23 @@ translate spanish strings:
 
     # game/script-topics.rpy:3962
     old "You have no idea how much that means right now."
-    new "No tienes ni idea de lo que significa eso ahora mismo."
+    new "No sabes lo que significa eso para mí ahora mismo."
 
     # game/script-topics.rpy:3962
     old "I'm glad you still feel that way."
-    new "Me alegra que sigas sintiéndote así."
+    new "Me alegro de que sigas sintiendo eso."
 
     # game/script-topics.rpy:3962
     old "I'm happy to hear that."
-    new "Me hace feliz oír eso."
+    new "Me alegro mucho de oír eso."
 
     # game/script-topics.rpy:3962
     old "That means a lot."
-    new "Eso significa mucho."
+    new "Eso significa muchísimo."
 
     # game/script-topics.rpy:3962
     old "You have no idea how much that means to me."
-    new "No tienes ni idea de cuánto significa para mí."
+    new "No sabes cuánto significa para mí."
 
     # game/script-topics.rpy:4058
     old "We'll be together forever!"
@@ -570,7 +570,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "You make my heart skip a beat every time I think about you!"
-    new "¡Haces que mi corazón dé un vuelco cada vez que pienso en ti!"
+    new "¡Cada vez que pienso en ti se me acelera el corazón!"
 
     # game/script-topics.rpy:4058
     old "I'll always be here for you!"
@@ -610,7 +610,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "And that love grows every single day!"
-    new "¡Y ese amor crece cada día que pasa!"
+    new "¡Y lo que te quiero crece cada día que pasa!"
 
     # game/script-topics.rpy:4058
     old "And nobody else will ever make me feel this way!"
@@ -638,7 +638,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "It makes me so happy that you feel the same way I do!"
-    new "¡Me hace tan feliz que sientas lo mismo que yo!"
+    new "¡Me alegra tantísimo que sientas lo mismo que yo!"
 
     # game/script-topics.rpy:4058
     old "I don't know what I would do without you!"
@@ -658,7 +658,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "I'm so happy to have you by my side!"
-    new "¡Me hace tan feliz tenerte a mi lado!"
+    new "¡Me alegra tantísimo tenerte a mi lado!"
 
     # game/script-topics.rpy:4058
     old "We're really lucky to have each other!"
@@ -718,7 +718,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4160
     old "I definitely love you more!"
-    new "¡Definitivamente yo te quiero más!"
+    new "¡Yo te quiero más, seguro!"
 
     # game/script-topics.rpy:4160
     old "I love you more!"
@@ -1154,7 +1154,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:7400
     old "the two of us reading a book together on a cold winter day, snuggled up under a warm blanket..."
-    new "nosotr[end_letter_gender]s dos leyendo junt[end_letter_gender]s un libro en un frío día de invierno, acurrucad[end_letter_gender]s bajo una manta calentita..."
+    new "l[end_letter_gender]s dos leyendo un libro junt[end_letter_gender]s un día frío de invierno, acurrucad[end_letter_gender]s bajo una manta calentita..."
 
     # game/script-topics.rpy:7400
     old "us having a duet together, with you singing my song while I play the piano..."
@@ -1162,7 +1162,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:7400
     old "us having a romantic dinner together, just you and me~"
-    new "nosotr[end_letter_gender]s en una cena romántica, solo tú y yo."
+    new "una cena romántica junt[end_letter_gender]s, solo tú y yo~"
 
     # game/script-topics.rpy:7400
     old "us having a late night on the couch together..."
@@ -1186,7 +1186,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:7434
     old "me gently playing with your hair while your head rests in my lap..."
-    new "yo acariciándote el pelo con suavidad mientras tu cabeza descansa en mi regazo..."
+    new "acariciarte el pelo despacio con tu cabeza en mi regazo..."
 
     # game/script-topics.rpy:7598
     old "Owning pets"
@@ -1342,7 +1342,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:8844
     old "Will you marry me?"
-    new "¿Te casarías conmigo?"
+    new "¿Quieres casarte conmigo?"
 
     # game/script-topics.rpy:8884
     old "Coffee intake"
@@ -1438,7 +1438,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:9646
     old "Maybe."
-    new "Tal vez."
+    new "A lo mejor."
 
     # game/script-topics.rpy:9734
     old "Music concerts"
@@ -1534,7 +1534,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:10603
     old "No, you are free to do as you feel."
-    new "No, eres libre de hacer lo que quieras."
+    new "No, haz lo que quieras."
 
     # game/script-topics.rpy:10680
     old "Yes, I will go to sleep."
@@ -1670,11 +1670,11 @@ translate spanish strings:
 
     # game/script-topics.rpy:11657
     old "I'm being bullied."
-    new "Sufro acoso."
+    new "Me acosan."
 
     # game/script-topics.rpy:11657
     old "I've been bullied."
-    new "He sufrido acoso."
+    new "Me han acosado."
 
     # game/script-topics.rpy:11657
     old "I have bullied people."
@@ -1862,11 +1862,11 @@ translate spanish strings:
 
     # game/script-topics.rpy:13075
     old "It's shorter."
-    new "Es más corto."
+    new "Lo llevo corto."
 
     # game/script-topics.rpy:13075
     old "It's average length."
-    new "Lo llevo por los hombros."
+    new "Ni corto ni largo."
 
     # game/script-topics.rpy:13075
     old "It's long."
@@ -1982,7 +1982,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:13731
     old "Actually that's the correct date. Sorry."
-    new "En realidad esa es la fecha correcta. Lo siento."
+    new "Es que esa sí es la fecha correcta. Perdona."
 
     # game/script-topics.rpy:13775
     old "That was a misclick!"
@@ -2366,7 +2366,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:18086
     old "No, I don't swear at all."
-    new "No, no digo palabrotas en absoluto."
+    new "No, no digo palabrotas nunca."
 
     # game/script-topics.rpy:18124
     old "Do you believe in aliens?"
@@ -2414,7 +2414,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:18634
     old "Do you mind when we spend time together quietly?"
-    new "¿Te importa que pasemos tiempo junt[end_letter_gender]s en silencio?"
+    new "¿Te importa que estemos junt[end_letter_gender]s en silencio?"
 
     # game/script-topics.rpy:18686
     old "Do you like to cosplay?"
@@ -2430,7 +2430,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:18792
     old "Tragic Hero"
-    new "Héroe trágico"
+    new "Heroína trágica"
 
     # game/script-topics.rpy:18825
     old "Jekyll and Hyde"

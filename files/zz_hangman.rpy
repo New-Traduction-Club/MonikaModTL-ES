@@ -45,7 +45,7 @@ translate spanish mas_hangman_game_loop_af911328:
 translate spanish mas_hangman_game_loop_3b6e1424:
 
     # m "You couldn't guess your own name?"
-    m "¿No has sido capaz de adivinar tu propio nombre?"
+    m "¿Ni tu propio nombre has adivinado?"
 
 # game/zz_hangman.rpy:567
 translate spanish mas_hangman_game_loop_192ec138:
@@ -93,13 +93,13 @@ translate spanish mas_hangman_game_loop_fb39925b:
 translate spanish mas_hangman_game_loop_5f84907e:
 
     # m 1ekc "Don't give up so easily."
-    m 1ekc "No te rindas tan fácilmente."
+    m 1ekc "No te rindas tan pronto."
 
 # game/zz_hangman.rpy:607
 translate spanish mas_hangman_game_loop_39f4a1a9:
 
     # m 3eka "That was only your first wrong letter!"
-    m 3eka "¡Ese ha sido solo tu primer fallo!"
+    m 3eka "¡Si solo has fallado una letra!"
 
 # game/zz_hangman.rpy:609
 translate spanish mas_hangman_game_loop_7a56b717:
@@ -117,7 +117,7 @@ translate spanish mas_hangman_game_loop_e2b0b1df:
 translate spanish mas_hangman_game_loop_0445ef5f:
 
     # m 1hua "I know you can do it!"
-    m 1hua "¡Sé que puedes hacerlo!"
+    m 1hua "¡Sé que puedes!"
 
 # game/zz_hangman.rpy:614
 translate spanish mas_hangman_game_loop_10ce11f1:
@@ -129,13 +129,13 @@ translate spanish mas_hangman_game_loop_10ce11f1:
 translate spanish mas_hangman_game_loop_731a3739:
 
     # m "You should at least play to the end..."
-    m "Deberías al menos jugar hasta el final..."
+    m "Al menos termina la partida..."
 
 # game/zz_hangman.rpy:618
 translate spanish mas_hangman_game_loop_00b0f85b:
 
     # m 1ekc "Giving up so easily is a sign of poor resolve."
-    m 1ekc "Rendirse tan rápido demuestra muy poca determinación."
+    m 1ekc "Rendirse tan pronto... qué poca determinación, ¿eh?"
 
 # game/zz_hangman.rpy:620
 translate spanish mas_hangman_game_loop_5a6e4179:
@@ -153,7 +153,7 @@ translate spanish mas_hangman_game_loop_64d6f610:
 translate spanish mas_hangman_game_loop_17be01df:
 
     # m 1eka "Can you play to the end next time, [player]? For me?"
-    m 1eka "¿Puedes jugar hasta el final la próxima vez, [player]? ¿Por mí?"
+    m 1eka "La próxima vez termina la partida, ¿vale, [player]? ¿Por mí?"
 
 # game/zz_hangman.rpy:658
 translate spanish mas_hangman_game_loop_c7891309:
@@ -165,37 +165,37 @@ translate spanish mas_hangman_game_loop_c7891309:
 translate spanish mas_hangman_game_loop_73956dbf:
 
     # m "Good job, [player]!"
-    m "¡Buen trabajo, [player]!"
+    m "¡Muy bien, [player]!"
 
 # game/zz_hangman.rpy:670
 translate spanish mas_hangman_game_loop_ae7c5a73:
 
     # m "Would you like to play again?{nw}"
-    m "¿Te gustaría jugar otra vez?{nw}"
+    m "¿Jugamos otra vez?{nw}"
 
 # game/zz_hangman.rpy:673
 translate spanish mas_hangman_game_loop_32d0248c:
 
     # m "Would you like to play again?{fast}" nointeract
-    m "¿Te gustaría jugar otra vez?{fast}" nointeract
+    m "¿Jugamos otra vez?{fast}" nointeract
 
 # game/zz_hangman.rpy:719
 translate spanish mas_hangman_dlg_game_end_long_a3194e1a:
 
     # m 1euc "[store.mas_hangman.game_name] is actually a pretty hard game."
-    m 1euc "La verdad es que el Ahorcado es un juego bastante difícil."
+    m 1euc "El Ahorcado tiene su miga, la verdad."
 
 # game/zz_hangman.rpy:720
 translate spanish mas_hangman_dlg_game_end_long_5a7c1bd2:
 
     # m "You need to have a good vocabulary to be able to guess different words."
-    m "Necesitas tener un buen vocabulario para poder adivinar las distintas palabras."
+    m "Hace falta buen vocabulario para adivinar según qué palabras."
 
 # game/zz_hangman.rpy:721
 translate spanish mas_hangman_dlg_game_end_long_eba0111e:
 
     # m 1hua "The best way to improve that is to read more books!"
-    m 1hua "¡Y la mejor forma de mejorarlo es leer más libros!"
+    m 1hua "¡Y la mejor manera de ampliarlo es leer más libros!"
 
 # game/zz_hangman.rpy:722
 translate spanish mas_hangman_dlg_game_end_long_5e2797d5:
@@ -417,7 +417,7 @@ translate spanish strings:
 
     # game/zz_hangman.rpy:728
     old "Let's play again soon, okay?"
-    new "Juguemos de nuevo pronto, ¿vale?"
+    new "¿Jugamos otra vez pronto, vale?"
 
     # game/zz_hangman.rpy:730
     old "Okay. Let's play again soon!"

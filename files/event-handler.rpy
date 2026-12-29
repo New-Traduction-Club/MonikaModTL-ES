@@ -55,7 +55,7 @@ translate spanish strings:
 
     # game/event-handler.rpy:3602
     old "I'd like to remove a bookmark"
-    new "Quisiera quitar un marcalibros"
+    new "Quiero quitar un marcalibros"
 
     # game/event-handler.rpy:3695
     old "Which bookmarks do you want to remove?"
