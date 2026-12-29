@@ -468,13 +468,13 @@ translate spanish greeting_goodmorning_13634a97:
 translate spanish greeting_goodmorning_8e3d8d6c:
 
     # m "Did you have a good day today?{nw}"
-    m "¿Qué tal te ha ido hoy?{nw}"
+    m "¿Te ha ido bien hoy?{nw}"
 
 # game/script-greetings.rpy:507
 translate spanish greeting_goodmorning_033e9ecc:
 
     # m "Did you have a good day today?{fast}" nointeract
-    m "¿Qué tal te ha ido hoy?{fast}" nointeract
+    m "¿Te ha ido bien hoy?{fast}" nointeract
 
 # game/script-greetings.rpy:509
 translate spanish greeting_goodmorning_5a518bd6:
