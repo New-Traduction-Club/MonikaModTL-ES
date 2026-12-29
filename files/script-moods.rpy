@@ -297,7 +297,7 @@ translate spanish mas_mood_proud_9ad485b0:
 translate spanish mas_mood_proud_364a1ebb:
 
     # m 5hubfb "But until then, just know that I'm very proud of you, [mas_get_player_nickname()]!"
-    m 5hubfb "Pero hasta entonces, que sepas que estoy muy orgullosa de ti, [mas_get_player_nickname()]!"
+    m 5hubfb "Pero hasta entonces, ¡que sepas que estoy muy orgullosa de ti, [mas_get_player_nickname()]!"
 
 # game/script-moods.rpy:216
 translate spanish mas_mood_proud_7ae4b43c:

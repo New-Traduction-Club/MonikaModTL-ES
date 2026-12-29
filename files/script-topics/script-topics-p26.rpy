@@ -1950,7 +1950,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:13460
     old " which is around one hundred and sixty centimeters"
-    new "  que viene a ser unos ciento sesenta centímetros"
+    new " que viene a ser unos ciento sesenta centímetros"
 
     # game/script-topics.rpy:13461
     old "about one hundred and sixty-five-centimeters tall"

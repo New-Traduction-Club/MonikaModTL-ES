@@ -87,7 +87,7 @@ translate spanish mas_gender_a8aba180:
 translate spanish mas_gender_c69f4f15:
 
     # m 1ekbsa "I'll always love you for who you are, [player]~"
-    m 1ekbsa "Siempre te querré tal como eres, [player]."
+    m 1ekbsa "siempre te querré tal como eres, [player]."
 
 # game/script-story-events.rpy:91
 translate spanish monika_gender_redo_e3362cb0:

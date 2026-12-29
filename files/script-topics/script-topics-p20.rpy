@@ -1587,7 +1587,7 @@ translate spanish monika_social_contagion_1a332214:
 translate spanish monika_social_contagion_6b65f890:
 
     # extend 1hub "You realize that just by staying positive, you can make someone else's day better!"
-    extend 1hub "¡Solo con estar positiva ya le puedes alegrar el día a alguien!"
+    extend 1hub "¡Solo con estar positiv[end_letter_gender] ya le puedes alegrar el día a alguien!"
 
 # game/script-topics.rpy:15577
 translate spanish monika_social_contagion_761ce8ad:
