@@ -1893,7 +1893,7 @@ translate spanish mas_fun_fact_maplesyrup_2398496e:
 translate spanish mas_fun_fact_maplesyrup_f534405d:
 
     # extend 1hublu "you're already sweet enough for me~"
-    extend 1hublu "   con tu dulzura ya me basta."
+    extend 1hublu " con tu dulzura ya me basta."
 
 # game/script-fun-facts.rpy:939
 translate spanish mas_fun_fact_maplesyrup_2c90dd7e:

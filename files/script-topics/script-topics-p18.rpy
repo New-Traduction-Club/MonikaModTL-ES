@@ -1023,13 +1023,13 @@ translate spanish monika_dating_startdate_confirm_loopstart_21094220:
 translate spanish monika_dating_startdate_confirm_loopstart_56f8b383:
 
     # m "Are you sure it's not [first_sesh_formal]?{nw}"
-    m "¿Seguro que no es el [first_sesh_formal]?{nw}"
+    m "¿Segur[end_letter_gender] que no es el [first_sesh_formal]?{nw}"
 
 # game/script-topics.rpy:13732
 translate spanish monika_dating_startdate_confirm_loopstart_a75d5605:
 
     # m "Are you sure it's not [first_sesh_formal]?{fast}" nointeract
-    m "¿Seguro que no es el [first_sesh_formal]?{fast}" nointeract
+    m "¿Segur[end_letter_gender] que no es el [first_sesh_formal]?{fast}" nointeract
 
 # game/script-topics.rpy:13738
 translate spanish monika_dating_startdate_confirm_loopstart_01a93df6:
@@ -1197,13 +1197,13 @@ translate spanish monika_dating_startdate_confirm_tooslow_ac9c7447:
 translate spanish monika_dating_startdate_confirm_tooslow_a72f39d2:
 
     # m 1eka "Are you sure it's [new_first_sesh]? I'm never going to forget this date.{nw}"
-    m 1eka "¿Seguro que es el [new_first_sesh]? Nunca me voy a olvidar de esta fecha.{nw}"
+    m 1eka "¿Segur[end_letter_gender] que es el [new_first_sesh]? Nunca me voy a olvidar de esta fecha.{nw}"
 
 # game/script-topics.rpy:13854
 translate spanish monika_dating_startdate_confirm_tooslow_5d18deb0:
 
     # m "Are you sure it's [new_first_sesh]? I'm never going to forget this date.{fast}" nointeract
-    m "¿Seguro que es el [new_first_sesh]? Esta fecha no se me va a olvidar nunca.{fast}" nointeract
+    m "¿Segur[end_letter_gender] que es el [new_first_sesh]? Esta fecha no se me va a olvidar nunca.{fast}" nointeract
 
 # game/script-topics.rpy:13856
 translate spanish monika_dating_startdate_confirm_tooslow_0503f9cb:

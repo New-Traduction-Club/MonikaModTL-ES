@@ -888,7 +888,7 @@ translate spanish greeting_esperanto_3346b792:
 translate spanish greeting_esperanto_9d66d23f:
 
     # extend 3eud "a language that was created artificially instead of having evolved naturally."
-    extend 3eud "  un idioma inventado, no uno que haya evolucionado de forma natural."
+    extend 3eud " un idioma inventado, no uno que haya evolucionado de forma natural."
 
 # game/script-greetings.rpy:846
 translate spanish greeting_esperanto_40926c53:
@@ -2868,7 +2868,7 @@ translate spanish greeting_amnesia_9bfd39fa:
 translate spanish greeting_amnesia_e4a23046:
 
     # extend 1hksdlb "kind of an unusual name, ahaha..."
-    extend 1hksdlb "  un nombre un poco raro, ja, ja, ja..."
+    extend 1hksdlb " un nombre un poco raro, ja, ja, ja..."
 
 # game/script-greetings.rpy:2210
 translate spanish greeting_amnesia_f2c64ff7:

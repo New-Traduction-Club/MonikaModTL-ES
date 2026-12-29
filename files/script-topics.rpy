@@ -140,7 +140,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:14923
     old " with everyone in it just an empty shell"
-    new "  y que todo el mundo no sea más que un cascarón vacío"
+    new " y que todo el mundo no sea más que un cascarón vacío"
 
     # game/script-topics.rpy:15147
     old "when"

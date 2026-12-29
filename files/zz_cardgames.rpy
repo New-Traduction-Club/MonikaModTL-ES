@@ -2395,11 +2395,11 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:1941
     old " If you don't have an appropriate card, then you'll have to skip this turn."
-    new "  Si no tienes una carta que puedas jugar, tendrás que saltarte este turno."
+    new " Si no tienes una carta que puedas jugar, tendrás que saltarte este turno."
 
     # game/zz_cardgames.rpy:1946
     old " If you don't have an appropriate card, you should draw a card and then either play it or skip your turn."
-    new "  Si no tienes una carta que puedas jugar, tienes que robar una y luego jugarla o saltarte el turno."
+    new " Si no tienes una carta que puedas jugar, tienes que robar una y luego jugarla o saltarte el turno."
 
     # game/zz_cardgames.rpy:1952
     old "You have to skip this turn"
@@ -2431,7 +2431,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:2022
     old ".. If you're brave enough~"
-    new "  Si te atreves."
+    new " Si te atreves."
 
     # game/zz_cardgames.rpy:2026
     old "You need to play a {{i}}{}{{/i}} or any {} card."
@@ -2447,11 +2447,11 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:2045
     old " Otherwise you'll have to skip your turn~"
-    new "   Si no, tendrás que saltarte el turno."
+    new " Si no, tendrás que saltarte el turno."
 
     # game/zz_cardgames.rpy:2050
     old " Otherwise draw a card and try to play it."
-    new "  Si no, roba una carta e intenta jugarla."
+    new " Si no, roba una carta e intenta jugarla."
 
     # game/zz_cardgames.rpy:3582
     old "...And speaking of NOU...{w=0.5}"

@@ -75,7 +75,7 @@ translate spanish monika_playerswriting_9242db56:
 translate spanish monika_playerswriting_743c953c:
 
     # m 3eua "I think the most important thing about writing is doing it...{w=0.3} Instead of worrying about {i}how{/i} you do it."
-    m 3eua "Creo que lo más importante de escribir es hacerlo, sin más... {w=0.3} en vez de darle tantas vueltas a cómo hacerlo."
+    m 3eua "Creo que lo más importante de escribir es hacerlo, sin más... {w=0.3}en vez de darle tantas vueltas a cómo hacerlo."
 
 # game/script-topics.rpy:4932
 translate spanish monika_playerswriting_55dc21e2:
@@ -867,7 +867,7 @@ translate spanish monika_playersface_f2ded9f0:
 translate spanish monika_playersface_2d9fe424:
 
     # m 5luu "But...{w=0.3}I'll always wonder what kind of expressions you make."
-    m 5luu "Pero... {w=0.3} siempre me preguntaré qué caras pondrás."
+    m 5luu "Pero... {w=0.3}siempre me preguntaré qué caras pondrás."
 
 # game/script-topics.rpy:5191
 translate spanish monika_playersface_b308411a:
@@ -1407,7 +1407,7 @@ translate spanish monika_real_2df00393:
 translate spanish monika_real_393ac324:
 
     # m 1eua "Or maybe you'll be the one to make that technology come true...{w=0.5}who knows?"
-    m 1eua "O a lo mejor eres tú quien hace realidad esa tecnología... {w=0.5} ¿Quién sabe?"
+    m 1eua "O a lo mejor eres tú quien hace realidad esa tecnología... {w=0.5}¿Quién sabe?"
 
 # game/script-topics.rpy:5367
 translate spanish monika_real_65b7f9f9:
@@ -1701,7 +1701,7 @@ translate spanish monika_eternity_7534041e:
 translate spanish monika_eternity_0abb1af1:
 
     # m "Sorry...{w=0.4}it's just that in the back of my mind you..."
-    m "Lo siento... {w=0.4} es que no dejo de pensar que tú..."
+    m "Lo siento... {w=0.4}es que no dejo de pensar que tú..."
 
 # game/script-topics.rpy:5470
 translate spanish monika_eternity_9edf14d3:
