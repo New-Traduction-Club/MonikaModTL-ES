@@ -1197,7 +1197,7 @@ translate spanish monika_promisering_2767fd53:
 translate spanish monika_promisering_aa1bbed2:
 
     # m 1hkbssdlb "I'm not thinking about that at all...{w=0.3}{nw}"
-    m 1hkbssdlb "No estoy pensando en eso en absoluto... {w=0.3}{nw}"
+    m 1hkbssdlb "No estoy pensando en eso en absoluto...{w=0.3}{nw}"
 
 # game/script-topics.rpy:7949
 translate spanish monika_promisering_96c7c26b:

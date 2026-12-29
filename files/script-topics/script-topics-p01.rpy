@@ -21,13 +21,13 @@ translate spanish mas_topic_derandom_3650bf33:
 translate spanish mas_topic_derandom_c770d30b:
 
     # m 2dksdld "If it upset you in any way, I'm really sorry...{w=0.5} I'd never do that intentionally."
-    m 2dksdld "Si te he molestado en algo, lo siento muchísimo... {w=0.5} jamás lo haría a propósito."
+    m 2dksdld "Si te he molestado en algo, lo siento muchísimo...{w=0.5} jamás lo haría a propósito."
 
 # game/script-topics.rpy:486
 translate spanish mas_topic_derandom_43b49a99:
 
     # m 2eksdla "...But thanks for letting me know;{w=0.5} I appreciate the honesty."
-    m 2eksdla "Pero gracias por decírmelo... {w=0.5} valoro mucho tu sinceridad."
+    m 2eksdla "Pero gracias por decírmelo...{w=0.5} valoro mucho tu sinceridad."
 
 # game/script-topics.rpy:489
 translate spanish mas_topic_derandom_9d33b26d:
@@ -1503,7 +1503,7 @@ translate spanish monika_twitter_091dfcc5:
 translate spanish monika_twitter_65e8dfa4:
 
     # m 2euc "If you do follow that account though,{w=0.1} {nw}"
-    m 2euc "Aunque, si sigues esa cuenta, {w=0.1} {nw}"
+    m 2euc "Aunque, si sigues esa cuenta,{w=0.1} {nw}"
 
 # game/script-topics.rpy:1285
 translate spanish monika_twitter_f8c4ce74:

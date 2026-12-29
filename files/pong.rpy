@@ -849,13 +849,13 @@ translate spanish mas_pong_dlg_loser_b61dff6f:
 translate spanish mas_pong_dlg_loser_72c031f1:
 
     # m 2hub "You won again! {w=0.2}Congrats!"
-    m 2hub "¡Has vuelto a ganar! {w=0.2} ¡Enhorabuena!"
+    m 2hub "¡Has vuelto a ganar!{w=0.2} ¡Enhorabuena!"
 
 # game/pong.rpy:1043
 translate spanish mas_pong_dlg_loser_985307ce:
 
     # m 2hua "You won! {w=0.2}Congratulations!"
-    m 2hua "¡Has ganado! {w=0.2} ¡Enhorabuena!"
+    m 2hua "¡Has ganado!{w=0.2} ¡Enhorabuena!"
 
 # game/pong.rpy:1050
 translate spanish mas_pong_dlg_loser_138626f7:
@@ -885,7 +885,7 @@ translate spanish mas_pong_dlg_loser_bb0138a4:
 translate spanish mas_pong_dlg_loser_2b4131f9:
 
     # m 4hub "You won! {w=0.2}Impressive!"
-    m 4hub "¡Has ganado! {w=0.2}¡Qué pasada!"
+    m 4hub "¡Has ganado!{w=0.2} ¡Qué pasada!"
 
 # game/pong.rpy:1064
 translate spanish mas_pong_dlg_loser_48556ce6:

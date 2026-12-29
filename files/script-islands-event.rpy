@@ -1083,7 +1083,7 @@ translate spanish mas_island_bloodfall_919a0b57:
 translate spanish mas_island_bloodfall_262bc979:
 
     # m "Wait, I don't want to ruin the magic for you!{w=0.2} Forget I said that, please!"
-    m "Espera, ¡no quiero cargarme la magia! {w=0.2} ¡Olvida lo que he dicho, por favor!"
+    m "Espera, ¡no quiero cargarme la magia!{w=0.2} ¡Olvida lo que he dicho, por favor!"
 
 # game/script-islands-event.rpy:2702
 translate spanish mas_island_pumpkins_070366f4:

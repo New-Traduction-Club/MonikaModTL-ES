@@ -1569,7 +1569,7 @@ translate spanish monika_holdrequest_af999e6c:
 translate spanish monika_holdrequest_a32442fd:
 
     # m 3ekbsa "Would you mind holding me for a while?{w=0.5} It really makes me feel closer to you~{nw}"
-    m 3ekbsa "¿Me abrazas un rato? {w=0.5} Me siento mucho más cerca de ti así.{nw}"
+    m 3ekbsa "¿Me abrazas un rato?{w=0.5} Me siento mucho más cerca de ti así.{nw}"
 
 # game/script-topics.rpy:2910
 translate spanish monika_holdrequest_c945e263:
@@ -1581,7 +1581,7 @@ translate spanish monika_holdrequest_c945e263:
 translate spanish monika_holdrequest_93fb52c5:
 
     # m 2dkc "Oh...{w=1} Okay."
-    m 2dkc "Ah... {w=1} Vale."
+    m 2dkc "Ah...{w=1} Vale."
 
 # game/script-topics.rpy:2924
 translate spanish monika_holdrequest_eacfe247:

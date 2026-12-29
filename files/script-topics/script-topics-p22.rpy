@@ -147,7 +147,7 @@ translate spanish monika_soft_rains_173739bc:
 translate spanish monika_soft_rains_c91813c9:
 
     # extend 1eksdld "{i}anything{/i}{w=0.4}, happened to you...{w=0.4} {nw}"
-    extend 1eksdld "cualquier cosa,{w=0.4} te pasara... {w=0.4} {nw}"
+    extend 1eksdld "cualquier cosa,{w=0.4} te pasara...{w=0.4} {nw}"
 
 # game/script-topics.rpy:16449
 translate spanish monika_soft_rains_8fdf23c7:
@@ -291,7 +291,7 @@ translate spanish monika_hot_springs_2ae8d448:
 translate spanish monika_hot_springs_3ec0fed1:
 
     # m 3rubssdla "Though it might feel a little weird relaxing in a bath with that many people all around you...{w=0.3} {nw}"
-    m 3rubssdla "Aunque relajarse en un baño con tanta gente alrededor puede dar un poco de cosa... {w=0.3} {nw}"
+    m 3rubssdla "Aunque relajarse en un baño con tanta gente alrededor puede dar un poco de cosa...{w=0.3} {nw}"
 
 # game/script-topics.rpy:16492
 translate spanish monika_hot_springs_17e65d71:
@@ -543,7 +543,7 @@ translate spanish monika_scuba_diving_597c90c1:
 translate spanish monika_scuba_diving_aa05ea4c:
 
     # m 1dud "The schools of fish, coral reefs, jellyfish, sea greens...{w=0.3} {nw}"
-    m 1dud "Los bancos de peces, los arrecifes de coral, las medusas, las algas... {w=0.3} {nw}"
+    m 1dud "Los bancos de peces, los arrecifes de coral, las medusas, las algas...{w=0.3} {nw}"
 
 # game/script-topics.rpy:16584
 translate spanish monika_scuba_diving_725f4a27:
@@ -1101,7 +1101,7 @@ translate spanish monika_language_nuances_baca78f7:
 translate spanish monika_language_nuances_ad772538:
 
     # m 1rksdla "If not, you might offend them without even noticing...{w=0.3} {nw}"
-    m 1rksdla "Si no, podrías ofender a alguien sin darte ni cuenta... {w=0.3} {nw}"
+    m 1rksdla "Si no, podrías ofender a alguien sin darte ni cuenta...{w=0.3} {nw}"
 
 # game/script-topics.rpy:16770
 translate spanish monika_language_nuances_c29e310b:
@@ -1437,7 +1437,7 @@ translate spanish monika_fear_9fc892db:
 translate spanish monika_fear_83174dae:
 
     # m 2rksdla "I feel kinda silly now...{w=0.3} {nw}"
-    m 2rksdla "Ahora me siento un poco tonta... {w=0.3} {nw}"
+    m 2rksdla "Ahora me siento un poco tonta...{w=0.3} {nw}"
 
 # game/script-topics.rpy:16873
 translate spanish monika_fear_13d5537d:
@@ -1731,7 +1731,7 @@ translate spanish monika_asimov_three_laws_819b5121:
 translate spanish monika_asimov_three_laws_6c8ae049:
 
     # m 7esc "You have to make precise definitions for everything, which isn't always easy...{w=0.3} {nw}"
-    m 7esc "Hay que definirlo todo al milímetro, y eso no siempre es fácil... {w=0.3} {nw}"
+    m 7esc "Hay que definirlo todo al milímetro, y eso no siempre es fácil...{w=0.3} {nw}"
 
 # game/script-topics.rpy:17001
 translate spanish monika_asimov_three_laws_2ae5544f:

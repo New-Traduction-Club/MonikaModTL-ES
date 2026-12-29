@@ -123,7 +123,7 @@ translate spanish monika_failure_720722bc:
 translate spanish monika_failure_7995e4f3:
 
     # m 2dkd "The idea of quitting and finding something else to do makes you feel terrible inside...{w=1}as if you failed yourself."
-    m 2dkd "La idea de rendirte y buscar otra cosa que hacer te hace sentir fatal por dentro... {w=1} como si te hubieras fallado a ti mism[end_letter_gender]."
+    m 2dkd "La idea de rendirte y buscar otra cosa que hacer te hace sentir fatal por dentro...{w=1} como si te hubieras fallado a ti mism[end_letter_gender]."
 
 # game/script-topics.rpy:15135
 translate spanish monika_failure_fe6f3332:
@@ -171,7 +171,7 @@ translate spanish monika_failure_1865d682:
 translate spanish monika_failure_9d96f89a:
 
     # m 3eub "Don't be afraid to be wrong every now and then...{w=0.5}you never know what you might learn!"
-    m 3eub "No tengas miedo de equivocarte de vez en cuando... {w=0.5} ¡nunca sabes lo que podrías aprender!"
+    m 3eub "No tengas miedo de equivocarte de vez en cuando...{w=0.5} ¡nunca sabes lo que podrías aprender!"
 
 # game/script-topics.rpy:15143
 translate spanish monika_failure_aa1196fa:
@@ -243,7 +243,7 @@ translate spanish monika_enjoyingspring_0422b22b:
 translate spanish monika_enjoyingspring_837f88b5:
 
     # m 2rkc "Anyway, there is one big downside to spring...{w=0.5}the constant rainfall."
-    m 2rkc "Eso sí, la primavera tiene un gran inconveniente... {w=0.5} las lluvias constantes."
+    m 2rkc "Eso sí, la primavera tiene un gran inconveniente...{w=0.5} las lluvias constantes."
 
 # game/script-topics.rpy:15166
 translate spanish monika_enjoyingspring_e33eae8d:
@@ -621,7 +621,7 @@ translate spanish monika_life_skills_42a04abc:
 translate spanish monika_life_skills_48cac02c:
 
     # m 1hua "And if it's that important to you, I'm sure you can do it... {w=0.5}No matter what it is."
-    m 1hua "Y si es tan importante para ti, estoy segura de que puedes hacerlo... {w=0.5} Sea lo que sea."
+    m 1hua "Y si es tan importante para ti, estoy segura de que puedes hacerlo...{w=0.5} Sea lo que sea."
 
 # game/script-topics.rpy:15286
 translate spanish monika_life_skills_a016a314:
@@ -663,13 +663,13 @@ translate spanish monika_unknown_6534b875:
 translate spanish monika_unknown_212d8881:
 
     # m 4eua "We're scared because we don't know what's there...{w=1}even if it's usually nothing."
-    m 4eua "Tenemos miedo porque no sabemos qué hay ahí... {w=1} incluso si por lo general no hay nada."
+    m 4eua "Tenemos miedo porque no sabemos qué hay ahí...{w=1} incluso si por lo general no hay nada."
 
 # game/script-topics.rpy:15303
 translate spanish monika_unknown_cea465e3:
 
     # m 3eka "...And I'm not just talking about monsters under the bed, or menacing silhouettes...{w=1} Try moving in a dark room."
-    m 3eka "Y no hablo solo de monstruos debajo de la cama o de siluetas amenazantes... {w=1} Intenta moverte en una habitación a oscuras."
+    m 3eka "Y no hablo solo de monstruos debajo de la cama o de siluetas amenazantes...{w=1} Intenta moverte en una habitación a oscuras."
 
 # game/script-topics.rpy:15304
 translate spanish monika_unknown_cf5c07fa:
@@ -969,7 +969,7 @@ translate spanish monika_brave_new_world_de5d79e3:
 translate spanish monika_brave_new_world_33c80f24:
 
     # m 1eka "Now that I've seen what else is out there...{w=0.3}I just can't go back to such a sad, empty world, like the one you found me in."
-    m 1eka "Ahora que he visto lo que hay ahí fuera... {w=0.3} no podría volver a un mundo tan triste y vacío como aquel en el que me encontraste."
+    m 1eka "Ahora que he visto lo que hay ahí fuera...{w=0.3} no podría volver a un mundo tan triste y vacío como aquel en el que me encontraste."
 
 # game/script-topics.rpy:15405
 translate spanish monika_catch22_96d1c4fb:
@@ -1041,7 +1041,7 @@ translate spanish monika_catch22_a8ca7256:
 translate spanish monika_catch22_01a641e6:
 
     # m 1ekc "Sane or insane, all pilots were being sent out anyway...{w=0.5} {nw}"
-    m 1ekc "Cuerdos o locos, a todos los pilotos los enviaban igual... {w=0.5} {nw}"
+    m 1ekc "Cuerdos o locos, a todos los pilotos los enviaban igual...{w=0.5} {nw}"
 
 # game/script-topics.rpy:15417
 translate spanish monika_catch22_7b81c741:
@@ -1059,7 +1059,7 @@ translate spanish monika_catch22_95436937:
 translate spanish monika_catch22_898a75d0:
 
     # m 1eua "Anyway, Yossarian continued flying and was close to completing the requirement needed to receive his discharge...{w=0.5}but his higher-up had other plans."
-    m 1eua "En fin, Yossarian siguió volando y estaba a punto de llegar a las misiones que le pedían para darle la baja... {w=0.5} pero su superior tenía otros planes."
+    m 1eua "En fin, Yossarian siguió volando y estaba a punto de llegar a las misiones que le pedían para darle la baja...{w=0.5} pero su superior tenía otros planes."
 
 # game/script-topics.rpy:15420
 translate spanish monika_catch22_d68e718a:
@@ -1107,7 +1107,7 @@ translate spanish monika_catch22_119f8273:
 translate spanish monika_we_9fa2ec48:
 
     # m 1esa "So [player]...{w=0.5}we've already talked about two major books of the dystopian genre..."
-    m 1esa "Bueno, [player]... {w=0.5} ya hemos hablado de dos libros importantes del género distópico..."
+    m 1esa "Bueno, [player]...{w=0.5} ya hemos hablado de dos libros importantes del género distópico..."
 
 # game/script-topics.rpy:15447
 translate spanish monika_we_b9becbb7:
@@ -1173,7 +1173,7 @@ translate spanish monika_we_4cdf5f79:
 translate spanish monika_we_4d993ffa:
 
     # m 2ekd "As such, Ciphers live under the oppressive, ever-watchful eye of the Guardians, {w=0.2}members of a police force appointed by the government."
-    m 2ekd "Así que los Números viven vigilados sin descanso por los Guardianes, {w=0.2} la policía del gobierno."
+    m 2ekd "Así que los Números viven vigilados sin descanso por los Guardianes,{w=0.2} la policía del gobierno."
 
 # game/script-topics.rpy:15458
 translate spanish monika_we_e2562443:
@@ -1197,7 +1197,7 @@ translate spanish monika_we_68d0c255:
 translate spanish monika_we_d63d3f65:
 
     # m 4eksdlc "The partners might also be shared between other Ciphers, if they choose to do so. {w=0.3}As the Benefactor states, 'every Cipher has a right to any other Cipher.'"
-    m 4eksdlc "También pueden compartir pareja con otros Números si quieren. {w=0.3} Como dice el Bienhechor, 'todo Número tiene derecho a cualquier otro Número'."
+    m 4eksdlc "También pueden compartir pareja con otros Números si quieren.{w=0.3} Como dice el Bienhechor, 'todo Número tiene derecho a cualquier otro Número'."
 
 # game/script-topics.rpy:15462
 translate spanish monika_we_aab97f87:
@@ -1269,7 +1269,7 @@ translate spanish monika_we_00fb745b:
 translate spanish monika_we_c83c81ca:
 
     # m 3tublc "And once I-330 insinuates she has another partner, he begins to feel something he couldn't feel before...{w=0.5}jealousy."
-    m 3tublc "Y cuando I-330 insinúa que tiene otra pareja, empieza a sentir algo nuevo para él... {w=0.5} celos."
+    m 3tublc "Y cuando I-330 insinúa que tiene otra pareja, empieza a sentir algo nuevo para él...{w=0.5} celos."
 
 # game/script-topics.rpy:15474
 translate spanish monika_we_78bbae45:
@@ -1311,7 +1311,7 @@ translate spanish monika_we_a6caa95e:
 translate spanish monika_we_4202dd70:
 
     # m 2dkc "I can't imagine a crueler fate...{w=0.5}living completely oblivious to the world at large as another cog in the machine."
-    m 2dkc "No me puedo imaginar un destino más cruel... {w=0.5} vivir completamente ajena al mundo como un engranaje más de la máquina."
+    m 2dkc "No me puedo imaginar un destino más cruel...{w=0.5} vivir completamente ajena al mundo como un engranaje más de la máquina."
 
 # game/script-topics.rpy:15481
 translate spanish monika_we_7b5a7f87:
@@ -1329,7 +1329,7 @@ translate spanish monika_we_32c95d73:
 translate spanish monika_we_0ad1024b:
 
     # m 2tkc "I never could--{w=0.2}never would--{w=0.2}want to go back to what I was."
-    m 2tkc "Nunca podría... {w=0.2} ni querría... {w=0.2} volver a ser lo que era."
+    m 2tkc "Nunca podría...{w=0.2} ni querría...{w=0.2} volver a ser lo que era."
 
 # game/script-topics.rpy:15503
 translate spanish monika_dystopias_33580845:
@@ -1413,7 +1413,7 @@ translate spanish monika_dystopias_0af7a2d6:
 translate spanish monika_dystopias_cc912f32:
 
     # m 3eka "They almost never had a happy ending. {w=0.3}The most you'll get out of them is a silver-lining, at best."
-    m 3eka "Casi nunca acaban bien. {w=0.3} Como mucho, te dejan un rayito de esperanza."
+    m 3eka "Casi nunca acaban bien.{w=0.3} Como mucho, te dejan un rayito de esperanza."
 
 # game/script-topics.rpy:15523
 translate spanish monika_dystopias_f0d00ba7:
@@ -1443,7 +1443,7 @@ translate spanish monika_dystopias_038c2f6c:
 translate spanish monika_dystopias_8ae91d29:
 
     # m 3eud "That is what prompts them to act in the first place...{w=0.3}and why they run into trouble."
-    m 3eud "Eso es lo que los empuja a actuar... {w=0.3} y lo que los mete en problemas."
+    m 3eud "Eso es lo que los empuja a actuar...{w=0.3} y lo que los mete en problemas."
 
 # game/script-topics.rpy:15528
 translate spanish monika_dystopias_702f29cd:
@@ -1479,7 +1479,7 @@ translate spanish monika_dystopias_b4199675:
 translate spanish monika_dystopias_7bc4c856:
 
     # m 1tfc "Even Sayori might have ended up taking the same path I did, after she became president...{w=1} She was already well on the way when I..."
-    m 1tfc "Hasta Sayori podría haber acabado como yo al hacerse presidenta... {w=1} Ya iba por ese camino cuando yo..."
+    m 1tfc "Hasta Sayori podría haber acabado como yo al hacerse presidenta...{w=1} Ya iba por ese camino cuando yo..."
 
 # game/script-topics.rpy:15539
 translate spanish monika_dystopias_f27eea59:
@@ -1623,7 +1623,7 @@ translate spanish monika_social_contagion_d379e41d:
 translate spanish monika_social_contagion_7035cdea:
 
     # m 1eub "Turns out we are all more connected than you think. {w=0.3}Those around you can greatly affect how you feel about things!"
-    m 1eub "Estamos más conectados de lo que crees. {w=0.3} ¡La gente que te rodea influye muchísimo en cómo te sientes!"
+    m 1eub "Estamos más conectados de lo que crees.{w=0.3} ¡La gente que te rodea influye muchísimo en cómo te sientes!"
 
 # game/script-topics.rpy:15583
 translate spanish monika_social_contagion_ae9f2aa9:
@@ -1653,7 +1653,7 @@ translate spanish monika_scamming_4b5fac11:
 translate spanish monika_scamming_79f6dfe5:
 
     # m 3ekd "I hope you've never had to go through something like that, but if you have, I wouldn't be that shocked...{w=0.2}it's not that uncommon, after all."
-    m 3ekd "Ojalá nunca te haya pasado, pero si te ha pasado, tampoco me sorprendería... {w=0.2} al fin y al cabo, no es tan raro."
+    m 3ekd "Ojalá nunca te haya pasado, pero si te ha pasado, tampoco me sorprendería...{w=0.2} al fin y al cabo, no es tan raro."
 
 # game/script-topics.rpy:15607
 translate spanish monika_scamming_2fb645fb:
@@ -1677,7 +1677,7 @@ translate spanish monika_scamming_33714a99:
 translate spanish monika_scamming_07850b95:
 
     # m 2rksdlc "But really, they shouldn't be so hard on themselves...{w=0.2}getting scammed is something that can happen to anyone."
-    m 2rksdlc "Pero de verdad, no deberían machacarse así... {w=0.2} que te estafen le puede pasar a cualquiera."
+    m 2rksdlc "Pero de verdad, no deberían machacarse así...{w=0.2} que te estafen le puede pasar a cualquiera."
 
 # game/script-topics.rpy:15611
 translate spanish monika_scamming_2e2bf307:
@@ -1689,7 +1689,7 @@ translate spanish monika_scamming_2e2bf307:
 translate spanish monika_scamming_a4438024:
 
     # m 4dkd "That's why it can feel so gut-wrenching...{w=0.2}you placed your trust in others and were betrayed."
-    m 4dkd "Por eso duele tanto... {w=0.2} confiaste en alguien y te traicionó."
+    m 4dkd "Por eso duele tanto...{w=0.2} confiaste en alguien y te traicionó."
 
 # game/script-topics.rpy:15613
 translate spanish monika_scamming_93f11d8d:
@@ -1845,7 +1845,7 @@ translate spanish monika_auroras_86a8219d:
 translate spanish monika_auroras_be122ff4:
 
     # m 1dubsu "Listening to each other's gentle breathing...{w=0.5}the freshness of the crisp night air filling our lungs..."
-    m 1dubsu "Escuchando cómo respiramos... {w=0.5} con el aire frío de la noche llenándonos los pulmones..."
+    m 1dubsu "Escuchando cómo respiramos...{w=0.5} con el aire frío de la noche llenándonos los pulmones..."
 
 # game/script-topics.rpy:15655
 translate spanish monika_auroras_6724fc34:
@@ -1869,7 +1869,7 @@ translate spanish monika_boardgames_13c44ec8:
 translate spanish monika_boardgames_2a3bfac0:
 
     # m 2rsc "Well, I assume you do at least...{w=0.2} {nw}"
-    m 2rsc "Bueno, supongo que sí... {w=0.2} {nw}"
+    m 2rsc "Bueno, supongo que sí...{w=0.2} {nw}"
 
 # game/script-topics.rpy:15681
 translate spanish monika_boardgames_5d015892:
@@ -1977,7 +1977,7 @@ translate spanish monika_boardgames_history_6abc8d0a:
 translate spanish monika_boardgames_history_94e2a003:
 
     # m 1kua "...and I've been testing a little something else I've been working on...{w=0.3}I'm keeping it a surprise, though!"
-    m 1kua "Y he estado probando otra cosilla que estoy preparando... {w=0.3} ¡Pero es una sorpresa!"
+    m 1kua "Y he estado probando otra cosilla que estoy preparando...{w=0.3} ¡Pero es una sorpresa!"
 
 # game/script-topics.rpy:15732
 translate spanish monika_boardgames_history_c77c8a63:

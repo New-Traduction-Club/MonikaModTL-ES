@@ -513,7 +513,7 @@ translate spanish monika_remembrance_8a1898b4:
 translate spanish monika_remembrance_eee177ee:
 
     # m 1esc "Just another ordinary day in an ordinary week...{w=0.3} {nw}"
-    m 1esc "Solo un día normal y corriente de una semana cualquiera... {w=0.3} {nw}"
+    m 1esc "Solo un día normal y corriente de una semana cualquiera...{w=0.3} {nw}"
 
 # game/script-topics.rpy:17230
 translate spanish monika_remembrance_e4b8d01e:
@@ -1605,7 +1605,7 @@ translate spanish monika_literature_value_ee3c9d44:
 translate spanish monika_literature_value_e5e5af8b:
 
     # m 1dsu "As you can imagine, I don't believe that...{w=0.3} {nw}"
-    m 1dsu "Como te puedes imaginar, no creo eso... {w=0.3} {nw}"
+    m 1dsu "Como te puedes imaginar, no creo eso...{w=0.3} {nw}"
 
 # game/script-topics.rpy:17619
 translate spanish monika_literature_value_e304ac92:

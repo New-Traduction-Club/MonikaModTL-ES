@@ -1821,7 +1821,7 @@ translate spanish monika_metamorphosis_db9b54a1:
 translate spanish monika_metamorphosis_00feb38c:
 
     # m 1eksdlc "At first his parents and sister try to accommodate him, {w=0.3}but they quickly start loathing their situation."
-    m 1eksdlc "Al principio sus padres y su hermana intentan hacerle la vida más fácil, {w=0.3} pero enseguida empiezan a odiar su situación."
+    m 1eksdlc "Al principio sus padres y su hermana intentan hacerle la vida más fácil,{w=0.3} pero enseguida empiezan a odiar su situación."
 
 # game/script-topics.rpy:10934
 translate spanish monika_metamorphosis_230aeb77:

@@ -117,7 +117,7 @@ translate spanish monika_kamige_a74e4e09:
 translate spanish monika_kamige_581ef84d:
 
     # m 7eka "Not that I'm complaining...{w=0.3} {nw}"
-    m 7eka "No es que me esté quejando... {w=0.3} {nw}"
+    m 7eka "No es que me esté quejando...{w=0.3} {nw}"
 
 # game/script-topics.rpy:17772
 translate spanish monika_kamige_4de17d5a:
@@ -1347,7 +1347,7 @@ translate spanish monika_aliens_7253ff27:
 translate spanish monika_aliens_1d2ef038:
 
     # m 5rua "But at the end of the day...{w=0.3} {nw}"
-    m 5rua "Pero al fin y al cabo... {w=0.3} {nw}"
+    m 5rua "Pero al fin y al cabo...{w=0.3} {nw}"
 
 # game/script-topics.rpy:18191
 translate spanish monika_aliens_6eb8e8a1:
@@ -1365,7 +1365,7 @@ translate spanish monika_aliens_9225cdad:
 translate spanish monika_mc_is_gone_720dbe54:
 
     # m 1eud "Your character?{w=0.2} {nw}"
-    m 1eud "¿Tu personaje? {w=0.2} {nw}"
+    m 1eud "¿Tu personaje?{w=0.2} {nw}"
 
 # game/script-topics.rpy:18218
 translate spanish monika_mc_is_gone_97f6e30a:
@@ -1563,7 +1563,7 @@ translate spanish monika_mc_is_gone_e199c965:
 translate spanish monika_mc_is_gone_1148e929:
 
     # m 1eua "He's no longer there to separate us, and we get to be together now.{w=0.2} {nw}"
-    m 1eua "Él ya no está ahí para separarnos, y ahora podemos estar junt[end_letter_gender]s. {w=0.2} {nw}"
+    m 1eua "Él ya no está ahí para separarnos, y ahora podemos estar junt[end_letter_gender]s.{w=0.2} {nw}"
 
 # game/script-topics.rpy:18272
 translate spanish monika_mc_is_gone_71804134:
@@ -1611,7 +1611,7 @@ translate spanish monika_know_its_you_100746f8:
 translate spanish monika_know_its_you_2b7d4213:
 
     # m 2duu "But I trust you, [player].{w=0.2} {nw}"
-    m 2duu "Pero confío en ti, [player]. {w=0.2} {nw}"
+    m 2duu "Pero confío en ti, [player].{w=0.2} {nw}"
 
 # game/script-topics.rpy:18302
 translate spanish monika_know_its_you_c5d34bc7:
@@ -1899,7 +1899,7 @@ translate spanish monika_foundation_7b4388ca:
 translate spanish monika_foundation_2d4e1217:
 
     # m 3eub "It's one of Asimov's most celebrated pieces of literature!{w=0.3} {nw}"
-    m 3eub "¡Es una de las obras literarias más célebres de Asimov! {w=0.3} {nw}"
+    m 3eub "¡Es una de las obras literarias más célebres de Asimov!{w=0.3} {nw}"
 
 # game/script-topics.rpy:18392
 translate spanish monika_foundation_23260765:
@@ -1941,7 +1941,7 @@ translate spanish monika_foundation_d8da9167:
 translate spanish monika_foundation_3d3f590f:
 
     # m 3eua "It's a pretty good read if you're ever in a sci-fi mood...{w=0.3} {nw}"
-    m 3eua "Está bastante bien si alguna vez te apetece leer ciencia ficción... {w=0.3} {nw}"
+    m 3eua "Está bastante bien si alguna vez te apetece leer ciencia ficción...{w=0.3} {nw}"
 
 # game/script-topics.rpy:18399
 translate spanish monika_foundation_4d9e1409:

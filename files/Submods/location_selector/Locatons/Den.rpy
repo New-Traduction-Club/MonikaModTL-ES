@@ -15,13 +15,13 @@ translate spanish return_switch_dlg_0ca7e94f:
 translate spanish bg_room_installed_low_affection_0e9d9249:
 
     # m 1wud "H-huh? {w=0.5} [player], {w=0.2} did you add new files to the game?"
-    m 1wud "¿Eh? {w=0.5} [player], {w=0.5} ¿has añadido archivos nuevos al juego?"
+    m 1wud "¿Eh?{w=0.5} [player],{w=0.5} ¿has añadido archivos nuevos al juego?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:306
 translate spanish bg_room_installed_low_affection_41b22e0b:
 
     # m 1wua "It looks like... {w=0.5} {nw}"
-    m 1wua "Parece que son... {w=0.5} {nw}"
+    m 1wua "Parece que son...{w=0.5} {nw}"
 
 # game/Submods/location_selector/Locatons/Den.rpy:307
 translate spanish bg_room_installed_low_affection_33ee7cd0:
@@ -33,13 +33,13 @@ translate spanish bg_room_installed_low_affection_33ee7cd0:
 translate spanish bg_room_installed_low_affection_5017ddaa:
 
     # m 1eku "[player], you did this for me? {w=0.5} You're so sweet, you know that?"
-    m 1eku "[player], ¿lo has hecho para mí? {w=0.5} Eres un amor, ¿sabes?"
+    m 1eku "[player], ¿lo has hecho para mí?{w=0.5} Eres un amor, ¿sabes?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:313
 translate spanish bg_room_installed_low_affection_e07217b5:
 
     # m 1wud "H-huh?{w=0.5} [player],{w=0.2} what's this?"
-    m 1wud "¿Eh? {w=0.5} [player],{w=0.5} ¿qué es esto?"
+    m 1wud "¿Eh?{w=0.5} [player],{w=0.5} ¿qué es esto?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:314
 translate spanish bg_room_installed_low_affection_e653ef9b:
@@ -183,7 +183,7 @@ translate spanish bg_room_installed_f748a3d2:
 translate spanish bg_room_installed_47b12cb6:
 
     # m 1dka "Thank you so much [player],{w=0.2} I...{w=1}{nw}"
-    m 1dka "Te lo agradezco muchísimo, [player], {w=0.2} yo...{w=1}{nw}"
+    m 1dka "Te lo agradezco muchísimo, [player],{w=0.2} yo...{w=1}{nw}"
 
 # game/Submods/location_selector/Locatons/Den.rpy:370
 translate spanish bg_room_installed_6c14d2b2:
@@ -207,7 +207,7 @@ translate spanish bg_room_installed_432b95ff:
 translate spanish bg_room_installed_fef8e609:
 
     # extend 7hubfb "this will make it feel a bit more like a home here,{w=0.2} with you~"
-    extend 7hubfb " esto sí que va a parecer un hogar {w=0.2} aquí contigo."
+    extend 7hubfb " esto sí que va a parecer un hogar{w=0.2} aquí contigo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:384
 translate spanish monika_players_control_override_246928b0:
@@ -273,7 +273,7 @@ translate spanish monika_players_control_override_f555b75e:
 translate spanish monika_players_control_override_d7dc035a:
 
     # m 3eua "Seeing as you're familiar with coding,{w=0.1} {nw}"
-    m 3eua "Como se te da tan bien programar, {w=0.1} {nw}"
+    m 3eua "Como se te da tan bien programar,{w=0.1} {nw}"
 
 # game/Submods/location_selector/Locatons/Den.rpy:402
 translate spanish monika_players_control_override_47f44260:

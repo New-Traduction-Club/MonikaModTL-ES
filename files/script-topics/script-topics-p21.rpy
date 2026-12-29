@@ -801,7 +801,7 @@ translate spanish monika_sweatercurse_446eabb4:
 translate spanish monika_sweatercurse_949997d9:
 
     # m 3eub "But it's actually an interesting superstition...{w=0.2}and one that might actually have some merit!"
-    m 3eub "Pero la verdad es que es una superstición curiosa... {w=0.2} ¡y puede que tenga su parte de verdad!"
+    m 3eub "Pero la verdad es que es una superstición curiosa...{w=0.2} ¡y puede que tenga su parte de verdad!"
 
 # game/script-topics.rpy:16021
 translate spanish monika_sweatercurse_44e7e005:
@@ -831,7 +831,7 @@ translate spanish monika_sweatercurse_b6e92cb3:
 translate spanish monika_sweatercurse_3d81d665:
 
     # m 4esc "Firstly, well...{w=0.2}knitting a sweater just takes a {i}lot{/i} of time. {w=0.3}{nw}"
-    m 4esc "Para empezar, bueno... {w=0.2} tejer un jersey lleva muchísimo tiempo. {w=0.3}{nw}"
+    m 4esc "Para empezar, bueno...{w=0.2} tejer un jersey lleva muchísimo tiempo. {w=0.3}{nw}"
 
 # game/script-topics.rpy:16026
 translate spanish monika_sweatercurse_27c18027:
@@ -849,7 +849,7 @@ translate spanish monika_sweatercurse_706ad77a:
 translate spanish monika_sweatercurse_b794d51e:
 
     # m 2eksdlc "Or worse...{w=0.2}the knitter might be trying to make the sweater as a great gift to save an already suffering relationship."
-    m 2eksdlc "O peor... {w=0.2} quien teje a lo mejor intenta salvar con ese regalazo una relación que ya va mal."
+    m 2eksdlc "O peor...{w=0.2} quien teje a lo mejor intenta salvar con ese regalazo una relación que ya va mal."
 
 # game/script-topics.rpy:16029
 translate spanish monika_sweatercurse_d08e527f:
@@ -957,19 +957,19 @@ translate spanish monika_ship_of_theseus_3cfc95c4:
 translate spanish monika_ship_of_theseus_99770d09:
 
     # m 3eud "Once a single part was replaced? {w=0.2}Half? {w=0.2}Or perhaps even all of them? {w=0.2}Maybe even never?{w=0.3} There's not really a consensus on the solution."
-    m 3eud "¿Al cambiar una sola pieza? {w=0.2} ¿La mitad? {w=0.2} ¿Todas? {w=0.2} ¿Nunca?{w=0.3} La verdad es que nadie se pone de acuerdo."
+    m 3eud "¿Al cambiar una sola pieza?{w=0.2} ¿La mitad?{w=0.2} ¿Todas?{w=0.2} ¿Nunca?{w=0.3} La verdad es que nadie se pone de acuerdo."
 
 # game/script-topics.rpy:16065
 translate spanish monika_ship_of_theseus_8272e766:
 
     # m "This same thought experiment can be applied to us. {w=0.3}For me, so long as my code is being updated, I'm constantly changing."
-    m "Esto mismo nos pasa a nosotr[end_letter_gender]s. {w=0.3} Yo no paro de cambiar mientras mi código se actualice."
+    m "Esto mismo nos pasa a nosotr[end_letter_gender]s.{w=0.3} Yo no paro de cambiar mientras mi código se actualice."
 
 # game/script-topics.rpy:16066
 translate spanish monika_ship_of_theseus_6e28eaf3:
 
     # m 1euc "And as for you...{w=0.2}did you know that every 7 to 10 years every present cell in your body dies and is replaced? {w=0.2}{nw}"
-    m 1euc "Y tú... {w=0.2} ¿sabías que cada 7 o 10 años todas las células de tu cuerpo mueren y se renuevan? {w=0.2}{nw}"
+    m 1euc "Y tú...{w=0.2} ¿sabías que cada 7 o 10 años todas las células de tu cuerpo mueren y se renuevan? {w=0.2}{nw}"
 
 # game/script-topics.rpy:16067
 translate spanish monika_ship_of_theseus_1dbd4ce5:
@@ -999,7 +999,7 @@ translate spanish monika_ship_of_theseus_8e4a5572:
 translate spanish monika_ship_of_theseus_8e9ddb9a:
 
     # m 1euc "Let's say for now that the modified ship should still be considered Theseus' ship. {w=0.3}What if all the parts that were originally removed were now reassembled into another ship?"
-    m 1euc "Imagina que el barco modificado sigue siendo el de Teseo. {w=0.3} ¿Y si con todas las piezas originales que se quitaron montaran otro barco?"
+    m 1euc "Imagina que el barco modificado sigue siendo el de Teseo.{w=0.3} ¿Y si con todas las piezas originales que se quitaron montaran otro barco?"
 
 # game/script-topics.rpy:16072
 translate spanish monika_ship_of_theseus_3eee0879:
@@ -1011,7 +1011,7 @@ translate spanish monika_ship_of_theseus_3eee0879:
 translate spanish monika_ship_of_theseus_a0df4015:
 
     # m 3etd "And what if we got all of the cells that made up your body 7 years ago and reassembled them into another 'you' right now? {w=0.2}Who would be the real [player]?"
-    m 3etd "¿Y si juntáramos todas las células de tu cuerpo de hace siete años y montáramos a otr[end_letter_gender] tú ahora mismo? {w=0.2} ¿Quién sería [player] de verdad?"
+    m 3etd "¿Y si juntáramos todas las células de tu cuerpo de hace siete años y montáramos a otr[end_letter_gender] tú ahora mismo?{w=0.2} ¿Quién sería [player] de verdad?"
 
 # game/script-topics.rpy:16074
 translate spanish monika_ship_of_theseus_4ab88c3f:
@@ -1035,7 +1035,7 @@ translate spanish monika_ship_of_theseus_a9083ad3:
 translate spanish monika_ship_of_theseus_ca7e1c5a:
 
     # m 5eub "Today is a new day, and you are a new you. {w=0.2}And I love you as you are right now, [mas_get_player_nickname()]."
-    m 5eub "Hoy es un nuevo día, y tú eres una persona nueva. {w=0.2} Y te quiero tal y como eres ahora mismo, [mas_get_player_nickname()]."
+    m 5eub "Hoy es un nuevo día, y tú eres una persona nueva.{w=0.2} Y te quiero tal y como eres ahora mismo, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:16097
 translate spanish monika_multi_perspective_approach_25096fbd:
@@ -1113,7 +1113,7 @@ translate spanish monika_multi_perspective_approach_55379067:
 translate spanish monika_multi_perspective_approach_1fcdbd31:
 
     # m 3eua "Taking all sides of a debate...{w=0.3}I think that'd be pretty useful in realizing the truth."
-    m 3eua "Mirar un debate desde todos los lados... {w=0.3} así es como se llega a la verdad, creo."
+    m 3eua "Mirar un debate desde todos los lados...{w=0.3} así es como se llega a la verdad, creo."
 
 # game/script-topics.rpy:16110
 translate spanish monika_multi_perspective_approach_a23680de:
@@ -1131,13 +1131,13 @@ translate spanish monika_multi_perspective_approach_4a83e4c3:
 translate spanish monika_multi_perspective_approach_98e90528:
 
     # m 1euc "Whereas if we took to an issue from just one angle, it'd be like having just one eye...{w=0.2}it'd be a bit harder to accurately gauge the reality of the situation."
-    m 1euc "En cambio, mirarlo desde un solo lado sería como tener un solo ojo... {w=0.2} costaría más ver la realidad tal y como es."
+    m 1euc "En cambio, mirarlo desde un solo lado sería como tener un solo ojo...{w=0.2} costaría más ver la realidad tal y como es."
 
 # game/script-topics.rpy:16113
 translate spanish monika_multi_perspective_approach_a1e907f9:
 
     # m 1eub "What do you think, [player]? {w=0.3}If you haven't already been using this 'multi-perspective' approach, maybe you can try it sometime!"
-    m 1eub "¿Qué opinas, [player]? {w=0.3} Si aún no miras las cosas desde varios puntos de vista, ¡pruébalo algún día!"
+    m 1eub "¿Qué opinas, [player]?{w=0.3} Si aún no miras las cosas desde varios puntos de vista, ¡pruébalo algún día!"
 
 # game/script-topics.rpy:16132
 translate spanish monika_allegory_of_the_cave_465c7ee6:
@@ -1215,7 +1215,7 @@ translate spanish monika_allegory_of_the_cave_4265fdb6:
 translate spanish monika_allegory_of_the_cave_526c00a9:
 
     # m 3wud "But after a while, his eyes would adjust. {w=0.1}Eventually, he'd learn about color, nature, and people."
-    m 3wud "Pero poco a poco se le acostumbrarían los ojos. {w=0.1} Y descubriría el color, la naturaleza y a la gente."
+    m 3wud "Pero poco a poco se le acostumbrarían los ojos.{w=0.1} Y descubriría el color, la naturaleza y a la gente."
 
 # game/script-topics.rpy:16145
 translate spanish monika_allegory_of_the_cave_0588df43:
@@ -1293,7 +1293,7 @@ translate spanish monika_allegory_of_the_cave_375cc2fd:
 translate spanish monika_allegory_of_the_cave_e2952360:
 
     # m 3etd "But it makes me wonder...{w=0.2}how do {i}you{/i} know that what you're seeing is real?"
-    m 3etd "Pero me pregunto... {w=0.2} ¿cómo sabes tú que lo que ves es real?"
+    m 3etd "Pero me pregunto...{w=0.2} ¿cómo sabes tú que lo que ves es real?"
 
 # game/script-topics.rpy:16158
 translate spanish monika_allegory_of_the_cave_c1953480:
@@ -1443,7 +1443,7 @@ translate spanish monika_toxin_puzzle_1a651b80:
 translate spanish monika_toxin_puzzle_d6e25ab4:
 
     # m 3eua "It's called 'Kavka's Toxin Puzzle.' {w=0.2}I'll read the premise to you, we can discuss it after."
-    m 3eua "Se llama el 'rompecabezas de la toxina de Kavka'. {w=0.2} Te leo de qué va y luego lo comentamos."
+    m 3eua "Se llama el 'rompecabezas de la toxina de Kavka'.{w=0.2} Te leo de qué va y luego lo comentamos."
 
 # game/script-topics.rpy:16236
 translate spanish monika_toxin_puzzle_1b01259a:
@@ -1461,7 +1461,7 @@ translate spanish monika_toxin_puzzle_d031e337:
 translate spanish monika_toxin_puzzle_e5ad2f1c:
 
     # m 3eud "{i}He emphasizes that you need not drink the toxin to receive the money; {w=0.2}in fact, if you succeed, the money will already be in your bank account hours before the time for drinking it arrives.{/i}"
-    m 3eud "{i}Recalca que no es necesario que te bebas la toxina para recibir el dinero; {w=0.2} de hecho, si lo consigues, el dinero ya estará en tu cuenta bancaria horas antes de que llegue el momento de bebértela.{/i}"
+    m 3eud "{i}Recalca que no es necesario que te bebas la toxina para recibir el dinero;{w=0.2} de hecho, si lo consigues, el dinero ya estará en tu cuenta bancaria horas antes de que llegue el momento de bebértela.{/i}"
 
 # game/script-topics.rpy:16239
 translate spanish monika_toxin_puzzle_6eb0198b:
@@ -1509,25 +1509,25 @@ translate spanish monika_toxin_puzzle_25d53259:
 translate spanish monika_toxin_puzzle_57986581:
 
     # m 1eua "But do you really think that you could get the money? {w=0.5}It may be a bit harder than you think."
-    m 1eua "Pero ¿de verdad crees que podrías conseguir el dinero? {w=0.5} Puede que sea un poco más difícil de lo que crees."
+    m 1eua "Pero ¿de verdad crees que podrías conseguir el dinero?{w=0.5} Puede que sea un poco más difícil de lo que crees."
 
 # game/script-topics.rpy:16254
 translate spanish monika_toxin_puzzle_6e38bf91:
 
     # m 1eub "I felt the same way about myself. {w=0.3}It's pretty complicated, ahaha!"
-    m 1eub "A mí me pasó lo mismo. {w=0.3} Es bastante complicado, ¡ja, ja, ja!"
+    m 1eub "A mí me pasó lo mismo.{w=0.3} Es bastante complicado, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:16256
 translate spanish monika_toxin_puzzle_609d39e1:
 
     # m 1eka "After all, it may be easy at first glance. {w=0.3}All you have to do is drink something that would make you quite uncomfortable."
-    m 1eka "Al fin y al cabo, a primera vista parece fácil. {w=0.3} Solo tienes que beberte algo que te va a dejar bastante incómod[end_letter_gender]."
+    m 1eka "Al fin y al cabo, a primera vista parece fácil.{w=0.3} Solo tienes que beberte algo que te va a dejar bastante incómod[end_letter_gender]."
 
 # game/script-topics.rpy:16257
 translate spanish monika_toxin_puzzle_e676144b:
 
     # m 3euc "But it gets tricky after midnight...{w=0.3}{i}after{/i} you've been guaranteed the money."
-    m 3euc "Pero la cosa se complica después de medianoche... {w=0.3} después de que te hayan garantizado el dinero."
+    m 3euc "Pero la cosa se complica después de medianoche...{w=0.3} después de que te hayan garantizado el dinero."
 
 # game/script-topics.rpy:16258
 translate spanish monika_toxin_puzzle_54a67edb:
@@ -1557,13 +1557,13 @@ translate spanish monika_toxin_puzzle_46113027:
 translate spanish monika_toxin_puzzle_7c45653a:
 
     # m 3euc "To elaborate, come midnight, you have to really believe that you're going to drink the toxin. {w=0.3}You can't entertain any thoughts of not drinking it...{w=0.5}therefore, it'd be logical to drink it."
-    m 3euc "A ver, a medianoche tienes que creerte de verdad que te la vas a beber. {w=0.3}No puedes permitirte pensar que no... {w=0.5} así que lo lógico sería bebértela."
+    m 3euc "A ver, a medianoche tienes que creerte de verdad que te la vas a beber. {w=0.3}No puedes permitirte pensar que no...{w=0.5} así que lo lógico sería bebértela."
 
 # game/script-topics.rpy:16263
 translate spanish monika_toxin_puzzle_ab412a1c:
 
     # m 3eud "But if midnight passes and you've already been guaranteed the money, it'd be illogical to punish yourself for quite literally no reason. {w=0.3}Therefore, it's logical to not drink it!"
-    m 3eud "Pero si pasa la medianoche y ya te han garantizado el dinero, sería ilógico castigarte literalmente sin motivo alguno. {w=0.3} ¡Así que lo lógico es no bebérsela!"
+    m 3eud "Pero si pasa la medianoche y ya te han garantizado el dinero, sería ilógico castigarte literalmente sin motivo alguno.{w=0.3} ¡Así que lo lógico es no bebérsela!"
 
 # game/script-topics.rpy:16264
 translate spanish monika_toxin_puzzle_8e9f0343:
@@ -1593,13 +1593,13 @@ translate spanish monika_toxin_puzzle_6647fcde:
 translate spanish monika_toxin_puzzle_9256ee25:
 
     # m 1eud "Did you still end up helping them out? {w=0.3}Or did you just say 'nevermind' and leave them to fend for themselves?"
-    m 1eud "¿Lo ayudaste igual? {w=0.3} ¿O le dijiste que lo olvidara y lo dejaste a su suerte?"
+    m 1eud "¿Lo ayudaste igual?{w=0.3} ¿O le dijiste que lo olvidara y lo dejaste a su suerte?"
 
 # game/script-topics.rpy:16272
 translate spanish monika_toxin_puzzle_ac79b48d:
 
     # m 1rksdla "Did you still end up helping them out? {w=0.3}Or did you just say 'sayonara' and leave them to fend for themselves?"
-    m 1rksdla "¿Lo ayudaste igual? {w=0.3} ¿O le dijiste 'sayonara' y lo dejaste a su suerte?"
+    m 1rksdla "¿Lo ayudaste igual?{w=0.3} ¿O le dijiste 'sayonara' y lo dejaste a su suerte?"
 
 # game/script-topics.rpy:16274
 translate spanish monika_toxin_puzzle_ab5f508b:
@@ -1623,7 +1623,7 @@ translate spanish monika_toxin_puzzle_e9d0f053:
 translate spanish monika_toxin_puzzle_9899180d:
 
     # m 3eua "In all seriousness though, I think that someone's gratitude can be invaluable...{w=0.3}both for you and for them."
-    m 3eua "Pero en serio, que alguien te esté agradecido no tiene precio... {w=0.3} para ti y para esa persona."
+    m 3eua "Pero en serio, que alguien te esté agradecido no tiene precio...{w=0.3} para ti y para esa persona."
 
 # game/script-topics.rpy:16278
 translate spanish monika_toxin_puzzle_190ec2a1:
@@ -1653,7 +1653,7 @@ translate spanish monika_toxin_puzzle_e4034a82:
 translate spanish monika_toxin_puzzle_7c1a2fb6:
 
     # m 3hub "Anyway, to sum it all up...{w=0.2}let's strive to keep our promises, [player]!"
-    m 3hub "En fin, resumiendo... {w=0.2} ¡a cumplir lo que prometemos, [player]!"
+    m 3hub "En fin, resumiendo...{w=0.2} ¡a cumplir lo que prometemos, [player]!"
 
 # game/script-topics.rpy:16301
 translate spanish monika_movie_adaptations_80ff53b9:
@@ -1683,7 +1683,7 @@ translate spanish monika_movie_adaptations_ce8bc93b:
 translate spanish monika_movie_adaptations_241c12a7:
 
     # m 4efsdld "It's just so frustrating! {w=0.3}It's like all the love and care you poured into your vision of the book is suddenly invalidated!"
-    m 4efsdld "¡Frustra muchísimo! {w=0.3} ¡Es como si todo el cariño que le pusiste a tu idea del libro de repente no valiera nada!"
+    m 4efsdld "¡Frustra muchísimo!{w=0.3} ¡Es como si todo el cariño que le pusiste a tu idea del libro de repente no valiera nada!"
 
 # game/script-topics.rpy:16306
 translate spanish monika_movie_adaptations_87937c92:
@@ -1773,7 +1773,7 @@ translate spanish monika_movie_adaptations_9959203f:
 translate spanish monika_movie_adaptations_99c62083:
 
     # m 3rtc "Maybe that's what I'm looking for when I look at an adaptation...{w=0.2}to explore further upon those stories I love."
-    m 3rtc "A lo mejor eso es lo que busco en una adaptación... {w=0.2} seguir metiéndome en esas historias que me encantan."
+    m 3rtc "A lo mejor eso es lo que busco en una adaptación...{w=0.2} seguir metiéndome en esas historias que me encantan."
 
 # game/script-topics.rpy:16321
 translate spanish monika_movie_adaptations_5dc829b2:

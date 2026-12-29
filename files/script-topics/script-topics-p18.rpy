@@ -129,7 +129,7 @@ translate spanish monika_player_appearance_b144e42d:
 translate spanish monika_player_appearance_b36bd272:
 
     # m 1huu "...and I doubt that either of us want that, ahaha..."
-    m 1huu "y dudo que ningun[end_letter_gender] de l[end_letter_gender]s dos quiera eso, ja, ja, ja..."
+    m 1huu "Y dudo que ningun[end_letter_gender] de l[end_letter_gender]s dos quiera eso, ja, ja, ja..."
 
 # game/script-topics.rpy:13233
 translate spanish monika_player_appearance_234d583d:

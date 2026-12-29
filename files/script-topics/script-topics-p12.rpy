@@ -465,7 +465,7 @@ translate spanish monika_breakup_66730199:
 translate spanish monika_breakup_8ad67047:
 
     # m 1ekd "You wouldn't...{w=0.5} I refuse to believe that."
-    m 1ekd "No lo harías... {w=0.5} Me niego a creerlo."
+    m 1ekd "No lo harías...{w=0.5} Me niego a creerlo."
 
 # game/script-topics.rpy:9066
 translate spanish monika_breakup_c914a297:
@@ -591,7 +591,7 @@ translate spanish monika_breakup_eae5de87:
 translate spanish monika_breakup_23e9a552:
 
     # m 2dsc "Are you...{w=0.5}really..."
-    m 2dsc "¿Lo dices... {w=0.5} en serio...?"
+    m 2dsc "¿Lo dices...{w=0.5} en serio...?"
 
 # game/script-topics.rpy:9107
 translate spanish monika_breakup_e612037c:
@@ -1083,7 +1083,7 @@ translate spanish monika_smoking_b6e9710c:
 translate spanish monika_smoking_bd638c6a:
 
     # m 3eka "You'll do that, right? {w=0.2}For me?"
-    m 3eka "Lo harás, ¿verdad? {w=0.2} ¿Por mí?"
+    m 3eka "Lo harás, ¿verdad?{w=0.2} ¿Por mí?"
 
 # game/script-topics.rpy:9264
 translate spanish monika_smoking_149152b7:
@@ -1305,7 +1305,7 @@ translate spanish monika_smoking_just_started_59fb8eb7:
 translate spanish monika_smoking_just_started_1101a6a9:
 
     # m 4eka "Please quit smoking, [player]. {w=0.2}Both for your health and for me."
-    m 4eka "Por favor, deja de fumar, [player]. {w=0.2} Tanto por tu salud como por mí."
+    m 4eka "Por favor, deja de fumar, [player].{w=0.2} Tanto por tu salud como por mí."
 
 # game/script-topics.rpy:9375
 translate spanish monika_smoking_quit_7fd17994:
@@ -1377,7 +1377,7 @@ translate spanish monika_smoking_quit_23669c16:
 translate spanish monika_smoking_quit_3bda38da:
 
     # m 3hubfb "It's an impressive feat after all! {w=0.2}We need to celebrate!"
-    m 3hubfb "¡Que es todo un logro, hombre! {w=0.2} ¡Tenemos que celebrarlo!"
+    m 3hubfb "¡Que es todo un logro, hombre!{w=0.2} ¡Tenemos que celebrarlo!"
 
 # game/script-topics.rpy:9391
 translate spanish monika_smoking_quit_d94c550c:
@@ -1413,7 +1413,7 @@ translate spanish monika_smoking_quit_0569acf3:
 translate spanish monika_smoking_quit_26f16283:
 
     # m 4wud "You can't give in, not even once! {w=0.2}That's how you fall into relapse!"
-    m 4wud "¡No puedes ceder, ni siquiera una vez! {w=0.2} ¡Así es como se recae!"
+    m 4wud "¡No puedes ceder, ni siquiera una vez!{w=0.2} ¡Así es como se recae!"
 
 # game/script-topics.rpy:9397
 translate spanish monika_smoking_quit_cfa8078d:

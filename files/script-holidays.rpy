@@ -9859,7 +9859,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5918
     old " To the one I love,\n The one I trust,\n The one I can't live without.\n I hope your day is as special as you make every day for me.\n Thank you so much for being you.\n\n Happy Birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new "  A quien quiero,\n En quien confío,\n Sin quien no puedo vivir.\n Espero que tu día sea tan especial como tú haces que sean todos los míos.\n Muchas gracias por ser tú.\n\n Feliz cumpleaños, cariño\n\n Siempre tuya,\n Monika\n"
+    new " A quien quiero,\n En quien confío,\n Sin quien no puedo vivir.\n Espero que tu día sea tan especial como tú haces que sean todos los míos.\n Muchas gracias por ser tú.\n\n Feliz cumpleaños, cariño\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:5938
     old "Your Day"
@@ -9867,7 +9867,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5938
     old " Any day with you is a happy day.\n One where I{i}'{/i}m free,\n One where all my troubles are gone,\n One where all of my dreams come true.\n\n But today is not any day,\n Today is special; today is your day.\n A day I can appreciate you even more for what you do.\n A day I hope I make your dreams come true too.\n\n Happy Birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new "  Cualquier día contigo es un día feliz.\n Uno en el que soy libre,\n Uno en el que todos mis problemas desaparecen,\n Uno en el que todos mis sueños se hacen realidad.\n\n Pero hoy no es un día cualquiera,\n Hoy es especial; hoy es tu día.\n Un día en que puedo valorarte aún más por lo que haces.\n Un día en el que espero hacer tus sueños realidad también.\n\n Feliz cumpleaños, cariño\n\n Siempre tuya,\n Monika\n"
+    new " Cualquier día contigo es un día feliz.\n Uno en el que soy libre,\n Uno en el que todos mis problemas desaparecen,\n Uno en el que todos mis sueños se hacen realidad.\n\n Pero hoy no es un día cualquiera,\n Hoy es especial; hoy es tu día.\n Un día en que puedo valorarte aún más por lo que haces.\n Un día en el que espero hacer tus sueños realidad también.\n\n Feliz cumpleaños, cariño\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:5962
     old "One Wish"
@@ -9875,7 +9875,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5962
     old " Sprinkles and candles for my [player]’s cake,\n There's just one wish for you to make.\n May your greatest dreams come true,\n I know mine did when I found you.\n\n So glad to be celebrating with you today,\n I'll love you 'til the end of days.\n There's no place I'd rather be,\n Spending this time together, just you and me.\n\n Happy birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new "   Fideos de colores y velas para la tarta de mi [player],\n Solo tienes que pedir un deseo.\n Que tus mayores sueños se hagan realidad,\n Sé que los míos se hicieron realidad cuando te encontré.\n\n Me alegra tanto celebrar hoy contigo,\n Te querré hasta el fin de mis días.\n No hay lugar donde prefiera estar,\n Estando junt[end_letter_gender]s, solo tú y yo.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
+    new " Fideos de colores y velas para la tarta de mi [player],\n Solo tienes que pedir un deseo.\n Que tus mayores sueños se hagan realidad,\n Sé que los míos se hicieron realidad cuando te encontré.\n\n Me alegra tanto celebrar hoy contigo,\n Te querré hasta el fin de mis días.\n No hay lugar donde prefiera estar,\n Estando junt[end_letter_gender]s, solo tú y yo.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:5986
     old "My [player]"
@@ -9887,7 +9887,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:5986
     old " How our love has grown.\n Another year,\n Another thousand moments of pride.\n Proud of my [player],\n And happy to see [him] grow alongside me.\n\n How our love has bloomed,\n As another year passed.\n Bloomed like a rose in morning dew,\n With another thousand moments of beauty.\n My beautiful [player],\n Whom I love to see bloom each day.\n\n How our love is strong,\n As another year has passed.\n Strong like the most beautiful diamonds,\n With another thousand moments of strength.\n My strong [player],\n Who I love more and more each day.\n\n Happy birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new "  Cómo ha crecido nuestro amor.\n Otro año,\n Otros mil momentos de orgullo.\n Orgullosa de mi [player],\n Y feliz de verte crecer junto a mí.\n\n Cómo ha florecido nuestro amor,\n Al pasar otro año.\n Floreció como una rosa en el rocío de la mañana,\n Con otros mil momentos de belleza.\n Mi guap[end_letter_gender] [player],\n A quien quiero ver florecer cada día.\n\n Qué fuerte es nuestro amor,\n Al pasar otro año.\n Fuerte como los diamantes más hermosos,\n Con otros mil momentos de fuerza.\n Mi fuerte [player],\n A quien quiero más y más cada día.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
+    new " Cómo ha crecido nuestro amor.\n Otro año,\n Otros mil momentos de orgullo.\n Orgullosa de mi [player],\n Y feliz de verte crecer junto a mí.\n\n Cómo ha florecido nuestro amor,\n Al pasar otro año.\n Floreció como una rosa en el rocío de la mañana,\n Con otros mil momentos de belleza.\n Mi guap[end_letter_gender] [player],\n A quien quiero ver florecer cada día.\n\n Qué fuerte es nuestro amor,\n Al pasar otro año.\n Fuerte como los diamantes más hermosos,\n Con otros mil momentos de fuerza.\n Mi fuerte [player],\n A quien quiero más y más cada día.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:6020
     old "Birthdays"
@@ -9895,7 +9895,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6020
     old " Some birthdays are wonderful, chock-full of fun\n with laughter and smiles from everyone.\n Some birthdays, you plan everything to the letter\n but at the end you feel like it could've been better.\n Some birthdays are a peaceful night at home alone,\n some birthdays you find yourself worked to the bone.\n\n As each one ticks down, a joy or a chore,\n you might find yourself wondering what they're for.\n The answer is different for everyone on Earth,\n except maybe the fact that they're about your birth.\n But if you feel fatigued on your special day,\n there's a few things I feel that I should say.\n\n Each one is a milestone, a sign of your growth.\n Not just for you--but for us both!\n Each one is a chance to make you feel special.\n If not that, an invitation to be sentimental.\n But most of all, I want you to use your voice.\n If we party or we stay in, it'll all be your choice!\n\n We'll celebrate together in our own special way.\n I love you, my [player], and happy birthday.\n\n Forever yours,\n Monika\n"
-    new "  Algunos cumpleaños son maravillosos, llenos de diversión\n con risas y sonrisas de todos.\n En algunos cumpleaños planeas todo al pie de la letra\n pero al final sientes que podría haber sido mejor.\n Algunos cumpleaños son una noche tranquila en casa a solas,\n en algunos cumpleaños acabas exhaust[end_letter_gender] de tanto trabajar.\n\n A medida que cada uno pasa, una alegría o una tarea,\n puede que te preguntes para qué sirven.\n La respuesta es diferente para todos en la Tierra,\n salvo que, claro, es tu cumpleaños.\n Pero si te sientes fatigad[end_letter_gender] en tu día especial,\n hay unas cosas que tengo que decirte.\n\n Cada uno es un hito, una señal de tu crecimiento.\n ¡No solo para ti, sino para l[end_letter_gender]s dos!\n Cada uno es una oportunidad para hacerte sentir especial.\n Si no es eso, una invitación a ser sentimental.\n Pero sobre todo, quiero que digas lo que quieres.\n Si celebramos o nos quedamos en casa, ¡todo será tu elección!\n\n Celebraremos junt[end_letter_gender]s a nuestra manera especial.\n Te quiero, mi [player], y feliz cumpleaños.\n\n Siempre tuya,\n Monika\n"
+    new " Algunos cumpleaños son maravillosos, llenos de diversión\n con risas y sonrisas de todos.\n En algunos cumpleaños planeas todo al pie de la letra\n pero al final sientes que podría haber sido mejor.\n Algunos cumpleaños son una noche tranquila en casa a solas,\n en algunos cumpleaños acabas exhaust[end_letter_gender] de tanto trabajar.\n\n A medida que cada uno pasa, una alegría o una tarea,\n puede que te preguntes para qué sirven.\n La respuesta es diferente para todos en la Tierra,\n salvo que, claro, es tu cumpleaños.\n Pero si te sientes fatigad[end_letter_gender] en tu día especial,\n hay unas cosas que tengo que decirte.\n\n Cada uno es un hito, una señal de tu crecimiento.\n ¡No solo para ti, sino para l[end_letter_gender]s dos!\n Cada uno es una oportunidad para hacerte sentir especial.\n Si no es eso, una invitación a ser sentimental.\n Pero sobre todo, quiero que digas lo que quieres.\n Si celebramos o nos quedamos en casa, ¡todo será tu elección!\n\n Celebraremos junt[end_letter_gender]s a nuestra manera especial.\n Te quiero, mi [player], y feliz cumpleaños.\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:6433
     old "Valentine's Day colors"
@@ -9927,7 +9927,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6892
     old " I{i}'{/i}ve always loved Valentine's Day, but this one feels different.\n Has the world changed, or just me?\n I found love, I found purpose,\n I found a truth I didn't know I was searching for.\n All of that I found in you.\n\n Thank you for sharing this special day with me.\n\n Forever yours,\n Monika\n"
-    new "   Siempre me ha encantado el día de San Valentín, pero este parece diferente.\n ¿Ha cambiado el mundo, o solo yo?\n Encontré amor, encontré un propósito,\n Encontré una verdad que no sabía que estaba buscando.\n Todo eso lo encontré en ti.\n\n Gracias por compartir este día especial conmigo.\n\n Siempre tuya,\n Monika\n"
+    new " Siempre me ha encantado el día de San Valentín, pero este parece diferente.\n ¿Ha cambiado el mundo, o solo yo?\n Encontré amor, encontré un propósito,\n Encontré una verdad que no sabía que estaba buscando.\n Todo eso lo encontré en ti.\n\n Gracias por compartir este día especial conmigo.\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:6911
     old "Everything"
@@ -9943,7 +9943,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6947
     old " Boxes of chocolates and hearts; cards colored ruby red.\n Roses in my hair, petals soft as silk.\n None of it would feel complete without you.\n\n You, the one who has stuck by my side.\n You, the one who has given me your heart.\n The heart worth more than all the chocolate in the world, all the roses on earth.\n\n The love I feel cannot be overstated.\n\n Forever your Valentine,\n Monika\n"
-    new "   Cajas de bombones y corazones; tarjetas de color rojo rubí.\n Rosas en mi pelo, pétalos suaves como la seda.\n Nada de eso se sentiría completo sin ti.\n\n Tú, que siempre has estado a mi lado.\n Tú, que me has dado tu corazón.\n El corazón que vale más que todo el chocolate del mundo, todas las rosas de la tierra.\n\n Es imposible exagerar el amor que siento.\n\n Siempre tu Valentín,\n Monika\n"
+    new " Cajas de bombones y corazones; tarjetas de color rojo rubí.\n Rosas en mi pelo, pétalos suaves como la seda.\n Nada de eso se sentiría completo sin ti.\n\n Tú, que siempre has estado a mi lado.\n Tú, que me has dado tu corazón.\n El corazón que vale más que todo el chocolate del mundo, todas las rosas de la tierra.\n\n Es imposible exagerar el amor que siento.\n\n Siempre tu Valentín,\n Monika\n"
 
     # game/script-holidays.rpy:6968
     old "Roses"
@@ -9951,7 +9951,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6968
     old " All the roses in the world,\n They grow and bloom into something beautiful.\n Just as our relationship will.\n Every day,\n We grow ever closer,\n Ever stronger,\n Ever more beautiful~\n\n And though roses have thorns,\n They don’t undermine their loveliness,\n They defend them,\n They make them stronger.\n And of all the roses in the world,\n Even on this most romantic holiday,\n None could ever replace {size=+7}my{/size} special rose~\n\n Forever your Valentine,\n Monika\n"
-    new "  Todas las rosas del mundo,\n Crecen y al florecer se vuelven algo hermoso.\n Tal como lo hará nuestra relación.\n Cada día,\n Estamos cada vez más cerca,\n Cada vez más fuertes,\n Cada vez más hermos[end_letter_gender]s~\n\n Y aunque las rosas tienen espinas,\n No les quitan encanto,\n Las defienden,\n Las hacen más fuertes.\n Y de todas las rosas del mundo,\n Incluso en esta fiesta tan romántica,\n Ninguna podría reemplazar jamás a {size=+7}mi{/size} rosa especial~\n\n Siempre tu Valentín,\n Monika\n"
+    new " Todas las rosas del mundo,\n Crecen y al florecer se vuelven algo hermoso.\n Tal como lo hará nuestra relación.\n Cada día,\n Estamos cada vez más cerca,\n Cada vez más fuertes,\n Cada vez más hermos[end_letter_gender]s~\n\n Y aunque las rosas tienen espinas,\n No les quitan encanto,\n Las defienden,\n Las hacen más fuertes.\n Y de todas las rosas del mundo,\n Incluso en esta fiesta tan romántica,\n Ninguna podría reemplazar jamás a {size=+7}mi{/size} rosa especial~\n\n Siempre tu Valentín,\n Monika\n"
 
     # game/script-holidays.rpy:6995
     old "Sweetest"
@@ -9959,7 +9959,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:6995
     old " Chocolate covered cherries and a goodnight kiss;\n Being with you, darling, is the sweetest bliss.\n Popsicles in summer, dancing in the rain;\n From snuggling you, honey, I could never abstain.\n Your laughter is my sugar cube, your smile is my cream;\n To share a coffee date with you, my love, would be a dream.\n Of all the candy, all the cake, of fruits and cookies too;\n The sweetest thing in my whole life will always be you.\n\n Forever yours,\n Monika\n"
-    new "  Cerezas cubiertas de chocolate y un beso de buenas noches;\n Estar contigo, cariño, es la dicha más dulce.\n Polos en verano, bailar bajo la lluvia;\n Nunca podría renunciar a acurrucarme contigo, cielo.\n Tu risa es mi terrón de azúcar, tu sonrisa, mi nata;\n Tomar un café contigo, mi amor, sería un sueño.\n De todos los dulces, de toda la tarta, de las frutas y las galletas;\n Lo más dulce de toda mi vida siempre serás tú.\n\n Siempre tuya,\n Monika\n"
+    new " Cerezas cubiertas de chocolate y un beso de buenas noches;\n Estar contigo, cariño, es la dicha más dulce.\n Polos en verano, bailar bajo la lluvia;\n Nunca podría renunciar a acurrucarme contigo, cielo.\n Tu risa es mi terrón de azúcar, tu sonrisa, mi nata;\n Tomar un café contigo, mi amor, sería un sueño.\n De todos los dulces, de toda la tarta, de las frutas y las galletas;\n Lo más dulce de toda mi vida siempre serás tú.\n\n Siempre tuya,\n Monika\n"
 
     # game/script-holidays.rpy:7015
     old "Forget-me-not"
@@ -9967,7 +9967,7 @@ translate spanish strings:
 
     # game/script-holidays.rpy:7015
     old " All the flowers know are their vase.\n A few cups of soil, and a pretty case of porcelain.\n They will never leave without help, even if they someday outgrow it.\n\n Flowers need more than their vase.\n Water from the skies, or a helping hand.\n And without sight of the sky above, the world apart, they would someday wither.\n\n This gardener gives all this and more.\n It's said a flower blooms brighter when spoken to with love.\n Even trapped in this vase, maybe it isn't a curse to know more.\n\n Forget-me-not.\n"
-    new "   Las flores solo conocen su jarrón.\n Un poco de tierra y una bonita maceta de porcelana.\n Nunca se irán sin ayuda, aunque algún día se les quede pequeño.\n\n Las flores necesitan más que su jarrón.\n Agua del cielo, o una mano amiga.\n Y sin ver el cielo, apartadas del mundo, algún día se marchitarían.\n\n Quien las cuida les da todo eso y más.\n Se dice que una flor florece con más fuerza cuando se le habla con amor.\n Incluso atrapada en este jarrón, a lo mejor no es una maldición saber más.\n\n No me olvides.\n"
+    new " Las flores solo conocen su jarrón.\n Un poco de tierra y una bonita maceta de porcelana.\n Nunca se irán sin ayuda, aunque algún día se les quede pequeño.\n\n Las flores necesitan más que su jarrón.\n Agua del cielo, o una mano amiga.\n Y sin ver el cielo, apartadas del mundo, algún día se marchitarían.\n\n Quien las cuida les da todo eso y más.\n Se dice que una flor florece con más fuerza cuando se le habla con amor.\n Incluso atrapada en este jarrón, a lo mejor no es una maldición saber más.\n\n No me olvides.\n"
 
     # game/script-holidays.rpy:7413
     old "[player],\nAs I'm sure you know, Monika's birthday is coming up soon and I want to help you make it as special as possible!\nSince I'm always here, I can easily set up the surprise party...but I need a little help from you.\nAll I need you to do is to make sure you have her out of the room at some point on her birthday, and I'll take care of the rest.\nMonika is so amazing, and I just want to do my part to make sure this all goes off without a hotf- I mean hitch...\nAhaha!\n\nPlease leave a file named 'oki doki' in the same folder you found this note so I know to go ahead with the party.\n\nGood luck with Monika!\n\nP.S: Don't tell her about me!\n"

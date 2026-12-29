@@ -15,7 +15,7 @@ translate spanish return_switch_dlg_0ca7e94f_1:
 translate spanish bg_room_installed_low_affection_0e9d9249_1:
 
     # m 1wud "H-huh? {w=0.5} [player], {w=0.2} did you add new files to the game?"
-    m 1wud "¿Ehh? {w=0.5} [player], {w=0.2} ¿has añadido archivos nuevos al juego?"
+    m 1wud "¿Ehh?{w=0.5} [player],{w=0.2} ¿has añadido archivos nuevos al juego?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:339
 translate spanish bg_room_installed_low_affection_41b22e0b_1:
@@ -33,7 +33,7 @@ translate spanish bg_room_installed_low_affection_33ee7cd0_1:
 translate spanish bg_room_installed_low_affection_5017ddaa_1:
 
     # m 1eku "[player], you did this for me? {w=0.5} You're so sweet, you know that?"
-    m 1eku "[player], ¿lo has hecho para mí? {w=0.5} Eres un amor y lo sabes, ¿verdad?"
+    m 1eku "[player], ¿lo has hecho para mí?{w=0.5} Eres un amor y lo sabes, ¿verdad?"
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:346
 translate spanish bg_room_installed_low_affection_e07217b5_1:
 
@@ -182,7 +182,7 @@ translate spanish bg_room_installed_f748a3d2_1:
 translate spanish bg_room_installed_47b12cb6_1:
 
     # m 1dka "Thank you so much [player],{w=0.2} I...{w=1}{nw}"
-    m 1dka "Te lo agradezco muchísimo, [player], {w=0.2} yo...{w=1}{nw}"
+    m 1dka "Te lo agradezco muchísimo, [player],{w=0.2} yo...{w=1}{nw}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:403
 translate spanish bg_room_installed_6c14d2b2_1:
@@ -206,7 +206,7 @@ translate spanish bg_room_installed_432b95ff_1:
 translate spanish bg_room_installed_fef8e609_1:
 
     # extend 7hubfb "this will make it feel a bit more like a home here,{w=0.2} with you~"
-    extend 7hubfb " esto sí que va a parecer un hogar {w=0.2} aquí contigo."
+    extend 7hubfb " esto sí que va a parecer un hogar{w=0.2} aquí contigo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:417
 translate spanish monika_players_control_override_246928b0_1:
@@ -272,7 +272,7 @@ translate spanish monika_players_control_override_f555b75e_1:
 translate spanish monika_players_control_override_d7dc035a_1:
 
     # m 3eua "Seeing as you're familiar with coding,{w=0.1} {nw}"
-    m 3eua "Como se te da tan bien programar, {w=0.1} {nw}"
+    m 3eua "Como se te da tan bien programar,{w=0.1} {nw}"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:435
 translate spanish monika_players_control_override_47f44260_1:

@@ -1907,7 +1907,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:221
     old "Uh, [player]...{w=0.3} I already said 'NOU'!"
-    new "Eh, [player]... {w=0.3} ¡Ya he dicho '¡NOU!'!"
+    new "Eh, [player]...{w=0.3} ¡Ya he dicho '¡NOU!'!"
 
     # game/zz_cardgames.rpy:229
     old "[player], but I have more than one card in my hands!"
@@ -2307,7 +2307,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:476
     old "Well{w=0.2}...so be it, [player]!"
-    new "Bueno... {w=0.2} ¡pues que así sea, [player]!"
+    new "Bueno...{w=0.2} ¡pues que así sea, [player]!"
 
     # game/zz_cardgames.rpy:476
     old "Alright, alright!~"

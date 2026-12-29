@@ -1509,7 +1509,7 @@ translate spanish monika_daydream_2953c5de:
 translate spanish monika_daydream_6c32eb3b:
 
     # m 2ektpd "Oh, sorry...{w=0.5} I was just lost in thought for a second there."
-    m 2ektpd "Ah, perdona... {w=0.5} Me había quedado pensativa un momento."
+    m 2ektpd "Ah, perdona...{w=0.5} Me había quedado pensativa un momento."
 
 # game/script-topics.rpy:7462
 translate spanish monika_daydream_2f5058c9:

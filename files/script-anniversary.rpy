@@ -339,7 +339,7 @@ translate spanish anni_1_e80edfe5:
 translate spanish anni_1_aae2160b:
 
     # m 2rkc "I have to admit, I was a bit nervous at first...{w=0.3} {nw}"
-    m 2rkc "Reconozco que al principio estaba un poco nerviosa... {w=0.3} {nw}"
+    m 2rkc "Reconozco que al principio estaba un poco nerviosa...{w=0.3} {nw}"
 
 # game/script-anniversary.rpy:510
 translate spanish anni_1_f02ea0a9:
@@ -489,7 +489,7 @@ translate spanish anni_2_a7e48f24:
 translate spanish anni_2_6bf4c3ac:
 
     # m 1ekbsa "But I'm not just going to focus on the future today...{w=0.2} {nw}"
-    m 1ekbsa "Pero hoy no me voy a centrar solo en el futuro... {w=0.2} {nw}"
+    m 1ekbsa "Pero hoy no me voy a centrar solo en el futuro...{w=0.2} {nw}"
 
 # game/script-anniversary.rpy:563
 translate spanish anni_2_b5a31bdd:
