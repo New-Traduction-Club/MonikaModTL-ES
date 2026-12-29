@@ -3231,7 +3231,7 @@ translate spanish mas_song_when_youre_gone_e94c4528:
 translate spanish mas_song_when_youre_gone_1da01d7e:
 
     # m 6eka "[player], I really need you and your words of encouragement.{w=0.5}{nw}"
-    m 6eka "[player], realmente te necesito a ti y a tus palabras de ánimo. {w=0.5}{nw}"
+    m 6eka "[player], realmente te necesito a ti y tus palabras de ánimo. {w=0.5}{nw}"
 
 # game/script-songs.rpy:1711
 translate spanish mas_song_when_youre_gone_bbad2401:

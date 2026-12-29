@@ -1131,7 +1131,7 @@ translate spanish monika_high_school_d62bcd2a:
 translate spanish monika_high_school_c46e4e79:
 
     # m 2ekc "...you don't struggle with depression or anything like that, do you?"
-    m 2ekc "Tú no sufres de depresión ni nada parecido, ¿verdad?"
+    m 2ekc "tú no sufres de depresión ni nada parecido, ¿verdad?"
 
 # game/script-topics.rpy:1152
 translate spanish monika_high_school_02f950ff:
