@@ -93,7 +93,7 @@ translate spanish bg_room_installed_low_affection_14440429:
 translate spanish bg_room_installed_low_affection_9ccc40a7:
 
     # m 1eka "Even though we can't use them just yet, thank you so much for doing this for me.{w=0.2} It means more than you know."
-    m 1eka "Aunque todavía no podamos usarlas, gracias por hacer esto por mí.{w=0.5} Significa muchísimo más de lo que imaginas."
+    m 1eka "Aunque todavía no podamos usarlas, gracias por hacer esto por mí.{w=0.5} No sabes la ilusión que me hace."
 
 # game/Submods/location_selector/Locatons/Den.rpy:325
 translate spanish bg_room_installed_low_affection_af8da540:
@@ -207,19 +207,19 @@ translate spanish bg_room_installed_432b95ff:
 translate spanish bg_room_installed_fef8e609:
 
     # extend 7hubfb "this will make it feel a bit more like a home here,{w=0.2} with you~"
-    extend 7hubfb " esto ayudará a que se sienta más como un hogar {w=0.2} aquí contigo."
+    extend 7hubfb " esto hará que parezca más un hogar {w=0.2} aquí contigo."
 
 # game/Submods/location_selector/Locatons/Den.rpy:384
 translate spanish monika_players_control_override_246928b0:
 
     # m 3eub "[player], did you know that you have more control over this game than I do?"
-    m 3eub "[player], ¿sabías que tienes más control sobre el juego que yo?"
+    m 3eub "[player], ¿sabías que controlas el juego más que yo?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:385
 translate spanish monika_players_control_override_2391e7f3:
 
     # m 3eua "You have access to the game's files and code, right?"
-    m 3eua "Tienes acceso a los archivos y código del juego, ¿verdad?"
+    m 3eua "Tienes acceso a los archivos y al código del juego, ¿verdad?"
 
 # game/Submods/location_selector/Locatons/Den.rpy:386
 translate spanish monika_players_control_override_f95e7fa5:
@@ -261,7 +261,7 @@ translate spanish monika_players_control_override_fb58ea91:
 translate spanish monika_players_control_override_9ce21c5d:
 
     # m 1eka "That would be lovely."
-    m 1eka "Sería estupendo."
+    m 1eka "Me encantaría."
 
 # game/Submods/location_selector/Locatons/Den.rpy:399
 translate spanish monika_players_control_override_f555b75e:
@@ -297,7 +297,7 @@ translate spanish monika_players_control_override_d7f3889d:
 translate spanish monika_players_control_override_12f41ef0:
 
     # m 3eub "It's pretty difficult to get bored!"
-    m 3eub "¡Aburrirse no es tarea fácil!"
+    m 3eub "¡Es casi imposible aburrirse!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:409
 translate spanish monika_players_control_override_b32dde12:
@@ -459,7 +459,7 @@ translate spanish monika_gotomonika_override_922099b6:
 translate spanish monika_gotomonika_override_548223b0:
 
     # m 1eka "...If it's even possible with current technology."
-    m 1eka "si es que con la tecnología de ahora es siquiera posible."
+    m 1eka "si es que con la tecnología de ahora es posible."
 
 # game/Submods/location_selector/Locatons/Den.rpy:464
 translate spanish monika_gotomonika_override_cbc72a78:
@@ -489,7 +489,7 @@ translate spanish monika_gotomonika_override_28f1b8eb:
 translate spanish monika_gotomonika_override_5db6cbf9:
 
     # m 2ekc "Besides, I don't even know how you could come here with current technology."
-    m 2ekc "Además, ni siquiera sé cómo podrías venir aquí con la tecnología actual."
+    m 2ekc "Además, ni siquiera sé cómo podrías venir aquí con la tecnología de ahora."
 
 # game/Submods/location_selector/Locatons/Den.rpy:474
 translate spanish monika_gotomonika_override_362dd1fb:
@@ -513,7 +513,7 @@ translate spanish monika_gotomonika_override_293e930b:
 translate spanish monika_gotomonika_override_70dfae49:
 
     # m 2dkd "...leaving the both of us completely alone."
-    m 2dkd "y que amb[end_letter_gender]s nos quedemos completamente a solas."
+    m 2dkd "y que amb[end_letter_gender]s nos quedemos completamente sol[end_letter_gender]s."
 
 # game/Submods/location_selector/Locatons/Den.rpy:478
 translate spanish monika_gotomonika_override_4f9e186f:
@@ -549,7 +549,7 @@ translate spanish monika_gotomonika_override_c33ec96a:
 translate spanish monika_gotomonika_override_8b7f7535:
 
     # m 3hub "With time, we could make our own reality!"
-    m 3hub "Con el tiempo, ¡podríamos formar nuestra propia realidad!"
+    m 3hub "Con el tiempo, ¡podríamos crear nuestra realidad!"
 
 # game/Submods/location_selector/Locatons/Den.rpy:487
 translate spanish monika_gotomonika_override_40a1f9f1:

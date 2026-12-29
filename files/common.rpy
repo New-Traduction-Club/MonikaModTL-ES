@@ -206,11 +206,11 @@
 
     # renpy/common/00action_file.rpy:964
     old "Quick save."
-    new "Guardar rápido."
+    new "Guardado rápido."
 
     # renpy/common/00action_file.rpy:983
     old "Quick load."
-    new "Cargar rápido."
+    new "Carga rápida."
 
     # renpy/common/00action_other.rpy:379
     old "Language [text]"
@@ -370,7 +370,7 @@
 
     # renpy/common/00gui.rpy:456
     old "Are you sure you want to begin skipping?"
-    new "¿De verdad quieres comenzar a saltar?"
+    new "¿De verdad quieres empezar a saltar?"
 
     # renpy/common/00gui.rpy:457
     old "Are you sure you want to skip to the next choice?"
@@ -402,7 +402,7 @@
 
     # renpy/common/00library.rpy:338
     old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
-    new "Este programa contiene software libre bajo varias licencias, incluyendo la Licencia MIT y la Licencia Pública General Reducida de GNU. Una lista completa de software, incluyendo enlaces al código fuente completo, se puede encontrar {a=https://www.renpy.org/l/license}aquí{/a}."
+    new "Este programa contiene software libre con varias licencias, entre ellas la Licencia MIT y la Licencia Pública General Reducida de GNU. La lista completa, con enlaces al código fuente, está {a=https://www.renpy.org/l/license}aquí{/a}."
 
     # renpy/common/00translation.rpy:63
     old "Translation identifier: [identifier]"
@@ -474,7 +474,7 @@
 
     # renpy/common/_errorhandling.rpym:741
     old "Attempts a roll back to a prior time, allowing you to save or choose a different choice."
-    new "Intenta un viaje al pasado, permitiéndote guardar o elegir una opción diferente." # tambien deja esto por favor XD
+    new "Te lleva a un momento anterior para que puedas guardar o elegir otra opción." # tambien deja esto por favor XD
 
     # renpy/common/_errorhandling.rpym:744
     old "Ignore"
@@ -482,11 +482,11 @@
 
     # renpy/common/_errorhandling.rpym:748
     old "Ignores the exception, allowing you to continue."
-    new "Ignora el error, permitiéndote continuar."
+    new "Ignora el error y sigue."
 
     # renpy/common/_errorhandling.rpym:750
     old "Ignores the exception, allowing you to continue. This often leads to additional errors."
-    new "Ignora el error, permitiéndote continuar. Esto a menudo lleva a errores adicionales."
+    new "Ignora el error y sigue, aunque eso suele dar más errores."
 
     # renpy/common/_errorhandling.rpym:754
     old "Reload"
@@ -494,7 +494,7 @@
 
     # renpy/common/_errorhandling.rpym:756
     old "Reloads the game from disk, saving and restoring game state if possible."
-    new "Recarga el juego desde el disco, guardando y restaurando el estado del juego si es posible."
+    new "Recarga el juego desde el disco y, si puede, guarda y restaura el estado."
 
     # renpy/common/_errorhandling.rpym:759
     old "Console"
@@ -502,7 +502,7 @@
 
     # renpy/common/_errorhandling.rpym:761
     old "Opens a console to allow debugging the problem."
-    new "Abre la consola para permitir la depuración del problema."
+    new "Abre la consola para depurar el problema."
 
     # renpy/common/_errorhandling.rpym:774
     old "Quits the game."

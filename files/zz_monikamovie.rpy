@@ -45,7 +45,7 @@ translate spanish mm_movie_resume_35439b6c:
 translate spanish movie_loop_7b54c2d5:
 
     # m 1eua "Just ended for me! Did you like it?"
-    m 1eua "¡A mí se me acaba de terminar! ¿Te ha gustado?"
+    m 1eua "¡Yo acabo de terminarla! ¿Te ha gustado?"
 
 # game/zz_monikamovie.rpy:271
 translate spanish movie_loop_da3e29ab:
@@ -81,7 +81,7 @@ translate spanish mm_movie_settime_b13c6f9f:
 translate spanish mm_movie_repeattime_319eaa31:
 
     # m 1eub "Tell me in the format HH:MM:SS, [player]."
-    m 1eub "Dímelo en el formato HH:MM:SS, [player]."
+    m 1eub "Dímelo en formato HH:MM:SS, [player]."
 
 # game/zz_monikamovie.rpy:321
 translate spanish mm_movie_repeattime_29bc6b3a:
@@ -99,7 +99,7 @@ translate spanish mm_movie_repeattime_8c9d1589:
 translate spanish mm_movie_repeattime_159463d9:
 
     # m 1eka "Remember to set it in the format of HH:MM:SS."
-    m 1eka "Recuerda ponerlo en el formato HH:MM:SS."
+    m 1eka "Acuérdate de ponerlo en formato HH:MM:SS."
 
 # game/zz_monikamovie.rpy:324
 translate spanish mm_movie_repeattime_59cdf076:

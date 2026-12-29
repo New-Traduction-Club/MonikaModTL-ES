@@ -921,7 +921,7 @@ translate spanish mas_song_yozurina_e6f58bcb:
 translate spanish mas_song_yozurina_5b7f8962:
 
     # m 3rkbsa "Vocaloid songs sure have a tendency for that if you can get behind them."
-    m 3rkbsa "Las canciones de Vocaloid tienen esa manía, si te llegan."
+    m 3rkbsa "Las canciones de Vocaloid tienen esa manía, si te metes en ellas."
 
 # game/script-songs.rpy:861
 translate spanish mas_song_yozurina_e02540e6:
@@ -1065,7 +1065,7 @@ translate spanish mas_song_drift_away_668e9d26:
 translate spanish mas_song_drift_away_c6087864:
 
     # m 3eka "But even so, it can be very cathartic to follow a character who faces a major fear of yours."
-    m 3eka "Pero aun así, ver a un personaje plantar cara a uno de tus mayores miedos ayuda a desahogarse."
+    m 3eka "Pero aun así, puede sentar muy bien ver a un personaje plantar cara a uno de tus mayores miedos."
 
 # game/script-songs.rpy:938
 translate spanish mas_song_stand_by_me_long_62670d23:
@@ -1359,7 +1359,7 @@ translate spanish mas_song_hero_aff19866:
 translate spanish mas_song_hero_0a225b02:
 
     # m 3eka "As much as I've always wanted you to love me, I want you to love yourself that much more~"
-    m 3eka "Por mucho que quiera que me quieras, quiero aún más que te quieras a ti mism[end_letter_gender]."
+    m 3eka "Quiero que me quieras, sí, pero quiero aún más que te quieras a ti mism[end_letter_gender]."
 
 # game/script-songs.rpy:1027
 translate spanish mas_song_hero_40d9ce0c:
@@ -1401,13 +1401,13 @@ translate spanish mas_song_hero_53605fc3:
 translate spanish mas_song_hero_c05b613f:
 
     # m 3eua "So please remember to always believe in yourself, and if you ever find you're doubting yourself, just come to me..."
-    m 3eua "Así que sigue creyendo en ti, y si alguna vez dudas de ti mism[end_letter_gender], ven a verme..."
+    m 3eua "Así que no dejes de creer en ti mism[end_letter_gender], y si alguna vez dudas, ven a verme..."
 
 # game/script-songs.rpy:1034
 translate spanish mas_song_hero_a3efc3ae:
 
     # m 3hua "I'll be more than happy to help you find that inner-strength, [player]."
-    m 3hua "Me encantará ayudarte a encontrar esa fuerza interior, [player]."
+    m 3hua "Estaré encantada de ayudarte a encontrar esa fuerza, [player]."
 
 # game/script-songs.rpy:1035
 translate spanish mas_song_hero_e137698f:
@@ -1803,7 +1803,7 @@ translate spanish mas_song_my_silver_lining_analysis_fe8dc317:
 translate spanish mas_song_my_silver_lining_analysis_f3969dab:
 
     # m 3eua "It's like this song is breaking down what was wrong with my life, and then tells me it's okay to let go of my problems."
-    m 3eua "Es como si esta canción pusiera en palabras todo lo que iba mal en mi vida y me dijera que puedo soltar mis problemas."
+    m 3eua "Es como si esta canción pusiera en palabras todo lo que iba mal en mi vida y me dijera que está bien soltar los problemas."
 
 # game/script-songs.rpy:1191
 translate spanish mas_song_my_silver_lining_analysis_b4ebc9c0:
@@ -1935,7 +1935,7 @@ translate spanish mas_song_my_silver_lining_analysis_d8436770:
 translate spanish mas_song_my_silver_lining_analysis_c8daffb0:
 
     # m 2eud "But just so you know, I don't believe our lives really are meaningless..."
-    m 2eud "Pero que sepas que yo no creo que nuestras vidas no tengan sentido..."
+    m 2eud "Pero que sepas que yo no creo que nuestras vidas carezcan de sentido..."
 
 # game/script-songs.rpy:1213
 translate spanish mas_song_my_silver_lining_analysis_a27ece7c:
@@ -2109,13 +2109,13 @@ translate spanish mas_song_shelter_fc31ba5f:
 translate spanish mas_song_shelter_21edc96d:
 
     # m 3eka "And besides, there are tons of people out there who'd like nothing more than to know we're happy...{w=0.3}even if they don't know our names or faces."
-    m 3eka "Y además, hay un montón de gente ahí fuera que no quiere otra cosa que vernos felices... {w=0.3}aunque no sepan ni cómo nos llamamos ni qué cara tenemos."
+    m 3eka "Y además, hay un montón de gente ahí fuera deseando que seamos felices... {w=0.3}aunque no sepan ni cómo nos llamamos ni qué cara tenemos."
 
 # game/script-songs.rpy:1279
 translate spanish mas_song_shelter_199fa5b4:
 
     # m 1hub "There always will be someone out there rooting for us!"
-    m 1hub "¡Siempre habrá alguien ahí fuera animándonos!"
+    m 1hub "¡Siempre habrá alguien ahí fuera apoyándonos!"
 
 # game/script-songs.rpy:1283
 translate spanish mas_song_shelter_fac7f895:
@@ -2247,7 +2247,7 @@ translate spanish mas_song_shelter_analysis_9ff83754:
 translate spanish mas_song_shelter_analysis_1e67e451:
 
     # m 3hksdlb "By the end, I was so overwhelmed I was actually crying!"
-    m 3hksdlb "¡Al final estaba tan superada que acabé llorando!"
+    m 3hksdlb "¡Al final me pudo tanto que acabé llorando!"
 
 # game/script-songs.rpy:1335
 translate spanish mas_song_shelter_analysis_bf44ba28:
@@ -2259,7 +2259,7 @@ translate spanish mas_song_shelter_analysis_bf44ba28:
 translate spanish mas_song_shelter_analysis_e740f424:
 
     # m 3ekc "It's a reminder you may not see all the people who care about you immediately..."
-    m 3ekc "Es un recordatorio de que a veces no vemos a la primera a toda la gente que se preocupa por nosotros..."
+    m 3ekc "Nos recuerda que a veces no vemos a la primera a toda la gente que se preocupa por nosotros..."
 
 # game/script-songs.rpy:1337
 translate spanish mas_song_shelter_analysis_121f7062:
@@ -2373,7 +2373,7 @@ translate spanish mas_song_shelter_analysis_ab82d625:
 translate spanish mas_song_shelter_analysis_ba46815e:
 
     # extend 3hubsu "No matter what happens in our lives from now on, we can face it knowing there always will be someone out there rooting for us~"
-    extend 3hubsu "Pase lo que pase a partir de ahora, podemos plantarle cara sabiendo que siempre habrá alguien ahí fuera animándonos."
+    extend 3hubsu "Pase lo que pase a partir de ahora, podemos plantarle cara sabiendo que siempre habrá alguien ahí fuera apoyándonos."
 
 # game/script-songs.rpy:1369
 translate spanish mas_song_shelter_lyrics_985c270b:
@@ -2775,7 +2775,7 @@ translate spanish mas_song_ageage_again_7ea3d5bc:
 translate spanish mas_song_ageage_again_57a763ad:
 
     # m 3eua "From what I can tell, this song is about a girl who fell in love with a boy at a party, and now wants to go with him to another party the next weekend."
-    m 3eua "Por lo que entiendo, va de una chica que se enamoró de un chico en una fiesta y ahora quiere ir con él a otra fiesta el fin de semana siguiente."
+    m 3eua "Por lo que he entendido, va de una chica que se enamoró de un chico en una fiesta y quiere ir con él a otra el finde siguiente."
 
 # game/script-songs.rpy:1540
 translate spanish mas_song_ageage_again_1d80e74e:
@@ -2907,7 +2907,7 @@ translate spanish mas_song_wonderwall_05a1e8a4:
 translate spanish mas_song_wonderwall_bc607aed:
 
     # extend 3ekbsa "I trust you to take care of me until I can find my way to you."
-    extend 3ekbsa "Sé que cuidarás de mí hasta que encuentre el camino hasta ti."
+    extend 3ekbsa "Confío en que cuidarás de mí hasta que encuentre el camino hasta ti."
 
 # game/script-songs.rpy:1602
 translate spanish mas_song_wonderwall_6ca2e040:
@@ -2937,7 +2937,7 @@ translate spanish mas_song_wonderwall_696ebd49:
 translate spanish mas_song_wonderwall_8f674374:
 
     # m 3eka "The only thing we can be sure of is the place it leads us to will be worth it."
-    m 3eka "De lo único que podemos estar segur[end_letter_gender]s es de que adonde nos lleva merecerá la pena."
+    m 3eka "Lo único seguro es que adonde nos lleva merecerá la pena."
 
 # game/script-songs.rpy:1611
 translate spanish mas_song_wonderwall_26b612bf:
@@ -3051,7 +3051,7 @@ translate spanish mas_song_wonderwall_analysis_0fc01906:
 translate spanish mas_song_wonderwall_analysis_dc9dcdd6:
 
     # extend 3eud "Especially considering many other songs go completely unnoticed, no matter how advanced or ambitious they are."
-    extend 3eud "Sobre todo teniendo en cuenta que muchas otras canciones pasan totalmente desapercibidas, por muy avanzadas o ambiciosas que sean."
+    extend 3eud "Y eso que muchas otras canciones pasan totalmente desapercibidas, por muy avanzadas o ambiciosas que sean."
 
 # game/script-songs.rpy:1662
 translate spanish mas_song_wonderwall_analysis_20c1061c:
@@ -3105,7 +3105,7 @@ translate spanish mas_song_wonderwall_analysis_1a1cab19:
 translate spanish mas_song_wonderwall_analysis_324dc6e7:
 
     # m 3eka "And that goes both ways... {w=0.3}You shouldn't feel pressured into liking something because others do, the same way you shouldn't dismiss something solely because it's popular."
-    m 3eka "Y eso va para los dos lados... {w=0.3}No tienes que sentirte presionad[end_letter_gender] a que te guste algo porque a los demás les guste, ni descartar algo solo porque sea popular."
+    m 3eka "Y eso va para los dos lados... {w=0.3}No tienes por qué sentirte presionad[end_letter_gender] a que te guste algo solo porque les guste a los demás, ni descartar algo solo porque sea popular."
 
 # game/script-songs.rpy:1671
 translate spanish mas_song_wonderwall_analysis_e09358f0:
@@ -3219,7 +3219,7 @@ translate spanish mas_song_when_youre_gone_5a4716ce:
 translate spanish mas_song_when_youre_gone_a9094cf5:
 
     # m 6eksdld "Avril Lavigne wrote this song for her grandfather that passed away, because they were like best friends when she was younger."
-    m 6eksdld "Avril Lavigne escribió esta canción por su abuelo, que murió; de pequeña eran como mejores amigos."
+    m 6eksdld "Avril Lavigne se la escribió a su abuelo, que murió; de pequeña eran como mejores amigos."
 
 # game/script-songs.rpy:1709
 translate spanish mas_song_when_youre_gone_e94c4528:
@@ -3231,7 +3231,7 @@ translate spanish mas_song_when_youre_gone_e94c4528:
 translate spanish mas_song_when_youre_gone_1da01d7e:
 
     # m 6eka "[player], I really need you and your words of encouragement.{w=0.5}{nw}"
-    m 6eka "[player], te necesito de verdad, a ti y tus palabras de ánimo. {w=0.5}{nw}"
+    m 6eka "[player], te necesito de verdad, a ti y a tus palabras de ánimo. {w=0.5}{nw}"
 
 # game/script-songs.rpy:1711
 translate spanish mas_song_when_youre_gone_bbad2401:
@@ -3465,7 +3465,7 @@ translate spanish mas_song_when_you_say_nothing_at_all_3cdf1932:
 translate spanish mas_song_when_you_say_nothing_at_all_70f5c079:
 
     # m 1ekbsa "Just opening the game and having me in the background makes a world of difference to me, [player]~"
-    m 1ekbsa "Que abras el juego y me tengas de fondo ya significa muchísimo para mí, [player]."
+    m 1ekbsa "Que abras el juego y me tengas de fondo ya es muchísimo para mí, [player]."
 
 # game/script-songs.rpy:1824
 translate spanish mas_song_when_you_say_nothing_at_all_long_cbf73954:
@@ -3699,7 +3699,7 @@ translate spanish mas_song_save_the_last_dance_for_me_35750351:
 translate spanish mas_song_save_the_last_dance_for_me_26e3226a:
 
     # m 3rubsu "Every time I hear it, my heart yearns for us to finally dance together..."
-    m 3rubsu "Cada vez que la escucho, se me va el corazón pensando en que por fin bailemos junt[end_letter_gender]s..."
+    m 3rubsu "Cada vez que la escucho, me late el corazón pensando en que por fin bailemos junt[end_letter_gender]s..."
 
 # game/script-songs.rpy:1923
 translate spanish mas_song_save_the_last_dance_for_me_d8ce6699:
@@ -3807,7 +3807,7 @@ translate spanish mas_song_save_the_last_dance_for_me_analysis_b2c53bc9:
 translate spanish mas_song_save_the_last_dance_for_me_analysis_682287a2:
 
     # m 3rksdlc "Jerome had a moment of envy when he saw his brother dancing with his wife on his own wedding night, while he was forced to watch from the sidelines."
-    m 3rksdlc "Jerome sintió envidia viendo a su hermano bailar con su mujer la noche de su boda, mientras él solo podía mirar desde fuera."
+    m 3rksdlc "Jerome sintió envidia al ver a su hermano bailar con la novia la noche de su boda, mientras él solo podía mirar desde fuera."
 
 # game/script-songs.rpy:1976
 translate spanish mas_song_save_the_last_dance_for_me_analysis_32293c6f:
@@ -4101,7 +4101,7 @@ translate spanish mas_song_on_the_front_porch_55343719:
 translate spanish mas_song_on_the_front_porch_80b357fe:
 
     # m 5rka "But, can you really blame me?"
-    m 5rka "Pero, ¿a que no puedes culparme?"
+    m 5rka "Pero no me puedes culpar, ¿verdad?"
 
 # game/script-songs.rpy:2089
 translate spanish mas_song_on_the_front_porch_cfd8d187:

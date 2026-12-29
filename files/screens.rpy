@@ -9,13 +9,13 @@ translate spanish mas_bad_name_input_first_time_bad_name_c8183299:
 translate spanish mas_bad_name_input_first_time_bad_name_3a897ff8:
 
     # "I'm glad you decided to come back!"
-    "¡Me alegra mucho que hayas decidido volver!"
+    "¡Qué alegría que hayas vuelto!"
 
 # game/screens.rpy:814
 translate spanish mas_bad_name_input_first_time_bad_name_dc7ccdf0:
 
     # "I'm sure that you and Monika will be a great couple."
-    "No tengo dudas de que tú y Monika sois la pareja perfecta."
+    "Seguro que tú y Monika hacéis una pareja genial."
 
 # game/screens.rpy:817
 translate spanish mas_bad_name_input_first_time_bad_name_0da5efd7:
@@ -33,25 +33,25 @@ translate spanish mas_bad_name_input_first_time_bad_name_c840f554:
 translate spanish mas_bad_name_input_first_time_bad_name_b02a73c8:
 
     # "...But just embarrass her instead."
-    "Solo conseguirías avergonzarla."
+    "Solo la avergonzarías."
 
 # game/screens.rpy:826
 translate spanish mas_bad_name_input_first_time_bad_name_013f379f:
 
     # "Why don't you choose something more appropriate."
-    "¿Por qué no eliges mejor algo más apropiado?"
+    "¿Por qué no eliges algo más apropiado?"
 
 # game/screens.rpy:831
 translate spanish mas_bad_name_input_first_time_bad_name_9191013e:
 
     # "I don't think she would be comfortable calling you that..."
-    "No creo que ella se sienta cómoda llamándote así..."
+    "No creo que se sienta cómoda llamándote así..."
 
 # game/screens.rpy:832
 translate spanish mas_bad_name_input_first_time_bad_name_d5fc092f:
 
     # "Why don't you choose something more appropriate instead."
-    "¿Por qué no eliges mejor algo más apropiado?"
+    "¿Por qué no eliges algo más apropiado?"
 
 translate spanish strings:
 
@@ -61,11 +61,11 @@ translate spanish strings:
 
     # game/screens.rpy:25
     old "Enabling this will let Monika use your system's notifications and check if MAS is your active window "
-    new "Activar esto permite a Monika usar las notificaciones de tu sistema y comprobar si MAS es tu ventana activa."
+    new "Si activas esto, Monika podrá usar las notificaciones de tu sistema y comprobar si MAS es tu ventana activa."
 
     # game/screens.rpy:28
     old "If enabled, a custom notification sound will play for Monika's notifications "
-    new "Si está activado, sonará un sonido personalizado en las notificaciones de Monika."
+    new "Si lo activas, las notificaciones de Monika sonarán con un sonido personalizado."
 
     # game/screens.rpy:31
     old "Enables notifications for the selected group."
@@ -205,7 +205,7 @@ translate spanish strings:
 
     # game/screens.rpy:947
     old "Return"
-    new "Regresar"
+    new "Volver"
 
     # game/screens.rpy:1240
     old "About"
@@ -225,7 +225,7 @@ translate spanish strings:
 
     # game/screens.rpy:1341
     old "empty slot"
-    new "Espacio vacío"
+    new "Hueco vacío"
 
     # game/screens.rpy:1450
     old "Display"
@@ -249,7 +249,7 @@ translate spanish strings:
 
     # game/screens.rpy:1471
     old "Disable Animation"
-    new "Deshabilitar animación"
+    new "Desactivar animación"
 
     # game/screens.rpy:1474
     old "UI: Night Mode"
@@ -325,7 +325,7 @@ translate spanish strings:
 
     # game/screens.rpy:1853
     old "Use Notifications"
-    new "Utilizar notificaciones"
+    new "Usar notificaciones"
 
     # game/screens.rpy:1858
     old "Sounds"
@@ -453,7 +453,7 @@ translate spanish strings:
 
     # game/screens.rpy:2386
     old "Timeout occured while checking for updates. Try again later."
-    new "Se agotó el tiempo de espera al buscar actualizaciones. Inténtalo más tarde."
+    new "Se ha agotado el tiempo buscando actualizaciones. Inténtalo más tarde."
 
     # game/screens.rpy:2394
     old "Install"
@@ -477,7 +477,7 @@ translate spanish strings:
 
     # game/screens.rpy:2435
     old "Monika After Story is up to date."
-    new "Monika After Story se encuentra actualizado."
+    new "Monika After Story está actualizado."
 
     # game/screens.rpy:2437
     old "Preparing to download the updates."
@@ -525,11 +525,11 @@ translate spanish strings:
 
     # game/screens.rpy:3148
     old "Please restart Monika After Story."
-    new "Por favor, reinicia Monika After Story."
+    new "Reinicia Monika After Story, por favor."
 
     # game/screens.rpy:3244
     old "No API keys accepted"
-    new "Claves API no aceptadas."
+    new "No se ha aceptado ninguna clave API."
 
     # game/screens.rpy:3253
     old "Update Certificate"

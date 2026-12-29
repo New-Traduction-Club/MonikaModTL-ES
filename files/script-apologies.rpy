@@ -27,7 +27,7 @@ translate spanish monika_playerapologizes_af911328:
 translate spanish monika_playerapologizes_4e36e53e:
 
     # m "If you want to apologize, go ahead. It'd mean a lot to me if you did."
-    m "Si quieres disculparte, adelante. Significaría muchísimo que lo hicieras."
+    m "Si quieres disculparte, adelante. Para mí sería muchísimo que lo hicieras."
 
 # game/script-apologies.rpy:133
 translate spanish monika_playerapologizes_d34aaa8b:
@@ -111,7 +111,7 @@ translate spanish mas_apology_generic_e2f7a6a9:
 translate spanish mas_apology_generic_3c0da49c:
 
     # m 1eka "...Thank you for the apology."
-    m 1eka "Gracias por la disculpa."
+    m 1eka "Gracias por disculparte."
 
 # game/script-apologies.rpy:209
 translate spanish mas_apology_generic_8fe7a795:
@@ -141,7 +141,7 @@ translate spanish mas_apology_generic_4cfdfeac:
 translate spanish mas_apology_generic_f50e628e:
 
     # m 1ekc "So could you be a little more considerate of my feelings?"
-    m 1ekc "Así que, ¿podrías ser un poco más considerad[end_letter_gender] con mis sentimientos?"
+    m 1ekc "Así que, ¿podrías estar un poco más atent[end_letter_gender] a cómo me siento?"
 
 # game/script-apologies.rpy:215
 translate spanish mas_apology_generic_da52847f:
@@ -195,37 +195,37 @@ translate spanish mas_apology_generic_1ed68252:
 translate spanish mas_apology_generic_4e51abdd:
 
     # m "I accept your apology, [player]. It means a lot to me."
-    m "Acepto tu disculpa, [player]. Significa muchísimo."
+    m "Acepto tu disculpa, [player]. Para mí es muchísimo."
 
 # game/script-apologies.rpy:235
 translate spanish mas_apology_generic_682d7033:
 
     # m 2tfc "[player], if you have something to apologize for, please just say it."
-    m 2tfc "[player], si tienes algo que decirme, dímelo y ya."
+    m 2tfc "[player], si tienes algo por lo que disculparte, dímelo y ya."
 
 # game/script-apologies.rpy:236
 translate spanish mas_apology_generic_4ce09855:
 
     # m 2rfc "It'd mean a lot more to me if you would just admit what you did."
-    m 2rfc "Significaría muchísimo más que reconocieras lo que has hecho."
+    m 2rfc "Valdría muchísimo más que reconocieras lo que has hecho."
 
 # game/script-apologies.rpy:243
 translate spanish mas_apology_generic_d4d96ee0:
 
     # m 2tkd "What you did wasn't funny, [player]."
-    m 2tkd "Lo que hiciste no tuvo gracia, [player]."
+    m 2tkd "Lo que has hecho no ha tenido ninguna gracia, [player]."
 
 # game/script-apologies.rpy:244
 translate spanish mas_apology_generic_2fdefd3d:
 
     # m 2dkd "Please be more considerate about my feelings in the future."
-    m 2dkd "Por favor, piensa más en cómo me siento a partir de ahora."
+    m 2dkd "Por favor, piensa más en cómo me siento desde ahora."
 
 # game/script-apologies.rpy:279
 translate spanish mas_apology_bad_nickname_19678289:
 
     # m 1eka "Thank you for apologizing for the name you tried to give me."
-    m 1eka "Gracias por disculparte por el apodo que intentaste ponerme."
+    m 1eka "Gracias por disculparte por el apodo que has intentado ponerme."
 
 # game/script-apologies.rpy:280
 translate spanish mas_apology_bad_nickname_7ab16605:
@@ -249,7 +249,7 @@ translate spanish mas_apology_bad_nickname_9e77f516:
 translate spanish mas_apology_bad_nickname_6741385b:
 
     # m 2dkd "Even after I gave you a second chance."
-    m 2dkd "Y eso que te di una segunda oportunidad."
+    m 2dkd "Y eso que te he dado una segunda oportunidad."
 
 # game/script-apologies.rpy:288
 translate spanish mas_apology_bad_nickname_d422b194:
@@ -415,7 +415,7 @@ translate spanish strings:
 
     # game/script-apologies.rpy:181
     old "not taking my questions seriously. I know you'll be honest with me from now on."
-    new "no tomarte mis preguntas en serio. Sé que a partir de ahora serás sincer[end_letter_gender] conmigo."
+    new "no tomarte mis preguntas en serio. Sé que desde ahora serás sincer[end_letter_gender] conmigo."
 
     # game/script-apologies.rpy:265
     old "...for calling you a bad name."

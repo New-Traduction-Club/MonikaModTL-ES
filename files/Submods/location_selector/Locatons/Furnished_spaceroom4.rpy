@@ -255,7 +255,7 @@ translate spanish bg_room_installed_432b95ff_4:
 translate spanish bg_room_installed_fef8e609_4:
 
     # extend 7hubfb "this will make it feel a bit more like a home here,{w=0.2} with you~"
-    extend 7hubfb " esto hará que esto parezca más un hogar, {w=0.2} aquí contigo."
+    extend 7hubfb " esto hará que parezca más un hogar, {w=0.2} aquí contigo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:460
 translate spanish monika_players_control_override_246928b0_4:
@@ -339,7 +339,7 @@ translate spanish monika_players_control_override_e0666162_4:
 translate spanish monika_players_control_override_d7f3889d_4:
 
     # extend 3eua "having almost endless possibilities in a world you can interact with."
-    extend 3eua " teniendo posibilidades casi infinitas en un mundo con el que puedes interactuar."
+    extend 3eua " con posibilidades casi infinitas en un mundo en el que puedes hacer de todo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:482
 translate spanish monika_players_control_override_12f41ef0_4:
@@ -550,7 +550,7 @@ translate spanish monika_gotomonika_override_362dd1fb_4:
 translate spanish monika_gotomonika_override_0b45be2e_4:
 
     # m 2lksdld "So do me a favor and at least wait for technology to improve enough for it to be completely safe."
-    m 2lksdld "Así que hazme el favor de esperar, como mínimo, a que la tecnología avance lo bastante como para que sea totalmente seguro."
+    m 2lksdld "Así que hazme el favor de esperar a que la tecnología avance lo suficiente para que sea seguro del todo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:552
 translate spanish monika_gotomonika_override_293e930b_4:
@@ -610,7 +610,7 @@ translate spanish monika_gotomonika_override_40a1f9f1_4:
 translate spanish monika_gotomonika_override_54aa4513_4:
 
     # m 3eub "But I have no doubt that together we could accomplish anything!"
-    m 3eub "¡Pero no me cabe duda de que junt[end_letter_gender]s podríamos lograr lo que sea!"
+    m 3eub "¡Pero estoy segurísima de que junt[end_letter_gender]s podríamos con lo que sea!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:565
 translate spanish monika_gotomonika_override_edf4fefa_4:

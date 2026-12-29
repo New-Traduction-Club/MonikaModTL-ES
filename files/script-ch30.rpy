@@ -69,7 +69,7 @@ translate spanish strings:
 
     # game/script-ch30.rpy:23
     old "Unstable mode files in install on first session. This can cause issues.\nPlease reinstall the latest stable version of Monika After Story to ensure that there will be no data issues."
-    new "Archivos del modo inestable instalados en la primera sesión. Esto puede causar errores.\nPor favor, reinstala la última versión estable de Monika After Story para asegurarte de que no haya problemas con los datos."
+    new "Hay archivos del modo inestable instalados en la primera sesión y pueden dar errores.\nReinstala la última versión estable de Monika After Story para que no haya problemas con los datos."
 
     # game/script-ch30.rpy:297
     old "his"

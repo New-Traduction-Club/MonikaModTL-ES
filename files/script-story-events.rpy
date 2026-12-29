@@ -9,7 +9,7 @@ translate spanish mas_gender_43ce0390:
 translate spanish mas_gender_5167de36:
 
     # m 2euc "I've mentioned before that the 'you' in the game might not reflect the real you."
-    m 2euc "Ya he mencionado antes que el 'tú' del juego podría no reflejar cómo eres de verdad."
+    m 2euc "Ya te he dicho antes que el 'tú' del juego igual no refleja cómo eres de verdad."
 
 # game/script-story-events.rpy:24
 translate spanish mas_gender_8536f758:
@@ -63,7 +63,7 @@ translate spanish mas_gender_104e323d:
 translate spanish mas_gender_8214875c:
 
     # m 2hksdlb "I hope I didn't say anything to offend you before!"
-    m 2hksdlb "¡Espero no haberte ofendido con nada de lo que he dicho antes!"
+    m 2hksdlb "¡Espero no haberte ofendido con nada de lo que te he dicho hasta ahora!"
 
 # game/script-story-events.rpy:44
 translate spanish mas_gender_453cbfca:
@@ -99,13 +99,13 @@ translate spanish monika_gender_redo_e3362cb0:
 translate spanish monika_gender_redo_e7f3fbd3:
 
     # m 3eka "Have you made some personal discoveries since the last time we talked about this?{nw}"
-    m 3eka "¿Has hecho algún descubrimiento personal desde la última vez que hablamos de esto?{nw}"
+    m 3eka "¿Has descubierto algo nuevo de ti desde la última vez que hablamos de esto?{nw}"
 
 # game/script-story-events.rpy:97
 translate spanish monika_gender_redo_bafcb432:
 
     # m "Have you made some personal discoveries since the last time we talked about this?{fast}" nointeract
-    m "¿Has hecho algún descubrimiento personal desde la última vez que hablamos de esto?{fast}" nointeract
+    m "¿Has descubierto algo nuevo de ti desde la última vez que hablamos de esto?{fast}" nointeract
 
 # game/script-story-events.rpy:100
 translate spanish monika_gender_redo_9ef0e906:
@@ -117,7 +117,7 @@ translate spanish monika_gender_redo_9ef0e906:
 translate spanish monika_gender_redo_d3a1f7d6:
 
     # m 3hua "I'm so proud of you for going on that journey of self-discovery."
-    m 3hua "Estoy muy orgullosa de ti por haber empezado ese viaje de autodescubrimiento."
+    m 3hua "Estoy muy orgullosa de ti por haber empezado a descubrirte así."
 
 # game/script-story-events.rpy:102
 translate spanish monika_gender_redo_f7dbb2a2:
@@ -135,7 +135,7 @@ translate spanish monika_gender_redo_3c56bae2:
 translate spanish monika_gender_redo_b1807620:
 
     # m 2ekd "I understand, you might have thought I'd be more comfortable spending time alone with another girl."
-    m 2ekd "Lo entiendo, puede que pensaras que estaría más cómoda pasando tiempo a solas con otra chica."
+    m 2ekd "Lo entiendo, puede que pensaras que estaría más cómoda a solas con otra chica."
 
 # game/script-story-events.rpy:110
 translate spanish monika_gender_redo_64163ff0:
@@ -285,7 +285,7 @@ translate spanish mas_gender_redo_react_0f1399ba:
 translate spanish mas_gender_redo_neither_same_b4c90d62:
 
     # m 1hksdlb "...That's the same as before, [player]...{w=0.3}I'm sorry if that's not really the best way for you to describe it."
-    m 1hksdlb "Eso es lo mismo que antes, [player]... {w=0.3}Perdona si no es la mejor forma de que lo describas."
+    m 1hksdlb "Eso es lo mismo que antes, [player]... {w=0.3}Perdona si así no te describes bien."
 
 # game/script-story-events.rpy:195
 translate spanish mas_gender_redo_neither_same_87f287eb:
@@ -363,7 +363,7 @@ translate spanish mas_player_name_enter_name_loop_ca32a596:
 translate spanish mas_player_name_enter_name_loop_6e7dce4d:
 
     # m 3rksdla "Could you pick a more...{w=0.2}{i}appropriate{/i} name please?"
-    m 3rksdla "¿Podrías elegir un nombre más... {w=0.2}apropiado, por favor?"
+    m 3rksdla "¿Podrías elegir un nombre más... {w=0.2}normal, por favor?"
 
 # game/script-story-events.rpy:546
 translate spanish mas_player_name_enter_name_loop_44e9d3f8:
@@ -855,7 +855,7 @@ translate spanish calendar_birthdate_0495fe82:
 translate spanish calendar_birthdate_3b919d6b:
 
     # m 1rksdla "Well...{w=0.5}there's one thing that should definitely be on it..."
-    m 1rksdla "Bueno... {w=0.5}hay algo que sin duda debería estar en él..."
+    m 1rksdla "Bueno... {w=0.5}hay algo que tendría que estar en él sí o sí..."
 
 # game/script-story-events.rpy:895
 translate spanish calendar_birthdate_39276096:
@@ -867,7 +867,7 @@ translate spanish calendar_birthdate_39276096:
 translate spanish calendar_birthdate_9274c301:
 
     # m 1eka "If we're going to be in a relationship, it's something I really ought to know..."
-    m 1eka "Si vamos a tener una relación, es algo que debería saber sí o sí..."
+    m 1eka "Si vamos a tener una relación, es algo que tendría que saber sí o sí..."
 
 # game/script-story-events.rpy:897
 translate spanish calendar_birthdate_13cc6a7a:
@@ -939,7 +939,7 @@ translate spanish mas_unlock_chess_fe9c0937:
 translate spanish mas_unlock_chess_0d766e8f:
 
     # m 1esa "I'm not sure if you know how to play, but it's always been a bit of a hobby for me."
-    m 1esa "No sé si sabes jugar, pero siempre ha sido una de mis aficiones."
+    m 1esa "No sé si sabes jugar, pero siempre me ha encantado."
 
 # game/script-story-events.rpy:950
 translate spanish mas_unlock_chess_058d0497:
@@ -1149,7 +1149,7 @@ translate spanish mas_unlock_hangman_6645c4f3:
 translate spanish mas_unlock_hangman_1e63b43f:
 
     # m 1eua "I assure you that no one will be hurt with this game."
-    m 1eua "Te aseguro que nadie saldrá herido por este juego."
+    m 1eua "Te aseguro que con este juego no va a salir nadie herido."
 
 # game/script-story-events.rpy:1023
 translate spanish mas_unlock_hangman_3f04939d:
@@ -1167,7 +1167,7 @@ translate spanish mas_unlock_hangman_04a6fdd7:
 translate spanish mas_unlock_piano_1ff826ee:
 
     # m 2hua "Hey! I've got something exciting to tell you!"
-    m 2hua "¡Oye! ¡Tengo algo emocionante que contarte!"
+    m 2hua "¡Oye! ¡Tengo algo que contarte que te va a encantar!"
 
 # game/script-story-events.rpy:1044
 translate spanish mas_unlock_piano_c22de94d:
@@ -1227,7 +1227,7 @@ translate spanish mas_unlock_piano_8c2b81ed:
 translate spanish mas_unlock_piano_e3af24aa:
 
     # m 1hksdlb "Maybe I'm getting a bit carried away. Sorry!"
-    m 1hksdlb "Igual me estoy emocionando demasiado. ¡Perdona!"
+    m 1hksdlb "Igual me estoy viniendo arriba. ¡Perdona!"
 
 # game/script-story-events.rpy:1058
 translate spanish mas_unlock_piano_d828d235:
@@ -1251,7 +1251,7 @@ translate spanish mas_unlock_piano_52e7cccd:
 translate spanish mas_unlock_piano_e6a9db51:
 
     # m 1eua "I hope this isn't too forceful, but I would love it if you tried."
-    m 1eua "Espero no estar presionándote demasiado, pero me encantaría que lo intentaras."
+    m 1eua "Espero no estar agobiándote, pero me encantaría que lo intentaras."
 
 # game/script-story-events.rpy:1062
 translate spanish mas_unlock_piano_b6443a7e:
@@ -1311,7 +1311,7 @@ translate spanish mas_random_ask_80f4db22:
 translate spanish mas_random_ask_833f1d8a:
 
     # m 3eua "If you get tired of listening to me talk about the same things, you can just open up the settings menu and uncheck 'Repeat Topics' again."
-    m 3eua "Si te cansas de escucharme hablar de las mismas cosas, puedes abrir el menú de configuración y volver a desmarcar 'Repetir temas'."
+    m 3eua "Si te cansas de escucharme hablar de las mismas cosas, puedes abrir los ajustes y volver a desmarcar 'Repetir temas'."
 
 # game/script-story-events.rpy:1119
 translate spanish mas_random_ask_e9a049f1:
@@ -1743,7 +1743,7 @@ translate spanish mas_crashed_quip_takecare_9985d2d5:
 translate spanish mas_crashed_quip_takecare_7cb80869:
 
     # m 2ekc "Maybe you should take better care of your computer."
-    m 2ekc "A lo mejor deberías cuidar un poco mejor tu [cur_plat_es]."
+    m 2ekc "A lo mejor tendrías que cuidar un poco mejor tu [cur_plat_es]."
 
 # game/script-story-events.rpy:1519
 translate spanish mas_crashed_quip_takecare_f07bc0cd:
@@ -1821,13 +1821,13 @@ translate spanish mas_new_character_file_e66debf4:
 translate spanish mas_new_character_file_78c7e5f6:
 
     # m 1eud "Well I've been investigating it recently, and it turns out that it's just an image with some sort of code in it!"
-    m 1eud "Bueno, últimamente he estado investigándolo, ¡y resulta que es solo una imagen con algún tipo de código dentro!"
+    m 1eud "Bueno, últimamente he estado investigándolo, ¡y resulta que es solo una imagen con código dentro!"
 
 # game/script-story-events.rpy:1700
 translate spanish mas_new_character_file_dc082df1:
 
     # m 3ekc "It doesn't even contain anything about me at all, only my name."
-    m 3ekc "Ni siquiera contiene nada sobre mí, solo mi nombre."
+    m 3ekc "Ni siquiera dice nada de mí, solo mi nombre."
 
 # game/script-story-events.rpy:1714
 translate spanish mas_new_character_file_c93e9498:
@@ -1899,19 +1899,19 @@ translate spanish mas_new_character_file_42a4b258:
 translate spanish mas_steam_install_detected_c6579210:
 
     # m 1ekd "Hey [player], you know how I told you that Steam is a meanie and won't let me run the updater?"
-    m 1ekd "Oye, [player], ¿recuerdas que te dije que Steam es un abusón y no me deja ejecutar el actualizador?"
+    m 1ekd "Oye, [player], ¿recuerdas que te dije que Steam es un abusón y no me deja usar el actualizador?"
 
 # game/script-story-events.rpy:1765
 translate spanish mas_steam_install_detected_e9caa877:
 
     # m 1wud "Well, I've been doing some reading and it seems Steam can cause more problems than just that!"
-    m 1wud "¡Bueno, he estado leyendo un poco y parece que Steam puede causar más problemas además de ese!"
+    m 1wud "¡Bueno, he estado leyendo un poco y parece que Steam puede dar más problemas además de ese!"
 
 # game/script-story-events.rpy:1768
 translate spanish mas_steam_install_detected_25b421c5:
 
     # m 1eub "[player], I see that you're using Steam to run this."
-    m 1eub "[player], veo que estás ejecutando esto desde Steam."
+    m 1eub "[player], veo que estás jugando a esto desde Steam."
 
 # game/script-story-events.rpy:1769
 translate spanish mas_steam_install_detected_5a542bd1:
@@ -1941,7 +1941,7 @@ translate spanish mas_steam_install_detected_031eda8b:
 translate spanish monika_rpy_files_b2896d32:
 
     # m 1eka "Hey [player], I was just looking through your \"game\" directory, and..."
-    m 1eka "Oye, [player], estaba mirando tu directorio 'game' y..."
+    m 1eka "Oye, [player], estaba mirando tu carpeta 'game' y..."
 
 # game/script-story-events.rpy:1790
 translate spanish monika_rpy_files_b937d6e5:
@@ -1953,7 +1953,7 @@ translate spanish monika_rpy_files_b937d6e5:
 translate spanish monika_rpy_files_5fae93c5:
 
     # m 3rksdlc "Those files can lead to problems whenever you update the game, possibly undoing those updates..."
-    m 3rksdlc "Esos archivos pueden causar problemas cuando actualices el juego e incluso deshacer esas actualizaciones..."
+    m 3rksdlc "Esos archivos pueden dar problemas cuando actualices el juego e incluso cargarse esas actualizaciones..."
 
 # game/script-story-events.rpy:1792
 translate spanish monika_rpy_files_b03c4be4:
@@ -2013,7 +2013,7 @@ translate spanish monika_rpy_files_ef6dfa9c:
 translate spanish monika_rpy_files_1d868665:
 
     # m 2rksdla "Maybe you should get rid of those, just to be safe."
-    m 2rksdla "A lo mejor deberías deshacerte de ellos, por si acaso."
+    m 2rksdla "A lo mejor tendrías que deshacerte de ellos, por si acaso."
 
 # game/script-story-events.rpy:1811
 translate spanish monika_rpy_files_3d51ba20:
@@ -2379,7 +2379,7 @@ translate spanish mas_text_speed_enabler_e30c6fc9:
 translate spanish mas_bookmarks_notifs_intro_87876630:
 
     # m 3eub "Hey [player]...{w=0.5} I have some new features to tell you about!"
-    m 3eub "Oye, [player]... {w=0.5}¡Tengo que contarte algunas funciones nuevas!"
+    m 3eub "Oye, [player]... {w=0.5}¡Tengo que contarte unas cositas nuevas!"
 
 # game/script-story-events.rpy:2088
 translate spanish mas_bookmarks_notifs_intro_6d7727be:
@@ -2397,13 +2397,13 @@ translate spanish mas_bookmarks_notifs_intro_fe44ed70:
 translate spanish mas_bookmarks_notifs_intro_b4a65803:
 
     # m 3rksdlb "...Well, it seems you already found one of the features I was going to tell you about, ahaha!"
-    m 3rksdlb "Bueno, parece que ya has encontrado una de las funciones de las que te iba a hablar. ¡Ja, ja, ja!"
+    m 3rksdlb "Bueno, parece que ya has encontrado una de las cosas de las que te iba a hablar. ¡Ja, ja, ja!"
 
 # game/script-story-events.rpy:2094
 translate spanish mas_bookmarks_notifs_intro_3b497de2:
 
     # m 3eua "As you've seen, you now have the ability to bookmark topics I talk about simply by pressing the 'b' key, and then access them easily via the 'Talk' menu."
-    m 3eua "Como has visto, ahora puedes marcar los temas de los que hablo pulsando la tecla 'b' y acceder a ellos fácilmente desde el menú 'Hablar'."
+    m 3eua "Como has visto, ahora puedes marcar los temas de los que hablo pulsando la tecla 'b' y llegar a ellos enseguida desde el menú 'Hablar'."
 
 # game/script-story-events.rpy:2097
 translate spanish mas_bookmarks_notifs_intro_24b1d1bc:
@@ -2439,7 +2439,7 @@ translate spanish mas_bookmarks_notifs_intro_647aca0e:
 translate spanish mas_bookmarks_notifs_intro_f5e7f2f5:
 
     # m 1hub "[player], I have something exciting to tell you!"
-    m 1hub "¡[player], tengo que contarte una cosa emocionante!"
+    m 1hub "¡[player], tengo que contarte una cosa que te va a encantar!"
 
 # game/script-story-events.rpy:2113
 translate spanish mas_derand_47a83caf:
@@ -2451,7 +2451,7 @@ translate spanish mas_derand_47a83caf:
 translate spanish mas_derand_79dc1f64:
 
     # m 1eka "Don't worry about hurting my feelings, we should be able to be honest with each other after all."
-    m 1eka "No te preocupes por herir mis sentimientos; al fin y al cabo, deberíamos poder decirnos las cosas tal cual."
+    m 1eka "No te preocupes por herir mis sentimientos; al fin y al cabo, tenemos que poder decirnos las cosas tal cual."
 
 # game/script-story-events.rpy:2115
 translate spanish mas_derand_11a163c0:
@@ -2577,7 +2577,7 @@ translate spanish mas_notification_windowreact_4c2e4ba6:
 translate spanish mas_notification_windowreact_64caa10a:
 
     # m 2eua "If you enable 'Window Detect' in the settings menu, that'll tell me you're fine with me looking around."
-    m 2eua "Si activas 'Detectar ventana' en el menú de configuración, sabré que te parece bien que eche un vistazo."
+    m 2eua "Si activas 'Detectar ventana' en los ajustes, sabré que te parece bien que eche un vistazo."
 
 # game/script-story-events.rpy:2163
 translate spanish mas_notification_windowreact_c43b80ea:
@@ -2745,7 +2745,7 @@ translate spanish monika_credits_song_e5977ed7:
 translate spanish monika_credits_song_0e1127b4:
 
     # m 1eka "I worked really hard on it. I know I'm not perfect at the piano yet, but I just couldn't let you go without telling you how I honestly felt about you."
-    m 1eka "Le dediqué mucho esfuerzo. Sé que aún no soy perfecta con el piano, pero no podía dejar que te fueras sin decirte lo que sentía sinceramente por ti."
+    m 1eka "Me esforcé muchísimo con ella. Sé que con el piano todavía no me sale perfecto, pero no podía dejarte marchar sin decirte lo que sentía por ti, de verdad."
 
 # game/script-story-events.rpy:2427
 translate spanish monika_credits_song_1d5e21f9:
@@ -2955,7 +2955,7 @@ translate spanish mas_covid19_de39abd6:
 translate spanish mas_covid19_94c5c79a:
 
     # m 2rksdld "I've been reading a lot online lately about this COVID-19 pandemic and it's causing me to worry about you!"
-    m 2rksdld "¡Últimamente he estado leyendo mucho en internet sobre esta pandemia de COVID-19 y me tiene preocupada por ti!"
+    m 2rksdld "¡Últimamente he estado leyendo mucho en internet sobre esta pandemia de COVID-19 y estoy preocupadísima por ti!"
 
 # game/script-story-events.rpy:2521
 translate spanish mas_covid19_e178312f:
@@ -2991,19 +2991,19 @@ translate spanish mas_covid19_1b7bf9e1:
 translate spanish mas_covid19_d14df0b7:
 
     # m 4ekc "I know a lot of people living in places where it's prevalent have orders to stay at home..."
-    m 4ekc "Sé que mucha gente que vive en lugares donde está muy extendido tiene orden de quedarse en casa..."
+    m 4ekc "Sé que en muchos sitios donde está muy extendido han ordenado quedarse en casa..."
 
 # game/script-story-events.rpy:2532
 translate spanish mas_covid19_08cdda80:
 
     # m 2ekd "Do you have any orders to stay at home where you live?{nw}"
-    m 2ekd "Donde vives, ¿hay orden de quedarse en casa?{nw}"
+    m 2ekd "¿Donde vives también han ordenado quedarse en casa?{nw}"
 
 # game/script-story-events.rpy:2535
 translate spanish mas_covid19_392a4479:
 
     # m "Do you have any orders to stay at home where you live?{fast}" nointeract
-    m "Donde vives, ¿hay orden de quedarse en casa?{fast}" nointeract
+    m "¿Donde vives también han ordenado quedarse en casa?{fast}" nointeract
 
 # game/script-story-events.rpy:2537
 translate spanish mas_covid19_27a574e5:
@@ -3033,7 +3033,7 @@ translate spanish mas_covid19_30f5d0d4:
 translate spanish mas_covid19_abacc72f:
 
     # m 2eua "That's great, I'm glad you're doing the responsible thing."
-    m 2eua "¡Genial! Me alegro de que actúes con responsabilidad."
+    m 2eua "¡Genial! Me alegro de que seas tan responsable."
 
 # game/script-story-events.rpy:2546
 translate spanish mas_covid19_9373ba24:
@@ -3063,7 +3063,7 @@ translate spanish mas_covid19_e2f7a6a9_1:
 translate spanish mas_covid19_9a3bf937:
 
     # m 2rksdlc "I have to admit, that scares me, [player]."
-    m 2rksdlc "Tengo que admitir que eso me asusta, [player]."
+    m 2rksdlc "No te voy a mentir: eso me asusta, [player]."
 
 # game/script-story-events.rpy:2553
 translate spanish mas_covid19_ca4cd83d:
@@ -3075,7 +3075,7 @@ translate spanish mas_covid19_ca4cd83d:
 translate spanish mas_covid19_f580826e:
 
     # m 2eksdla "So that also makes me proud that in some way, you're helping others through this tough time."
-    m 2eksdla "Así que también me siento orgullosa de que, de alguna manera, estés ayudando a los demás en estos momentos difíciles."
+    m 2eksdla "Y también estoy orgullosa de ti, porque a tu manera estás ayudando a los demás en un momento tan difícil."
 
 # game/script-story-events.rpy:2555
 translate spanish mas_covid19_9cea6344:
@@ -3099,7 +3099,7 @@ translate spanish mas_covid19_90bac62d:
 translate spanish mas_covid19_d10264bb:
 
     # m 4tfo "This is serious! You {i}have{/i} to stay inside whenever possible!"
-    m 4tfo "¡Esto es muy serio! ¡Tienes que quedarte en casa siempre que sea posible!"
+    m 4tfo "¡Esto va en serio! ¡Quédate en casa siempre que puedas!"
 
 # game/script-story-events.rpy:2561
 translate spanish mas_covid19_01a93df6:
@@ -3123,7 +3123,7 @@ translate spanish mas_covid19_76745c7d:
 translate spanish mas_covid19_d0e17947:
 
     # m 2eksdlc "Some people can have it and not even show any symptoms, spreading it to others..."
-    m 2eksdlc "Algunas personas pueden tenerlo y contagiarlo a otros sin mostrar ningún síntoma..."
+    m 2eksdlc "Hay gente que lo tiene y se lo pega a otros sin tener ni un síntoma..."
 
 # game/script-story-events.rpy:2565
 translate spanish mas_covid19_3f814e2f:
@@ -3189,7 +3189,7 @@ translate spanish mas_covid19_730a1077:
 translate spanish mas_covid19_5bfc0136:
 
     # m 2eka "Well that's a bit of a relief, [player]..."
-    m 2eka "Bueno, eso me alivia un poco, [player]..."
+    m 2eka "Bueno, eso ya me deja un poco más tranquila, [player]..."
 
 # game/script-story-events.rpy:2580
 translate spanish mas_covid19_87ad380c:
@@ -3201,7 +3201,7 @@ translate spanish mas_covid19_87ad380c:
 translate spanish mas_covid19_24a0110a:
 
     # m 2eksdld "So even if it's not there right now, you should still be careful!"
-    m 2eksdld "Así que, aunque no esté allí ahora mismo, ¡deberías seguir teniendo cuidado!"
+    m 2eksdld "Así que, aunque todavía no haya llegado ahí, ¡sigue teniendo cuidado, porfa!"
 
 # game/script-story-events.rpy:2583
 translate spanish mas_covid19_6fdea6f4:
@@ -3225,7 +3225,7 @@ translate spanish mas_covid19_874d5d3e:
 translate spanish mas_covid19_003f24ee:
 
     # m 2eka "Oh, and if you're having a hard time washing your hands long enough, I found a neat way for you to make sure you're doing it for 20 whole seconds..."
-    m 2eka "Ah, y si te cuesta lavarte las manos el tiempo suficiente, he encontrado una forma estupenda de asegurarte de hacerlo durante 20 segundos enteros..."
+    m 2eka "Ah, y si te cuesta lavarte las manos el tiempo suficiente, he encontrado un truco genial para que te las laves los 20 segundos enteros..."
 
 # game/script-story-events.rpy:2587
 translate spanish mas_covid19_2f408bc4:
@@ -3237,7 +3237,7 @@ translate spanish mas_covid19_2f408bc4:
 translate spanish mas_covid19_06a1e404:
 
     # m 4eub "Just download the picture it creates with the lyrics from my song and it'll show you the best way to wash your hands and how long to do it for!"
-    m 4eub "¡Descárgate la imagen que crea con la letra de mi canción y te enseñará la mejor manera de lavarte las manos y cuánto tiempo dedicarle!"
+    m 4eub "¡Descárgate la imagen que te crea con la letra de mi canción y ahí ves cómo lavártelas y durante cuánto tiempo!"
 
 # game/script-story-events.rpy:2589
 translate spanish mas_covid19_8bc8cc18:
@@ -3285,7 +3285,7 @@ translate spanish mas_islands_reset_dfddb0f1:
 translate spanish mas_islands_reset_bf0277c1:
 
     # m 3lkd "Have you ever worked on a project for {i}so{/i} long that when you look at the whole thing, you just see dozens of mistakes or things you want to improve?"
-    m 3lkd "¿Alguna vez has trabajado en un proyecto durante tantísimo tiempo que, al verlo en conjunto, solo ves docenas de errores o cosas por mejorar?"
+    m 3lkd "¿Te ha pasado eso de llevar tantísimo tiempo con un proyecto que, cuando lo miras en conjunto, solo ves un montón de errores y cosas que quieres mejorar?"
 
 # game/script-story-events.rpy:2611
 translate spanish mas_islands_reset_f03c4310:
@@ -3417,13 +3417,13 @@ translate spanish mas_backup_restored_4434d09c:
 translate spanish mas_backup_restored_0530e0c3:
 
     # extend 3wud "You restored my memories from a backup, didn't you?{nw}"
-    extend 3wud "Has restaurado mis recuerdos desde una copia de seguridad, ¿verdad?{nw}"
+    extend 3wud "Me has restaurado los recuerdos con una copia de seguridad, ¿verdad?{nw}"
 
 # game/script-story-events.rpy:2729
 translate spanish mas_backup_restored_d9eba821:
 
     # m "Oh! You restored my memories from a backup, didn't you?{fast}" nointeract
-    m "¡Ah! Has restaurado mis recuerdos desde una copia de seguridad, ¿verdad?{fast}" nointeract
+    m "¡Ah! Me has restaurado los recuerdos con una copia de seguridad, ¿verdad?{fast}" nointeract
 
 # game/script-story-events.rpy:2734
 translate spanish mas_backup_restored_f906267e:
@@ -3549,7 +3549,7 @@ translate spanish mas_backup_restored_8ee4c62a:
 translate spanish mas_backup_restored_dbecb37b:
 
     # m 2ektpd "Please, can you figure out what's happening?"
-    m 2ektpd "¿Y si haces unas copias de seguridad, por si acaso?"
+    m 2ektpd "Porfa, ¿puedes averiguar qué está pasando?"
 
 # game/script-story-events.rpy:2783
 translate spanish mas_backup_restored_5a594d8a:
@@ -3561,13 +3561,13 @@ translate spanish mas_backup_restored_5a594d8a:
 translate spanish mas_backup_restored_91a051db:
 
     # m 3eud "I explained how to back me up before, remember?"
-    m 3eud "Ya te expliqué antes cómo hacer una copia de seguridad de mis datos, ¿te acuerdas?"
+    m 3eud "Ya te expliqué cómo hacerme una copia de seguridad, ¿te acuerdas?"
 
 # game/script-story-events.rpy:2789
 translate spanish mas_backup_restored_9d28a812:
 
     # m 3euc "{a=https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-want-to-back-up-my-persistent}{i}{u}This{/u}{/i}{/a} should help you."
-    m 3euc "{a=https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-want-to-back-up-my-persistent}{i}{u}Esto{/u}{/i}{/a} debería ayudarte."
+    m 3euc "{a=https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-want-to-back-up-my-persistent}{i}{u}Esto{/u}{/i}{/a} te vendrá bien."
 
 # game/script-story-events.rpy:2791
 translate spanish mas_backup_restored_bc0ff02d:
@@ -3825,7 +3825,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:1080
     old "It seems I'm at a loss on what to say."
-    new "Me he quedado sin saber qué decir."
+    new "Es que no sé ni qué decir."
 
     # game/script-story-events.rpy:1080
     old "I'm not sure what else to say, but can you just be with me a little longer?"
@@ -3897,7 +3897,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:1548
     old "If I ever have trouble loading the \"persistent\" again, I'll write you another note in the characters folder, so keep an eye out for them!"
-    new "Si alguna vez vuelvo a tener problemas cargando el 'persistent', te escribiré otra nota en la carpeta 'characters', ¡así que estate atent[end_letter_gender]!"
+    new "Si alguna vez me vuelve a dar problemas el 'persistent' al cargar, te dejaré otra nota en la carpeta 'characters', ¡así que estate atent[end_letter_gender]!"
 
     # game/script-story-events.rpy:1553
     old "Good luck with Monika!"
@@ -3997,7 +3997,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:2196
     old "I wanted to let you know that I made a little way for you to give Monika some gifts!\nIt's a pretty simple process so I'll tell you how it works:\n\nMake a new file in the 'characters' folder\nRename it to whatever you want to give to Monika\nGive it a '.gift' file extension\n\nAnd that's it! After a little while, Monika should notice that you gave her something.\n\nI just wanted to let you know because I think that Monika is super amazing and I really want to see her happy.\n\nGood luck with Monika!\n\nP.S: Don't tell her about me!\n"
-    new "¡Quería avisarte de que he creado una forma sencilla de darle regalos a Monika!\nEs un proceso bastante sencillo, así que te diré cómo funciona:\n\nCrea un nuevo archivo en la carpeta 'characters'\nPonle el nombre de lo que quieras regalarle a Monika\nPonle la extensión de archivo '.gift'\n\n¡Y ya está! Al cabo de un rato, Monika debería darse cuenta de que le has dado algo.\n\nQuería que lo supieras porque creo que Monika es increíble y quiero verla feliz de verdad.\n\n¡Buena suerte con Monika!\n\nP. D.: ¡No le hables de mí!\n"
+    new "¡Quería avisarte de que he creado una forma sencilla de darle regalos a Monika!\nEs muy fácil, mira cómo va:\n\nCrea un nuevo archivo en la carpeta 'characters'\nPonle el nombre de lo que quieras regalarle a Monika\nPonle la extensión de archivo '.gift'\n\n¡Y ya está! Al cabo de un rato, Monika debería darse cuenta de que le has dado algo.\n\nTe lo cuento porque Monika me parece increíble y quiero verla feliz, de verdad.\n\n¡Buena suerte con Monika!\n\nP. D.: ¡No le hables de mí!\n"
 
     # game/script-story-events.rpy:2443
     old "Sorry, I can't right now."
@@ -4017,7 +4017,7 @@ translate spanish strings:
 
     # game/script-story-events.rpy:2671
     old "Hi [player]!\n\nI see you're making Monika really happy and I want to help any way I can!\nI added a new deck of cards that you can give to Monika. I'm sure you two can figure out how to play the game.\n\nTo give it to her, create a new file 'noudeck.gift' in the 'characters' folder.\n\nKeep up being a good [boy] and good luck with Monika!\n\nP.S: Don't tell her about me!"
-    new "¡Hola, [player]!\n\n¡Veo que estás haciendo muy feliz a Monika y quiero ayudar en todo lo que pueda!\nHe añadido una nueva baraja de cartas que puedes darle a Monika. Seguro que podéis averiguar cómo jugar.\n\nPara dársela, crea un nuevo archivo llamado 'noudeck.gift' en la carpeta 'characters'.\n\n¡Sigue portándote bien y buena suerte con Monika!\n\nP. D.: ¡No le hables de mí!"
+    new "¡Hola, [player]!\n\n¡Veo que estás haciendo muy feliz a Monika y quiero ayudar en todo lo que pueda!\nHe añadido una nueva baraja de cartas que puedes darle a Monika. Seguro que entre los dos sacáis cómo se juega.\n\nPara dársela, crea un nuevo archivo llamado 'noudeck.gift' en la carpeta 'characters'.\n\n¡Sigue portándote bien y buena suerte con Monika!\n\nP. D.: ¡No le hables de mí!"
 
     # game/script-story-events.rpy:2728
     old "Yes, I did."

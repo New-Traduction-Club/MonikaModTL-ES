@@ -3,13 +3,13 @@
 translate spanish import_ddlc_persistent_6fbb781f:
 
     # "Save data for Doki Doki Literature Club was found at [ddlc_save_path]."
-    "Se encontraron datos guardados de Doki Doki Literature Club en [ddlc_save_path]."
+    "Se han encontrado datos guardados de Doki Doki Literature Club en [ddlc_save_path]."
 
 # game/import_ddlc.rpy:93
 translate spanish import_ddlc_persistent_52e7b5e2:
 
     # "Save data from Doki Doki Literature Club could not be found."
-    "No se encontraron datos guardados de Doki Doki Literature Club."
+    "No se han encontrado datos guardados de Doki Doki Literature Club."
 
 # game/import_ddlc.rpy:141
 translate spanish import_ddlc_persistent_save_merge_or_replace_42e7bb29:
@@ -21,7 +21,7 @@ translate spanish strings:
 
     # game/import_ddlc.rpy:44
     old "Save data from Doki Doki Literature Club has been merged already. Aborting."
-    new "Los datos guardados de Doki Doki Literature Club ya han sido fusionados. Proceso cancelado."
+    new "Los datos guardados de Doki Doki Literature Club ya se han fusionado. Se cancela el proceso."
 
     # game/import_ddlc.rpy:44
     old "Okay."
@@ -29,7 +29,7 @@ translate spanish strings:
 
     # game/import_ddlc.rpy:81
     old "Would you like to import Doki Doki Literature Club save data into [config.name]?\n(DDLC will not be affected)"
-    new "¿Te gustaría importar los datos guardados de Doki Doki Literature Club en [config.name]?\n(DDLC no se verá afectado)"
+    new "¿Quieres importar los datos guardados de Doki Doki Literature Club en [config.name]?\n(DDLC no se verá afectado)"
 
     # game/import_ddlc.rpy:81
     old "Yes, import DDLC save data."
@@ -41,15 +41,15 @@ translate spanish strings:
 
     # game/import_ddlc.rpy:94
     old "Save data will not be imported at this time."
-    new "Esta vez no se importarán los datos guardados."
+    new "De momento no se importarán los datos guardados."
 
     # game/import_ddlc.rpy:122
     old "Couldn't read/decode save data from Doki Doki Literature Club. Aborting."
-    new "No fue posible leer/decodificar los datos guardados de Doki Doki Literature Club. Proceso cancelado."
+    new "No se han podido leer ni decodificar los datos guardados de Doki Doki Literature Club. Se cancela el proceso."
 
     # game/import_ddlc.rpy:134
     old "Previous Monika After Story save data has also been found.\nWould you like to merge with DDLC save data?"
-    new "Se han encontrado datos anteriores de Monika After Story.\n¿Te gustaría fusionarlos con los datos guardados de DDLC?"
+    new "Se han encontrado datos anteriores de Monika After Story.\n¿Quieres fusionarlos con los datos guardados de DDLC?"
 
     # game/import_ddlc.rpy:134
     old "Merge save data."

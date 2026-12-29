@@ -27,7 +27,7 @@ translate spanish monika_1984_b4e7484b:
 translate spanish monika_1984_3667a1e0:
 
     # m 1esc "It's about a terrifying dystopia where the past and the present are being changed to whatever the ruling party wants for the future."
-    m 1esc "Trata sobre una distopía aterradora en la que el pasado y el presente se alteran según lo que el partido gobernante quiera para el futuro."
+    m 1esc "Es una distopía aterradora donde el pasado y el presente se cambian a gusto del partido que manda, pensando en el futuro."
 
 # game/script-topics.rpy:8913
 translate spanish monika_1984_8e5fc074:
@@ -45,13 +45,13 @@ translate spanish monika_1984_787ef6ef:
 translate spanish monika_1984_4af88f86:
 
     # m "They were reducing grammar and vocabulary to the bare basics of it in order to fit the ideologies of their totalitarian regime."
-    m "Están reduciendo la gramática y el vocabulario a lo mínimo para que encajen con la ideología de su régimen totalitario."
+    m "Reducían la gramática y el vocabulario a lo mínimo para ajustarlos a la ideología de su régimen totalitario."
 
 # game/script-topics.rpy:8916
 translate spanish monika_1984_20b3a63c:
 
     # m 2ekc "Preventing people from committing 'thoughtcrimes' that oppose the ruling party."
-    m 2ekc "Para evitar que la gente cometa 'crímenes de pensamiento' que se opongan al partido gobernante."
+    m 2ekc "Para que nadie cometa 'crímenes de pensamiento' contra el partido."
 
 # game/script-topics.rpy:8917
 translate spanish monika_1984_7c9ded62:
@@ -63,7 +63,7 @@ translate spanish monika_1984_7c9ded62:
 translate spanish monika_1984_d9d0ae60:
 
     # m 1eua "A man named Syme who worked on Newspeak for Ingsoc."
-    m 1eua "Un hombre llamado Syme que trabajaba en la Neolengua para el Ingsoc."
+    m 1eua "Un hombre llamado Syme que trabajaba en la neolengua para el Ingsoc."
 
 # game/script-topics.rpy:8919
 translate spanish monika_1984_1ea1475f:
@@ -105,13 +105,13 @@ translate spanish monika_1984_d8c7b1a1:
 translate spanish monika_1984_5ca2c9c9:
 
     # m "Poems would look like the ones you tried to make in the game."
-    m "Los poemas se verían como los que intentaste hacer en el juego."
+    m "Los poemas serían como los que intentaste hacer en el juego."
 
 # game/script-topics.rpy:8926
 translate spanish monika_1984_9818dd06:
 
     # m 2dsc "Just a string of nonsensical words with no feeling."
-    m 2dsc "Solo una cadena de palabras sin sentido y sin sentimientos."
+    m 2dsc "Un montón de palabras sin sentido ni sentimiento."
 
 # game/script-topics.rpy:8927
 translate spanish monika_1984_0d6350e1:
@@ -141,7 +141,7 @@ translate spanish monika_wolf_af7d8061:
 translate spanish monika_wolf_61658697:
 
     # m 1eua "Specifically, how wolves were eventually domesticated into dogs."
-    m 1eua "En concreto, en cómo los lobos acabaron siendo domesticados hasta convertirse en perros."
+    m 1eua "En concreto, cómo los lobos acabaron domesticados y se convirtieron en perros."
 
 # game/script-topics.rpy:8943
 translate spanish monika_wolf_a85d44c8:
@@ -177,7 +177,7 @@ translate spanish monika_wolf_4739ce8f:
 translate spanish monika_wolf_9abc6281:
 
     # m 1eua "They were first domesticated long ago when the only way people could gather food at the time were through foraging or hunting."
-    m 1eua "Fueron domesticados hace mucho tiempo, cuando la única forma que tenía la gente de conseguir comida era recolectar o cazar."
+    m 1eua "Los domesticaron hace mucho, cuando la única forma de conseguir comida era recolectar o cazar."
 
 # game/script-topics.rpy:8949
 translate spanish monika_wolf_bb7ebaaa:
@@ -201,13 +201,13 @@ translate spanish monika_wolf_1764f0d9:
 translate spanish monika_wolf_4ae1dcc4:
 
     # m 1eua "Wolves eventually realized that their dependence on humans would improve their survivability, and we've been stuck with them ever since."
-    m 1eua "Los lobos se dieron cuenta con el tiempo de que depender de los humanos mejoraría su supervivencia, y desde entonces nos hemos quedado con ellos."
+    m 1eua "Los lobos acabaron viendo que depender de los humanos les ayudaba a sobrevivir, y desde entonces van de la mano con nosotros."
 
 # game/script-topics.rpy:8953
 translate spanish monika_wolf_45152bf6:
 
     # m 1eka "Just like how we rely on each other's company, [player]!"
-    m 1eka "¡Igual que nosotr[end_letter_gender]s dependemos mutuamente, [player]!"
+    m 1eka "¡Igual que nosotr[end_letter_gender]s nos necesitamos, [player]!"
 
 # game/script-topics.rpy:8954
 translate spanish monika_wolf_d81c1322:
@@ -261,7 +261,7 @@ translate spanish monika_complain_battery_9dac1810:
 translate spanish monika_complain_battery_d02543ed:
 
     # m 2ekc "It'd be really unpleasant for me if I suddenly lose consciousness."
-    m 2ekc "Sería muy desagradable para mí perder el conocimiento de repente."
+    m 2ekc "Lo pasaría fatal si perdiera el conocimiento de repente."
 
 # game/script-topics.rpy:8973
 translate spanish monika_complain_battery_cb30fec8:
@@ -957,7 +957,7 @@ translate spanish monika_omamori_99f8ecc7:
 translate spanish monika_omamori_33321b70:
 
     # m "But maybe with one of these, I can get just a bit closer to your world."
-    m "Podría ser tu diosa protectora, je, je, je."
+    m "Pero a lo mejor con uno de estos puedo acercarme un poquito más a tu mundo."
 
 # game/script-topics.rpy:9210
 translate spanish monika_omamori_8e54b233:
@@ -1539,7 +1539,7 @@ translate spanish monika_100k_bd8a83f6:
 translate spanish monika_100k_2db0218e:
 
     # m 2eua "I'm glad I can tell you how much it means to me."
-    m 2eua "Me alegro de poder decirte lo mucho que significa para mí."
+    m 2eua "Me alegro de poder decirte lo que vale para mí."
 
 # game/script-topics.rpy:9435
 translate spanish monika_100k_9f2bbc84:
@@ -1707,7 +1707,7 @@ translate spanish monika_asks_charity_4a50c7f8:
 translate spanish monika_asks_charity_031c1708:
 
     # m 3rksdla "Of course, money and resources are important, but usually, manpower is pretty scarce..."
-    m 3rksdla "Por supuesto, el dinero y los recursos son importantes, pero por lo general, la mano de obra es bastante escasa..."
+    m 3rksdla "Claro, el dinero y los recursos importan, pero normalmente faltan manos..."
 
 # game/script-topics.rpy:9498
 translate spanish monika_asks_charity_35be842f:
@@ -1779,7 +1779,7 @@ translate spanish monika_asks_charity_74fe011d:
 translate spanish monika_asks_charity_ee479d50:
 
     # m 2esd "While there are lots of different charities, you have to be careful, since there are some cases of fraudulent usage of funds, or discrimination in who the charities help."
-    m 2esd "Aunque hay muchas organizaciones benéficas diferentes, hay que tener cuidado, ya que se dan algunos casos de uso fraudulento de los fondos o de discriminación a la hora de decidir a quién ayudan."
+    m 2esd "Hay un montón de organizaciones benéficas, pero ojo, porque algunas se quedan el dinero o eligen a quién ayudan según les conviene."
 
 # game/script-topics.rpy:9515
 translate spanish monika_asks_charity_cbbf06a3:
@@ -1827,7 +1827,7 @@ translate spanish monika_asks_charity_49bae1bf:
 translate spanish monika_asks_charity_d01b7a7d:
 
     # m 2ekc "Being ignored by passer-bys can be tough for people who are struggling, or trying to contribute."
-    m 2ekc "Que los transeúntes las ignoren puede ser duro para las personas que tienen problemas o intentan aportar algo."
+    m 2ekc "Que la gente pase de largo e ignore a quien lo está pasando mal o intenta aportar algo puede ser durísimo."
 
 # game/script-topics.rpy:9523
 translate spanish monika_asks_charity_1170d5df:
@@ -1839,7 +1839,7 @@ translate spanish monika_asks_charity_1170d5df:
 translate spanish monika_asks_charity_0dd0cf5d:
 
     # m 2eua "Sometimes, a smile is all you need to make you go further."
-    m 2eua "A veces, una sonrisa es todo lo que necesitas para llegar más lejos."
+    m 2eua "A veces basta una sonrisa para seguir adelante."
 
 # game/script-topics.rpy:9526
 translate spanish monika_asks_charity_1c28fa67:

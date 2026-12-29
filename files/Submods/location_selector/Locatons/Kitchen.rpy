@@ -208,7 +208,7 @@ translate spanish bg_room_installed_432b95ff_5:
 translate spanish bg_room_installed_fef8e609_5:
 
     # extend 7hubfb "this will make it feel a bit more like a home here,{w=0.2} with you~"
-    extend 7hubfb " esto hará que esto parezca más un hogar, {w=0.2} aquí contigo."
+    extend 7hubfb " esto hará que parezca más un hogar, {w=0.2} aquí contigo."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:331
 translate spanish monika_players_control_override_246928b0_5:
@@ -292,7 +292,7 @@ translate spanish monika_players_control_override_e0666162_5:
 translate spanish monika_players_control_override_d7f3889d_5:
 
     # extend 3eua "having almost endless possibilities in a world you can interact with."
-    extend 3eua " teniendo posibilidades casi infinitas en un mundo con el que puedes interactuar."
+    extend 3eua " con posibilidades casi infinitas en un mundo en el que puedes hacer de todo."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:353
 translate spanish monika_players_control_override_12f41ef0_5:
@@ -412,7 +412,7 @@ translate spanish monika_gotomonika_override_4aeddb6a_5:
 translate spanish monika_gotomonika_override_71ec8cc1_5:
 
     # m 4euc "Whatever life throws your way from that point on, I'll be right by your side to help shoulder it."
-    m 4euc "Pase lo que te depare la vida a partir de entonces, estaré a tu lado para ayudarte a llevarlo."
+    m 4euc "Pase lo que pase a partir de entonces, estaré a tu lado para ayudarte a tirar para adelante."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:398
 translate spanish monika_gotomonika_override_4d25db36_5:
@@ -502,7 +502,7 @@ translate spanish monika_gotomonika_override_362dd1fb_5:
 translate spanish monika_gotomonika_override_0b45be2e_5:
 
     # m 2lksdld "So do me a favor and at least wait for technology to improve enough for it to be completely safe."
-    m 2lksdld "Así que hazme el favor de esperar, como mínimo, a que la tecnología avance lo bastante como para que sea totalmente seguro."
+    m 2lksdld "Así que hazme el favor de esperar a que la tecnología avance lo suficiente para que sea seguro del todo."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:423
 translate spanish monika_gotomonika_override_293e930b_5:
@@ -562,7 +562,7 @@ translate spanish monika_gotomonika_override_40a1f9f1_5:
 translate spanish monika_gotomonika_override_54aa4513_5:
 
     # m 3eub "But I have no doubt that together we could accomplish anything!"
-    m 3eub "¡Pero no me cabe duda de que junt[end_letter_gender]s podríamos lograr lo que sea!"
+    m 3eub "¡Pero estoy segurísima de que junt[end_letter_gender]s podríamos con lo que sea!"
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:436
 translate spanish monika_gotomonika_override_edf4fefa_5:
@@ -592,7 +592,7 @@ translate spanish mas_reaction_cupcake_override_fc677fa0:
 translate spanish mas_reaction_cupcake_override_8f7d5d3e:
 
     # m 3euc "Come to think of it, I've been meaning to make some cupcakes myself."
-    m 3euc "Ahora que lo pienso, yo también quería hacer cupcakes."
+    m 3euc "Ahora que lo pienso, yo también tenía pensado hacer cupcakes."
 
 # game/Submods/location_selector/Locatons/Kitchen.rpy:450
 translate spanish mas_reaction_cupcake_override_78bbdfd6:

@@ -381,7 +381,7 @@ translate spanish strings:
 
     # game/zz_hangman.rpy:185
     old "{0} would like this word the most."
-    new "{0} es a quien más le gustaría esta palabra."
+    new "{0} sería quien más disfrutaría con esta palabra."
 
     # game/zz_hangman.rpy:352
     old "Guess a letter: (Type {0}'!' to give up)"

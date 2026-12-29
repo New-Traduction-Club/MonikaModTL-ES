@@ -117,7 +117,7 @@ translate spanish monika_ptod_tip002_2cd78d06:
 translate spanish monika_ptod_tip002_0d375eb4:
 
     # m 3eua "For example, if some data should be treated as a number, then it will have a numeric type. If some data should be treated as text, then it will have a string type."
-    m 3eua "Por ejemplo, si un dato debe tratarse como un número, tendrá un tipo numérico. Si un dato debe tratarse como texto, tendrá un tipo {i}string{/i}."
+    m 3eua "Por ejemplo, si un dato va a tratarse como número, tendrá tipo numérico; si va a tratarse como texto, tipo {i}string{/i}."
 
 # game/script-python.rpy:209
 translate spanish monika_ptod_tip002_e76a0c88:
@@ -135,7 +135,7 @@ translate spanish monika_ptod_tip002_aa828aaa:
 translate spanish monika_ptod_tip002_9a27b9db:
 
     # m 1eua "Integers are used to represent whole numbers; basically anything that isn't a decimal."
-    m 1eua "Los enteros se usan para representar números enteros; o sea, cualquier número que no sea decimal."
+    m 1eua "Los enteros representan números sin decimales; o sea, cualquier número que no sea decimal."
 
 # game/script-python.rpy:228
 translate spanish monika_ptod_tip002_ade0b3e0:
@@ -279,7 +279,7 @@ translate spanish monika_ptod_tip003_db08669d:
 translate spanish monika_ptod_tip003_999bd9b2:
 
     # m 1eua "You can do more than just math using this tool, but I'll show you all of that as we go along."
-    m 1eua "Puedes hacer más cosas aparte de matemáticas con esta herramienta, pero te lo iré enseñando a medida que avancemos."
+    m 1eua "Con esto puedes hacer mucho más que cuentas, pero ya te lo iré enseñando sobre la marcha."
 
 # game/script-python.rpy:324
 translate spanish monika_ptod_tip003_a5e06e34:
@@ -651,7 +651,7 @@ translate spanish monika_ptod_tip005_8cb6ff69:
 translate spanish monika_ptod_tip005_0cb6e0e3:
 
     # m 1hua "If you ever decide to do programming for a living, you'll find that a lot of your code is just checking if some comparisons are true so you can make your programs do the {i}right{/i} thing."
-    m 1hua "Si alguna vez decides ganarte la vida programando, verás que gran parte de tu trabajo consistirá en comprobar si ciertas comparaciones son verdaderas para que tus programas funcionen como deben."
+    m 1hua "Si alguna vez decides ganarte la vida programando, verás que gran parte del trabajo es comprobar comparaciones para que el programa haga lo que tiene que hacer."
 
 # game/script-python.rpy:554
 translate spanish monika_ptod_tip005_31e7e117:
@@ -849,7 +849,7 @@ translate spanish monika_ptod_tip006_1b71b2b4:
 translate spanish monika_ptod_tip006_ee70e813:
 
     # m 1eksdla "That's okay.{w=0.2} Even though I mentioned symbols and values here, programmers usually just refer to this as creating, assigning, or setting variables."
-    m 1eksdla "No pasa nada.{w=0.2} Aunque he mencionado símbolos y valores aquí, los programadores suelen llamarlo crear, asignar o establecer variables, sin más."
+    m 1eksdla "No pasa nada.{w=0.2} Aunque he mencionado símbolos y valores aquí, los programadores suelen llamarlo crear, asignar o dar valor a variables, sin más."
 
 # game/script-python.rpy:664
 translate spanish monika_ptod_tip006_6b0cc034:
@@ -975,7 +975,7 @@ translate spanish monika_ptod_tip008_5e3c67ad:
 translate spanish monika_ptod_tip008_64a9ce78:
 
     # m "Code that Python can interpret into values directly are called {i}literals{/i}."
-    m "Al código que Python puede interpretar directamente como valores se les llama literales."
+    m "El código que Python puede interpretar directamente como un valor se llama literal."
 
 # game/script-python.rpy:761
 translate spanish monika_ptod_tip008_a0dcd1ed:
@@ -1107,13 +1107,13 @@ translate spanish monika_ptod_tip009_3470aa1b:
 translate spanish monika_ptod_tip009_78d077e3:
 
     # m 1eua "Now let's look at strings."
-    m 1eua "Los {i}floats{/i} van igual que los enteros:"
+    m 1eua "Ahora veamos los {i}strings{/i}:"
 
 # game/script-python.rpy:859
 translate spanish monika_ptod_tip009_05f24f8b:
 
     # m 3eub "A string with text, even if the text is only whitespace characters, has a truth value of {b}True{/b}."
-    m 3eub "Un {i}string{/i} con texto, incluso si el texto consiste solo en caracteres de espacio en blanco, tiene un valor de verdad {b}True{/b}."
+    m 3eub "Un {i}string{/i} con texto, aunque solo sean espacios, tiene valor de verdad {b}True{/b}."
 
 # game/script-python.rpy:861
 translate spanish monika_ptod_tip009_22d4c2e2:
@@ -1161,7 +1161,7 @@ translate spanish monika_ptod_tip009_a43a44bd:
 translate spanish monika_ptod_tip009_9d188452:
 
     # m 1eua "Knowing the truth values of different types can be useful in performing certain comparisons more efficiently."
-    m 1eua "Saber los valores de verdad de los diferentes tipos viene bien para hacer ciertas comparaciones de forma más eficiente."
+    m 1eua "Saber los valores de verdad de los diferentes tipos te ahorra trabajo en ciertas comparaciones."
 
 # game/script-python.rpy:886
 translate spanish monika_ptod_tip009_aa61ecdc:

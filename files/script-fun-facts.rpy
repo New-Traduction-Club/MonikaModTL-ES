@@ -15,13 +15,13 @@ translate spanish monika_fun_facts_open_4515a3e6:
 translate spanish monika_fun_facts_open_d414fd38:
 
     # m 3hub "They say you learn something new every day, this way I'm making sure we actually do."
-    m 3hub "Dicen que cada día se aprende algo nuevo, así me aseguro de que sea verdad."
+    m 3hub "Dicen que cada día se aprende algo nuevo; con esto, seguro que sí."
 
 # game/script-fun-facts.rpy:54
 translate spanish monika_fun_facts_open_563919c2:
 
     # m 1rksdla "I found most of these online, so I can't say they're {i}definitely{/i} true..."
-    m 1rksdla "La mayoría los he sacado de Internet, así que no te puedo asegurar que sean verdad del todo..."
+    m 1rksdla "La mayoría los he sacado de Internet, así que no puedo prometerte que sean verdad del todo..."
 
 # game/script-fun-facts.rpy:57
 translate spanish monika_fun_facts_open_2c2ba7ef:
@@ -51,13 +51,13 @@ translate spanish monika_fun_facts_open_2b425f83:
 translate spanish mas_fun_facts_end_1aefd06b:
 
     # m 3hub "I hope you enjoyed another session of 'Learning with Monika!'"
-    m 3hub "Espero que hayas disfrutado de otra sesión de '¡Aprendiendo con Monika!'"
+    m 3hub "Espero que te haya gustado otra sesión de '¡Aprendiendo con Monika!'"
 
 # game/script-fun-facts.rpy:84
 translate spanish mas_bad_facts_end_6372fe94:
 
     # m 1rkc "That fact wasn't very good..."
-    m 1rkc "Ese dato no ha sido muy bueno..."
+    m 1rkc "Ese dato no ha estado muy bien..."
 
 # game/script-fun-facts.rpy:85
 translate spanish mas_bad_facts_end_83678cfd:
@@ -69,13 +69,13 @@ translate spanish mas_bad_facts_end_83678cfd:
 translate spanish mas_fun_fact_librocubiculartist_2f80f7d8:
 
     # m 1eub "Did you know there's a word to describe somebody that likes to read in bed?"
-    m 1eub "¿Sabías que hay una palabra para describir a alguien a quien le gusta leer en la cama?"
+    m 1eub "¿Sabías que hay una palabra para la gente a la que le gusta leer en la cama?"
 
 # game/script-fun-facts.rpy:102
 translate spanish mas_fun_fact_librocubiculartist_a6201013:
 
     # m 3eub "It's 'librocubicularist.' It looks difficult to pronounce at first glance."
-    m 3eub "Es 'librocubicularista'. Parece difícil de pronunciar a primera vista."
+    m 3eub "Es 'librocubicularista', y cuesta pronunciarla solo de verla."
 
 # game/script-fun-facts.rpy:103
 translate spanish mas_fun_fact_librocubiculartist_07b441f1:
@@ -87,7 +87,7 @@ translate spanish mas_fun_fact_librocubiculartist_07b441f1:
 translate spanish mas_fun_fact_librocubiculartist_a17c1253:
 
     # m 3eud "But if you say that word, most people wouldn't really know what you're talking about."
-    m 3eud "Pero si dices esa palabra, casi nadie sabría de qué estás hablando, de verdad."
+    m 3eud "Pero si la dices, casi nadie sabría de qué hablas."
 
 # game/script-fun-facts.rpy:105
 translate spanish mas_fun_fact_librocubiculartist_8937dc27:
@@ -99,7 +99,7 @@ translate spanish mas_fun_fact_librocubiculartist_8937dc27:
 translate spanish mas_fun_fact_librocubiculartist_25dddae0:
 
     # m 2rkc "If only people read more and improved their vocabulary!"
-    m 2rkc "¡Ojalá la gente leyera más y mejorara su vocabulario!"
+    m 2rkc "¡Ojalá la gente leyera más y tuviera más vocabulario!"
 
 # game/script-fun-facts.rpy:107
 translate spanish mas_fun_fact_librocubiculartist_f70fbc9e:
@@ -207,7 +207,7 @@ translate spanish mas_fun_fact_morpheus_763d23c8:
 translate spanish mas_fun_fact_morpheus_876f788c:
 
     # m 1euc "He was the Greek god of dreams so to have a word based on him makes sense."
-    m 1euc "Era el dios griego de los sueños, así que tiene sentido que una palabra derive de su nombre."
+    m 1euc "Era el dios griego de los sueños, así que tiene sentido que una palabra venga de su nombre."
 
 # game/script-fun-facts.rpy:167
 translate spanish mas_fun_fact_morpheus_bf78424a:
@@ -219,7 +219,7 @@ translate spanish mas_fun_fact_morpheus_bf78424a:
 translate spanish mas_fun_fact_morpheus_9dee0d72:
 
     # m 2dsc "Morphine {i}does{/i} let a person dream, but it's really about making someone fall asleep."
-    m 2dsc "La morfina te hace soñar, sí, pero en realidad lo que hace es dormirte."
+    m 2dsc "La morfina te hace soñar, sí, pero lo suyo es dormirte."
 
 # game/script-fun-facts.rpy:169
 translate spanish mas_fun_fact_morpheus_d50bd659:
@@ -285,7 +285,7 @@ translate spanish mas_fun_fact_chess_23049875:
 translate spanish mas_fun_fact_chess_a7cf2b37:
 
     # m 3eub "There was a man named Claude Shannon who calculated the maximum amount of possible moves in chess."
-    m 3eub "Hubo un hombre llamado Claude Shannon que calculó la cantidad máxima de movimientos posibles en ajedrez."
+    m 3eub "Un tal Claude Shannon calculó cuántos movimientos puede haber como máximo en ajedrez."
 
 # game/script-fun-facts.rpy:210
 translate spanish mas_fun_fact_chess_32ca5fbc:
@@ -297,7 +297,7 @@ translate spanish mas_fun_fact_chess_32ca5fbc:
 translate spanish mas_fun_fact_chess_98461a1e:
 
     # m 1eua "It's often compared to the number of atoms in the observable universe which is 10^80."
-    m 1eua "A menudo se compara con el número de átomos en el universo observable, que es 10^80."
+    m 1eua "Suele compararse con el número de átomos del universo observable: 10^80."
 
 # game/script-fun-facts.rpy:212
 translate spanish mas_fun_fact_chess_147b0cc0:
@@ -393,7 +393,7 @@ translate spanish mas_fun_fact_struck_by_lightning_9c6e44fa:
 translate spanish mas_fun_fact_struck_by_lightning_72fd0568:
 
     # m 1euc "Men traditionally have always worked more dangerous and elevated jobs so it's no surprise that it's going to happen to them often."
-    m 1euc "Tradicionalmente, los hombres siempre han realizado trabajos más peligrosos y en altura, así que no es de extrañar que les ocurra a menudo."
+    m 1euc "Los hombres siempre han hecho trabajos más peligrosos y en altura, así que no es raro que les pase más."
 
 # game/script-fun-facts.rpy:253
 translate spanish mas_fun_fact_struck_by_lightning_1b97952d:
@@ -429,7 +429,7 @@ translate spanish mas_fun_fact_honey_01d5c55c:
 translate spanish mas_fun_fact_honey_c677ee8d:
 
     # m "The reason why this happens is because honey is mostly made of sugar and only a bit of water, making it solid over time."
-    m "Esto pasa porque la miel está compuesta principalmente de azúcar y solo un poco de agua, lo que hace que se solidifique con el tiempo."
+    m "Esto pasa porque la miel es casi todo azúcar y muy poca agua, y con el tiempo se solidifica."
 
 # game/script-fun-facts.rpy:273
 translate spanish mas_fun_fact_honey_43ccc774:
@@ -441,7 +441,7 @@ translate spanish mas_fun_fact_honey_43ccc774:
 translate spanish mas_fun_fact_honey_f567affe:
 
     # m 1eud "...Which removes the stuff that makes the honey go solid quickly."
-    m 1eud "Y eso elimina lo que hace que se solidifique tan rápido."
+    m 1eud "Y sin eso tarda mucho más en solidificarse."
 
 # game/script-fun-facts.rpy:275
 translate spanish mas_fun_fact_honey_12d30716:
@@ -567,25 +567,25 @@ translate spanish mas_fun_fact_strength_ce47d539:
 translate spanish mas_fun_fact_strength_bb85eda7:
 
     # m 3eub "The longest word in English that only contains a single vowel is 'strength.'"
-    m 3eub "La palabra más larga en inglés que solo contiene una vocal es 'strength' (fuerza)."
+    m 3eub "La palabra más larga en inglés con una sola vocal es 'strength' (fuerza)."
 
 # game/script-fun-facts.rpy:338
 translate spanish mas_fun_fact_strength_f5033e59:
 
     # m 1eua "It's funny how out of every word in the language, it's such a meaningful word that had that little detail."
-    m 1eua "Es curioso cómo, de todas las palabras del idioma, una tan significativa tenga ese pequeño detalle."
+    m 1eua "Es curioso que, de todas las palabras del idioma, justo una con tanto peso tenga ese detallito."
 
 # game/script-fun-facts.rpy:339
 translate spanish mas_fun_fact_strength_4c6c0cad:
 
     # m 1hua "Little details like this really make language so fascinating to me!"
-    m 1hua "¡Son detalles así los que hacen que me fascine el lenguaje!"
+    m 1hua "¡Por detalles así me fascina el lenguaje!"
 
 # game/script-fun-facts.rpy:340
 translate spanish mas_fun_fact_strength_df127fcd:
 
     # m 3eua "Do you want to know what comes to mind when I think of the word 'strength'?"
-    m 3eua "¿Quieres saber qué me viene a la mente cuando pienso en la palabra 'strength'?"
+    m 3eua "¿Quieres saber en qué pienso cuando oigo la palabra 'strength'?"
 
 # game/script-fun-facts.rpy:341
 translate spanish mas_fun_fact_strength_97264b1c:
@@ -639,7 +639,7 @@ translate spanish mas_fun_fact_reindeer_eyes_91601f06:
 translate spanish mas_fun_fact_bananas_9493ac92:
 
     # m 1eub "Oh, I'd say this fact is healthy!"
-    m 1eub "¡Ah, yo diría que este dato es saludable!"
+    m 1eub "¡Ah, yo diría que este dato es de lo más sano!"
 
 # game/script-fun-facts.rpy:378
 translate spanish mas_fun_fact_bananas_7e8a6be5:
@@ -735,7 +735,7 @@ translate spanish mas_fun_fact_pens_e307f756:
 translate spanish mas_fun_fact_pens_071c385f:
 
     # m 3euc "The word 'pen' is derived from the latin word 'penna', which means feather in latin."
-    m 3euc "La palabra 'pluma' deriva del término latino 'penna', que significa pluma de ave."
+    m 3euc "La palabra 'pluma' viene del latín 'penna', que significa pluma de ave."
 
 # game/script-fun-facts.rpy:408
 translate spanish mas_fun_fact_pens_d729f4c0:
@@ -777,7 +777,7 @@ translate spanish mas_fun_fact_density_435618ef:
 translate spanish mas_fun_fact_density_3c45e216:
 
     # m 3eua "Did you know that the densest planet in our solar system is Earth itself?"
-    m 3eua "¿Sabías que el planeta más denso de nuestro sistema solar es la propia Tierra?"
+    m 3eua "¿Sabías que el planeta más denso de nuestro sistema solar es la Tierra?"
 
 # game/script-fun-facts.rpy:429
 translate spanish mas_fun_fact_density_bf3eff6f:
@@ -789,7 +789,7 @@ translate spanish mas_fun_fact_density_bf3eff6f:
 translate spanish mas_fun_fact_density_8e972339:
 
     # m 1eua "It makes sense knowing what planets are made of, but since Saturn is the second largest, it was still a little bit of a surprise."
-    m 1eua "Tiene sentido sabiendo de qué están hechos los planetas, pero dado que Saturno es el segundo planeta más grande, fue un poco sorprendente."
+    m 1eua "Tiene sentido sabiendo de qué están hechos los planetas, pero como Saturno es el segundo más grande, sorprende un poco."
 
 # game/script-fun-facts.rpy:431
 translate spanish mas_fun_fact_density_e1d52e81:
@@ -831,7 +831,7 @@ translate spanish mas_fun_fact_binky_81372e6a:
 translate spanish mas_fun_fact_binky_e2dbbb2d:
 
     # m 3hua "Whenever a rabbit hops around excitedly, it's called a binky!"
-    m 3hua "Cuando un conejo salta emocionado de un lado a otro, ¡a eso lo llaman 'binky' en inglés!"
+    m 3hua "Cuando un conejo da saltos de alegría de un lado a otro, ¡a eso lo llaman 'binky' en inglés!"
 
 # game/script-fun-facts.rpy:452
 translate spanish mas_fun_fact_binky_030c3e1b:
@@ -849,7 +849,7 @@ translate spanish mas_fun_fact_binky_5981bbe6:
 translate spanish mas_fun_fact_binky_7f0e9c3b:
 
     # m 1rksdla "Well, although you make me so happy that I can't help but be filled with energy."
-    m 1rksdla "Bueno, tú también me haces tan feliz que me lleno de energía."
+    m 1rksdla "Bueno, contigo también soy tan feliz que me lleno de energía."
 
 # game/script-fun-facts.rpy:455
 translate spanish mas_fun_fact_binky_fc483830:
@@ -921,13 +921,13 @@ translate spanish mas_fun_fact_mental_word_processing_39b986f6:
 translate spanish mas_fun_fact_mental_word_processing_16a9de03:
 
     # m 3eua "The brain is a fickle thing..."
-    m 3eua "El cerebro es algo impredecible..."
+    m 3eua "El cerebro es de lo más impredecible..."
 
 # game/script-fun-facts.rpy:495
 translate spanish mas_fun_fact_mental_word_processing_d62afd68:
 
     # m 3eub "Its way of composing and archiving information is very unique."
-    m 3eub "Su forma de procesar y almacenar información es de lo más singular."
+    m 3eub "Procesa y guarda la información de una forma de lo más peculiar."
 
 # game/script-fun-facts.rpy:496
 translate spanish mas_fun_fact_mental_word_processing_167695d3:
@@ -999,37 +999,37 @@ translate spanish mas_fun_fact_I_am_d81c1322:
 translate spanish mas_fun_fact_low_rates_80d95bb5:
 
     # m 1hua "Now this is a wholesome one..."
-    m 1hua "Este da mucho ánimo..."
+    m 1hua "Este es de los que animan..."
 
 # game/script-fun-facts.rpy:536
 translate spanish mas_fun_fact_low_rates_99687c5e:
 
     # m 1eua "Currently, we have the lowest crime rates, maternity death, infant mortality and illiteracy ever in human history."
-    m 1eua "Actualmente tenemos las tasas más bajas de criminalidad, mortalidad materna, mortalidad infantil y analfabetismo de toda la historia de la humanidad."
+    m 1eua "Hoy las cifras de criminalidad, mortalidad materna e infantil y analfabetismo son las más bajas de toda la historia de la humanidad."
 
 # game/script-fun-facts.rpy:537
 translate spanish mas_fun_fact_low_rates_128d433c:
 
     # m 3eub "Life expectancy, average income, and standards of living is the highest for most of the global population too!"
-    m 3eub "¡La esperanza de vida, los ingresos medios y el nivel de vida también son los más altos para la mayoría de la población mundial!"
+    m 3eub "¡Y la esperanza de vida, los ingresos medios y el nivel de vida de la mayoría de la gente también están en lo más alto!"
 
 # game/script-fun-facts.rpy:538
 translate spanish mas_fun_fact_low_rates_9e722f66:
 
     # m 3eka "This tells me that it can always get better. It really does show that despite all the bad things, the good times will always come afterwards."
-    m 3eka "Me hace pensar que todo puede mejorar. Demuestra de verdad que, por muy mal que vayan las cosas, siempre vienen tiempos mejores después."
+    m 3eka "Me hace pensar que todo puede mejorar. Que, por muy mal que vayan las cosas, siempre vienen tiempos mejores después."
 
 # game/script-fun-facts.rpy:539
 translate spanish mas_fun_fact_low_rates_3f6a56bc:
 
     # m 1hua "There really is {i}hope{/i}..."
-    m 1hua "Hay esperanza de verdad..."
+    m 1hua "De verdad que hay esperanza..."
 
 # game/script-fun-facts.rpy:554
 translate spanish mas_fun_fact_desert_76ef7536:
 
     # m 3euc "Deserts have a pretty unique ecosystem..."
-    m 3euc "Los desiertos tienen un ecosistema bastante único..."
+    m 3euc "Los desiertos tienen un ecosistema de lo más particular..."
 
 # game/script-fun-facts.rpy:555
 translate spanish mas_fun_fact_desert_d045976c:
@@ -1065,13 +1065,13 @@ translate spanish mas_fun_fact_desert_79ef8cd1:
 translate spanish mas_fun_fact_desert_a969b4ae:
 
     # m 1eua "So I guess while we can't live in them that easily, they're still better than they seem."
-    m 1eua "Así que, aunque vivir allí sea complicado, los desiertos tienen más de bueno de lo que parece."
+    m 1eua "Así que, aunque vivir allí sea complicado, los desiertos son mejores de lo que parecen."
 
 # game/script-fun-facts.rpy:576
 translate spanish mas_fun_fact_photography_5cdf9da7:
 
     # m 1esa "Did you know that the first photograph was taken using a box with a hole in it as a camera?"
-    m 1esa "¿Sabías que la primera fotografía se tomó usando una caja con un agujero como cámara?"
+    m 1esa "¿Sabías que la primera fotografía se hizo con una caja con un agujero por cámara?"
 
 # game/script-fun-facts.rpy:577
 translate spanish mas_fun_fact_photography_d7c91115:
@@ -1083,19 +1083,19 @@ translate spanish mas_fun_fact_photography_d7c91115:
 translate spanish mas_fun_fact_photography_3884bb3d:
 
     # m 1euc "Early photography also relied on a series of special chemicals in a dark room to prepare the photos..."
-    m 1euc "La fotografía antigua también dependía de una serie de productos químicos especiales en un cuarto oscuro para preparar las fotos..."
+    m 1euc "La fotografía antigua también necesitaba un montón de productos químicos especiales en un cuarto oscuro para preparar las fotos..."
 
 # game/script-fun-facts.rpy:579
 translate spanish mas_fun_fact_photography_0c9ea00b:
 
     # m 3eud "Developer, stop bath, and fixer chemicals were used just to prepare the paper the photos would be printed on...{w=0.3} {nw}"
-    m 3eud "Se usaban revelador, baño de paro y fijador solo para preparar el papel en el que se imprimirían las fotos...{w=0.3} {nw}"
+    m 3eud "Había que usar revelador, baño de paro y fijador solo para preparar el papel en el que se imprimirían las fotos...{w=0.3} {nw}"
 
 # game/script-fun-facts.rpy:580
 translate spanish mas_fun_fact_photography_74dcd1dd:
 
     # extend 1wuo "And that's only for black and white prints!"
-    extend 1wuo "¡Y eso solo para impresiones en blanco y negro!"
+    extend 1wuo "¡Y eso solo para las fotos en blanco y negro!"
 
 # game/script-fun-facts.rpy:581
 translate spanish mas_fun_fact_photography_287eb16e:
@@ -1113,13 +1113,13 @@ translate spanish mas_fun_fact_getting_older_b3c6f11e:
 translate spanish mas_fun_fact_getting_older_c347fc37:
 
     # m "For example, when you're a year old, you see one year as 100%% of your life."
-    m "Por ejemplo, cuando tienes un año, un año representa el 100%% de tu vida."
+    m "Por ejemplo, con un año, un año es el 100%% de tu vida."
 
 # game/script-fun-facts.rpy:600
 translate spanish mas_fun_fact_getting_older_a70dc5e3:
 
     # m 1euc "But when you're 18, you see a year as only 5.6%% of your life."
-    m 1euc "Pero cuando tienes 18, un año solo representa el 5,6%% de tu vida."
+    m 1euc "Pero con 18, un año solo es el 5,6%% de tu vida."
 
 # game/script-fun-facts.rpy:601
 translate spanish mas_fun_fact_getting_older_83cf717f:
@@ -1137,7 +1137,7 @@ translate spanish mas_fun_fact_getting_older_4dac0c21:
 translate spanish mas_fun_fact_getting_older_ec01fa2b:
 
     # m 1lkbsa "Although sometimes it feels like time stops when I'm with you."
-    m 1lkbsa "Aunque a veces parece que el tiempo se detiene cuando estoy contigo."
+    m 1lkbsa "Aunque a veces, contigo, parece que el tiempo se para."
 
 # game/script-fun-facts.rpy:604
 translate spanish mas_fun_fact_getting_older_118b8306:
@@ -1161,7 +1161,7 @@ translate spanish mas_fun_fact_dancing_plague_eb91ccb6:
 translate spanish mas_fun_fact_dancing_plague_f086edd7:
 
     # m 1eua "Apparently, Europe has been afflicted by outbreaks of a 'dancing plague' in the past."
-    m 1eua "Por lo visto, Europa ha sufrido brotes de una 'epidemia danzante' en el pasado."
+    m 1eua "Por lo visto, en Europa hubo brotes de una 'epidemia danzante'."
 
 # game/script-fun-facts.rpy:627
 translate spanish mas_fun_fact_dancing_plague_58136a4b:
@@ -1173,7 +1173,7 @@ translate spanish mas_fun_fact_dancing_plague_58136a4b:
 translate spanish mas_fun_fact_dancing_plague_0f2a30b8:
 
     # m 3eksdla "They tried to treat it by having people play music alongside the dancers, but you can imagine that didn't work out so well."
-    m 3eksdla "Intentaron curarla haciendo que tocaran música junto a los bailarines, pero te puedes imaginar que no salió muy bien."
+    m 3eksdla "Intentaron curarla poniendo música junto a los bailarines, pero te puedes imaginar que no salió muy bien."
 
 # game/script-fun-facts.rpy:629
 translate spanish mas_fun_fact_dancing_plague_60ee4476:
@@ -1191,7 +1191,7 @@ translate spanish mas_fun_fact_dancing_plague_61423bfa:
 translate spanish mas_fun_fact_dancing_plague_7e1bc34f:
 
     # extend 3eud "but it has been independently documented and observed by multiple sources across centuries..."
-    extend 3eud " pero está documentado y observado por varias fuentes independientes a lo largo de los siglos..."
+    extend 3eud " pero varias fuentes independientes lo han documentado y observado a lo largo de los siglos..."
 
 # game/script-fun-facts.rpy:632
 translate spanish mas_fun_fact_dancing_plague_9bafb93d:
@@ -1305,7 +1305,7 @@ translate spanish mas_fun_fact_arrhichion_7f5499d0:
 translate spanish mas_fun_fact_arrhichion_7f25b40a:
 
     # m 1esa "An ancient Greek athlete was able to win his fighting match even though he'd already died."
-    m 1esa "Un antiguo atleta griego fue capaz de ganar su combate a pesar de haber muerto ya."
+    m 1esa "Un antiguo atleta griego ganó su combate a pesar de haber muerto ya."
 
 # game/script-fun-facts.rpy:693
 translate spanish mas_fun_fact_arrhichion_3667fa7e:
@@ -1359,7 +1359,7 @@ translate spanish mas_fun_fact_antarctica_brain_4dd8a2a7:
 translate spanish mas_fun_fact_antarctica_brain_78e9ca85:
 
     # m 1ekc "The research indicates that it's due to social isolation, monotony of life, and the environment over there."
-    m 1ekc "Según la investigación, se debe al aislamiento social, la monotonía de la vida y el entorno de allí."
+    m 1ekc "La investigación lo achaca al aislamiento social, a la monotonía de la vida y al entorno de allí."
 
 # game/script-fun-facts.rpy:740
 translate spanish mas_fun_fact_antarctica_brain_f5101612:
@@ -1455,7 +1455,7 @@ translate spanish mas_fun_fact_coffee_origin_5ef1d617:
 translate spanish mas_fun_fact_coffee_origin_cec129b0:
 
     # m 2euc "One such myth claims that an Ethiopian monk named Kaldi brought the berries to a nearby monastery, wanting to share what he'd found."
-    m 2euc "Uno de esos mitos afirma que un monje etíope llamado Kaldi llevó las bayas a un monasterio cercano para compartir su hallazgo."
+    m 2euc "Uno de esos mitos cuenta que un monje etíope llamado Kaldi llevó las bayas a un monasterio cercano para compartir su hallazgo."
 
 # game/script-fun-facts.rpy:782
 translate spanish mas_fun_fact_coffee_origin_d6d9e64a:
@@ -1503,7 +1503,7 @@ translate spanish mas_fun_fact_coffee_origin_5dc38a57:
 translate spanish mas_fun_fact_coffee_origin_89c55666:
 
     # m 1esd "Whether or not that was truly its first use, coffee became very prevalent in the Islamic world after its discovery."
-    m 1esd "Fuera ese su primer uso o no, después de descubrirlo el café se extendió muchísimo por el mundo islámico."
+    m 1esd "Fuera o no su primer uso, después de descubrirlo el café se extendió muchísimo por el mundo islámico."
 
 # game/script-fun-facts.rpy:790
 translate spanish mas_fun_fact_coffee_origin_625b8e6e:
@@ -1545,13 +1545,13 @@ translate spanish mas_fun_fact_synesthesia_e3b6a243:
 translate spanish mas_fun_fact_synesthesia_520901e3:
 
     # m 1eua "It says here that a common form of synesthesia is {i}grapheme–color synesthesia{/i},{w=0.1} which is where people 'experience' letters and numbers as colors."
-    m 1eua "Aquí pone que una forma común de sinestesia es la sinestesia grafema-color,{w=0.1} en la que la gente percibe letras y números como colores."
+    m 1eua "Aquí pone que una forma común es la sinestesia grafema-color,{w=0.1} en la que la gente percibe letras y números como colores."
 
 # game/script-fun-facts.rpy:810
 translate spanish mas_fun_fact_synesthesia_bfecc514:
 
     # m 3eua "Another kind is {i}spatial sequence synesthesia{/i},{w=0.1} which is where numbers and figures are 'seen' at specific locations in space."
-    m 3eua "Otro tipo es la sinestesia de secuencia espacial,{w=0.1} en la que los números y las figuras se perciben en posiciones concretas del espacio."
+    m 3eua "Otro tipo es la sinestesia de secuencia espacial,{w=0.1} en la que ves los números y las figuras en sitios concretos del espacio."
 
 # game/script-fun-facts.rpy:811
 translate spanish mas_fun_fact_synesthesia_49b34476:
@@ -1617,7 +1617,7 @@ translate spanish mas_fun_fact_dream_faces_c8c110e9:
 translate spanish mas_fun_fact_dream_faces_27e6b51b:
 
     # m 1hua "I think it's incredible how much info the brain can store!"
-    m 1hua "¡Me parece increíble cuánta información puede almacenar el cerebro!"
+    m 1hua "¡Me parece increíble la de información que guarda el cerebro!"
 
 # game/script-fun-facts.rpy:836
 translate spanish mas_fun_fact_dream_faces_44ec545e:
@@ -1641,7 +1641,7 @@ translate spanish mas_fun_fact_monochrome_dreams_ca87ae92:
 translate spanish mas_fun_fact_monochrome_dreams_e958e0b0:
 
     # m 3eua "Researchers have linked this to the fact that movies and shows were almost exclusively black and white back then."
-    m 3eua "Se ha relacionado con que las pelis y los programas eran casi todos en blanco y negro por aquel entonces."
+    m 3eua "Lo relacionan con que las pelis y los programas eran casi todos en blanco y negro por aquel entonces."
 
 # game/script-fun-facts.rpy:854
 translate spanish mas_fun_fact_monochrome_dreams_161d841b:
@@ -1749,7 +1749,7 @@ translate spanish mas_fun_fact_round_earth_8369785a:
 translate spanish mas_fun_fact_round_earth_256cfb21:
 
     # extend 1esc "He was placed under house arrest for the rest of his life."
-    extend 1esc "Pasó el resto de su vida bajo arresto domiciliario."
+    extend 1esc "Se pasó el resto de su vida en arresto domiciliario."
 
 # game/script-fun-facts.rpy:893
 translate spanish mas_fun_fact_round_earth_09b9142c:
@@ -1821,7 +1821,7 @@ translate spanish mas_fun_fact_maplesyrup_24183ad4:
 translate spanish mas_fun_fact_maplesyrup_394c3f47:
 
     # m 3eua "You can most easily tell the specific type of maple tree from the shape of the leaves..."
-    m 3eua "La forma de las hojas permite distinguir fácilmente cada tipo de arce..."
+    m 3eua "Por la forma de las hojas se distingue fácilmente cada tipo de arce..."
 
 # game/script-fun-facts.rpy:922
 translate spanish mas_fun_fact_maplesyrup_4e9c05e2:
@@ -1893,7 +1893,7 @@ translate spanish mas_fun_fact_maplesyrup_2398496e:
 translate spanish mas_fun_fact_maplesyrup_f534405d:
 
     # extend 1hublu "you're already sweet enough for me~"
-    extend 1hublu "  tú ya eres lo bastante dulce para mí."
+    extend 1hublu "   con tu dulzura ya me basta."
 
 # game/script-fun-facts.rpy:939
 translate spanish mas_fun_fact_maplesyrup_2c90dd7e:

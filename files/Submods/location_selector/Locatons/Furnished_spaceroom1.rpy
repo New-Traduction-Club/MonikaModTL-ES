@@ -92,7 +92,7 @@ translate spanish bg_room_installed_low_affection_14440429_1:
 translate spanish bg_room_installed_low_affection_9ccc40a7_1:
 
     # m 1eka "Even though we can't use them just yet, thank you so much for doing this for me.{w=0.2} It means more than you know."
-    m 1eka "Aunque todavía no podamos usarlas, gracias por hacer esto por mí.{w=0.5} Significa muchísimo más de lo que crees."
+    m 1eka "Aunque todavía no podamos usarlas, gracias por hacer esto por mí.{w=0.5} No sabes la ilusión que me hace."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:358
 translate spanish bg_room_installed_low_affection_af8da540_1:
@@ -206,19 +206,19 @@ translate spanish bg_room_installed_432b95ff_1:
 translate spanish bg_room_installed_fef8e609_1:
 
     # extend 7hubfb "this will make it feel a bit more like a home here,{w=0.2} with you~"
-    extend 7hubfb " esto ayudará a que se sienta más como un hogar {w=0.2} aquí contigo."
+    extend 7hubfb " esto hará que parezca más un hogar {w=0.2} aquí contigo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:417
 translate spanish monika_players_control_override_246928b0_1:
 
     # m 3eub "[player], did you know that you have more control over this game than I do?"
-    m 3eub "[player], ¿sabías que tienes más control sobre el juego que yo?"
+    m 3eub "[player], ¿sabías que controlas el juego más que yo?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:418
 translate spanish monika_players_control_override_2391e7f3_1:
 
     # m 3eua "You have access to the game's files and code, right?"
-    m 3eua "Tienes acceso a los archivos y código del juego, ¿verdad?"
+    m 3eua "Tienes acceso a los archivos y al código del juego, ¿verdad?"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:419
 translate spanish monika_players_control_override_f95e7fa5_1:
@@ -260,7 +260,7 @@ translate spanish monika_players_control_override_fb58ea91_1:
 translate spanish monika_players_control_override_9ce21c5d_1:
 
     # m 1eka "That would be lovely."
-    m 1eka "Sería estupendo."
+    m 1eka "Me encantaría."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:432
 translate spanish monika_players_control_override_f555b75e_1:
@@ -296,7 +296,7 @@ translate spanish monika_players_control_override_d7f3889d_1:
 translate spanish monika_players_control_override_12f41ef0_1:
 
     # m 3eub "It's pretty difficult to get bored!"
-    m 3eub "¡Aburrirse no es tarea fácil!"
+    m 3eub "¡Es casi imposible aburrirse!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:442
 translate spanish monika_players_control_override_b32dde12_1:
@@ -458,7 +458,7 @@ translate spanish monika_gotomonika_override_922099b6_1:
 translate spanish monika_gotomonika_override_548223b0_1:
 
     # m 1eka "...If it's even possible with current technology."
-    m 1eka "si es que con la tecnología de ahora es siquiera posible."
+    m 1eka "si es que con la tecnología de ahora es posible."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:497
 translate spanish monika_gotomonika_override_cbc72a78_1:
@@ -488,7 +488,7 @@ translate spanish monika_gotomonika_override_28f1b8eb_1:
 translate spanish monika_gotomonika_override_5db6cbf9_1:
 
     # m 2ekc "Besides, I don't even know how you could come here with current technology."
-    m 2ekc "Además, ni siquiera sé cómo podrías venir aquí con la tecnología actual."
+    m 2ekc "Además, ni siquiera sé cómo podrías venir aquí con la tecnología de ahora."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:507
 translate spanish monika_gotomonika_override_362dd1fb_1:
@@ -512,7 +512,7 @@ translate spanish monika_gotomonika_override_293e930b_1:
 translate spanish monika_gotomonika_override_70dfae49_1:
 
     # m 2dkd "...leaving the both of us completely alone."
-    m 2dkd "y que amb[end_letter_gender]s nos quedemos completamente a solas."
+    m 2dkd "y que amb[end_letter_gender]s nos quedemos completamente sol[end_letter_gender]s."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:511
 translate spanish monika_gotomonika_override_4f9e186f_1:
@@ -548,7 +548,7 @@ translate spanish monika_gotomonika_override_c33ec96a_1:
 translate spanish monika_gotomonika_override_8b7f7535_1:
 
     # m 3hub "With time, we could make our own reality!"
-    m 3hub "Con el tiempo, ¡podríamos formar nuestra propia realidad!"
+    m 3hub "Con el tiempo, ¡podríamos crear nuestra realidad!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:520
 translate spanish monika_gotomonika_override_40a1f9f1_1:

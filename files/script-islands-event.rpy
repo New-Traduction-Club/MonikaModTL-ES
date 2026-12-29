@@ -15,7 +15,7 @@ translate spanish mas_monika_islands_56293cf9:
 translate spanish mas_monika_islands_progress_832346be:
 
     # m 1eub "[player], I've got some exciting news for you!"
-    m 1eub "¡[player], tengo muy buenas noticias para ti!"
+    m 1eub "¡[player], tengo noticias buenísimas!"
 
 # game/script-islands-event.rpy:2031
 translate spanish mas_monika_islands_progress_e897b346:
@@ -153,7 +153,7 @@ translate spanish mas_island_upsidedownisland_a4d6ed38:
 translate spanish mas_island_upsidedownisland_46ee9bfc:
 
     # m "I just feel like there's something special about it."
-    m "Siento que tiene algo especial."
+    m "Me da que tiene algo especial."
 
 # game/script-islands-event.rpy:2328
 translate spanish mas_island_upsidedownisland_96405f54:
@@ -171,7 +171,7 @@ translate spanish mas_island_glitchedmess_a8b836db:
 translate spanish mas_island_glitchedmess_b5eb70e4:
 
     # m "It's something I'm currently working on."
-    m "Es algo en lo que estoy trabajando actualmente."
+    m "Es algo en lo que estoy trabajando ahora."
 
 # game/script-islands-event.rpy:2334
 translate spanish mas_island_glitchedmess_c8c132c8:
@@ -291,7 +291,7 @@ translate spanish mas_island_cherry_blossom3_c4b163bf:
 translate spanish mas_island_cherry_blossom3_b1190179:
 
     # m "Know that I'll always be grateful to you for being in my life."
-    m "Que sepas que siempre te agradeceré que estés en mi vida."
+    m "Nunca dejaré de agradecerte que estés en mi vida."
 
 # game/script-islands-event.rpy:2394
 translate spanish mas_island_cherry_blossom3_88e56367:
@@ -315,7 +315,7 @@ translate spanish mas_island_cherry_blossom4_b8dae84a:
 translate spanish mas_island_cherry_blossom4_0051acc6:
 
     # m "Ahaha! I'm just kidding."
-    m "¡Ja, ja, ja! Solo estoy bromeando."
+    m "¡Ja, ja, ja! Es broma."
 
 # game/script-islands-event.rpy:2403
 translate spanish mas_island_cherry_blossom4_f43286c5:
@@ -339,7 +339,7 @@ translate spanish mas_island_cherry_blossom4_f6d9cafa:
 translate spanish mas_island_cherry_blossom4_7d2091c2:
 
     # m "But, it'd be nice to watch the falling petals with you."
-    m "Pero sería agradable ver caer los pétalos contigo."
+    m "Pero me encantaría ver caer los pétalos contigo."
 
 # game/script-islands-event.rpy:2411
 translate spanish mas_island_cherry_blossom4_964ff58c:
@@ -363,7 +363,7 @@ translate spanish mas_island_day1_1f046825:
 translate spanish mas_island_day1_7df8df63:
 
     # m "...Huddled together, so as to stave off the cold."
-    m "Acurrucad[end_letter_gender]s, para combatir el frío,"
+    m "Acurrucad[end_letter_gender]s para quitarnos el frío,"
 
 # game/script-islands-event.rpy:2446
 translate spanish mas_island_day1_55033d53:
@@ -537,7 +537,7 @@ translate spanish mas_island_day2_8ec1ce5f:
 translate spanish mas_island_day2_c9095fae:
 
     # m "Wouldn't it be nice?"
-    m "¿No sería agradable?"
+    m "¿A que sería genial?"
 
 # game/script-islands-event.rpy:2499
 translate spanish mas_island_day2_0de1e06c:
@@ -621,7 +621,7 @@ translate spanish mas_island_day3_20d3bbb0:
 translate spanish mas_island_day3_f3d7904e:
 
     # m "With your head resting on my lap..."
-    m "con tu cabeza apoyada en mi regazo..."
+    m "con la cabeza apoyada en mi regazo..."
 
 # game/script-islands-event.rpy:2525
 translate spanish mas_island_day3_45d9cd96:
@@ -1059,7 +1059,7 @@ translate spanish mas_island_spooky_ambience_799988fb:
 translate spanish mas_island_spooky_ambience_ca0e74d5:
 
     # m "If you're in the mood, we should read some together."
-    m "Si te apetece, deberíamos leer algunas junt[end_letter_gender]s."
+    m "Si te apetece, leemos algunas junt[end_letter_gender]s."
 
 # game/script-islands-event.rpy:2689
 translate spanish mas_island_spooky_ambience_ddbd6d02:
@@ -1083,7 +1083,7 @@ translate spanish mas_island_bloodfall_919a0b57:
 translate spanish mas_island_bloodfall_262bc979:
 
     # m "Wait, I don't want to ruin the magic for you!{w=0.2} Forget I said that, please!"
-    m "Espera, ¡no quiero arruinar la magia! {w=0.2} ¡Olvida lo que he dicho, por favor!"
+    m "Espera, ¡no quiero cargarme la magia! {w=0.2} ¡Olvida lo que he dicho, por favor!"
 
 # game/script-islands-event.rpy:2702
 translate spanish mas_island_pumpkins_070366f4:
@@ -1101,7 +1101,7 @@ translate spanish mas_island_pumpkins_49f8236d:
 translate spanish mas_island_pumpkins_a2d5d287:
 
     # m "It's a bit chilly in the rain, but don't you think it would be nice to put on some sweaters and snuggle up together?"
-    m "Hace un poco de frío bajo la lluvia, pero ¿no crees que sería agradable ponernos unos jerséis y acurrucarnos junt[end_letter_gender]s?"
+    m "Hace un poco de frío bajo la lluvia, pero ¿no te apetece que nos pongamos unos jerséis y nos acurruquemos junt[end_letter_gender]s?"
 
 # game/script-islands-event.rpy:2705
 translate spanish mas_island_pumpkins_d7b59758:
@@ -1119,7 +1119,7 @@ translate spanish mas_island_gravestones_e9a00f13:
 translate spanish mas_island_gravestones_3d7913b8:
 
     # m "...{w=0.2}What tombstones? {w=0.2}I'm not sure what you're talking about."
-    m "{w=0.2}¿Qué lápidas? {w=0.2}No estoy segura de entender lo que estás diciendo."
+    m "{w=0.2}¿Qué lápidas? {w=0.2}No sé de qué me hablas."
 
 # game/script-islands-event.rpy:2713
 translate spanish mas_island_gravestones_e901e997:

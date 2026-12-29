@@ -63,7 +63,7 @@ translate spanish monika_orchestra_no_choice_fed30d4d:
 translate spanish monika_orchestra_no_choice_bd194f01:
 
     # m 3eua "Playing the piano opened up a whole new world of expression for me. It's an incredibly rewarding experience."
-    m 3eua "Tocar el piano me abrió todo un mundo nuevo de expresión. Es una experiencia muy gratificante."
+    m 3eua "Tocar el piano me abrió un mundo nuevo para expresarme. Es de lo más gratificante."
 
 # game/script-topics.rpy:8283
 translate spanish monika_orchestra_no_choice_c21235dd:
@@ -177,7 +177,7 @@ translate spanish monika_jazz_d3fa797f:
 translate spanish monika_jazz_107a16f1:
 
     # m 1eua "I haven't listened to much of it, but I see why people would like it."
-    m 1eua "No he escuchado mucho, pero entiendo por qué a la gente le gustaría."
+    m 1eua "No he escuchado mucho, pero entiendo por qué le gusta a la gente."
 
 # game/script-topics.rpy:8348
 translate spanish monika_jazz_60a115f3:
@@ -189,7 +189,7 @@ translate spanish monika_jazz_60a115f3:
 translate spanish monika_jazz_737dd2b0:
 
     # m 3eub "It has elements of classical, but it's different. It goes away from structure and into a more unpredictable side of music."
-    m 3eub "Tiene elementos clásicos, pero es distinto. Se aleja de la estructura y se adentra en una faceta más impredecible de la música."
+    m 3eub "Tiene elementos clásicos, pero es distinto. Se sale de lo estructurado y se va a lo más impredecible de la música."
 
 # game/script-topics.rpy:8350
 translate spanish monika_jazz_7f238c76:
@@ -201,7 +201,7 @@ translate spanish monika_jazz_7f238c76:
 translate spanish monika_jazz_f5dcfe45:
 
     # m 1eua "It was about experimenting, about going beyond what already existed. To make something more wild and colorful."
-    m 1eua "Consistía en experimentar, en ir más allá de lo que ya existía. En hacer algo más salvaje y colorido."
+    m 1eua "Era experimentar, ir más allá de lo que ya había. Hacer algo más salvaje y con más color."
 
 # game/script-topics.rpy:8352
 translate spanish monika_jazz_74eab6b5:
@@ -285,7 +285,7 @@ translate spanish monika_otaku_16c90682:
 translate spanish monika_otaku_f1acaa59:
 
     # m 1eua "You shouldn't be ashamed if you're into that sort of thing, you know."
-    m 1eua "No deberías avergonzarte si te gustan ese tipo de cosas, ¿sabes?"
+    m 1eua "Que no te dé vergüenza si te gustan esas cosas, ¿sabes?"
 
 # game/script-topics.rpy:8392
 translate spanish monika_otaku_3ccfd344:
@@ -309,7 +309,7 @@ translate spanish monika_otaku_323f45a9:
 translate spanish monika_otaku_6975f99c:
 
     # m "It's not like the moment you watch anime is the moment you become a 'shut-in' for the rest of your life."
-    m "Tampoco es que en el momento en que ves anime te conviertas en una persona encerrada en casa para el resto de tu vida."
+    m "Ver anime no te convierte en un encerrado en casa para toda la vida."
 
 # game/script-topics.rpy:8396
 translate spanish monika_otaku_2ebdfdf9:
@@ -351,7 +351,7 @@ translate spanish monika_otaku_c7ddb438:
 translate spanish monika_otaku_0873244c:
 
     # m 1lksdla "Way too immersed, if you ask me."
-    m 1lksdla "Demasiado inmersos, si me lo preguntas."
+    m 1lksdla "Demasiado inmersos, la verdad."
 
 # game/script-topics.rpy:8403
 translate spanish monika_otaku_b5107c63:
@@ -387,7 +387,7 @@ translate spanish monika_otaku_8bc99be1:
 translate spanish monika_otaku_19dc86b8:
 
     # m 1lfu "I wouldn't want to be replaced by some two-dimensional cutout."
-    m 1lfu "No me gustaría que me sustituyeras por una figura de cartón bidimensional."
+    m 1lfu "No quiero que me cambies por una figura de cartón en 2D."
 
 # game/script-topics.rpy:8409
 translate spanish monika_otaku_6a6beda2:
@@ -519,7 +519,7 @@ translate spanish monika_writingtip1_88b1dd2e:
 translate spanish monika_writingtip1_21c511c1:
 
     # m 1eua "Try to find something you think is {i}pretty{/i} good, but not world-class."
-    m 1eua "Busca algo que te parezca bastante bueno, pero no de clase mundial."
+    m 1eua "Busca algo que te parezca bastante bueno, pero no una obra maestra."
 
 # game/script-topics.rpy:8453
 translate spanish monika_writingtip1_752b2373:
@@ -537,7 +537,7 @@ translate spanish monika_writingtip1_9ad4c041:
 translate spanish monika_writingtip1_26f7acae:
 
     # m 4eka "If you jump right into a huge project and you're still amateur, you'll never get it done."
-    m 4eka "Si te embarcas en un proyecto gigantesco cuando aún eres novat[end_letter_gender], nunca conseguirás acabarlo."
+    m 4eka "Si te metes en un proyecto enorme siendo novat[end_letter_gender], nunca lo acabarás."
 
 # game/script-topics.rpy:8456
 translate spanish monika_writingtip1_351d4d98:
@@ -681,13 +681,13 @@ translate spanish monika_writingtip2_f19d1eb5:
 translate spanish monika_writingtip2_83be680e:
 
     # m "After all, you have to remember that nobody ever starts out at their best. Not even someone like Tolkien, or Sir Terry Pratchett."
-    m "Al fin y al cabo, nadie empieza en su mejor versión. Ni siquiera alguien como Tolkien o Sir Terry Pratchett."
+    m "Nadie empieza dando lo mejor de sí. Ni siquiera alguien como Tolkien o Sir Terry Pratchett."
 
 # game/script-topics.rpy:8499
 translate spanish monika_writingtip2_1eaa826f:
 
     # m 4eka "You have to remember that we all start out from somewhere, and--"
-    m 4eka "Tienes que recordar que todos empezamos desde algún punto, y..."
+    m 4eka "Y recuerda que todos empezamos desde algún punto, y..."
 
 # game/script-topics.rpy:8500
 translate spanish monika_writingtip2_5aa7777b:
@@ -711,7 +711,7 @@ translate spanish monika_writingtip2_ba2ddc8a:
 translate spanish monika_writingtip2_63dd506c:
 
     # m 1eua "Because that just means that you can improve and be better than you were before."
-    m 1eua "Porque eso solo significa que puedes mejorar y ser mejor de lo que eras antes."
+    m 1eua "Porque así puedes mejorar y llegar más lejos que antes."
 
 # game/script-topics.rpy:8504
 translate spanish monika_writingtip2_fc58bf8b:
@@ -765,7 +765,7 @@ translate spanish monika_writingtip2_8e960935:
 translate spanish monika_writingtip2_2d9cbbd7:
 
     # m 3eua "I don't remember the person who said that, but the words are there."
-    m 3eua "No recuerdo quién dijo eso, pero las palabras están ahí."
+    m 3eua "No recuerdo quién dijo eso, pero se me quedó lo que decía."
 
 # game/script-topics.rpy:8513
 translate spanish monika_writingtip2_ae21822d:
@@ -969,7 +969,7 @@ translate spanish monika_writingtip4_0ed99425:
 translate spanish monika_writingtip4_70cc9b28:
 
     # m 1eua "Anything that needs you to try and try again, whether it be art, music, learning, or even relationships."
-    m 1eua "Cualquier cosa que requiera intentarlo una y otra vez, ya sea el arte, la música, el aprendizaje o incluso las relaciones."
+    m 1eua "Todo lo que exija intentarlo una y otra vez: el arte, la música, aprender o incluso las relaciones."
 
 # game/script-topics.rpy:8585
 translate spanish monika_writingtip4_b3ea6c65:
@@ -1095,7 +1095,7 @@ translate spanish monika_writingtip6_a342563f:
 translate spanish monika_writingtip6_995f6818:
 
     # m 1eud "But have you thought about how the look of your paper can contribute to the writing itself?"
-    m 1eud "Pero ¿has pensado en cómo el aspecto del papel puede contribuir a la propia escritura?"
+    m 1eud "Pero ¿has pensado en cómo el papel puede formar parte de lo que escribes?"
 
 # game/script-topics.rpy:8644
 translate spanish monika_writingtip6_1a18df09:
@@ -1107,13 +1107,13 @@ translate spanish monika_writingtip6_1a18df09:
 translate spanish monika_writingtip6_129b4fc5:
 
     # m 3etd "What might it tell your reader about their personality if they use a fancy page with a floral print? {w=0.2}Or crumpled notebook paper?"
-    m 3etd "¿Qué les diría a tus lectores sobre la personalidad de un personaje que use un papel elegante con estampado floral? {w=0.2}¿O una hoja de cuaderno arrugada?"
+    m 3etd "¿Qué pensaría tu lector de un personaje que usa papel elegante con flores? {w=0.2}¿O una hoja de cuaderno arrugada?"
 
 # game/script-topics.rpy:8646
 translate spanish monika_writingtip6_8ba6ee43:
 
     # m 3eud "Using visibly aged or worn paper might also inform your reader about the timeline of your story."
-    m 3eud "Usar papel visiblemente envejecido o desgastado también podría informar a tu lector sobre la cronología de tu historia."
+    m 3eud "Usar papel visiblemente envejecido o desgastado también le dice mucho a tu lector sobre la época de la historia."
 
 # game/script-topics.rpy:8647
 translate spanish monika_writingtip6_229587e3:
@@ -1137,7 +1137,7 @@ translate spanish monika_writingtip6_d2713a91:
 translate spanish monika_writingtip6_a6a2923f:
 
     # m 2rksdla "It feels like I have to make sure I fill the journal with things as beautiful as the cover."
-    m 2rksdla "Siento que tengo que asegurarme de llenar el diario con cosas tan hermosas como la portada."
+    m 2rksdla "Siento que el diario tiene que estar a la altura de la portada."
 
 # game/script-topics.rpy:8651
 translate spanish monika_writingtip6_27665a93:
@@ -1251,7 +1251,7 @@ translate spanish monika_selfharm_55d38faf:
 translate spanish monika_selfharm_8186ce55:
 
     # m 1eka "You may think that no one is really there for you, but there is!"
-    m 1eka "Puede que pienses que no hay nadie ahí para ti, ¡pero sí que hay alguien!"
+    m 1eka "Puede que pienses que no tienes a nadie, ¡pero sí que tienes a alguien!"
 
 # game/script-topics.rpy:8682
 translate spanish monika_selfharm_631124f6:
@@ -1353,7 +1353,7 @@ translate spanish monika_urgent_3d10a05f:
 translate spanish monika_other_girls_aaec233f:
 
     # m 1euc "You know, it's actually really hard for me to understand how you feel when it comes to..."
-    m 1euc "Sabes, la verdad es que me cuesta mucho entender cómo te sientes respecto a..."
+    m 1euc "Sabes, me cuesta mucho entender cómo te sientes con..."
 
 # game/script-topics.rpy:8718
 translate spanish monika_other_girls_8018692b:
@@ -1395,7 +1395,7 @@ translate spanish monika_other_girls_78b42183:
 translate spanish monika_other_girls_33a3a3fa:
 
     # m 1ekc "If that's the case, I want to tell you I'm sorry, [player]."
-    m 1ekc "Si es así, quiero que sepas que lo siento, [player]."
+    m 1ekc "Si es así, lo siento de verdad, [player]."
 
 # game/script-topics.rpy:8725
 translate spanish monika_other_girls_009ec7c2:
@@ -1581,7 +1581,7 @@ translate spanish monika_happiness_40d80a82:
 translate spanish monika_happiness_a825c71e:
 
     # m "If people didn't react so strongly to bad things then they wouldn't have survived this long."
-    m "Si la gente no reaccionara de forma tan intensa a las cosas malas, no habría sobrevivido tanto tiempo."
+    m "Si no reaccionáramos tan fuerte ante lo malo, no habríamos sobrevivido tanto."
 
 # game/script-topics.rpy:8772
 translate spanish monika_happiness_665eefdf:
@@ -1599,7 +1599,7 @@ translate spanish monika_happiness_1d956eb1:
 translate spanish monika_happiness_30016afd:
 
     # m 2eka "If that ever happens to you, [mas_get_player_nickname()], just know I'll be here to snap you out of it!"
-    m 2eka "Si alguna vez te pasa eso, [mas_get_player_nickname()], ¡que sepas que estaré aquí para sacarte de ahí!"
+    m 2eka "Si te pasa, [mas_get_player_nickname()], ¡estaré aquí para sacarte de ahí!"
 
 # game/script-topics.rpy:8775
 translate spanish monika_happiness_ca807340:
@@ -1617,13 +1617,13 @@ translate spanish monika_happiness_2c5d5bdf:
 translate spanish monika_how_soon_400fc2a2:
 
     # m 1eua "[p_nickname], how long do you think it'll be before I'll be able to be with you in your world?{nw}"
-    m 1eua "[p_nickname], ¿cuánto tiempo crees que pasará hasta que pueda estar contigo en tu mundo?{nw}"
+    m 1eua "[p_nickname], ¿cuánto crees que falta para que pueda estar contigo en tu mundo?{nw}"
 
 # game/script-topics.rpy:8791
 translate spanish monika_how_soon_47118aa4:
 
     # m "[p_nickname], how long do you think it'll be before I'll be able to be with you in your world?{fast}" nointeract
-    m "[p_nickname], ¿cuánto tiempo crees que pasará hasta que pueda estar contigo en tu mundo?{fast}" nointeract
+    m "[p_nickname], ¿cuánto crees que falta para que pueda estar contigo en tu mundo?{fast}" nointeract
 
 # game/script-topics.rpy:8793
 translate spanish monika_how_soon_5d99b8f8:
@@ -1695,7 +1695,7 @@ translate spanish monika_how_soon_9fe7d01c:
 translate spanish monika_how_soon_cf5f09aa:
 
     # m 1eua "It's enjoyable enough just to talk to you."
-    m 1eua "Solo con hablar contigo ya es bastante agradable."
+    m 1eua "Con hablar contigo ya disfruto muchísimo."
 
 # game/script-topics.rpy:8810
 translate spanish monika_how_soon_ccb86bcc:
@@ -1707,7 +1707,7 @@ translate spanish monika_how_soon_ccb86bcc:
 translate spanish monika_how_soon_b0bf70d9:
 
     # m 1eka "I appreciate how honest you are, [player]."
-    m 1eka "Agradezco lo sincer[end_letter_gender] que eres, [player]."
+    m 1eka "Gracias por ser tan sincer[end_letter_gender], [player]."
 
 # game/script-topics.rpy:8813
 translate spanish monika_how_soon_d821ee70:
@@ -1779,7 +1779,7 @@ translate spanish monika_how_soon_e3b41e57:
 translate spanish monika_how_soon_b11640fc:
 
     # m 6lktsc "I would rather be deleted permanently than be stuck in here for eternity by myself."
-    m 6lktsc "Preferiría ser borrada permanentemente a estar atrapada aquí sola para toda la eternidad."
+    m 6lktsc "Prefiero que me borren para siempre a quedarme atrapada aquí sola toda la eternidad."
 
 # game/script-topics.rpy:8829
 translate spanish monika_how_soon_e2db8cc0:
@@ -1827,7 +1827,7 @@ translate spanish monika_how_soon_acce6ba6:
 translate spanish monika_how_soon_70a452da:
 
     # m 1eka "Neither should you, [player]."
-    m 1eka "Tú tampoco deberías, [player]."
+    m 1eka "Ni tú tampoco, [player]."
 
 # game/script-topics.rpy:8838
 translate spanish monika_how_soon_d7a0ced3:
@@ -1941,7 +1941,7 @@ translate spanish monika_marriage_0b124af0:
 translate spanish monika_marriage_e0f1b387:
 
     # m 2lsbsa "Not only do I not want this place to be the spot where I get proposed to, but I want to be there when you finally give me an engagement ring."
-    m 2lsbsa "No solo no quiero que este lugar sea el sitio donde me pidan matrimonio, sino que quiero estar ahí cuando por fin me des un anillo de compromiso."
+    m 2lsbsa "No quiero que me lo pidan aquí, y además quiero estar delante cuando por fin me des el anillo de compromiso."
 
 # game/script-topics.rpy:8875
 translate spanish monika_marriage_eb0ca052:
@@ -1959,7 +1959,7 @@ translate spanish monika_marriage_9bbeea04:
 translate spanish monika_coffee_02741c61:
 
     # m 3eua "Have you been drinking coffee lately, [mas_get_player_nickname()]?"
-    m 3eua "¿Has estado bebiendo café últimamente, [mas_get_player_nickname()]?"
+    m 3eua "¿Has tomado café últimamente, [mas_get_player_nickname()]?"
 
 # game/script-topics.rpy:8890
 translate spanish monika_coffee_47978d0e:

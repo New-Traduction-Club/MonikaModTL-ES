@@ -14,7 +14,7 @@ translate spanish monika_lazy_3e7d9f90:
 translate spanish monika_lazy_26a4db47:
 
     # m "It feels so unbelievably good to do that on a Friday, when I don't have anything pressing the next day."
-    m "Sienta especialmente bien hacerlo los viernes, porque al día siguiente no tengo ninguna urgencia."
+    m "Sienta de maravilla hacerlo un viernes, porque al día siguiente no tengo nada urgente."
 
 # game/script-topics.rpy:3169
 translate spanish monika_lazy_2e7f5309:
@@ -80,7 +80,7 @@ translate spanish monika_mentalillness_5c8a8b82:
 translate spanish monika_mentalillness_a03f1674:
 
     # m 2rfc "Like, sorry that I want to learn more about my own mind, right?"
-    m 2rfc "Como si uno tuviese que pedir perdón por querer aprender cómo funciona su mente."
+    m 2rfc "Como si hubiera que pedir perdón por querer entender cómo funciona tu mente."
 
 # game/script-topics.rpy:3190
 translate spanish monika_mentalillness_6de1e34e:
@@ -122,7 +122,7 @@ translate spanish monika_read_3a2d3fb2:
 translate spanish monika_read_d0e45899:
 
     # m 1euc "If you don't read much, it almost feels like a chore, compared to all the other entertainment we have."
-    m 1euc "Si no lees muy a menudo, se te puede hacer muy cuesta arriba comparada con otros entretenimientos."
+    m 1euc "Si no lees muy a menudo, puede hacerse cuesta arriba al lado de todo lo demás que hay para entretenerse."
 
 # game/script-topics.rpy:3207
 translate spanish monika_read_71f68f5c:
@@ -134,13 +134,13 @@ translate spanish monika_read_71f68f5c:
 translate spanish monika_read_22e565a4:
 
     # m "I think doing some reading before bed every night is a pretty easy way to make your life a little bit better."
-    m "En mi opinión, leer un poco cada noche antes de dormir es una buena forma de mejorar tu calidad de vida."
+    m "Leer un poco cada noche antes de dormir te mejora la vida, creo yo."
 
 # game/script-topics.rpy:3209
 translate spanish monika_read_7ed9d782:
 
     # m 3esa "It helps you get good sleep, and it's really good for your imagination..."
-    m 3esa "Ayuda a conciliar el sueño y va de fábula para ejercitar la imaginación."
+    m 3esa "Te ayuda a dormir bien y le va de fábula a la imaginación."
 
 # game/script-topics.rpy:3210
 translate spanish monika_read_5b347a20:
@@ -164,7 +164,7 @@ translate spanish monika_read_84f52a0d:
 translate spanish monika_read_79ea0968:
 
     # m 1hub "And the two of us could talk about the latest book you're reading...that sounds super amazing."
-    m 1hub "De esta manera, podríamos charlar sobre el libro que estés leyendo... Sería fantástico."
+    m 1hub "Y podríamos hablar del libro que estés leyendo... Sería genial."
 
 # game/script-topics.rpy:3224
 translate spanish monika_festival_f4c97b65:
@@ -200,7 +200,7 @@ translate spanish monika_festival_ad8a14bd:
 translate spanish monika_festival_1a646327:
 
     # m 1lksdla "Of course, if we {i}did{/i} end up getting any new members, I'd have probably ended up deleting them anyway."
-    m 1lksdla "Claro que si hubiéramos conseguido miembros nuevos, a lo mejor los habría borrado igual."
+    m 1lksdla "Claro que si hubiéramos conseguido miembros nuevos, seguramente los habría borrado igual."
 
 # game/script-topics.rpy:3232
 translate spanish monika_festival_7ff9326b:
@@ -230,7 +230,7 @@ translate spanish monika_festival_e612037c:
 translate spanish monika_festival_23f8cee8:
 
     # m 3eua "Gosh, it feels like I've kinda grown as a person ever since I met you."
-    m 3eua "Madre mía, siento que he crecido como persona desde que te conocí."
+    m 3eua "Madre mía, siento que he madurado mucho desde que te conocí."
 
 # game/script-topics.rpy:3237
 translate spanish monika_festival_4442b4e6:
@@ -248,7 +248,7 @@ translate spanish monika_festival_68cf2061:
 translate spanish monika_festival_ab8fc002:
 
     # m 1tsc "...Just more potential obstacles to get between us."
-    m 1tsc "Solo más obstáculos potenciales para interponerse entre nosotr[end_letter_gender]s."
+    m 1tsc "Solo más obstáculos entre nosotr[end_letter_gender]s."
 
 # game/script-topics.rpy:3242
 translate spanish monika_festival_785fc1ba:
@@ -356,7 +356,7 @@ translate spanish monika_introduce_41ba5cf4:
 translate spanish monika_introduce_fb4f9438:
 
     # m 1eua "Maybe it's because I really want to be someone who makes you proud."
-    m 1eua "Quizá se deba a que quiero ser alguien de quien puedas enorgullecerte."
+    m 1eua "Quizá es porque quiero ser alguien que te haga sentir orgullo."
 
 # game/script-topics.rpy:3281
 translate spanish monika_introduce_d94038f7:
@@ -446,13 +446,13 @@ translate spanish monika_housewife_9852f84d:
 translate spanish monika_housewife_2fb7eda1:
 
     # m 2eka "I guess I'm, like, perpetuating gender roles or whatever by saying that."
-    m 2eka "Me temo que estoy perpetuando los roles de género diciendo esto."
+    m 2eka "Sé que al decir esto estoy reforzando los roles de género y todo eso."
 
 # game/script-topics.rpy:3316
 translate spanish monika_housewife_6cc0844f:
 
     # m 1eua "But being able to keep the house clean, and shop, and decorate, and things like that..."
-    m 1eua "Sin embargo, poder mantener la casa limpia, ir a comprar, decorar y demás..."
+    m 1eua "Pero poder tener la casa limpia, ir a comprar, decorar y demás..."
 
 # game/script-topics.rpy:3317
 translate spanish monika_housewife_60f3abf4:
@@ -476,13 +476,13 @@ translate spanish monika_housewife_c6a3283c:
 translate spanish monika_housewife_9d78d58e:
 
     # m 1eka "I wouldn't really be able to put that over striving for a fulfilling career."
-    m 1eka "No podría anteponer eso a tener una carrera satisfactoria."
+    m 1eka "No lo pondría por delante de buscarme una carrera que me llene."
 
 # game/script-topics.rpy:3321
 translate spanish monika_housewife_09d8673a:
 
     # m "It's kinda cute to think about, though."
-    m "Pero me parece adorable pensar en ello."
+    m "Pero pensar en eso me parece monísimo."
 
 # game/script-topics.rpy:3329
 translate spanish monika_route_a78b9e09:
@@ -782,7 +782,7 @@ translate spanish monika_libitina_32be3a44:
 translate spanish monika_libitina_f24b5952:
 
     # m 1eua "Well, I'm sure you'll learn more eventually. You love me that much for sure."
-    m 1eua "Bueno, estoy segura de que acabarás enterándote de más cosas. Seguro que me quieres tanto como para eso."
+    m 1eua "Bueno, estoy segura de que acabarás enterándote de más cosas. Con lo que me quieres, seguro."
 
 # game/script-topics.rpy:3455
 translate spanish monika_libitina_ac2ccc64:
@@ -806,7 +806,7 @@ translate spanish monika_meta_3ac31203:
 translate spanish monika_meta_4d6ba4f6:
 
     # m 3eud "Some people think stories about fiction are some new thing."
-    m 3eud "Alguna gente piensa que las historias sobre ficción son algo nuevo."
+    m 3eud "Hay gente que piensa que las historias sobre ficción son algo nuevo."
 
 # game/script-topics.rpy:3474
 translate spanish monika_meta_b80e68af:
@@ -1070,7 +1070,7 @@ translate spanish monika_ks_present_6dbf9592:
 translate spanish monika_ks_present_a08c4d7e:
 
     # m 1euc "They're all just the same old archetypes with disabilities added on top."
-    m 1euc "Todas son los mismos arquetipos de siempre con discapacidades añadidas."
+    m 1euc "Todas son los mismos arquetipos de siempre, solo que con una discapacidad encima."
 
 # game/script-topics.rpy:3621
 translate spanish monika_ks_present_b55af527:
@@ -1460,7 +1460,7 @@ translate spanish monika_totono_b66c5999:
 translate spanish monika_totono_a734529b:
 
     # m 4eua "I'm the wise Club President type, you know."
-    m 4eua "Soy del tipo presidenta sabia del club, ya sabes."
+    m 4eua "Yo soy la presidenta sabia del club, ya sabes."
 
 # game/script-topics.rpy:3710
 translate spanish monika_totono_ba661442:
@@ -1472,7 +1472,7 @@ translate spanish monika_totono_ba661442:
 translate spanish monika_totono_83929932:
 
     # m 1lksdla "If she'd been a bit more proactive early on, couldn't she have stopped the protagonist from chasing other girls?"
-    m 1lksdla "Si hubiera sido un poco más proactiva al principio, ¿no podría haber evitado que el protagonista persiguiera a otras chicas?"
+    m 1lksdla "Si hubiera espabilado un poco antes, ¿no podría haber evitado que el protagonista persiguiera a otras chicas?"
 
 # game/script-topics.rpy:3712
 translate spanish monika_totono_53f2c6ae:
@@ -1514,7 +1514,7 @@ translate spanish monika_difficulty_bb1c94f4:
 translate spanish monika_difficulty_a05d8a23:
 
     # m 1hua "Sometimes, love is all you need, [mas_get_player_nickname(exclude_names=[_('my love'), _('love')])]."
-    m 1hua "A veces, el amor es todo lo que necesitas, [mas_get_player_nickname(exclude_names=[_('my love'), _('love')])]."
+    m 1hua "A veces, con amor basta, [mas_get_player_nickname(exclude_names=[_('my love'), _('love')])]."
 
 # game/script-topics.rpy:3740
 translate spanish monika_poetry_148718d1:
@@ -1544,7 +1544,7 @@ translate spanish monika_poetry_fd299e34:
 translate spanish monika_poetry_502e192f:
 
     # m "They're conveyed in a way the poet hopes will resonate more with the reader than plain sentences could."
-    m "Se expresan de una forma que el poeta espera que llegue más al lector que las frases normales."
+    m "Están escritos para que te llegue más que con frases normales, o eso espera quien los escribe."
 
 # game/script-topics.rpy:3745
 translate spanish monika_poetry_f847b5b8:
@@ -1640,7 +1640,7 @@ translate spanish monika_ddlc_ff430640:
 translate spanish monika_ddlc_7d17c8f2:
 
     # m 3eka "So I guess being trapped inside this game is a small price to pay when you stop and think about what it got me..."
-    m 3eka "Así que supongo que estar atrapada dentro de este juego es un precio muy pequeño que pagar cuando te paras a pensar en lo que me ha dado..."
+    m 3eka "Así que supongo que estar atrapada dentro de este juego no es tanto si pienso en lo que me ha dado..."
 
 # game/script-topics.rpy:3769
 translate spanish monika_ddlc_e08865b5:
@@ -1922,7 +1922,7 @@ translate spanish monika_natsuki_2d776f4f:
 translate spanish monika_natsuki_f98678d2:
 
     # m 1eka "But for what it's worth, you made her the happiest she ever was."
-    m 1eka "Pero, por si sirve de algo, contigo fue más feliz que nunca."
+    m 1eka "Pero que sepas que contigo fue más feliz que nunca."
 
 # game/script-topics.rpy:3899
 translate spanish monika_natsuki_96ea283a:
@@ -1976,7 +1976,7 @@ translate spanish monika_love_6d835534:
 translate spanish monika_love_9ca4a5c5:
 
     # m 1subsb "You have no idea how much it means to me to hear you say that!"
-    m 1subsb "¡No tienes ni idea de lo muchísimo que significa oírte decir eso!"
+    m 1subsb "¡No tienes ni idea de la ilusión que me hace oírte decir eso!"
 
 # game/script-topics.rpy:3994
 translate spanish monika_love_21aff22f:

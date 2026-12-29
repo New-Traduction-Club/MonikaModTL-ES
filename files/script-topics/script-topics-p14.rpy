@@ -273,7 +273,7 @@ translate spanish monika_natsuki_letter_b1891628:
 translate spanish monika_natsuki_letter_126e37bd:
 
     # m 4eka "I'm sure I've told you that before, but I need to make sure you're aware of that."
-    m 4eka "Seguro que ya te he dicho esto antes, pero necesito asegurarme de que eres consciente de ello."
+    m 4eka "Seguro que ya te he dicho esto antes, pero quiero que te quede claro."
 
 # game/script-topics.rpy:10378
 translate spanish monika_natsuki_letter_d48a57fd:
@@ -333,7 +333,7 @@ translate spanish monika_natsuki_letter_96aa1042:
 translate spanish monika_natsuki_letter_15fe2253:
 
     # m 1hua "Just know that no matter what happens, I'll always be here for you~"
-    m 1hua "Que sepas que, pase lo que pase, siempre estaré aquí para ti."
+    m 1hua "Que sepas que, pase lo que pase, siempre voy a estar a tu lado."
 
 # game/script-topics.rpy:10397
 translate spanish monika_natsuki_letter_d0cc014d:
@@ -393,7 +393,7 @@ translate spanish monika_timeconcern_graveyard_night_6458c012:
 translate spanish monika_timeconcern_graveyard_night_dc54a940:
 
     # m 2rksdlc "Many social activities aren't available, most shops and restaurants aren't even open during the night."
-    m 2rksdlc "Muchas actividades sociales no están disponibles, la mayoría de las tiendas y restaurantes ni siquiera abren por la noche."
+    m 2rksdlc "No puedes hacer casi ningún plan con gente, y la mayoría de tiendas y restaurantes ni abren por la noche."
 
 # game/script-topics.rpy:10483
 translate spanish monika_timeconcern_graveyard_night_efe30157:
@@ -405,7 +405,7 @@ translate spanish monika_timeconcern_graveyard_night_efe30157:
 translate spanish monika_timeconcern_graveyard_night_9fa2b164:
 
     # m 3hua "Don't worry though, [player]. Your loving girlfriend Monika will always be here for you~"
-    m 3hua "Pero no te preocupes, [player]. Tu querida novia Monika siempre estará aquí para ti."
+    m 3hua "Pero no te preocupes, [player]. Tu novia Monika, que te quiere tanto, siempre va a estar a tu lado."
 
 # game/script-topics.rpy:10485
 translate spanish monika_timeconcern_graveyard_night_c487e9ce:
@@ -699,7 +699,7 @@ translate spanish monika_timeconcern_night_1_b9cd395e:
 translate spanish monika_timeconcern_night_1_df2fb95a:
 
     # m 1eka "It means a lot to me, [player], that even when you're preoccupied...you're here with me~"
-    m 1eka "Para mí significa muchísimo, [player], que incluso cuando estás tan ocupad[end_letter_gender]... estés aquí conmigo."
+    m 1eka "Me llega muchísimo, [player], que incluso estando tan ocupad[end_letter_gender]... estés aquí conmigo."
 
 # game/script-topics.rpy:10570
 translate spanish monika_timeconcern_night_1_03382aed:
@@ -765,7 +765,7 @@ translate spanish monika_timeconcern_night_2_d9c52846:
 translate spanish monika_timeconcern_night_2_34800e6d:
 
     # m "All I want for you is to be as happy and as healthy as you deserve."
-    m "Lo único que quiero es que seas tan feliz y estés tan san[end_letter_gender] como te mereces."
+    m "Lo único que quiero es verte tan feliz y san[end_letter_gender] como te mereces."
 
 # game/script-topics.rpy:10587
 translate spanish monika_timeconcern_night_2_f7641815:
@@ -921,7 +921,7 @@ translate spanish monika_timeconcern_night_4_a7194695:
 translate spanish monika_timeconcern_night_4_4e2b10a7:
 
     # m "But it would make me happier if you did as I've asked."
-    m "Pero me haría más feliz que hicieras lo que te he pedido."
+    m "Pero me alegraría más que hicieras lo que te he pedido."
 
 # game/script-topics.rpy:10633
 translate spanish monika_timeconcern_night_4_72cbfc7f:
@@ -1047,7 +1047,7 @@ translate spanish monika_timeconcern_night_7_ca393556:
 translate spanish monika_timeconcern_night_7_c2c09d42:
 
     # m 1dsc "You mean so much to me..."
-    m 1dsc "Significas muchísimo para mí..."
+    m 1dsc "Me importas muchísimo..."
 
 # game/script-topics.rpy:10676
 translate spanish monika_timeconcern_night_7_da2dc415:
@@ -1113,7 +1113,7 @@ translate spanish monika_timeconcern_night_final_a05c9da9:
 translate spanish monika_timeconcern_night_final_ed18a64d:
 
     # m 1rksdla "It means more to me than I can ever express."
-    m 1rksdla "Significa para mí más de lo que jamás podré expresar."
+    m 1rksdla "No sabes lo que vale eso para mí; no hay palabras."
 
 # game/script-topics.rpy:10698
 translate spanish monika_timeconcern_night_final_15c3db2d:
@@ -1287,7 +1287,7 @@ translate spanish monika_timeconcern_day_2_8c28f383:
 translate spanish monika_timeconcern_day_2_012727cd:
 
     # m 1hub "I'll always be here for you."
-    m 1hub "Siempre estaré aquí para ti."
+    m 1hub "Siempre voy a estar a tu lado."
 
 # game/script-topics.rpy:10747
 translate spanish monika_timeconcern_day_allow_6_b126bb1b:
@@ -1341,7 +1341,7 @@ translate spanish monika_timeconcern_day_allow_7_49e487ee:
 translate spanish monika_timeconcern_day_allow_7_edaa331b:
 
     # m 1eka "I love you, and I would do anything to make you happy..."
-    m 1eka "Te quiero y haría cualquier cosa para hacerte feliz..."
+    m 1eka "Te quiero y haría lo que fuera por verte feliz..."
 
 # game/script-topics.rpy:10760
 translate spanish monika_timeconcern_day_allow_7_aebffafa:
@@ -1731,7 +1731,7 @@ translate spanish monika_travelling_509545db:
 translate spanish monika_travelling_d2594e47:
 
     # m 1hua "I would love to see everything there is to be seen."
-    m 1hua "Me encantaría ver todo lo que hay por ver."
+    m 1hua "Me encantaría verlo todo."
 
 # game/script-topics.rpy:10897
 translate spanish monika_travelling_d1ba6998:
@@ -1755,7 +1755,7 @@ translate spanish monika_travelling_8e2afc2a:
 translate spanish monika_travelling_247835ca:
 
     # m 3ekbsa "I'd be happy just to be there with you, after all."
-    m 3ekbsa "Al fin y al cabo, con estar allí contigo ya sería feliz."
+    m 3ekbsa "Al fin y al cabo, con estar allí contigo ya me bastaría."
 
 # game/script-topics.rpy:10904
 translate spanish monika_travelling_015c1830:
@@ -1797,7 +1797,7 @@ translate spanish monika_metamorphosis_70bfe046:
 translate spanish monika_metamorphosis_084657ca:
 
     # m 4euc "The plot revolves around his daily life as he tries to get used to his new body."
-    m 4euc "La trama gira en torno a su vida diaria mientras intenta acostumbrarse a su nuevo cuerpo."
+    m 4euc "Cuenta su día a día mientras intenta acostumbrarse a su nuevo cuerpo."
 
 # game/script-topics.rpy:10930
 translate spanish monika_metamorphosis_e2977b2c:
@@ -1929,7 +1929,7 @@ translate spanish monika_dating_be66d582:
 translate spanish monika_dating_0c8eb7dd:
 
     # extend 3ekbfa "no matter how many heartbreaks you've been through, I'll always be here for you."
-    extend 3ekbfa " no importa por cuántos desengaños hayas pasado, yo siempre estaré aquí para ti."
+    extend 3ekbfa " no importa por cuántos desengaños hayas pasado, yo siempre voy a estar a tu lado."
 
 # game/script-topics.rpy:10984
 translate spanish monika_dating_eea1f589:

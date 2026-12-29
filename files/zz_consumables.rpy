@@ -206,7 +206,7 @@ translate spanish mas_consumables_generic_finished_prepping_7a2f3a16:
 translate spanish mas_consumables_refill_explain_819b455e:
 
     # m 3rksdla "I'd duplicate what I have now...but when I tried before, it just wasn't the same..."
-    m 3rksdla "Duplicaría lo que tengo ahora... pero cuando lo intenté antes, no era lo mismo, sin más..."
+    m 3rksdla "Duplicaría lo que tengo ahora... pero la otra vez que lo intenté, no era lo mismo..."
 
 # game/zz_consumables.rpy:1584
 translate spanish mas_consumables_refill_explain_ca2f1dde:

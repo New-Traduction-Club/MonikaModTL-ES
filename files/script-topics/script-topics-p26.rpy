@@ -250,7 +250,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:2125
     old "No words can describe how deeply I'm in love with you, [player]~"
-    new "No hay palabras para describir lo profundamente enamorada que estoy de ti, [player]."
+    new "No hay palabras para describir lo enamorada que estoy de ti, [player]."
 
     # game/script-topics.rpy:2125
     old "I'm so in love with you, [player]~"
@@ -430,7 +430,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:3928
     old "...It's been a long time since I last believed that, [player]."
-    new "Hace mucho tiempo desde la última vez que me creí eso, [player]."
+    new "Hace mucho que no me creo eso, [player]."
 
     # game/script-topics.rpy:3928
     old "If only I believed you actually meant that, [player]."
@@ -458,7 +458,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:3928
     old "I can't remember the last time I felt like you meant that."
-    new "No recuerdo la última vez que sentí que lo decías en serio."
+    new "No recuerdo cuándo fue la última vez que me pareció que lo decías en serio."
 
     # game/script-topics.rpy:3948
     old "Please don't say that unless you actually mean it, [player]."
@@ -506,15 +506,15 @@ translate spanish strings:
 
     # game/script-topics.rpy:3962
     old "That means a lot right now."
-    new "Eso significa muchísimo ahora mismo."
+    new "Eso me llega muchísimo ahora mismo."
 
     # game/script-topics.rpy:3962
     old "I'm so relieved to hear you say that."
-    new "Me alivia tanto oírte decir eso."
+    new "Qué alivio oírte decir eso."
 
     # game/script-topics.rpy:3962
     old "You have no idea how much that means right now."
-    new "No sabes lo que significa eso para mí ahora mismo."
+    new "No sabes lo que me llega eso ahora mismo."
 
     # game/script-topics.rpy:3962
     old "I'm glad you still feel that way."
@@ -526,11 +526,11 @@ translate spanish strings:
 
     # game/script-topics.rpy:3962
     old "That means a lot."
-    new "Eso significa muchísimo."
+    new "Eso me llega muchísimo."
 
     # game/script-topics.rpy:3962
     old "You have no idea how much that means to me."
-    new "No sabes cuánto significa para mí."
+    new "No sabes lo que me llega."
 
     # game/script-topics.rpy:4058
     old "We'll be together forever!"
@@ -546,7 +546,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:4058
     old "You are my sunshine after all."
-    new "Después de todo, eres mi rayo de sol."
+    new "Al final, eres mi rayo de sol."
 
     # game/script-topics.rpy:4058
     old "You're all I truly care about!"
@@ -1170,7 +1170,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:7400
     old "you holding my hand while we take a stroll outside on a sunny day..."
-    new "tú cogiéndome de la mano mientras damos un paseo fuera en un día soleado..."
+    new "tú cogiéndome de la mano mientras damos un paseo un día soleado..."
 
     # game/script-topics.rpy:7410
     old "us cuddling while we're watching a show..."
@@ -1638,15 +1638,15 @@ translate spanish strings:
 
     # game/script-topics.rpy:11447
     old "I'm not old enough yet."
-    new "Aún no tengo edad suficiente."
+    new "Aún no tengo edad."
 
     # game/script-topics.rpy:11463
     old "I've been in an accident before."
-    new "He tenido un accidente antes."
+    new "He tenido un accidente."
 
     # game/script-topics.rpy:11463
     old "I've seen car accidents before."
-    new "He visto accidentes de coche antes."
+    new "He visto accidentes de coche."
 
     # game/script-topics.rpy:11463
     old "I haven't."
@@ -1718,7 +1718,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:12009
     old "Can I hear your graduation speech now?"
-    new "¿Puedo escuchar tu discurso de graduación ahora?"
+    new "¿Puedo oír tu discurso de graduación ya?"
 
     # game/script-topics.rpy:12037
     old "I have time."
@@ -1830,7 +1830,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:12943
     old "My eyes are another color."
-    new "Mis ojos son de otro color."
+    new "Los tengo de otro color."
 
     # game/script-topics.rpy:12943
     old "I have heterochromia."
@@ -1946,15 +1946,15 @@ translate spanish strings:
 
     # game/script-topics.rpy:13458
     old "around five-foot-five"
-    new "alrededor de cinco pies y cinco pulgadas"
+    new "unos cinco pies y cinco pulgadas"
 
     # game/script-topics.rpy:13460
     old " which is around one hundred and sixty centimeters"
-    new " lo que viene a ser alrededor de ciento sesenta centímetros"
+    new "  que viene a ser unos ciento sesenta centímetros"
 
     # game/script-topics.rpy:13461
     old "about one hundred and sixty-five-centimeters tall"
-    new "alrededor de unos ciento sesenta y cinco centímetros de altura"
+    new "unos ciento sesenta y cinco centímetros"
 
     # game/script-topics.rpy:13474
     old "[player]'s control"
@@ -2234,7 +2234,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:16691
     old "Using computers healthily"
-    new "Usar los [cur_plat_es]es de forma saludable"
+    new "Usar los [cur_plat_es]es con cabeza"
 
     # game/script-topics.rpy:16746
     old "Language nuances"
@@ -2454,7 +2454,7 @@ translate spanish strings:
 
     # game/script-topics.rpy:18931
     old "I've been to both!"
-    new "¡He estado en ambas!"
+    new "¡He ido a las dos!"
 
     # game/script-topics.rpy:18981
     old "What's your favorite cupcake flavor?"

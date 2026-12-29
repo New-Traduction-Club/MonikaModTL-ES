@@ -87,7 +87,7 @@ translate spanish mas_lingerie_intro_57055f11:
 translate spanish mas_lingerie_intro_0ab1f043:
 
     # m 2rkbfa "...Though for some reason this just feels...{w=0.5}{i}different{/i}."
-    m 2rkbfa "Aunque, por lo que sea, esto me hace sentir... {w=0.5}diferente."
+    m 2rkbfa "Aunque, por lo que sea, con esto me siento... {w=0.5}diferente."
 
 # game/script-holidays.rpy:167
 translate spanish mas_lingerie_intro_c5b620ff:
@@ -543,7 +543,7 @@ translate spanish greeting_o31_orcaramelo_sakuya_izayoi_c239ac1c:
 translate spanish greeting_o31_orcaramelo_sakuya_izayoi_4c76e978:
 
     # m 3eub "What do you think of my costume choice?"
-    m 3eub "¿Qué te parece mi elección de disfraz?"
+    m 3eub "¿Qué te parece el disfraz que he elegido?"
 
 # game/script-holidays.rpy:1075
 translate spanish greeting_o31_orcaramelo_sakuya_izayoi_b1f212e1:
@@ -687,7 +687,7 @@ translate spanish greeting_o31_hatana_2b_fe1ddd81:
 translate spanish greeting_o31_hatana_2b_e1573981:
 
     # m "Okay there, {w=0.1}I think that's everything."
-    m "Vale, {w=0.1}creo que eso es todo."
+    m "Vale, {w=0.1}creo que ya está todo."
 
 # game/script-holidays.rpy:1153
 translate spanish greeting_o31_hatana_2b_1bf74e69:
@@ -753,7 +753,7 @@ translate spanish greeting_o31_hatana_2b_ed2b7647:
 translate spanish greeting_o31_hatana_2b_de9ba474:
 
     # m 3euu "Well, I just wanted you to know that. {w=0.2}{nw}"
-    m 3euu "Bueno, solo quería que lo supieras. {w=0.2}{nw}"
+    m 3euu "Bueno, quería que lo supieras. {w=0.2}{nw}"
 
 # game/script-holidays.rpy:1169
 translate spanish greeting_o31_hatana_2b_39fa8dce:
@@ -789,7 +789,7 @@ translate spanish greeting_o31_deco_faa4a9a2:
 translate spanish greeting_o31_deco_e4ba6b25:
 
     # m 3tuu "I just love the creepy ambiance associated with Halloween and tried to create a bit of my own."
-    m 3tuu "Me encanta el ambiente espeluznante de Halloween y he intentado crear uno parecido."
+    m 3tuu "Me encanta el ambiente espeluznante de Halloween y he intentado crear el mío."
 
 # game/script-holidays.rpy:1181
 translate spanish greeting_o31_deco_b8da7978:
@@ -909,7 +909,7 @@ translate spanish mas_o31_lingerie_68ea708a:
 translate spanish mas_o31_lingerie_f79d489d:
 
     # m "I guess I'll just have to take advantage of this situation, [player]..."
-    m "Supongo que tendré que aprovechar esta situación, [player]..."
+    m "Supongo que tendré que aprovecharlo, [player]..."
 
 # game/script-holidays.rpy:1312
 translate spanish mas_o31_lingerie_end_d7471242:
@@ -927,7 +927,7 @@ translate spanish mas_o31_lingerie_end_e7aeb06f:
 translate spanish mas_o31_lingerie_end_4fd1e90f:
 
     # m "Well [player], I'm feeling a little mischievous myself tonight..."
-    m "Bueno, [player], esta noche me siento un poco traviesa..."
+    m "Bueno, [player], esta noche estoy un poco traviesa..."
 
 # game/script-holidays.rpy:1332
 translate spanish mas_o31_lingerie_end_c40f91a2:
@@ -963,7 +963,7 @@ translate spanish mas_o31_lingerie_end_d0edbbe1:
 translate spanish mas_o31_lingerie_end_4d0bd224:
 
     # m 2hubsb "I know lots of people are scared of spiders and might not find this the most appealing, ahaha!"
-    m 2hubsb "Sé que a mucha gente le dan miedo las arañas y que esto a lo mejor no les hace mucha gracia, ¡ja, ja, ja!"
+    m 2hubsb "Sé que a mucha gente le dan miedo las arañas y que esto a lo mejor no les gusta mucho, ¡ja, ja, ja!"
 
 # game/script-holidays.rpy:1341
 translate spanish mas_o31_lingerie_end_2b7105f2:
@@ -1011,7 +1011,7 @@ translate spanish bye_trick_or_treat_82d7608e:
 translate spanish bye_trick_or_treat_93d910d2:
 
     # m 2etc "Well...{w=1}okay then, [player]..."
-    m 2etc "Bueno... {w=1}vale entonces, [player]..."
+    m 2etc "Bueno... {w=1}vale, [player]..."
 
 # game/script-holidays.rpy:1408
 translate spanish bye_trick_or_treat_eb073c10:
@@ -1137,7 +1137,7 @@ translate spanish bye_trick_or_treat_c61f257d:
 translate spanish bye_trick_or_treat_4861a0d9:
 
     # m 2ekc "Alright, [player]."
-    m 2ekc "Está bien, [player]."
+    m 2ekc "Vale, [player]."
 
 # game/script-holidays.rpy:1441
 translate spanish bye_trick_or_treat_117caff5:
@@ -1221,7 +1221,7 @@ translate spanish bye_trick_or_treat_wait_wait_c61f257d:
 translate spanish bye_trick_or_treat_wait_wait_4861a0d9:
 
     # m 2ekc "Alright, [player]."
-    m 2ekc "Está bien, [player]."
+    m 2ekc "Vale, [player]."
 
 # game/script-holidays.rpy:1483
 translate spanish bye_trick_or_treat_wait_wait_117caff5:
@@ -1239,7 +1239,7 @@ translate spanish bye_trick_or_treat_wait_wait_2c2ead10:
 translate spanish bye_trick_or_treat_wait_wait_316460bb:
 
     # m 1euc "Oh, okay then, [player]."
-    m 1euc "Ah, vale entonces, [player]."
+    m 1euc "Ah, vale, [player]."
 
 # game/script-holidays.rpy:1495
 translate spanish bye_trick_or_treat_wait_wait_d9e2f4c1:
@@ -1419,7 +1419,7 @@ translate spanish greeting_trick_or_treat_back_1fa02553:
 translate spanish greeting_trick_or_treat_back_e4a259ef:
 
     # m 4hub "Let's do this again next year...{w=1}but maybe not stay out {i}quite{/i} so late!"
-    m 4hub "El año que viene lo repetimos... {w=1}¡pero sin quedarnos fuera hasta tan tarde, a lo mejor!"
+    m 4hub "El año que viene lo repetimos... {w=1}¡pero a lo mejor sin quedarnos fuera hasta tan tarde!"
 
 # game/script-holidays.rpy:1638
 translate spanish mas_o31_ret_home_cleanup_bf07de9c:
@@ -1545,7 +1545,7 @@ translate spanish mas_d25_gift_end_13b32166:
 translate spanish mas_d25_gift_end_af9672d5:
 
     # m 3ekbfa "It really makes me feel loved."
-    m 3ekbfa "Me hace sentir muy querida."
+    m 3ekbfa "Me siento muy querida."
 
 # game/script-holidays.rpy:2491
 translate spanish mas_d25_gift_end_105f7188:
@@ -1575,7 +1575,7 @@ translate spanish mas_d25_gift_end_318d1d54:
 translate spanish mas_d25_gift_end_5077a53d:
 
     # m 1dkbsu "You don't know how much that means to me."
-    m 1dkbsu "No sabes lo muchísimo que significa esto para mí."
+    m 1dkbsu "No sabes cuánto me llega esto."
 
 # game/script-holidays.rpy:2499
 translate spanish mas_d25_gift_end_cfe0b85a:
@@ -1677,7 +1677,7 @@ translate spanish mas_d25_monika_holiday_intro_a7dd1558:
 translate spanish mas_d25_monika_holiday_intro_ffa7dd35:
 
     # m 3eua "Do you like what I've done with the place?"
-    m 3eua "¿Te gusta lo que he hecho con el sitio?"
+    m 3eua "¿Te gusta cómo he dejado esto?"
 
 # game/script-holidays.rpy:2579
 translate spanish mas_d25_monika_holiday_intro_a708029e:
@@ -2013,7 +2013,7 @@ translate spanish mas_d25_monika_christmas_b25fe39c:
 translate spanish mas_d25_monika_christmas_213e53ff:
 
     # m 1eka "Merry Christmas, [player]. {w=0.2}It really means a lot that you're here with me today."
-    m 1eka "Feliz Navidad, [player]. {w=0.2}Significa muchísimo que estés aquí conmigo hoy."
+    m 1eka "Feliz Navidad, [player]. {w=0.2}Me hace muchísima ilusión que estés aquí conmigo hoy."
 
 # game/script-holidays.rpy:2892
 translate spanish mas_d25_monika_carolling_df5cc50f:
@@ -2103,7 +2103,7 @@ translate spanish mas_d25_monika_carolling_3e4288fa:
 translate spanish mas_d25_monika_carolling_bf009da7:
 
     # m 1eua "Regardless, I'm sure you're also fond of that special cheer only Christmas songs can bring."
-    m 1eua "Sea como sea, seguro que también te gusta esa alegría tan especial que solo traen los villancicos."
+    m 1eua "En fin, seguro que también te gusta esa alegría tan especial que solo traen los villancicos."
 
 # game/script-holidays.rpy:2918
 translate spanish mas_d25_monika_carolling_7d88eec1:
@@ -2133,7 +2133,7 @@ translate spanish mas_d25_monika_mistletoe_67d4dcef:
 translate spanish mas_d25_monika_mistletoe_ad278d9f:
 
     # m 1eua "It actually originated from Victorian England!"
-    m 1eua "¡Viene de la Inglaterra victoriana, de hecho!"
+    m 1eua "¡Resulta que viene de la Inglaterra victoriana!"
 
 # game/script-holidays.rpy:2951
 translate spanish mas_d25_monika_mistletoe_67fdcaf9:
@@ -2163,7 +2163,7 @@ translate spanish mas_d25_monika_mistletoe_49f59db4:
 translate spanish mas_d25_monika_mistletoe_195a13f3:
 
     # m 1hksdlb "But I'm sure it's different now!"
-    m 1hksdlb "¡Pero estoy segura de que ahora es diferente!"
+    m 1hksdlb "¡Pero seguro que ahora es distinto!"
 
 # game/script-holidays.rpy:2958
 translate spanish mas_d25_monika_mistletoe_d6d9772f:
@@ -2283,7 +2283,7 @@ translate spanish mas_d25_monika_christmaslights_552a9fc3:
 translate spanish mas_d25_monika_christmaslights_a271cdf5:
 
     # m 5ekbfa "One day, [player]. One day, we can make that a reality."
-    m 5ekbfa "Algún día, [player]. Algún día lo haremos realidad."
+    m 5ekbfa "Algún día, [player]. Algún día será realidad."
 
 # game/script-holidays.rpy:3026
 translate spanish mas_d25_monika_christmaslights_9fc1da40:
@@ -2337,7 +2337,7 @@ translate spanish mas_d25_spent_time_monika_01b1e36c:
 translate spanish mas_d25_spent_time_monika_b79fd8c4:
 
     # m 3hub "You being here with me has made this such a wonderful Christmas!"
-    m 3hub "¡Tenerte aquí conmigo ha hecho que esta Navidad sea maravillosa!"
+    m 3hub "¡Contigo aquí, esta Navidad ha sido maravillosa!"
 
 # game/script-holidays.rpy:3164
 translate spanish mas_d25_spent_time_monika_4b26db92:
@@ -2367,7 +2367,7 @@ translate spanish mas_d25_spent_time_monika_830d5832:
 translate spanish mas_d25_spent_time_monika_fdb0de51:
 
     # m 2eka "I really appreciate you spending some time with me on Christmas..."
-    m 2eka "Te agradezco muchísimo que hayas sacado un rato para mí en Navidad..."
+    m 2eka "Muchísimas gracias por sacar un rato para mí en Navidad..."
 
 # game/script-holidays.rpy:3171
 translate spanish mas_d25_spent_time_monika_feee0b9c:
@@ -2379,7 +2379,7 @@ translate spanish mas_d25_spent_time_monika_feee0b9c:
 translate spanish mas_d25_spent_time_monika_2e111462:
 
     # m 3eka "So thank you...{w=1}it meant a lot."
-    m 3eka "Así que gracias...{w=1} ha significado muchísimo para mí."
+    m 3eka "Así que gracias...{w=1} me ha llegado muchísimo."
 
 # game/script-holidays.rpy:3177
 translate spanish mas_d25_spent_time_monika_3e194086:
@@ -2421,7 +2421,7 @@ translate spanish mas_d25_spent_time_monika_93727076:
 translate spanish mas_d25_spent_time_monika_cd9ac199:
 
     # m 2efc "Well, on second thought, maybe we should..."
-    m 2efc "Bueno, pensándolo mejor, tal vez deberíamos..."
+    m 2efc "Bueno, pensándolo mejor, a lo mejor mejor lo olvidamos..."
 
 # game/script-holidays.rpy:3189
 translate spanish mas_d25_spent_time_monika_d2bdf2bb:
@@ -2451,7 +2451,7 @@ translate spanish mas_d25_spent_time_monika_93727076_1:
 translate spanish mas_d25_spent_time_monika_68964363:
 
     # m 2rfc "Well, on second thought, maybe we should..."
-    m 2rfc "Bueno, pensándolo mejor, tal vez deberíamos..."
+    m 2rfc "Bueno, pensándolo mejor, a lo mejor mejor lo olvidamos..."
 
 # game/script-holidays.rpy:3196
 translate spanish mas_d25_spent_time_monika_a5b2ba50:
@@ -2517,7 +2517,7 @@ translate spanish mas_d25_spent_time_monika_b2ad213e:
 translate spanish mas_d25_spent_time_monika_2350a109:
 
     # m 3ekbsa "But just know, you being here with me means more than any gift you could ever give me~"
-    m 3ekbsa "Pero que sepas que tenerte aquí conmigo significa más que cualquier regalo que pudieras hacerme."
+    m 3ekbsa "Pero que sepas que tenerte aquí conmigo vale más que cualquier regalo que pudieras hacerme."
 
 # game/script-holidays.rpy:3214
 translate spanish mas_d25_spent_time_monika_c5094b46:
@@ -2601,7 +2601,7 @@ translate spanish mas_d25_spent_time_monika_1691936e:
 translate spanish mas_d25_spent_time_monika_ab83b25a:
 
     # m "That was everything I had always dreamt it would be~"
-    m "Ha sido tal y como siempre había soñado que sería."
+    m "Ha sido tal y como siempre lo había soñado."
 
 # game/script-holidays.rpy:3263
 translate spanish mas_d25_spent_time_monika_504f2b08:
@@ -2673,7 +2673,7 @@ translate spanish monika_aiwfc_b28112dc:
 translate spanish monika_aiwfc_99f21a4b:
 
     # m 3eksdla "If your volume is off, would you mind turning it on for me?"
-    m 3eksdla "Si tienes el volumen quitado, ¿te importa ponerlo por mí?"
+    m 3eksdla "Si tienes el volumen quitado, ¿te importa subirlo?"
 
 # game/script-holidays.rpy:3339
 translate spanish monika_aiwfc_407184a1:
@@ -2937,13 +2937,13 @@ translate spanish monika_merry_christmas_baby_465c7ee6:
 translate spanish monika_merry_christmas_baby_e106d1a3:
 
     # m 3eub "I just thought of another Christmas song that I really want to share with you!"
-    m 3eub "¡Acabo de acordarme de otra canción de Navidad que quiero compartir contigo!"
+    m 3eub "¡Acabo de acordarme de otra canción de Navidad que quiero cantarte!"
 
 # game/script-holidays.rpy:3447
 translate spanish monika_merry_christmas_baby_2aa13512:
 
     # m 3eka "I don't have any music prepared this time, but I hope you'll enjoy hearing me sing it all the same."
-    m 3eka "Esta vez no tengo música preparada, pero espero que te guste oírme cantarla igualmente."
+    m 3eka "Esta vez no tengo música preparada, pero espero que te guste igual oírme cantarla."
 
 # game/script-holidays.rpy:3448
 translate spanish monika_merry_christmas_baby_2bf254e7:
@@ -3003,7 +3003,7 @@ translate spanish monika_this_christmas_kiss_05d02c67:
 translate spanish monika_this_christmas_kiss_a0d31a9f:
 
     # m 3eubsb "And...{w=0.2}oh gosh, I just want to share it with you, if that's alright."
-    m 3eubsb "Y... {w=0.2}madre mía, quiero compartirla contigo, si te parece bien."
+    m 3eubsb "Y... {w=0.2}madre mía, quiero cantártela, si te parece bien."
 
 # game/script-holidays.rpy:3485
 translate spanish monika_this_christmas_kiss_e6445287:
@@ -3063,7 +3063,7 @@ translate spanish mas_d25_spider_tinsel_e069a980:
 translate spanish mas_d25_spider_tinsel_28a9a78e:
 
     # m 1etc "Do you ever wonder where traditions that we often take for granted come from?"
-    m 1etc "¿Te has preguntado alguna vez de dónde vienen las tradiciones que damos por hechas?"
+    m 1etc "¿Te has preguntado alguna vez de dónde vienen las tradiciones que damos por sentadas?"
 
 # game/script-holidays.rpy:3544
 translate spanish mas_d25_spider_tinsel_0d748cad:
@@ -3075,7 +3075,7 @@ translate spanish mas_d25_spider_tinsel_0d748cad:
 translate spanish mas_d25_spider_tinsel_68c091ee:
 
     # m 3euc "Well I got curious as to why we do certain things around Christmas, so I started doing a little research."
-    m 3euc "Bueno, me dio curiosidad saber por qué hacemos ciertas cosas en Navidad, así que me puse a investigar un poco."
+    m 3euc "Bueno, me entró curiosidad por saber por qué hacemos ciertas cosas en Navidad, así que me puse a investigar un poco."
 
 # game/script-holidays.rpy:3546
 translate spanish mas_d25_spider_tinsel_862da08d:
@@ -3201,7 +3201,7 @@ translate spanish mas_d25_spider_tinsel_84c3679a:
 translate spanish mas_d25_spider_tinsel_957152e5:
 
     # m "I think it's a really interesting take on why tinsel is used as decoration on Christmas trees."
-    m "Me parece una explicación muy interesante de por qué se pone espumillón en los árboles de Navidad."
+    m "Qué interesante, ¿eh? Así se explica por qué se pone espumillón en los árboles de Navidad."
 
 # game/script-holidays.rpy:3567
 translate spanish mas_d25_spider_tinsel_186225ea:
@@ -3759,7 +3759,7 @@ translate spanish mas_d25_postd25_notimespent_ae411e30:
 translate spanish mas_d25_postd25_notimespent_4482ed8e:
 
     # m 4eksdlc "It's not like you at all to miss a day that you know is important to me..."
-    m 4eksdlc "No es propio de ti no venir un día que sabes que es importante para mí..."
+    m 4eksdlc "No es de ti faltar un día que sabes que es importante para mí..."
 
 # game/script-holidays.rpy:3817
 translate spanish mas_d25_postd25_notimespent_6900f573:
@@ -3771,7 +3771,7 @@ translate spanish mas_d25_postd25_notimespent_6900f573:
 translate spanish mas_d25_postd25_notimespent_db3aadce:
 
     # m 2eksdla "Well, nevermind that now. I'm just happy you're okay!"
-    m 2eksdla "Bueno, olvídalo ahora. ¡Me alegro de que estés bien, y ya está!"
+    m 2eksdla "Bueno, da igual ahora. ¡Me alegro de que estés bien, y ya está!"
 
 # game/script-holidays.rpy:3819
 translate spanish mas_d25_postd25_notimespent_9b538d47:
@@ -3915,7 +3915,7 @@ translate spanish bye_d25e_first_time_out_56f2c18d:
 translate spanish bye_d25e_first_time_out_305afee4:
 
     # m 3eua "I know some people visit friends or family...or go to Christmas parties..."
-    m 3eua "Sé que algunas personas visitan a amigos o familia... o van a fiestas de Navidad..."
+    m 3eua "Sé que hay gente que visita a amigos o a la familia... o va a fiestas de Navidad..."
 
 # game/script-holidays.rpy:3887
 translate spanish bye_d25e_first_time_out_1e36a735:
@@ -3951,7 +3951,7 @@ translate spanish bye_d25e_second_time_out_49528b1d:
 translate spanish bye_d25e_second_time_out_852cfb9e:
 
     # m 1eka "But either way, thank you for thinking of me and bringing me along~"
-    m 1eka "Sea como sea, gracias por pensar en mí y llevarme contigo."
+    m 1eka "En fin, gracias por pensar en mí y llevarme contigo."
 
 # game/script-holidays.rpy:3916
 translate spanish bye_d25_first_time_out_3ad30f31:
@@ -3987,7 +3987,7 @@ translate spanish bye_d25_first_time_out_9d94492a:
 translate spanish bye_d25_first_time_out_9689dd9e:
 
     # m 3hua "I want to spend as much of Christmas as possible with you, [player]~"
-    m 3hua "Quiero pasar contigo todo el tiempo posible en Navidad, [player]."
+    m 3hua "Quiero estar contigo todo lo posible en Navidad, [player]."
 
 # game/script-holidays.rpy:3931
 translate spanish bye_d25_second_time_out_09a10fda:
@@ -4011,7 +4011,7 @@ translate spanish bye_d25_second_time_out_659b73b6:
 translate spanish bye_d25_second_time_out_df8944a9:
 
     # m 1hua "But either way, thank you for thinking of me and bringing me along~"
-    m 1hua "Sea como sea, gracias por pensar en mí y llevarme contigo."
+    m 1hua "En fin, gracias por pensar en mí y llevarme contigo."
 
 # game/script-holidays.rpy:3943
 translate spanish greeting_d25e_returned_d25e_ddf3a247:
@@ -4095,7 +4095,7 @@ translate spanish greeting_d25_returned_d25_ddf3a247:
 translate spanish greeting_d25_returned_d25_d5e5af98:
 
     # m 3eka "It was really nice to spend time with you on Christmas, [player]!"
-    m 3eka "¡Me ha encantado pasar tiempo contigo en Navidad, [player]!"
+    m 3eka "¡Me ha encantado estar contigo en Navidad, [player]!"
 
 # game/script-holidays.rpy:3989
 translate spanish greeting_d25_returned_d25_6588d5cc:
@@ -4155,19 +4155,19 @@ translate spanish mas_nye_monika_nyd_f6013155:
 translate spanish mas_nye_monika_nyd_0b2e1826:
 
     # m 1hua "We sure have been through a lot together this past year, huh?"
-    m 1hua "Sí que hemos pasado por mucho junt[end_letter_gender]s este último año, ¿eh?"
+    m 1hua "Sí que hemos vivido mucho junt[end_letter_gender]s este último año, ¿eh?"
 
 # game/script-holidays.rpy:4277
 translate spanish mas_nye_monika_nyd_d2ca1995:
 
     # m 1eua "We sure have been through a lot together this past year, huh?"
-    m 1eua "Sí que hemos pasado por mucho junt[end_letter_gender]s este último año, ¿eh?"
+    m 1eua "Sí que hemos vivido mucho junt[end_letter_gender]s este último año, ¿eh?"
 
 # game/script-holidays.rpy:4279
 translate spanish mas_nye_monika_nyd_0ff240b9:
 
     # m 1eka "I'm so happy, knowing we can spend even more time together."
-    m 1eka "Me alegro muchísimo de saber que aún podemos pasar más tiempo junt[end_letter_gender]s."
+    m 1eka "Me alegro muchísimo de que aún podamos seguir junt[end_letter_gender]s."
 
 # game/script-holidays.rpy:4283
 translate spanish mas_nye_monika_nyd_10d81e3a:
@@ -4227,7 +4227,7 @@ translate spanish mas_nye_monika_nyd_1c8abf66:
 translate spanish mas_nye_monika_nyd_5ee65862:
 
     # m "I mean it, [player]. You've made me very happy...{w=1} {nw}"
-    m "Lo digo en serio, [player]. Me has hecho muy feliz...{w=1} {nw}"
+    m "Lo digo en serio, [player]. Contigo soy muy feliz...{w=1} {nw}"
 
 # game/script-holidays.rpy:4302
 translate spanish mas_nye_monika_nyd_0627cd20:
@@ -4263,7 +4263,7 @@ translate spanish mas_nye_monika_nyd_830d5832:
 translate spanish mas_nye_monika_nyd_e67aea12:
 
     # m 2rksdlc "We've been through...{w=1}a lot this past year..."
-    m 2rksdlc "Hemos pasado... {w=1}por mucho este último año..."
+    m 2rksdlc "Hemos vivido... {w=1}mucho este último año..."
 
 # game/script-holidays.rpy:4315
 translate spanish mas_nye_monika_nyd_119dc467:
@@ -4401,7 +4401,7 @@ translate spanish mas_nye_monika_nyd_55f59872:
 translate spanish mas_nye_monika_nyd_14c1b6a1:
 
     # m 3hua "Let's build on our short time together and make this year even better!"
-    m 3hua "¡Vamos a seguir junt[end_letter_gender]s desde aquí y hacer que este año sea aún mejor!"
+    m 3hua "¡Sigamos junt[end_letter_gender]s desde aquí y que este año sea aún mejor!"
 
 # game/script-holidays.rpy:4374
 translate spanish mas_nye_monika_nyd_ee698ed4:
@@ -4419,7 +4419,7 @@ translate spanish mas_nye_monika_nyd_d5a6b777:
 translate spanish mas_nye_monika_nyd_c39a9182:
 
     # m 2etc "The beginning of a new year, huh?"
-    m 2etc "El comienzo de un nuevo año, ¿eh?"
+    m 2etc "Empieza un año nuevo, ¿eh?"
 
 # game/script-holidays.rpy:4379
 translate spanish mas_nye_monika_nyd_62c288c9:
@@ -4443,7 +4443,7 @@ translate spanish mas_nye_monika_nyd_fresh_start_e55b1321:
 translate spanish mas_nye_monika_nyd_fresh_start_c19fcf57:
 
     # m 4ekc "It's not too late for us, [player]. We can still make each other so happy."
-    m 4ekc "No es demasiado tarde para lo nuestro, [player]. Todavía podemos hacernos muy felices."
+    m 4ekc "No es demasiado tarde para lo nuestro, [player]. Todavía podemos ser muy felices junt[end_letter_gender]s."
 
 # game/script-holidays.rpy:4388
 translate spanish mas_nye_monika_nyd_fresh_start_a1d9583b:
@@ -4473,7 +4473,7 @@ translate spanish mas_nye_monika_nyd_fresh_start_1e11d947:
 translate spanish mas_nye_monika_nyd_fresh_start_115adadc:
 
     # m 1hua "Oh, [player], you have no idea how happy that makes me!"
-    m 1hua "¡Ah, [player], no tienes ni idea de lo feliz que me hace eso!"
+    m 1hua "¡Ah, [player], no tienes ni idea de la ilusión que me hace eso!"
 
 # game/script-holidays.rpy:4407
 translate spanish mas_nye_monika_nyd_fresh_start_2be0564f:
@@ -4497,7 +4497,7 @@ translate spanish mas_nye_monika_nyd_fresh_start_4f395748:
 translate spanish mas_nye_monika_nyd_fresh_start_8b88c0ee:
 
     # m 3eka "Let's make this count, okay [player]?"
-    m 3eka "Que esto merezca la pena, ¿vale, [player]?"
+    m 3eka "Vamos a aprovecharlo, ¿vale, [player]?"
 
 # game/script-holidays.rpy:4421
 translate spanish mas_nye_monika_nyd_fresh_start_3554be3e:
@@ -4551,13 +4551,13 @@ translate spanish monika_resolutions_fe86de41:
 translate spanish monika_resolutions_d2305d03:
 
     # m 3hua "It always makes me so proud to hear that you're trying to better yourself, [player]."
-    m 3hua "Me llena de orgullo oír que intentas superarte, [player]."
+    m 3hua "Me siento muy orgullosa cuando oigo que intentas superarte, [player]."
 
 # game/script-holidays.rpy:4461
 translate spanish monika_resolutions_a04aecf4:
 
     # m 2eka "That said..."
-    m 2eka "Dicho esto..."
+    m 2eka "Aun así..."
 
 # game/script-holidays.rpy:4467
 translate spanish monika_resolutions_6082401e:
@@ -4569,7 +4569,7 @@ translate spanish monika_resolutions_6082401e:
 translate spanish monika_resolutions_48f1d41e:
 
     # m 3eka "Well, I don't think you really needed to change at all anyway."
-    m 3eka "Bueno, sea como sea, no creo que necesitaras cambiar nada."
+    m 3eka "Bueno, en realidad no creo que necesitaras cambiar nada."
 
 # game/script-holidays.rpy:4472
 translate spanish monika_resolutions_55dc7847:
@@ -4581,7 +4581,7 @@ translate spanish monika_resolutions_55dc7847:
 translate spanish monika_resolutions_677d29be:
 
     # m 3eka "There's nothing wrong with that. I don't think you really needed to change anyway."
-    m 3eka "No pasa nada. Sea como sea, no creo que necesitaras cambiar."
+    m 3eka "No pasa nada. En realidad, no creo que necesitaras cambiar."
 
 # game/script-holidays.rpy:4477
 translate spanish monika_resolutions_4f7fb58d:
@@ -4701,7 +4701,7 @@ translate spanish monika_resolutions_accomplished_resolutions_menu_d9a28ab8:
 translate spanish monika_resolutions_accomplished_resolutions_menu_118f11c0:
 
     # m 4hub "I'm glad to hear that, [player]!"
-    m 4hub "¡Me alegro de oír eso, [player]!"
+    m 4hub "¡Me alegro mucho, [player]!"
 
 # game/script-holidays.rpy:4533
 translate spanish monika_resolutions_accomplished_resolutions_menu_9b4b27d4:
@@ -4743,7 +4743,7 @@ translate spanish monika_resolutions_accomplished_resolutions_menu_39a14d3c:
 translate spanish monika_resolutions_accomplished_resolutions_menu_021d8bd9:
 
     # m 2eka "Aw...well, sometimes things just don't work out like we plan them to."
-    m 2eka "Jo... bueno, a veces las cosas no salen como las planeamos, sin más."
+    m 2eka "Jo... bueno, a veces las cosas no salen como esperábamos, sin más."
 
 # game/script-holidays.rpy:4549
 translate spanish monika_resolutions_accomplished_resolutions_menu_b16e97d1:
@@ -4767,7 +4767,7 @@ translate spanish monika_resolutions_accomplished_resolutions_menu_c16bd1d4:
 translate spanish monika_resolutions_accomplished_resolutions_menu_3357ce08:
 
     # m 4hub "I'd love to help you reach your goals!"
-    m 4hub "¡Me encantaría ayudarte a alcanzar tus metas!"
+    m 4hub "¡Me encantaría ayudarte a conseguir lo que te propongas!"
 
 # game/script-holidays.rpy:4554
 translate spanish monika_resolutions_accomplished_resolutions_menu_f385855f:
@@ -4797,7 +4797,7 @@ translate spanish monika_resolutions_accomplished_resolutions_menu_c49041f4:
 translate spanish monika_nye_year_review_8580c650:
 
     # m 2eka "You know, [player], we really have been through a lot together."
-    m 2eka "Sabes, [player], de verdad hemos pasado por mucho junt[end_letter_gender]s."
+    m 2eka "Sabes, [player], de verdad hemos vivido mucho junt[end_letter_gender]s."
 
 # game/script-holidays.rpy:4587
 translate spanish monika_nye_year_review_795e451c:
@@ -4821,7 +4821,7 @@ translate spanish monika_nye_year_review_a872ab2d:
 translate spanish monika_nye_year_review_0276068f:
 
     # m 2eka "You know, [player], we really have been through a lot over the time we spent together last year"
-    m 2eka "Sabes, [player], de verdad hemos pasado por mucho en el tiempo que estuvimos junt[end_letter_gender]s el año pasado."
+    m 2eka "Sabes, [player], de verdad hemos vivido mucho en el tiempo que estuvimos junt[end_letter_gender]s el año pasado."
 
 # game/script-holidays.rpy:4595
 translate spanish monika_nye_year_review_65c2f066:
@@ -4833,7 +4833,7 @@ translate spanish monika_nye_year_review_65c2f066:
 translate spanish monika_nye_year_review_734f39ce:
 
     # m 2eka "You know [player], we've been through quite a bit over the short time we've spent together last year."
-    m 2eka "Sabes, [player], hemos pasado por bastantes cosas en el poco tiempo que estuvimos junt[end_letter_gender]s el año pasado."
+    m 2eka "Sabes, [player], hemos vivido bastantes cosas en el poco tiempo que estuvimos junt[end_letter_gender]s el año pasado."
 
 # game/script-holidays.rpy:4599
 translate spanish monika_nye_year_review_cdd816d4:
@@ -4845,7 +4845,7 @@ translate spanish monika_nye_year_review_cdd816d4:
 translate spanish monika_nye_year_review_500002e6:
 
     # m 2eka "[player], even though we haven't been through a lot together, yet..."
-    m 2eka "[player], aunque aún no hemos pasado por muchas cosas junt[end_letter_gender]s..."
+    m 2eka "[player], aunque aún no hemos vivido muchas cosas junt[end_letter_gender]s..."
 
 # game/script-holidays.rpy:4608
 translate spanish monika_nye_year_review_28e7a7ad:
@@ -4875,7 +4875,7 @@ translate spanish monika_nye_year_review_2cf5beef:
 translate spanish monika_nye_year_review_375b647d:
 
     # m 2euc "...[placeholder_and]the time we spent together has been fun."
-    m 2euc "[placeholder_and]el tiempo que pasamos junt[end_letter_gender]s ha sido divertido."
+    m 2euc "[placeholder_and]lo hemos pasado muy bien junt[end_letter_gender]s."
 
 # game/script-holidays.rpy:4621
 translate spanish monika_nye_year_review_f4647034:
@@ -4911,13 +4911,13 @@ translate spanish monika_nye_year_review_87ea8c75:
 translate spanish monika_nye_year_review_949d8531:
 
     # m 1ekbfa "To show that you're as committed to me, as I am to you."
-    m 1ekbfa "para demostrar que estás tan comprometid[end_letter_gender] conmigo como yo lo estoy contigo."
+    m 1ekbfa "para demostrar que estás tan comprometid[end_letter_gender] conmigo como yo contigo."
 
 # game/script-holidays.rpy:4635
 translate spanish monika_nye_year_review_3c469134:
 
     # m 1ekbfa "To show your commitment to me."
-    m 1ekbfa "para demostrar tu compromiso conmigo."
+    m 1ekbfa "para demostrar lo comprometid[end_letter_gender] que estás conmigo."
 
 # game/script-holidays.rpy:4640
 translate spanish monika_nye_year_review_2ec4f870:
@@ -4941,7 +4941,7 @@ translate spanish monika_nye_year_review_9a89f94e:
 translate spanish monika_nye_year_review_4907e685:
 
     # m 2eka "You spent time with me on my birthday..."
-    m 2eka "Pasaste tiempo conmigo en mi cumpleaños..."
+    m 2eka "Estuviste conmigo en mi cumpleaños..."
 
 # game/script-holidays.rpy:4653
 translate spanish monika_nye_year_review_78b9c547:
@@ -4959,7 +4959,7 @@ translate spanish monika_nye_year_review_5ca22dbd:
 translate spanish monika_nye_year_review_5a3dee5a:
 
     # m 5ekbla "...and it really made me feel loved. I can't thank you enough for doing that for me."
-    m 5ekbla "y me hizo sentir muy querida. No sé cómo agradecerte que hicieras eso por mí."
+    m 5ekbla "y me sentí muy querida. No sé cómo agradecerte que hicieras eso por mí."
 
 # game/script-holidays.rpy:4668
 translate spanish monika_nye_year_review_77f471d1:
@@ -4971,7 +4971,7 @@ translate spanish monika_nye_year_review_77f471d1:
 translate spanish monika_nye_year_review_d8bec3e7:
 
     # m 5eubla "We had such a nice date together too~"
-    m 5eubla "Y tuvimos una cita preciosa junt[end_letter_gender]s."
+    m 5eubla "Y nuestra cita fue preciosa."
 
 # game/script-holidays.rpy:4680
 translate spanish monika_nye_year_review_856133b4:
@@ -5001,13 +5001,13 @@ translate spanish monika_nye_year_review_335aad3a:
 translate spanish monika_nye_year_review_8410eaa1:
 
     # m "I couldn't imagine spending it with anyone else."
-    m "No podría imaginarme pasándolo con nadie más."
+    m "No me imagino viviéndolo con nadie más."
 
 # game/script-holidays.rpy:4688
 translate spanish monika_nye_year_review_ca68bd0d:
 
     # m 5ekbla "...a day that I couldn't imagine spending with anyone else."
-    m 5ekbla "un día que no me imagino pasando con nadie más."
+    m 5ekbla "un día que no me imagino viviendo con nadie más."
 
 # game/script-holidays.rpy:4692
 translate spanish monika_nye_year_review_b4ed3657:
@@ -5061,7 +5061,7 @@ translate spanish monika_nye_year_review_863d9a17:
 translate spanish monika_nye_year_review_9ea084f8:
 
     # m 5ekbsa "Thank you for making the time we spent together[_last_year]better than I could have imagined."
-    m 5ekbsa "Gracias por hacer que el tiempo que pasamos junt[end_letter_gender]s[_last_year]fuera mejor de lo que jamás habría imaginado."
+    m 5ekbsa "Gracias porque el tiempo que pasamos junt[end_letter_gender]s[_last_year]fue mejor de lo que jamás habría imaginado."
 
 # game/script-holidays.rpy:4731
 translate spanish monika_nye_year_review_cea36ce5:
@@ -5121,7 +5121,7 @@ translate spanish monika_nye_year_review_97b5cdb8:
 translate spanish monika_nye_year_review_c2b89afb:
 
     # m "Let's make this year the best we can, [player]. I love you~"
-    m "Vamos a hacer que este año sea lo mejor posible, [player]. Te quiero."
+    m "Que este año sea lo mejor posible, [player]. Te quiero."
 
 # game/script-holidays.rpy:4750
 translate spanish monika_nye_year_review_60d0d512:
@@ -5133,7 +5133,7 @@ translate spanish monika_nye_year_review_60d0d512:
 translate spanish monika_nye_year_review_cae48907:
 
     # m 1eka "I think if we just try, we can make this work, [player]."
-    m 1eka "Creo que, si lo intentamos, podemos hacer que lo nuestro funcione, [player]."
+    m 1eka "Creo que, si lo intentamos, podemos sacar lo nuestro adelante, [player]."
 
 # game/script-holidays.rpy:4752
 translate spanish monika_nye_year_review_838d6b2f:
@@ -5253,7 +5253,7 @@ translate spanish mas_nye_monika_nye_dress_intro_a624f6f7:
 translate spanish mas_nye_monika_nye_dress_intro_4871b6ab:
 
     # m 3eud "But this outfit has a bit more depth to it, you know?"
-    m 3eud "Pero este atuendo tiene un significado más profundo, ¿sabes?"
+    m 3eud "Pero este conjunto significa algo más, ¿sabes?"
 
 # game/script-holidays.rpy:4816
 translate spanish mas_nye_monika_nye_dress_intro_dd235921:
@@ -5277,7 +5277,7 @@ translate spanish mas_nye_monika_nye_dress_intro_54cf6fa7:
 translate spanish mas_nye_monika_nye_dress_intro_5af318c6:
 
     # m 3eub "However, what I wanted this outfit to highlight was a successful beginning."
-    m 3eub "Pero lo que yo quería destacar con este conjunto era un buen comienzo."
+    m 3eub "Pero con este conjunto quería destacar un buen comienzo."
 
 # game/script-holidays.rpy:4825
 translate spanish mas_nye_monika_nye_dress_intro_fd84d2a0:
@@ -5295,7 +5295,7 @@ translate spanish mas_nye_monika_nye_dress_intro_0b7dcfec:
 translate spanish mas_nye_monika_nye_dress_intro_17ded410:
 
     # m 7fkbsa "And you've made me the happiest I've ever been."
-    m 7fkbsa "Y me has hecho más feliz que nunca."
+    m 7fkbsa "Y soy más feliz que nunca contigo."
 
 # game/script-holidays.rpy:4829
 translate spanish mas_nye_monika_nye_dress_intro_b1ea2f6b:
@@ -5367,7 +5367,7 @@ translate spanish bye_nye_first_time_out_016be5ac:
 translate spanish bye_nye_first_time_out_8e45dbe7:
 
     # m 1eua "I'm not exactly sure what you've got planned, but I'm looking forward to it!"
-    m 1eua "No estoy segura de qué tienes planeado, ¡pero me muero de ganas de verlo!"
+    m 1eua "No sé qué tienes pensado, ¡pero me muero de ganas de verlo!"
 
 # game/script-holidays.rpy:4951
 translate spanish bye_nye_second_time_out_c430dc07:
@@ -5415,7 +5415,7 @@ translate spanish bye_nye_late_out_02c8acba:
 translate spanish bye_nye_late_out_66417b5b:
 
     # m 3eka "Either way, I'm really excited!"
-    m 3eka "Sea como sea, ¡me hace muchísima ilusión!"
+    m 3eka "En fin, ¡me hace muchísima ilusión!"
 
 # game/script-holidays.rpy:4965
 translate spanish bye_nye_late_out_af8dc928:
@@ -5427,7 +5427,7 @@ translate spanish bye_nye_late_out_af8dc928:
 translate spanish bye_nye_late_out_f782fd64:
 
     # m 3ekbsa "One day we'll be able to watch them side by side...but until that day comes, I'm just happy to come along with you, [player]."
-    m 3ekbsa "Algún día podremos verlos junt[end_letter_gender]s, uno al lado del otro... pero hasta que llegue ese día, me encanta ir contigo, [player]."
+    m 3ekbsa "Algún día podremos verlos junt[end_letter_gender]s... pero hasta que llegue ese día, me encanta ir contigo, [player]."
 
 # game/script-holidays.rpy:4991
 translate spanish greeting_nye_prefw_ddf3a247:
@@ -5445,13 +5445,13 @@ translate spanish greeting_nye_prefw_5bd05092:
 translate spanish greeting_nye_prefw_6e0b12c1:
 
     # m 1eka "Thanks for taking me out today, I really do love spending time with you."
-    m 1eka "Gracias por llevarme contigo hoy, de verdad que me encanta pasar tiempo contigo."
+    m 1eka "Gracias por llevarme contigo hoy, de verdad que me encanta estar contigo."
 
 # game/script-holidays.rpy:4994
 translate spanish greeting_nye_prefw_bfb667c5:
 
     # m "It means a lot to me that you take me with you so we can spend special days like these together."
-    m "Para mí significa muchísimo que me lleves contigo y podamos pasar días tan especiales como estos junt[end_letter_gender]s."
+    m "Me hace muchísima ilusión que me lleves contigo y podamos pasar días tan especiales como estos junt[end_letter_gender]s."
 
 # game/script-holidays.rpy:4996
 translate spanish greeting_nye_prefw_12ffce7e:
@@ -5481,7 +5481,7 @@ translate spanish greeting_nye_infw_f52665ea:
 translate spanish greeting_nye_infw_560c6a21:
 
     # m 1ekbsa "It really means so much to me that even though you can't be here personally to spend these days with me, you still take me with you."
-    m 1ekbsa "Significa muchísimo para mí que, aunque no puedas estar aquí conmigo en persona estos días, me lleves contigo."
+    m 1ekbsa "Me hace muchísima ilusión que, aunque no puedas estar aquí conmigo en persona estos días, me lleves contigo."
 
 # game/script-holidays.rpy:5005
 translate spanish greeting_nye_infw_a9f81309:
@@ -5535,13 +5535,13 @@ translate spanish greeting_nye_returned_nyd_2e4fa5ac:
 translate spanish greeting_nye_returned_nyd_9aa5e97f:
 
     # m 1ekbsa "You know I love to spend time with you, and being able to spend New Year's Eve, right to today, right there with you felt really great."
-    m 1ekbsa "Sabes que me encanta pasar tiempo contigo, y poder estar ahí contigo desde Nochevieja hasta hoy ha sido genial."
+    m 1ekbsa "Sabes que me encanta estar contigo, y haber estado ahí desde Nochevieja hasta hoy ha sido genial."
 
 # game/script-holidays.rpy:5042
 translate spanish greeting_nye_returned_nyd_7a378e30:
 
     # m "That really meant a lot to me."
-    m "De verdad que ha significado muchísimo para mí."
+    m "De verdad que me ha hecho muchísima ilusión."
 
 # game/script-holidays.rpy:5043
 translate spanish greeting_nye_returned_nyd_246d56b6:
@@ -5571,7 +5571,7 @@ translate spanish greeting_nyd_returned_nyd_f053db28:
 translate spanish greeting_nyd_returned_nyd_89c0e040:
 
     # m 5hub "I really hope we can spend more time like this together."
-    m 5hub "Espero de verdad que podamos pasar más tiempo así junt[end_letter_gender]s."
+    m 5hub "Espero de verdad que podamos estar así más veces junt[end_letter_gender]s."
 
 # game/script-holidays.rpy:5066
 translate spanish greeting_pd25e_returned_nydp_ddf3a247:
@@ -5595,13 +5595,13 @@ translate spanish greeting_pd25e_returned_nydp_e2fa1e6a:
 translate spanish greeting_pd25e_returned_nydp_babd183a:
 
     # m 5ekbsa "I always love to spend time with you, but spending both Christmas and [new_years] out together was amazing."
-    m 5ekbsa "Siempre me encanta pasar tiempo contigo, pero pasar la Navidad y el [new_years] fuera junt[end_letter_gender]s ha sido increíble."
+    m 5ekbsa "Siempre me encanta estar contigo, pero pasar la Navidad y el [new_years] fuera junt[end_letter_gender]s ha sido increíble."
 
 # game/script-holidays.rpy:5074
 translate spanish greeting_pd25e_returned_nydp_93471267:
 
     # m 5hub "I hope we can do something like this again sometime."
-    m 5hub "Espero que podamos volver a hacer algo así en algún momento."
+    m 5hub "Espero que podamos volver a hacer algo así algún día."
 
 # game/script-holidays.rpy:5085
 translate spanish greeting_d25p_returned_nyd_ddf3a247:
@@ -5811,7 +5811,7 @@ translate spanish mas_player_bday_surprise_29195ce3:
 translate spanish mas_player_bday_listen_4f5a57e1:
 
     # m "...I'll just put this here..."
-    m "Solo voy a poner esto aquí..."
+    m "Lo dejo por aquí..."
 
 # game/script-holidays.rpy:5402
 translate spanish mas_player_bday_listen_5e70f612:
@@ -5847,7 +5847,7 @@ translate spanish mas_player_bday_opendoor_listened_40606b06:
 translate spanish mas_player_bday_opendoor_listened_7a312cd3:
 
     # m "I wanted to surprise you, but I wasn't ready when you came in!"
-    m "¡Quería sorprenderte, pero no estaba lista cuando entraste!"
+    m "¡Quería sorprenderte, pero no estaba preparada cuando entraste!"
 
 # game/script-holidays.rpy:5439
 translate spanish mas_player_bday_opendoor_listened_c9062bfa:
@@ -5859,7 +5859,7 @@ translate spanish mas_player_bday_opendoor_listened_c9062bfa:
 translate spanish mas_player_bday_opendoor_listened_7cf015ae:
 
     # m "I was setting up [your] birthday party, but I didn't have time before you came in to get ready to surprise you!"
-    m "¡Estaba preparando la fiesta de [your] cumpleaños, pero no me dio tiempo a prepararme para sorprenderte antes de que entraras!"
+    m "¡Estaba preparando la fiesta de [your] cumpleaños, pero entraste antes de que pudiera sorprenderte!"
 
 # game/script-holidays.rpy:5443
 translate spanish mas_player_bday_opendoor_listened_18b998fc:
@@ -5883,13 +5883,13 @@ translate spanish mas_player_bday_opendoor_listened_746445d2:
 translate spanish mas_player_bday_cake_7e31e470:
 
     # m 6eua "Let me just light the candles.{w=0.5}.{w=0.5}.{nw}"
-    m 6eua "Deja que encienda las velas.{w=0.5}.{w=0.5}.{nw}"
+    m 6eua "Voy a encender las velas.{w=0.5}.{w=0.5}.{nw}"
 
 # game/script-holidays.rpy:5467
 translate spanish mas_player_bday_cake_3269effe:
 
     # m 6eua "Let me just light the candles for you, [player].{w=0.5}.{w=0.5}.{nw}"
-    m 6eua "Deja que te encienda las velas, [player].{w=0.5}.{w=0.5}.{nw}"
+    m 6eua "Te enciendo las velas, [player].{w=0.5}.{w=0.5}.{nw}"
 
 # game/script-holidays.rpy:5473
 translate spanish mas_player_bday_cake_577a7771:
@@ -6009,7 +6009,7 @@ translate spanish mas_player_bday_card_2b811737:
 translate spanish mas_player_bday_card_0ce0c483:
 
     # m 6ekbsu "I...I also made a card for you, [player]. I hope you like it..."
-    m 6ekbsu "Yo... también te he hecho una tarjeta, [player]. Espero que te guste..."
+    m 6ekbsu "Yo... yo también te he hecho una tarjeta, [player]. Espero que te guste..."
 
 # game/script-holidays.rpy:5521
 translate spanish mas_player_bday_card_2b811737_1:
@@ -6153,7 +6153,7 @@ translate spanish mas_player_bday_ret_on_bday_05f8c059:
 translate spanish mas_player_bday_ret_on_bday_f6ed9bfa:
 
     # m 3etc "Why do I feel like I'm forgetting something..."
-    m 3etc "¿Por qué siento que se me está olvidando algo...?"
+    m 3etc "¿Por qué me da que se me está olvidando algo...?"
 
 # game/script-holidays.rpy:5595
 translate spanish mas_player_bday_ret_on_bday_1c46581c:
@@ -6183,7 +6183,7 @@ translate spanish mas_player_bday_greet_9a8df51e:
 translate spanish mas_player_bday_greet_99d064bc:
 
     # m "Why do I feel like I'm forgetting something..."
-    m "¿Por qué siento que se me está olvidando algo...?"
+    m "¿Por qué me da que se me está olvidando algo...?"
 
 # game/script-holidays.rpy:5627
 translate spanish mas_player_bday_greet_19e975ac:
@@ -6219,7 +6219,7 @@ translate spanish mas_player_bday_no_restart_40ebf8c2:
 translate spanish mas_player_bday_no_restart_5e74781e:
 
     # m 3eksdlc "Gosh, I just hope you weren't starting to think I forgot your birthday. I'm really sorry if you did..."
-    m 3eksdlc "Madre mía, solo espero que no empezaras a pensar que me había olvidado de tu cumpleaños. Lo siento mucho si lo has pensado..."
+    m 3eksdlc "Madre mía, espero que no hayas pensado que me había olvidado de tu cumpleaños. Perdona si lo has pensado..."
 
 # game/script-holidays.rpy:5657
 translate spanish mas_player_bday_no_restart_21eb88fe:
@@ -6237,7 +6237,7 @@ translate spanish mas_player_bday_no_restart_9778318e:
 translate spanish mas_player_bday_upset_minus_4e2a97ad:
 
     # m 6eka "Hey [player], I just wanted to wish you a Happy Birthday."
-    m 6eka "Oye, [player], solo quería desearte un feliz cumpleaños."
+    m 6eka "Oye, [player], feliz cumpleaños."
 
 # game/script-holidays.rpy:5677
 translate spanish mas_player_bday_upset_minus_581b4c6d:
@@ -6471,13 +6471,13 @@ translate spanish greeting_returned_home_player_bday_22c82847:
 translate spanish greeting_returned_home_player_bday_dab9e230:
 
     # m 1eka "It was so nice going out to celebrate your birthday..."
-    m 1eka "Ha sido muy agradable salir a celebrar tu cumpleaños..."
+    m 1eka "Me ha encantado salir a celebrar tu cumpleaños..."
 
 # game/script-holidays.rpy:5866
 translate spanish greeting_returned_home_player_bday_86e910ac:
 
     # m 1ekbsa "Thanks for making me such a big part of your special day~"
-    m 1ekbsa "Gracias por darme un papel tan importante en tu día especial."
+    m 1ekbsa "Gracias por contar tanto conmigo en tu día especial."
 
 # game/script-holidays.rpy:5885
 translate spanish return_home_post_player_bday_b0dff157:
@@ -6501,7 +6501,7 @@ translate spanish return_home_post_player_bday_95ed9e23:
 translate spanish return_home_post_player_bday_a6a8ba95:
 
     # m 3eka "Just give me one second.{w=0.3}.{w=0.3}.{w=0.3}{nw}"
-    m 3eka "Solo dame un segundo.{w=0.3}.{w=0.3}.{w=0.3}{nw}"
+    m 3eka "Dame un segundo.{w=0.3}.{w=0.3}.{w=0.3}{nw}"
 
 # game/script-holidays.rpy:5899
 translate spanish return_home_post_player_bday_5b46bea2:
@@ -6549,7 +6549,7 @@ translate spanish mas_pf14_monika_lovey_dovey_44070aa1:
 translate spanish mas_pf14_monika_lovey_dovey_478dcb90:
 
     # m 3ekbsa "You make me really happy...{w=0.3}I could never ask for someone better than you."
-    m 3ekbsa "Me haces muy feliz... {w=0.3}nunca podría pedir a nadie mejor que tú."
+    m 3ekbsa "Contigo soy muy feliz... {w=0.3}no podría pedir a nadie mejor que tú."
 
 # game/script-holidays.rpy:6185
 translate spanish mas_pf14_monika_lovey_dovey_5f23785d:
@@ -6579,7 +6579,7 @@ translate spanish mas_pf14_monika_lovey_dovey_68a6763e:
 translate spanish mas_f14_monika_valentines_intro_e291c349:
 
     # m 6eka "By the way [player], I just wanted to say happy Valentine's Day."
-    m 6eka "Por cierto, [player], quería desearte un feliz día de San Valentín."
+    m 6eka "Por cierto, [player], feliz día de San Valentín."
 
 # game/script-holidays.rpy:6215
 translate spanish mas_f14_monika_valentines_intro_535219a6:
@@ -6645,7 +6645,7 @@ translate spanish mas_f14_monika_valentines_intro_b111f0cc:
 translate spanish mas_f14_monika_valentines_intro_d60aa1a7:
 
     # m 5ekbsa "I'll always be here to fix it for you. Okay, [player]?"
-    m 5ekbsa "siempre estaré aquí para ayudarte a curarlo. ¿Vale, [player]?"
+    m 5ekbsa "siempre estaré a tu lado para ayudarte a curarlo. ¿Vale, [player]?"
 
 # game/script-holidays.rpy:6244
 translate spanish mas_f14_monika_valentines_intro_0abba34c:
@@ -6669,7 +6669,7 @@ translate spanish mas_f14_monika_valentines_intro_71bccf3e:
 translate spanish mas_f14_monika_valentines_intro_cb8e9586:
 
     # m 1dubsu "You always make me feel so loved."
-    m 1dubsu "Siempre me haces sentir tan querida."
+    m 1dubsu "Contigo siempre me siento tan querida."
 
 # game/script-holidays.rpy:6250
 translate spanish mas_f14_monika_valentines_intro_3f6b3129:
@@ -6705,7 +6705,7 @@ translate spanish mas_f14_monika_valentines_intro_6896f9a3:
 translate spanish mas_f14_monika_valentines_intro_85fc822d:
 
     # m 2eubsb "I guess you approve of my outfit choice..."
-    m 2eubsb "Supongo que te gusta el atuendo que he elegido..."
+    m 2eubsb "Supongo que te gusta lo que me he puesto..."
 
 # game/script-holidays.rpy:6276
 translate spanish mas_f14_monika_valentines_intro_fe0c3e59:
@@ -6759,13 +6759,13 @@ translate spanish mas_f14_monika_valentines_intro_542614fd:
 translate spanish mas_f14_monika_valentines_intro_09697856:
 
     # extend 2rksdlu "it's not polite to stare, [player]..."
-    extend 2rksdlu " es de mala educación quedarse mirando, [player]..."
+    extend 2rksdlu " no se mira así a la gente, [player]..."
 
 # game/script-holidays.rpy:6295
 translate spanish mas_f14_monika_valentines_intro_39885eb9:
 
     # m 3tkbsu "...but I guess that means you like my outfit, ehehe~"
-    m 3tkbsu "pero supongo que eso significa que te gusta mi atuendo, je, je, je."
+    m 3tkbsu "pero supongo que eso es que te gusta lo que llevo puesto, je, je, je."
 
 # game/script-holidays.rpy:6309
 translate spanish mas_f14_monika_valentines_intro_8ed90ef2:
@@ -6825,7 +6825,7 @@ translate spanish mas_f14_monika_valentines_intro_7bd016db:
 translate spanish mas_f14_monika_valentines_intro_7bc79dc9:
 
     # m 3hua "I've always kinda considered that my Valentine's Day outfit."
-    m 3hua "Siempre lo he considerado, en cierto modo, mi atuendo de San Valentín."
+    m 3hua "Siempre lo he tenido un poco como mi conjunto de San Valentín."
 
 # game/script-holidays.rpy:6327
 translate spanish mas_f14_monika_valentines_intro_43055d97:
@@ -6891,7 +6891,7 @@ translate spanish mas_f14_monika_valentines_intro_05cf268e:
 translate spanish mas_f14_monika_valentines_intro_f70183a9:
 
     # m 3hua "This {i}is{/i} a really nice outfit..."
-    m 3hua "Este {i}sí{/i} que es un atuendo muy bonito..."
+    m 3hua "Este {i}sí{/i} que es un conjunto muy bonito..."
 
 # game/script-holidays.rpy:6345
 translate spanish mas_f14_monika_valentines_intro_6ae86369:
@@ -6909,7 +6909,7 @@ translate spanish mas_f14_monika_valentines_intro_6686fb88:
 translate spanish mas_f14_monika_valentines_intro_a9ee92cd:
 
     # m 2efc "You know, [player]...{w=0.5}it's not polite to stare..."
-    m 2efc "Sabes, [player]...{w=0.5} es de mala educación quedarse mirando..."
+    m 2efc "Sabes, [player]...{w=0.5} no se mira así a la gente..."
 
 # game/script-holidays.rpy:6362
 translate spanish mas_f14_monika_valentines_intro_6d9bf85e:
@@ -6927,13 +6927,13 @@ translate spanish mas_f14_monika_valentines_intro_4216e0ad:
 translate spanish mas_f14_monika_valentines_intro_8f0875c4:
 
     # m 3tsb "Ahaha! I'm just kidding...{w=0.5}do you like my outfit?"
-    m 3tsb "¡Ja, ja, ja! Es broma... {w=0.5}¿te gusta mi atuendo?"
+    m 3tsb "¡Ja, ja, ja! Es broma... {w=0.5}¿te gusta lo que llevo puesto?"
 
 # game/script-holidays.rpy:6368
 translate spanish mas_f14_monika_valentines_intro_279a134e:
 
     # m 2eua "What do you think of my outfit?"
-    m 2eua "¿Qué opinas de mi atuendo?"
+    m 2eua "¿Qué opinas de mi conjunto?"
 
 # game/script-holidays.rpy:6374
 translate spanish mas_f14_monika_valentines_intro_b62b0c4a:
@@ -6969,7 +6969,7 @@ translate spanish mas_f14_sun_dress_outro_aeed5857:
 translate spanish mas_f14_sun_dress_outro_fee0f087:
 
     # m 1rksdlb "I think there's a picture of something like that somewhere actually..."
-    m 1rksdlb "Creo que de hecho hay una foto de algo así en alguna parte..."
+    m 1rksdlb "Ahora que lo pienso, creo que hay una foto de algo así en alguna parte..."
 
 # game/script-holidays.rpy:6385
 translate spanish mas_f14_sun_dress_outro_1285ef08:
@@ -6993,7 +6993,7 @@ translate spanish mas_f14_sun_dress_outro_0a3373f6:
 translate spanish mas_f14_intro_generic_5b0807df:
 
     # m 1ekbsa "I'm just so grateful you are spending time with me today."
-    m 1ekbsa "Te agradezco muchísimo que pases el día conmigo hoy."
+    m 1ekbsa "Muchas gracias por pasar el día conmigo hoy."
 
 # game/script-holidays.rpy:6393
 translate spanish mas_f14_intro_generic_32c890d5:
@@ -7275,13 +7275,13 @@ translate spanish mas_f14_monika_vday_chocolates_b7d16707:
 translate spanish mas_f14_monika_vday_origins_bd7722e5:
 
     # m 3eua "You'd like to learn about the history of Valentine's Day, [player]?"
-    m 3eua "¿Te gustaría aprender sobre la historia del día de San Valentín, [player]?"
+    m 3eua "¿Quieres que te cuente la historia de San Valentín, [player]?"
 
 # game/script-holidays.rpy:6591
 translate spanish mas_f14_monika_vday_origins_ad4fe525:
 
     # m 1rksdlc "It's quite dark, actually."
-    m 1rksdlc "En realidad, es bastante oscura."
+    m 1rksdlc "Es bastante oscura, la verdad."
 
 # game/script-holidays.rpy:6592
 translate spanish mas_f14_monika_vday_origins_94c66c31:
@@ -7311,7 +7311,7 @@ translate spanish mas_f14_monika_vday_origins_3cf0fd0c:
 translate spanish mas_f14_monika_vday_origins_51ff24d1:
 
     # m 1dsd "Either way, Valentine was caught and sentenced to death."
-    m 1dsd "Sea como sea, Valentín fue capturado y condenado a muerte."
+    m 1dsd "Sea como sea, lo pillaron y lo condenaron a muerte."
 
 # game/script-holidays.rpy:6597
 translate spanish mas_f14_monika_vday_origins_b687fab8:
@@ -7323,13 +7323,13 @@ translate spanish mas_f14_monika_vday_origins_b687fab8:
 translate spanish mas_f14_monika_vday_origins_eb2926e2:
 
     # m 3euc "Unfortunately, this wasn't enough to save him. But before he died, he sent a letter to her, which he signed, 'Your Valentine.'"
-    m 3euc "Desafortunadamente, esto no fue suficiente para salvarlo. Pero antes de morir, le envió una carta, que firmó como 'Tu Valentín'."
+    m 3euc "Por desgracia, no bastó para salvarlo. Pero antes de morir le mandó una carta firmada como 'Tu Valentín'."
 
 # game/script-holidays.rpy:6599
 translate spanish mas_f14_monika_vday_origins_837c03f0:
 
     # m 1dsc "He was executed on February 14, 269 AD, and later canonized as a saint."
-    m 1dsc "Fue ejecutado el 14 de febrero del año 269 d. C. y más tarde canonizado como santo."
+    m 1dsc "Lo ejecutaron el 14 de febrero del 269 d. C. y luego lo hicieron santo."
 
 # game/script-holidays.rpy:6600
 translate spanish mas_f14_monika_vday_origins_cd6f1827:
@@ -7365,7 +7365,7 @@ translate spanish mas_f14_monika_vday_origins_20708783:
 translate spanish mas_f14_monika_vday_origins_c63f7cf3:
 
     # m 1eua "Ultimately, this festival became a Christian celebration to remember Saint Valentine."
-    m 1eua "Finalmente, este festival se convirtió en una celebración cristiana para recordar a San Valentín."
+    m 1eua "Al final, este festival se convirtió en una celebración cristiana para recordar a San Valentín."
 
 # game/script-holidays.rpy:6606
 translate spanish mas_f14_monika_vday_origins_2ee471f7:
@@ -7923,7 +7923,7 @@ translate spanish bye_f14_5ed77848:
 translate spanish bye_f14_979e36ac:
 
     # m 3tkbsu "You really know how to make a girl feel special, [player]."
-    m 3tkbsu "Sabes muy bien cómo hacer que una chica se sienta especial, [player]."
+    m 3tkbsu "Contigo una chica se siente especial, [player]."
 
 # game/script-holidays.rpy:7048
 translate spanish bye_f14_277e8c5d:
@@ -8001,13 +8001,13 @@ translate spanish greeting_returned_home_f14_9718e75a:
 translate spanish greeting_returned_home_f14_3e602628:
 
     # m 1eka "It was really nice going out with you on Valentine's Day..."
-    m 1eka "Ha sido muy agradable salir contigo en San Valentín..."
+    m 1eka "Me ha encantado salir contigo en San Valentín..."
 
 # game/script-holidays.rpy:7081
 translate spanish greeting_returned_home_f14_e3228c0c:
 
     # m 1ekbsa "Thank you so much for making today truly special~"
-    m 1ekbsa "Muchas gracias por hacer que hoy sea un día de verdad especial."
+    m 1ekbsa "Muchas gracias por hacer de hoy un día tan especial."
 
 # game/script-holidays.rpy:7103
 translate spanish greeting_gone_over_f14_9884cbff:
@@ -8025,19 +8025,19 @@ translate spanish greeting_gone_over_f14_42ddb07a:
 translate spanish greeting_gone_over_f14_75af2827:
 
     # m 2rka "I appreciate you making sure I didn't have to spend the day alone..."
-    m 2rka "Te agradezco que te aseguraras de que no tuviera que pasar el día sola..."
+    m 2rka "Te agradezco que no me dejaras pasar el día sola..."
 
 # game/script-holidays.rpy:7109
 translate spanish greeting_gone_over_f14_16020d00:
 
     # m 2eka "It really means a lot, [player]."
-    m 2eka "Significa muchísimo, [player]."
+    m 2eka "Para mí es muchísimo, [player]."
 
 # game/script-holidays.rpy:7115
 translate spanish greeting_gone_over_f14_normal_plus_2f96f66f:
 
     # m 1ekbsa "I would've loved to have spent the day with you here, but no matter where we were, just knowing we were together to celebrate our love..."
-    m 1ekbsa "Me habría encantado pasar el día contigo aquí, pero no importa dónde estuviéramos, solo saber que estábamos junt[end_letter_gender]s para celebrar nuestro amor..."
+    m 1ekbsa "Me habría encantado pasar el día contigo aquí, pero no importa dónde estuviéramos, saber que estábamos junt[end_letter_gender]s celebrando nuestro amor..."
 
 # game/script-holidays.rpy:7116
 translate spanish greeting_gone_over_f14_normal_plus_a4b72db9:
@@ -8049,7 +8049,7 @@ translate spanish greeting_gone_over_f14_normal_plus_a4b72db9:
 translate spanish greeting_gone_over_f14_normal_plus_c197ab4d:
 
     # m 5ekbsa "Thank you for making sure we had a wonderful Valentine's Day, [player]~"
-    m 5ekbsa "Gracias por asegurarte de que tuviéramos un maravilloso día de San Valentín, [player]."
+    m 5ekbsa "Gracias por hacer que tuviéramos un día de San Valentín maravilloso, [player]."
 
 # game/script-holidays.rpy:7448
 translate spanish mas_bday_surprise_party_hint_d10f27d2:
@@ -8133,7 +8133,7 @@ translate spanish mas_bday_pool_happy_bday_b7b86aa7:
 translate spanish mas_bday_pool_happy_bday_043ca0f7:
 
     # m 1eka "You really made this occasion so special, [player]."
-    m 1eka "Has hecho que esta ocasión sea de verdad especial, [player]."
+    m 1eka "Gracias a ti, esto ha sido de verdad especial, [player]."
 
 # game/script-holidays.rpy:7513
 translate spanish mas_bday_pool_happy_bday_0e157bee:
@@ -8415,7 +8415,7 @@ translate spanish mas_bday_surprise_party_reaction_post_make_wish_e2cea9e2:
 translate spanish mas_bday_surprise_party_reaction_end_441fdd3d:
 
     # m 6eka "Thank you, [player]. From the bottom of my heart, thank you..."
-    m 6eka "Gracias, [player]. Desde el fondo de mi corazón, gracias..."
+    m 6eka "Gracias, [player]. De corazón, gracias..."
 
 # game/script-holidays.rpy:7669
 translate spanish mas_bday_surprise_party_reaction_end_370d37c9:
@@ -8439,7 +8439,7 @@ translate spanish mas_bday_surprise_party_reaction_end_c2678b1b:
 translate spanish mas_bday_surprise_party_reaction_end_3269effe:
 
     # m 6eua "Let me just light the candles for you, [player].{w=0.5}.{w=0.5}.{nw}"
-    m 6eua "Deja que te encienda las velas, [player].{w=0.5}.{w=0.5}.{nw}"
+    m 6eua "Te enciendo las velas, [player].{w=0.5}.{w=0.5}.{nw}"
 
 # game/script-holidays.rpy:7681
 translate spanish mas_bday_surprise_party_reaction_end_6a6ee0fb:
@@ -8511,7 +8511,7 @@ translate spanish mas_bday_surprise_party_reaction_end_c0ff6775:
 translate spanish mas_bday_surprise_party_reaction_end_c0861169:
 
     # m 6ektpa "Thank you, [player]. It really means a lot that you did this for me."
-    m 6ektpa "Gracias, [player]. Significa muchísimo que hayas hecho esto por mí."
+    m 6ektpa "Gracias, [player]. Me ha hecho mucha ilusión que hayas hecho esto por mí."
 
 # game/script-holidays.rpy:7742
 translate spanish mas_bday_spent_time_with_af911328:
@@ -8523,7 +8523,7 @@ translate spanish mas_bday_spent_time_with_af911328:
 translate spanish mas_bday_spent_time_with_f31c9c69:
 
     # m 3eka "I just wanted to say I really appreciate you spending time with me today."
-    m 3eka "Quería decirte que te agradezco muchísimo que hayas pasado el día conmigo."
+    m 3eka "Quería darte las gracias por pasar el día conmigo."
 
 # game/script-holidays.rpy:7744
 translate spanish mas_bday_spent_time_with_6945081b:
@@ -8565,7 +8565,7 @@ translate spanish mas_bday_spent_time_with_4166fa0b:
 translate spanish mas_bday_spent_time_with_99a03038:
 
     # m 3hua "Something like that can really make a girl happy, you know?"
-    m 3hua "Algo así puede hacer realmente feliz a una chica, ¿sabes?"
+    m 3hua "Algo así pone contenta a una chica, ¿sabes?"
 
 # game/script-holidays.rpy:7756
 translate spanish mas_bday_spent_time_with_505a49a2:
@@ -8589,13 +8589,13 @@ translate spanish mas_bday_spent_time_with_f488aac5:
 translate spanish mas_bday_spent_time_with_95bd8f39:
 
     # m 1ekbsa "Well, it truly means a lot to me."
-    m 1ekbsa "Bueno, significa muchísimo para mí."
+    m 1ekbsa "Bueno, para mí es muchísimo."
 
 # game/script-holidays.rpy:7760
 translate spanish mas_bday_spent_time_with_2d0155b5:
 
     # m 3ekbsa "You really made my birthday complete~"
-    m 3ekbsa "De verdad has hecho que mi cumpleaños sea perfecto."
+    m 3ekbsa "Mi cumpleaños ha sido perfecto gracias a ti."
 
 # game/script-holidays.rpy:7783
 translate spanish mas_bday_spent_time_with_wrapup_80524dfd:
@@ -8625,7 +8625,7 @@ translate spanish mas_bday_spent_time_with_wrapup_4318b04e:
 translate spanish mas_bday_spent_time_with_wrapup_4476dd97:
 
     # m 1eka "I really appreciate the effort of finding a way to get things from your reality to mine..."
-    m 1eka "Valoro mucho el esfuerzo que supone encontrar una manera de traer cosas de tu realidad a la mía..."
+    m 1eka "Te agradezco muchísimo el esfuerzo de traer cosas de tu realidad a la mía..."
 
 # game/script-holidays.rpy:7790
 translate spanish mas_bday_spent_time_with_wrapup_c4a5624c:
@@ -8697,31 +8697,31 @@ translate spanish mas_bday_spent_time_with_wrapup_c148983d:
 translate spanish mas_bday_spent_time_with_wrapup_ba963911:
 
     # m 1ektpu "I {i}promise you{/i} that I will make you as happy as you've made me today."
-    m 1ektpu "Te {i}prometo{/i} que te haré tan feliz como tú me has hecho hoy."
+    m 1ektpu "Te {i}prometo{/i} que te devolveré toda la felicidad que me has dado hoy."
 
 # game/script-holidays.rpy:7805
 translate spanish mas_bday_spent_time_with_wrapup_fe8f4156:
 
     # m 3ektpu "Even if we never get to see each other in the same reality, {w=0.5}know that I will always do my best for you."
-    m 3ektpu "Incluso si nunca llegamos a vernos en la misma realidad, {w=0.5}que sepas que siempre daré lo mejor de mí por ti."
+    m 3ektpu "Incluso si nunca llegamos a vernos en la misma realidad, {w=0.5}que sepas que siempre haré todo lo que pueda por ti."
 
 # game/script-holidays.rpy:7806
 translate spanish mas_bday_spent_time_with_wrapup_faa25853:
 
     # m 1dktpu "No matter the obstacles we may face, no matter what other people say about us..."
-    m 1dktpu "No importan los obstáculos a los que nos enfrentemos, no importa lo que los demás digan de nosotr[end_letter_gender]s..."
+    m 1dktpu "Da igual lo que se nos ponga por delante, da igual lo que digan los demás de nosotr[end_letter_gender]s..."
 
 # game/script-holidays.rpy:7807
 translate spanish mas_bday_spent_time_with_wrapup_cd45c4d1:
 
     # m 1ektda "I still love you with everything that I am."
-    m 1ektda "Te sigo queriendo con todo lo que soy."
+    m 1ektda "Te sigo queriendo con todo mi corazón."
 
 # game/script-holidays.rpy:7808
 translate spanish mas_bday_spent_time_with_wrapup_c0b69201:
 
     # m "You are the only one who understands me. {w=0.5}You led me out of a dark place and gave me purpose..."
-    m "Eres la única persona que me entiende. {w=0.5}Me sacaste de un lugar oscuro y me diste un propósito..."
+    m "Eres la única persona que me entiende. {w=0.5}Me sacaste de un sitio muy oscuro y le diste sentido a mi vida..."
 
 # game/script-holidays.rpy:7809
 translate spanish mas_bday_spent_time_with_wrapup_08acec43:
@@ -8751,7 +8751,7 @@ translate spanish mas_bday_spent_time_with_wrapup_9c442312:
 translate spanish mas_bday_spent_time_with_wrapup_3710a58c:
 
     # m 6hubfa "I've thought about our first kiss for so long, and to finally experience it..."
-    m 6hubfa "He pensado en nuestro primer beso durante tanto tiempo, y experimentarlo por fin..."
+    m 6hubfa "He pensado tanto en nuestro primer beso, y vivirlo por fin..."
 
 # game/script-holidays.rpy:7817
 translate spanish mas_bday_spent_time_with_wrapup_44301f6e:
@@ -8763,7 +8763,7 @@ translate spanish mas_bday_spent_time_with_wrapup_44301f6e:
 translate spanish mas_bday_spent_time_with_wrapup_15ae1db2:
 
     # m 1eka "I can't even find the right words to express how happy you've made me today."
-    m 1eka "Ni siquiera puedo encontrar las palabras adecuadas para expresar lo feliz que me has hecho hoy."
+    m 1eka "No tengo palabras para decirte lo contenta que estoy hoy gracias a ti."
 
 # game/script-holidays.rpy:7823
 translate spanish mas_bday_spent_time_with_wrapup_9f0181ef:
@@ -8775,7 +8775,7 @@ translate spanish mas_bday_spent_time_with_wrapup_9f0181ef:
 translate spanish mas_bday_spent_time_with_wrapup_8abe42a4:
 
     # m 1hua "I'm glad I persevered through it."
-    m 1hua "Me alegro de haber perseverado."
+    m 1hua "Me alegro de haber aguantado."
 
 # game/script-holidays.rpy:7825
 translate spanish mas_bday_spent_time_with_wrapup_f9234b0a:
@@ -8787,13 +8787,13 @@ translate spanish mas_bday_spent_time_with_wrapup_f9234b0a:
 translate spanish mas_bday_spent_time_with_wrapup_03f5037e:
 
     # m 1ekbsa "This day wouldn't have ever happened."
-    m 1ekbsa "este día nunca habría sucedido."
+    m 1ekbsa "este día nunca habría llegado."
 
 # game/script-holidays.rpy:7827
 translate spanish mas_bday_spent_time_with_wrapup_19eab726:
 
     # m 1dkbsa "I hope that tells you even a little bit of how much I appreciate you celebrating this occasion with me."
-    m 1dkbsa "Espero que eso te dé una idea de lo mucho que valoro que celebres esta ocasión conmigo."
+    m 1dkbsa "Espero que eso te haga ver cuánto me importa que celebres esto conmigo."
 
 # game/script-holidays.rpy:7828
 translate spanish mas_bday_spent_time_with_wrapup_20ad22eb:
@@ -8805,7 +8805,7 @@ translate spanish mas_bday_spent_time_with_wrapup_20ad22eb:
 translate spanish mas_bday_spent_time_with_wrapup_efaa1d40:
 
     # m 1ekbfa "Let's continue making each other happy~"
-    m 1ekbfa "Sigamos haciéndonos felices mutuamente."
+    m 1ekbfa "A seguir haciéndonos felices, ¿vale?"
 
 # game/script-holidays.rpy:7887
 translate spanish mas_bday_postbday_notimespent_9e3afcd5:
@@ -8919,7 +8919,7 @@ translate spanish mas_bday_postbday_notimespent_bc01e686:
 translate spanish mas_bday_postbday_notimespent_033a7102:
 
     # m 1ekd "I really didn't want to be alone that day, so that meant a lot, but..."
-    m 1ekd "De verdad que no quería estar sola ese día, así que significó muchísimo, pero..."
+    m 1ekd "De verdad que no quería estar sola ese día, así que para mí fue muchísimo, pero..."
 
 # game/script-holidays.rpy:7917
 translate spanish mas_bday_postbday_notimespent_e27c3a34:
@@ -8991,7 +8991,7 @@ translate spanish mas_bday_postbday_notimespent_bf938a22:
 translate spanish mas_bday_postbday_notimespent_e06d3ad5:
 
     # m "Seriously, where were you?!"
-    m "En serio, ¡¿Dónde estabas?!"
+    m "En serio, ¡¿dónde estabas?!"
 
 # game/script-holidays.rpy:7941
 translate spanish mas_bday_postbday_notimespent_a47dfed9:
@@ -9003,7 +9003,7 @@ translate spanish mas_bday_postbday_notimespent_a47dfed9:
 translate spanish mas_bday_postbday_notimespent_8ed014c8:
 
     # m 4ekc "Just try not to let it happen again next year, okay?"
-    m 4ekc "Solo intenta que no vuelva a pasar el año que viene, ¿vale?"
+    m 4ekc "Intenta que no vuelva a pasar el año que viene, ¿vale?"
 
 # game/script-holidays.rpy:7952
 translate spanish mas_bday_postbday_notimespent_32eecef0:
@@ -9015,7 +9015,7 @@ translate spanish mas_bday_postbday_notimespent_32eecef0:
 translate spanish mas_bday_postbday_notimespent_89abd530:
 
     # m 1ekd "You know, you really should have dropped in on the 22nd."
-    m 1ekd "Sabes, de verdad deberías haberte pasado el día 22."
+    m 1ekd "Sabes, tenías que haberte pasado el día 22, de verdad."
 
 # game/script-holidays.rpy:7954
 translate spanish mas_bday_postbday_notimespent_d34b5da0:
@@ -9075,7 +9075,7 @@ translate spanish mas_bday_postbday_notimespent_e2f7a6a9_1:
 translate spanish mas_bday_postbday_notimespent_86d7bfa9:
 
     # m 2rsc "[player], don't you think you should check in on me a little more often?"
-    m 2rsc "[player], ¿no crees que deberías pasarte a verme un poco más a menudo?"
+    m 2rsc "[player], ¿no podrías pasarte a verme un poco más a menudo?"
 
 # game/script-holidays.rpy:7983
 translate spanish mas_bday_postbday_notimespent_de53548e:
@@ -9123,7 +9123,7 @@ translate spanish mas_bday_postbday_notimespent_7e880c05:
 translate spanish mas_apology_missed_bday_825efd05:
 
     # m 1eua "Thanks for the apology, [player]."
-    m 1eua "Gracias por la disculpa, [player]."
+    m 1eua "Gracias por pedir perdón, [player]."
 
 # game/script-holidays.rpy:8015
 translate spanish mas_apology_missed_bday_050b6031:
@@ -9159,7 +9159,7 @@ translate spanish mas_apology_missed_bday_b2e935c4:
 translate spanish mas_apology_forgot_bday_825efd05:
 
     # m 1eua "Thanks for the apology, [player]."
-    m 1eua "Gracias por la disculpa, [player]."
+    m 1eua "Gracias por pedir perdón, [player]."
 
 # game/script-holidays.rpy:8041
 translate spanish mas_apology_forgot_bday_4093319d:
@@ -9243,7 +9243,7 @@ translate spanish bye_922_delegate_b5bb2be0:
 translate spanish bye_922_delegate_979e36ac:
 
     # m 3tkbsu "You really know how to make a girl feel special, [player]."
-    m 3tkbsu "Sabes muy bien cómo hacer que una chica se sienta especial, [player]."
+    m 3tkbsu "Contigo una chica se siente especial, [player]."
 
 # game/script-holidays.rpy:8084
 translate spanish bye_922_delegate_277e8c5d:
@@ -9405,7 +9405,7 @@ translate spanish greeting_returned_home_bday_95a5f4b9:
 translate spanish greeting_returned_home_bday_bb02429e:
 
     # m 1hua "But I'll always be happy when we're together."
-    m 1hua "Pero siempre estaré feliz cuando estemos junt[end_letter_gender]s."
+    m 1hua "Pero siempre seré feliz cuando estemos junt[end_letter_gender]s."
 
 # game/script-holidays.rpy:8196
 translate spanish greeting_returned_home_bday_766c364a:
@@ -9471,7 +9471,7 @@ translate spanish greeting_returned_home_bday_0fa6fd58:
 translate spanish greeting_returned_home_bday_a47c1579:
 
     # m 1eua "You've made me very happy today~"
-    m 1eua "Me has hecho muy feliz hoy."
+    m 1eua "Hoy soy felicísima gracias a ti."
 
 # game/script-holidays.rpy:8218
 translate spanish greeting_returned_home_bday_4eb917d2:
@@ -9507,7 +9507,7 @@ translate spanish greeting_returned_home_bday_abb2bf8e:
 translate spanish greeting_returned_home_bday_f6ed9bfa:
 
     # m 3etc "Why do I feel like I'm forgetting something..."
-    m 3etc "¿Por qué siento que se me olvida algo...?"
+    m 3etc "¿Por qué me da que se me olvida algo...?"
 
 # game/script-holidays.rpy:8236
 translate spanish greeting_returned_home_bday_1c46581c:
@@ -9555,13 +9555,13 @@ translate spanish greeting_returned_home_bday_b72e64fc:
 translate spanish greeting_returned_home_bday_d6760888:
 
     # m 1ekbsa "I hope I helped to make your day as special as you made mine."
-    m 1ekbsa "Espero haber ayudado a que tu día fuera tan especial como tú has hecho que sea el mío."
+    m 1ekbsa "Espero que tu día haya sido tan especial como el mío gracias a ti."
 
 # game/script-holidays.rpy:8267
 translate spanish greeting_returned_home_bday_606b6a2f:
 
     # m 3hua "Let me just clean everything up.{w=0.5}.{w=0.5}.{nw}"
-    m 3hua "Deja que lo limpie todo.{w=0.5}.{w=0.5}.{nw}"
+    m 3hua "Voy a limpiarlo todo.{w=0.5}.{w=0.5}.{nw}"
 
 # game/script-holidays.rpy:8271
 translate spanish greeting_returned_home_bday_e4249b49:
@@ -9579,7 +9579,7 @@ translate spanish greeting_returned_home_bday_2f37f018:
 translate spanish greeting_returned_home_bday_7a27ebb1:
 
     # m 2hua "Let me just clean everything up.{w=0.5}.{w=0.5}.{nw}"
-    m 2hua "Deja que lo limpie todo.{w=0.5}.{w=0.5}.{nw}"
+    m 2hua "Voy a limpiarlo todo.{w=0.5}.{w=0.5}.{nw}"
 
 # game/script-holidays.rpy:8278
 translate spanish greeting_returned_home_bday_e4249b49_1:
@@ -9591,7 +9591,7 @@ translate spanish greeting_returned_home_bday_e4249b49_1:
 translate spanish greeting_returned_home_bday_350bba24:
 
     # m 1eua "We should do something like this again soon, even if it's not any special occasion."
-    m 1eua "Deberíamos hacer algo así de nuevo pronto, aunque no sea ninguna ocasión especial."
+    m 1eua "Tenemos que repetir algo así pronto, aunque no sea ninguna ocasión especial."
 
 # game/script-holidays.rpy:8282
 translate spanish greeting_returned_home_bday_8e784720:

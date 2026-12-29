@@ -95,7 +95,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:361
     old "So this is the place where it all started, huh?\nIt's...really quite something."
-    new "Así que aquí es donde empezó todo, ¿eh?\nEs... algo muy especial."
+    new "Así que aquí empezó todo, ¿eh?\nEs... no sé, tiene algo."
 
     # game/script-windowreacts.rpy:361
     old "I hope you don't end up arguing with other Anons all day long, [player]."

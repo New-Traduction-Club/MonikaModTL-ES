@@ -105,7 +105,7 @@ translate spanish monika_gtod_tip001_a60a5771:
 translate spanish monika_gtod_tip001_9e212a5e:
 
     # m 3eub "Okay, that's all for today's lesson. Thanks for listening!"
-    m 3eub "Vale, eso es todo por la lección de hoy. ¡Gracias por escuchar!"
+    m 3eub "Vale, por hoy ya está. ¡Gracias por escuchar!"
 
 # game/script-grammar.rpy:131
 translate spanish monika_gtod_tip002_e5cdb645:
@@ -159,7 +159,7 @@ translate spanish monika_gtod_tip002_409448ae:
 translate spanish monika_gtod_tip002_006ca88f:
 
     # m 1eud "A conjunction is basically a word that you use to connect two clauses or phrases together."
-    m 1eud "Básicamente, una conjunción sirve para unir dos cláusulas o frases."
+    m 1eud "Vamos, que una conjunción sirve para unir dos cláusulas o frases."
 
 # game/script-grammar.rpy:140
 translate spanish monika_gtod_tip002_8fc502d8:
@@ -189,7 +189,7 @@ translate spanish monika_gtod_tip002_ccd93aa6:
 translate spanish monika_gtod_tip002_396c74f9:
 
     # m 1eub "That's all I have for today, [player]."
-    m 1eub "Eso es todo lo que tengo por hoy, [player]."
+    m 1eub "Por hoy eso es todo, [player]."
 
 # game/script-grammar.rpy:145
 translate spanish monika_gtod_tip002_7566f426:
@@ -243,7 +243,7 @@ translate spanish monika_gtod_tip003_fbcbfc8b:
 translate spanish monika_gtod_tip003_f358b883:
 
     # m 1eub "'{b}It would be dull, and you would sound choppy. Since these ideas all relate, we should connect them.{/b}'"
-    m 1eub "'{b}Sería aburrido y tu forma de hablar sonaría entrecortada. Ya que estas ideas se relacionan, deberíamos conectarlas.{/b}'"
+    m 1eub "'{b}Sería aburrido y tu forma de hablar sonaría entrecortada. Ya que estas ideas se relacionan, habría que conectarlas.{/b}'"
 
 # game/script-grammar.rpy:175
 translate spanish monika_gtod_tip003_ccd93aa6:
@@ -315,7 +315,7 @@ translate spanish monika_gtod_tip003_f82c4aeb:
 translate spanish monika_gtod_tip003_b588f215:
 
     # m 3euc "Examples include:{w=0.5} '{b}although{/b},' '{b}until{/b},' '{b}since{/b},' '{b}while{/b},' and '{b}as long as{/b}.'"
-    m 3euc "Algunos ejemplos incluyen:{w=0.5} '{b}aunque{/b}', '{b}hasta que{/b}', '{b}ya que{/b}', '{b}mientras{/b}' y '{b}siempre que{/b}'."
+    m 3euc "Ejemplos:{w=0.5} '{b}aunque{/b}', '{b}hasta que{/b}', '{b}ya que{/b}', '{b}mientras{/b}' y '{b}siempre que{/b}'."
 
 # game/script-grammar.rpy:187
 translate spanish monika_gtod_tip003_426a0c7b:
@@ -345,7 +345,7 @@ translate spanish monika_gtod_tip003_509682de:
 translate spanish monika_gtod_tip003_4f8ac4f8:
 
     # m 1eub "I think that's enough for today, [player]."
-    m 1eub "Creo que es suficiente por hoy, [player]."
+    m 1eub "Creo que por hoy basta, [player]."
 
 # game/script-grammar.rpy:192
 translate spanish monika_gtod_tip003_7566f426:
@@ -453,7 +453,7 @@ translate spanish monika_gtod_tip004_d6e406aa:
 translate spanish monika_gtod_tip004_6cd357ef:
 
     # m 1eub "Okay, that's enough for today, [player]."
-    m 1eub "Vale, eso es suficiente por hoy, [player]."
+    m 1eub "Vale, por hoy basta, [player]."
 
 # game/script-grammar.rpy:231
 translate spanish monika_gtod_tip004_7566f426:
@@ -477,7 +477,7 @@ translate spanish monika_gtod_tip005_0657058c:
 translate spanish monika_gtod_tip005_37eef0be:
 
     # m 3eub "The object is the person or thing that the subject acts on!"
-    m 3eub "¡El objeto es la persona o la cosa en la que recae la acción del sujeto!"
+    m 3eub "¡El objeto es quien o lo que recibe la acción del sujeto!"
 
 # game/script-grammar.rpy:256
 translate spanish monika_gtod_tip005_1c3ad591:
@@ -657,7 +657,7 @@ translate spanish monika_gtod_tip007_f12d9e50:
 translate spanish monika_gtod_tip007_c8a67776:
 
     # m 3eud "Simply replace the possible '{b}who{/b}' or '{b}whom{/b}' with '{b}he{/b}/{b}she{/b}/{b}they{/b}' or '{b}him{/b}/{b}her{/b}/{b}them{/b}.'"
-    m 3eud "Solo tienes que cambiar el posible '{b}quien{/b}' o '{b}a quien{/b}' por '{b}él{/b}/{b}ella{/b}/{b}ellos{/b}' o '{b}a él{/b}/{b}a ella{/b}/{b}a ellos{/b}'."
+    m 3eud "Solo cambia el '{b}quien{/b}' o '{b}a quien{/b}' que dudes por '{b}él{/b}/{b}ella{/b}/{b}ellos{/b}' o '{b}a él{/b}/{b}a ella{/b}/{b}a ellos{/b}'."
 
 # game/script-grammar.rpy:328
 translate spanish monika_gtod_tip007_d7e1b90c:
@@ -699,7 +699,7 @@ translate spanish monika_gtod_tip007_28e0370d:
 translate spanish monika_gtod_tip007_396c74f9:
 
     # m 1eub "That's all I have for today, [player]."
-    m 1eub "Eso es todo lo que tengo por hoy, [player]."
+    m 1eub "Por hoy eso es todo, [player]."
 
 # game/script-grammar.rpy:335
 translate spanish monika_gtod_tip007_7566f426:
@@ -831,7 +831,7 @@ translate spanish monika_gtod_tip009_6f9b19a4:
 translate spanish monika_gtod_tip009_0af44593:
 
     # m 3eub "For plural words, this is simple; just add the apostrophe at the end:{w=0.5} '{b}monkeys’{/b}.'"
-    m 3eub "Para palabras en plural, es simple; solo añade el apóstrofo al final:{w=0.5} '{b}monkeys'{/b}'."
+    m 3eub "Con los plurales es fácil: basta con añadir el apóstrofo al final:{w=0.5} '{b}monkeys'{/b}'."
 
 # game/script-grammar.rpy:405
 translate spanish monika_gtod_tip009_37dc1efb:
@@ -849,7 +849,7 @@ translate spanish monika_gtod_tip009_1d0da10b:
 translate spanish monika_gtod_tip009_85b62dca:
 
     # m 1euc "In some style guides I've read, it seems that we usually add an apostrophe and '{b}s{/b}' as usual, with the exception of historical names like '{b}Sophocles{/b}' or '{b}Zeus{/b}.'"
-    m 1euc "En algunas guías que he leído se añade apóstrofo y '{b}s{/b}' como siempre, salvo con nombres históricos como '{b}Sófocles{/b}' o '{b}Zeus{/b}'."
+    m 1euc "Algunas guías que he leído ponen apóstrofo y '{b}s{/b}' como siempre, salvo con nombres históricos como '{b}Sófocles{/b}' o '{b}Zeus{/b}'."
 
 # game/script-grammar.rpy:408
 translate spanish monika_gtod_tip009_418cae0d:
@@ -897,7 +897,7 @@ translate spanish monika_gtod_tip009_41c5aee5:
 translate spanish monika_gtod_tip009_a564d647:
 
     # m 1eua "If you're wondering, a contraction is simply a shortened version of a word or words, with an apostrophe indicating where letters have been left out to make the contraction."
-    m 1eua "Por si te lo preguntas: una contracción no es más que una palabra, o varias, acortadas, y el apóstrofo marca justo dónde se han quitado letras."
+    m 1eua "Por si te lo preguntas: una contracción no es más que una o varias palabras acortadas, y el apóstrofo marca justo dónde se han quitado letras."
 
 # game/script-grammar.rpy:416
 translate spanish monika_gtod_tip009_50e7b768:
@@ -921,13 +921,13 @@ translate spanish monika_gtod_tip010_cf2e6935:
 translate spanish monika_gtod_tip010_890ed304:
 
     # m 3eub "This is called the Oxford, or serial, comma, and it's been known to completely change the meaning of a sentence!"
-    m 3eub "Es la coma de Oxford, o serial, ¡y puede cambiarte el sentido de una frase entero!"
+    m 3eub "Es la coma de Oxford, o serial, ¡y puede cambiar por completo el sentido de una frase!"
 
 # game/script-grammar.rpy:441
 translate spanish monika_gtod_tip010_2004644b:
 
     # m 1esa "Let me show you what I mean..."
-    m 1esa "Déjame mostrarte a qué me refiero..."
+    m 1esa "Mira, te lo enseño..."
 
 # game/script-grammar.rpy:442
 translate spanish monika_gtod_tip010_04f8d78a:
@@ -957,7 +957,7 @@ translate spanish monika_gtod_tip010_af5fe8a0:
 translate spanish monika_gtod_tip010_e428a7a8:
 
     # m 1eua "That's all I have for today, [player]."
-    m 1eua "Eso es todo lo que tengo por hoy, [player]."
+    m 1eua "Por hoy eso es todo, [player]."
 
 # game/script-grammar.rpy:447
 translate spanish monika_gtod_tip010_7566f426:

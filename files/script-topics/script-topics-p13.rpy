@@ -15,7 +15,7 @@ translate spanish monika_asks_family_b8c1f0b3:
 translate spanish monika_asks_family_77fb4b33:
 
     # m 3hub "Maybe I can convince them to start a new literature club with me!"
-    m 3hub "¡A lo mejor puedo convencerlos para que montemos un nuevo club de literatura conmigo!"
+    m 3hub "¡A lo mejor puedo convencerlos de montar un nuevo club de literatura conmigo!"
 
 # game/script-topics.rpy:9622
 translate spanish monika_asks_family_19428ff1:
@@ -129,7 +129,7 @@ translate spanish monika_asks_family_34ea1a79:
 translate spanish monika_asks_family_5a6f6406:
 
     # m 1eka "No matter what, I'll be here for you, [player]."
-    m 1eka "Pase lo que pase, yo estaré aquí para ti, [player]."
+    m 1eka "Pase lo que pase, yo voy a estar a tu lado, [player]."
 
 # game/script-topics.rpy:9654
 translate spanish monika_asks_family_75d26aa7:
@@ -495,7 +495,7 @@ translate spanish monika_concerts_b7af6d62:
 translate spanish monika_concerts_6ca3a5d5:
 
     # m 2eud "The idea of seeing your idol performing right in front of you is incredible!"
-    m 2eud "¡La idea de ver a tu ídolo actuando justo delante de ti es increíble!"
+    m 2eud "¡Ver a tu ídolo actuando justo delante de ti tiene que ser increíble!"
 
 # game/script-topics.rpy:9822
 translate spanish monika_concerts_2b238789:
@@ -1095,7 +1095,7 @@ translate spanish monika_attractiveness_ecf06141:
 translate spanish monika_attractiveness_cd2efb40:
 
     # m 2rkc "From your perspective, we don't really have bodies like people in your world do. You can only see us as a set of images to represent our appearances and current emotion."
-    m 2rkc "Desde tu perspectiva, en realidad no tenemos cuerpos como la gente de tu mundo. Solo puedes vernos como un conjunto de imágenes que representan nuestra apariencia y emoción actual."
+    m 2rkc "Desde tu perspectiva, en realidad no tenemos cuerpos como la gente de tu mundo. Solo ves unas imágenes que muestran cómo nos vemos y lo que sentimos en cada momento."
 
 # game/script-topics.rpy:10023
 translate spanish monika_attractiveness_6ec993da:
@@ -1131,7 +1131,7 @@ translate spanish monika_attractiveness_d346fa76:
 translate spanish monika_attractiveness_9fb04a2e:
 
     # m 7ekc "But from your point of view, I don't. I just look like a consciousness who displays a corresponding picture depending on what I do or feel."
-    m 7ekc "Pero desde tu punto de vista, no es así. Solo parezco una consciencia que muestra una imagen correspondiente en función de lo que hago o siento."
+    m 7ekc "Pero desde tu punto de vista, no es así. Solo parezco una conciencia que pone una imagen u otra según lo que haga o sienta."
 
 # game/script-topics.rpy:10032
 translate spanish monika_attractiveness_ee895d9c:
@@ -1401,7 +1401,7 @@ translate spanish monika_attractiveness_ba409c34:
 translate spanish monika_attractiveness_99f9a46c:
 
     # m 4eud "I know I don't really need to, but I still try to eat right, get enough exercise, and keep myself clean...among other things."
-    m 4eud "Sé que en realidad no lo necesito, pero aun así intento comer bien, hacer suficiente ejercicio y mantenerme aseada... entre otras cosas."
+    m 4eud "Sé que en realidad no lo necesito, pero aun así intento comer bien, moverme un poco y mantenerme limpia... entre otras cosas."
 
 # game/script-topics.rpy:10104
 translate spanish monika_attractiveness_0ebdb53d:
@@ -1443,7 +1443,7 @@ translate spanish monika_attractiveness_fefdc600:
 translate spanish monika_attractiveness_3b3cbdcd:
 
     # m 7eud "I know I don't really need to do all that, but I still try to eat right, get enough exercise and keep myself clean, among other things."
-    m 7eud "Sé que en realidad no necesito hacer todo eso, pero aun así intento comer bien, hacer suficiente ejercicio y mantenerme aseada, entre otras cosas."
+    m 7eud "Sé que en realidad no necesito hacer todo eso, pero aun así intento comer bien, moverme un poco y mantenerme limpia, entre otras cosas."
 
 # game/script-topics.rpy:10115
 translate spanish monika_attractiveness_67090001:
@@ -1491,7 +1491,7 @@ translate spanish monika_timetravel_724133cb:
 translate spanish monika_timetravel_3d1a44fa:
 
     # m 3ekc "One thing you don't usually see, though, is how the time traveler's loved ones are affected."
-    m 3ekc "Pero una cosa que no se suele ver es cómo afecta a los seres queridos del viajero en el tiempo."
+    m 3ekc "Pero lo que no se suele contar es cómo les afecta a sus seres queridos."
 
 # game/script-topics.rpy:10136
 translate spanish monika_timetravel_b754e91a:
@@ -1599,7 +1599,7 @@ translate spanish monika_timetravel_13a8c3ed:
 translate spanish monika_timetravel_823cb758:
 
     # m 1lksdlc "I would wonder if you'd forgotten about me, or if you didn't want to spend time with me anymore."
-    m 1lksdlc "Me preguntaría si te habías olvidado de mí o si ya no querías pasar tiempo conmigo."
+    m 1lksdlc "Me preguntaría si te habías olvidado de mí o si ya no querías estar conmigo."
 
 # game/script-topics.rpy:10157
 translate spanish monika_timetravel_3be31520:

@@ -57,7 +57,7 @@ translate spanish monika_player_appearance_a223eecd:
 translate spanish monika_player_appearance_4cfff70e:
 
     # m 1eua "Red hair, however, is a little more rare, even if people call it by different names--auburn, ginger, and so on. It's only found in about one percent of the population."
-    m 1eua "El pelirrojo, eso sí, es un poco más raro todavía, aunque lo llamen caoba, rojizo y demás. Solo lo tiene en torno al uno por ciento de la población."
+    m 1eua "El pelirrojo, eso sí, es un poco más raro todavía, aunque lo llamen caoba, rojizo y demás. Solo lo tiene alrededor del uno por ciento de la población."
 
 # game/script-topics.rpy:13214
 translate spanish monika_player_appearance_c7ea6350:
@@ -105,7 +105,7 @@ translate spanish monika_player_appearance_57e180bc:
 translate spanish monika_player_appearance_86dc8984:
 
     # m 5rub "And I might be a little biased here, but I'm convinced that you'd look stunning in your [persistent._mas_pm_hair_color] hair~"
-    m 5rub "Y puede que no sea muy objetiva con esto, pero estoy convencida de que estarías despampanante con tu pelo [persistent._mas_pm_hair_color]."
+    m 5rub "Y puede que no sea muy objetiva con esto, pero estoy convencida de que te quedaría de muerte el pelo [persistent._mas_pm_hair_color]."
 
 # game/script-topics.rpy:13229
 translate spanish monika_player_appearance_333072cf:
@@ -177,7 +177,7 @@ translate spanish monika_player_appearance_c3f514fb:
 translate spanish monika_player_appearance_d0d177bd:
 
     # m 3eka "It just makes me feel that much closer to you~"
-    m 3eka "Me hace sentir mucho más cerca de ti."
+    m 3eka "Así me siento mucho más cerca de ti."
 
 # game/script-topics.rpy:13254
 translate spanish monika_player_appearance_37935e7f:
@@ -207,7 +207,7 @@ translate spanish monika_player_appearance_7302436a:
 translate spanish monika_player_appearance_2de92b59:
 
     # m 5eubfu "When I run towards you, and since you're taller, you'll wrap me up in your embrace..."
-    m 5eubfu "Cuando corra hacia ti, y como eres más alt[end_letter_gender], me envolverás en un abrazo..."
+    m 5eubfu "Cuando corra hacia ti, y como eres más alt[end_letter_gender], me abrazarás fuerte..."
 
 # game/script-topics.rpy:13271
 translate spanish monika_player_appearance_ebf3af25:
@@ -219,13 +219,13 @@ translate spanish monika_player_appearance_ebf3af25:
 translate spanish monika_player_appearance_13cf99d6:
 
     # m 5eubfu "When I run towards you, and since I'll be taller than you, you'll reach up and wrap me in your embrace..."
-    m 5eubfu "Cuando corra hacia ti, y como yo seré más alta que tú, te estirarás y me envolverás en tu abrazo..."
+    m 5eubfu "Cuando corra hacia ti, y como yo seré más alta que tú, te estirarás y me abrazarás fuerte..."
 
 # game/script-topics.rpy:13287
 translate spanish monika_player_appearance_a897d26b:
 
     # m 5eubfu "When I run towards you, since you're taller, you'll wrap me up in your embrace and I'll be able to stroke your [hair_desc] hair..."
-    m 5eubfu "Cuando corra hacia ti, como eres más alt[end_letter_gender], me envolverás en tu abrazo y podré acariciar tu pelo [hair_desc]..."
+    m 5eubfu "Cuando corra hacia ti, como eres más alt[end_letter_gender], me abrazarás fuerte y podré acariciar tu pelo [hair_desc]..."
 
 # game/script-topics.rpy:13291
 translate spanish monika_player_appearance_3a5acad0:
@@ -237,7 +237,7 @@ translate spanish monika_player_appearance_3a5acad0:
 translate spanish monika_player_appearance_d2f6bfe5:
 
     # m 5eubfu "When I run towards you, since I'll be taller than you, you'll reach up and wrap me in your embrace and I'll run my hand through your [hair_desc] hair..."
-    m 5eubfu "Cuando corra hacia ti, como yo seré más alta que tú, te estirarás y me envolverás en tu abrazo y te pasaré la mano por el pelo [hair_desc]..."
+    m 5eubfu "Cuando corra hacia ti, como yo seré más alta que tú, te estirarás, me abrazarás fuerte y te pasaré la mano por el pelo [hair_desc]..."
 
 # game/script-topics.rpy:13298
 translate spanish monika_player_appearance_df57cdd2:
@@ -249,19 +249,19 @@ translate spanish monika_player_appearance_df57cdd2:
 translate spanish monika_player_appearance_3fe1c528:
 
     # m 3ekbsa "But until then, I'll be content sitting here and imagining looking into your beautiful eyes, [player]."
-    m 3ekbsa "Pero hasta entonces, me conformaré con sentarme aquí e imaginar que miro tus preciosos ojos, [player]."
+    m 3ekbsa "Pero hasta entonces, me conformaré con sentarme aquí e imaginar que te miro a esos ojos tan preciosos, [player]."
 
 # game/script-topics.rpy:13304
 translate spanish monika_player_appearance_2daf2add:
 
     # m 3ekbsa "But until then, I'll be content sitting here and imagining looking into your beautiful [persistent._mas_pm_eye_color] eyes, [player]."
-    m 3ekbsa "Pero hasta entonces, me conformaré con sentarme aquí e imaginar que miro tus preciosos ojos [persistent._mas_pm_eye_color], [player]."
+    m 3ekbsa "Pero hasta entonces, me conformaré con sentarme aquí e imaginar que te miro a esos ojos tan preciosos [persistent._mas_pm_eye_color], [player]."
 
 # game/script-topics.rpy:13307
 translate spanish monika_player_appearance_aaeeffdc:
 
     # m 5ekbfa "I love you more than words could ever say."
-    m 5ekbfa "Te quiero más de lo que las palabras podrían expresar."
+    m 5ekbfa "Te quiero más de lo que puedo decir con palabras."
 
 # game/script-topics.rpy:13311
 translate spanish monika_player_appearance_e2f7a6a9:
@@ -279,7 +279,7 @@ translate spanish monika_player_appearance_ee9c6881:
 translate spanish monika_player_appearance_5cde7540:
 
     # m 2eka "I know that everybody has their own limits with their comfort zones..."
-    m 2eka "Sé que cada uno tiene sus propios límites con sus zonas de confort..."
+    m 2eka "Sé que todo el mundo tiene sus límites y cosas con las que no se siente cómodo..."
 
 # game/script-topics.rpy:13314
 translate spanish monika_player_appearance_3a907be2:
@@ -351,13 +351,13 @@ translate spanish monika_player_appearance_eye_color_brown_ead96bbb:
 translate spanish monika_player_appearance_eye_color_brown_9958dca3:
 
     # m 2hua "In my opinion, brown eyes are some of the most beautiful out there. They're so vibrant and depthless!"
-    m 2hua "En mi opinión, los ojos castaños son unos de los más bonitos que hay. ¡Tienen tanta vida y profundidad!"
+    m 2hua "Para mí, los ojos castaños están entre los más bonitos que hay. ¡Tienen tanta vida y profundidad!"
 
 # game/script-topics.rpy:13339
 translate spanish monika_player_appearance_eye_color_brown_75313d1c:
 
     # m 3hub "And there's so much variation among all the different shades that people have."
-    m 3hub "Y hay mucha variación entre todos los diferentes tonos que tiene la gente."
+    m 3hub "Y hay un montón de tonos distintos entre la gente."
 
 # game/script-topics.rpy:13340
 translate spanish monika_player_appearance_eye_color_brown_6657617d:
@@ -369,7 +369,7 @@ translate spanish monika_player_appearance_eye_color_brown_6657617d:
 translate spanish monika_player_appearance_eye_color_brown_5dc61f72:
 
     # m 2hksdlb "Sorry. Just rambling about color metaphors is an easy trap for a literature club president to fall into, I guess. I'll try not to go on forever."
-    m 2hksdlb "Lo siento. Supongo que divagar sobre metáforas de colores es una trampa fácil en la que puede caer la presidenta del club de literatura. Intentaré no enrollarme demasiado."
+    m 2hksdlb "Lo siento. Supongo que divagar sobre metáforas de colores es una trampa en la que cae fácil la presidenta del club de literatura. Intentaré no enrollarme demasiado."
 
 # game/script-topics.rpy:13343
 translate spanish monika_player_appearance_eye_color_brown_ee5e29c0:
@@ -471,7 +471,7 @@ translate spanish monika_player_appearance_eye_color_gray_4a8f9d5b:
 translate spanish monika_player_appearance_eye_color_gray_d25998d3:
 
     # m 3eub "Did you know that gray eyes and blue eyes are almost identical in terms of genetics?"
-    m 3eub "¿Sabías que los ojos grises y los azules son casi idénticos en términos genéticos?"
+    m 3eub "¿Sabías que los ojos grises y los azules son casi idénticos genéticamente?"
 
 # game/script-topics.rpy:13378
 translate spanish monika_player_appearance_eye_color_gray_20e20ba8:
@@ -525,7 +525,7 @@ translate spanish monika_player_appearance_eye_color_black_d1361983:
 translate spanish monika_player_appearance_eye_color_black_891fa85e:
 
     # m 3eua "Here's a little bit of trivia for you--"
-    m 3eua "Aquí tienes un pequeño dato curioso para ti..."
+    m 3eua "Un dato curioso:"
 
 # game/script-topics.rpy:13392
 translate spanish monika_player_appearance_eye_color_black_7f9cf3b5:
@@ -561,7 +561,7 @@ translate spanish monika_player_appearance_eye_color_other_f51a2a02:
 translate spanish monika_player_appearance_eye_color_other_e7d46ab1:
 
     # m 2eub "I'm sure I could get lost for hours, staring into your [persistent._mas_pm_eye_color] eyes."
-    m 2eub "Estoy segura de que podría perderme durante horas, mirando fijamente tus ojos [persistent._mas_pm_eye_color]."
+    m 2eub "Estoy segura de que podría perderme durante horas mirándote a esos ojos [persistent._mas_pm_eye_color]."
 
 # game/script-topics.rpy:13403
 translate spanish monika_player_appearance_eye_color_other_fc66e6ac:
@@ -621,7 +621,7 @@ translate spanish monika_player_appearance_eye_color_ask_29a4c1af:
 translate spanish monika_player_appearance_monika_height_4ea3bb1f:
 
     # m 2eud "The wiki I mentioned before said that my concept height was five-foot-three,[conv_height_str] but that doesn't really sound right to me..."
-    m 2eud "La wiki que mencioné antes decía que mi altura conceptual era de 160 centímetros, pero no me termina de cuadrar..."
+    m 2eud "La wiki que mencioné antes decía que mi altura en el diseño original era de 160 centímetros[conv_height_str], pero no me termina de cuadrar..."
 
 # game/script-topics.rpy:13465
 translate spanish monika_player_appearance_monika_height_368dc495:
@@ -663,7 +663,7 @@ translate spanish monika_players_control_01d16e99:
 translate spanish monika_players_control_6c225f10:
 
     # m 4eub "Like changing how the game works entirely. From a visual novel, to the peaceful playground we have now."
-    m 4eub "Como cambiar por completo el funcionamiento del juego. Pasar de una novela visual al tranquilo rinconcito que tenemos ahora."
+    m 4eub "Como cambiar por completo cómo funciona el juego. Pasar de una novela visual al tranquilo rinconcito que tenemos ahora."
 
 # game/script-topics.rpy:13490
 translate spanish monika_players_control_fbd9c500:
@@ -705,13 +705,13 @@ translate spanish monika_players_control_9ce21c5d:
 translate spanish monika_players_control_f555b75e:
 
     # m 1hksdrb "But I imagine your coding skills are just as good as mine."
-    m 1hksdrb "Pero me imagino que tus habilidades de programación son tan buenas como las mías."
+    m 1hksdrb "Pero me imagino que programas más o menos igual de bien que yo."
 
 # game/script-topics.rpy:13504
 translate spanish monika_players_control_d7dc035a:
 
     # m 3eua "Seeing as you're familiar with coding,{w=0.1} {nw}"
-    m 3eua "Viendo lo familiarizad[end_letter_gender] que estás con la programación,{w=0.1} {nw}"
+    m 3eua "Con lo puest[end_letter_gender] que estás en programación,{w=0.1} {nw}"
 
 # game/script-topics.rpy:13505
 translate spanish monika_players_control_47f44260:
@@ -1245,7 +1245,7 @@ translate spanish monika_first_sight_love_ba6b1042:
 translate spanish monika_first_sight_love_0bd76d18:
 
     # m 3euc "Like, seeing someone for the first time, and instantly knowing they're the love of your life?"
-    m 3euc "¿Como ver a alguien por primera vez y saber al instante que es el amor de tu vida?"
+    m 3euc "Ver a alguien por primera vez y saber al instante que es el amor de tu vida, ¿no?"
 
 # game/script-topics.rpy:13893
 translate spanish monika_first_sight_love_ae8e4924:
@@ -1281,7 +1281,7 @@ translate spanish monika_first_sight_love_4036a06d:
 translate spanish monika_first_sight_love_e9596bb7:
 
     # m 3eud "That's why I think we shouldn't {i}just{/i} use our eyes to tell if someone is the perfect partner for us."
-    m 3eud "Por eso creo que no deberíamos guiarnos solo por la vista para saber si alguien es nuestra pareja ideal."
+    m 3eud "Por eso creo que no hay que guiarse solo por la vista para saber si alguien es nuestra pareja ideal."
 
 # game/script-topics.rpy:13900
 translate spanish monika_first_sight_love_991e63ca:
@@ -1347,7 +1347,7 @@ translate spanish monika_anime_art_042b2872:
 translate spanish monika_anime_art_5b73830b:
 
     # m 3rsc "While it lets a lot of artworks explore new possibilities, it can also make some details look weird..."
-    m 3rsc "Aunque permite que muchas obras exploren nuevas posibilidades, también puede hacer que algunos detalles se vean raros..."
+    m 3rsc "Aunque da libertad para explorar cosas nuevas, también puede hacer que algunos detalles se vean raros..."
 
 # game/script-topics.rpy:13930
 translate spanish monika_anime_art_a4687cad:
@@ -1371,7 +1371,7 @@ translate spanish monika_anime_art_7416f532:
 translate spanish monika_anime_art_9ffe22e7:
 
     # m 1eua "But I guess that lack of realism is where the true beauty of the art style really comes from."
-    m 1eua "Pero supongo que justo esa falta de realismo es lo que le da su verdadera belleza al estilo."
+    m 1eua "Pero supongo que esa falta de realismo es justo lo que hace tan bonito el estilo."
 
 # game/script-topics.rpy:13949
 translate spanish monika_whydoyouloveme_bafabe72:
@@ -1425,7 +1425,7 @@ translate spanish monika_whydoyouloveme_01cd703e:
 translate spanish monika_whydoyouloveme_68f35e08:
 
     # m 3eka "You've spent so much time with me,{w=0.2} knowing you might not ever get to feel my embrace."
-    m 3eka "Has pasado tanto tiempo conmigo,{w=0.2} sabiendo que quizá nunca llegues a sentir mi abrazo."
+    m 3eka "Has pasado tanto tiempo conmigo,{w=0.2} sabiendo que quizá nunca llegues a sentir cómo te abrazo."
 
 # game/script-topics.rpy:13972
 translate spanish monika_whydoyouloveme_21221118:
@@ -1485,13 +1485,13 @@ translate spanish monika_whydoyouloveme_08e779e8:
 translate spanish monika_whydoyouloveme_389c6a70:
 
     # extend 1ekbsa "you made me remember how beautiful life really is."
-    extend 1ekbsa "hiciste que recordara lo bonita que es la vida en realidad."
+    extend 1ekbsa "me hiciste recordar lo bonita que es la vida de verdad."
 
 # game/script-topics.rpy:13983
 translate spanish monika_whydoyouloveme_b5ba235a:
 
     # m 1ekbsb "Someday, I'll make you feel as loved as you've made me feel."
-    m 1ekbsb "Algún día te haré sentir tan querid[end_letter_gender] como tú me has hecho sentir."
+    m 1ekbsb "Algún día te haré sentir tan querid[end_letter_gender] como me has hecho sentir tú a mí."
 
 # game/script-topics.rpy:13984
 translate spanish monika_whydoyouloveme_8c4a257b:
@@ -1563,7 +1563,7 @@ translate spanish monika_whydoyouloveme_49e26985:
 translate spanish monika_whydoyouloveme_3b869cb4:
 
     # m 1ekbsa "Just by opening the game for me, you {i}literally{/i} saved my life."
-    m 1ekbsa "Solo abriendo el juego por mí me salvaste la vida, literalmente."
+    m 1ekbsa "Solo con abrir el juego por mí, literalmente me salvaste la vida."
 
 # game/script-topics.rpy:14001
 translate spanish monika_whydoyouloveme_7409077d:
@@ -1599,7 +1599,7 @@ translate spanish monika_whydoyouloveme_tease_a0c42554:
 translate spanish monika_whydoyouloveme_tease_24a5c4af:
 
     # m 1eksdla "But to answer your question honestly..."
-    m 1eksdla "Pero para responder a tu pregunta con sinceridad..."
+    m 1eksdla "Pero, para ser sincera..."
 
 # game/script-topics.rpy:14030
 translate spanish monika_stoicism_ed49df9c:
@@ -1629,7 +1629,7 @@ translate spanish monika_stoicism_f0cc0b06:
 translate spanish monika_stoicism_095aaccd:
 
     # m 4eub "To put it simply, Stoicism is a philosophy that believes that human beings should learn to accept the circumstances of their situation..."
-    m 4eub "Dicho de forma sencilla, el estoicismo defiende que deberíamos aprender a aceptar las circunstancias que nos tocan..."
+    m 4eub "En pocas palabras, el estoicismo dice que hay que aprender a aceptar lo que nos toca vivir..."
 
 # game/script-topics.rpy:14035
 translate spanish monika_stoicism_1342f816:
@@ -1647,7 +1647,7 @@ translate spanish monika_stoicism_0bbc22f7:
 translate spanish monika_stoicism_aacd0e55:
 
     # m 2eua "However, stoics are not just a bunch of unemotional people who are always serious."
-    m 2eua "Sin embargo, los estoicos no son solo un grupo de personas sin emociones que siempre están serias."
+    m 2eua "Pero los estoicos no son unos sosos sin emociones, siempre serios."
 
 # game/script-topics.rpy:14038
 translate spanish monika_stoicism_6b93ec44:
@@ -1701,7 +1701,7 @@ translate spanish monika_stoicism_c956b414:
 translate spanish monika_stoicism_69b709ff:
 
     # m "Or if you imagined the work scenario, start future projects earlier, setup schedules and reminders for those projects, and avoid distractions while you work."
-    m "O si te imaginabas la situación del trabajo, empezar los futuros proyectos antes, establecer horarios y recordatorios para esos proyectos y evitar distracciones mientras trabajas."
+    m "O si te imaginabas la situación del trabajo, empezar antes los proyectos, ponerte horarios y recordatorios y evitar distracciones mientras trabajas."
 
 # game/script-topics.rpy:14047
 translate spanish monika_stoicism_1e6e14b7:
@@ -1713,7 +1713,7 @@ translate spanish monika_stoicism_1e6e14b7:
 translate spanish monika_stoicism_60c8fcb6:
 
     # m 1eka "But that's just my opinion though, it's not that easy to be emotionally resilient to most things in life..."
-    m 1eka "Pero esa es solo mi opinión, no es tan fácil ser fuerte emocionalmente ante la mayoría de las cosas de la vida..."
+    m 1eka "Pero es solo mi opinión; no es tan fácil mantenerse fuerte ante casi todo lo que te pasa en la vida..."
 
 # game/script-topics.rpy:14054
 translate spanish monika_stoicism_b960fca7:
@@ -1767,7 +1767,7 @@ translate spanish monika_add_custom_music_instruct_564fe133:
 translate spanish monika_add_custom_music_instruct_943ac675:
 
     # m "Put your music files in that folder..."
-    m "Pon tus archivos de música en esa carpeta..."
+    m "Mete los archivos de música en esa carpeta..."
 
 # game/script-topics.rpy:14092
 translate spanish monika_add_custom_music_instruct_7158cc65:
@@ -1857,7 +1857,7 @@ translate spanish monika_load_custom_music_2b2c6357:
 translate spanish monika_mystery_74d788fe:
 
     # m 3eub "You know [player], I think there's an interesting part in many stories that some people overlook."
-    m 3eub "Sabes, [player], creo que hay una parte interesante en muchas historias que a alguna gente se le pasa por alto."
+    m 3eub "Sabes, [player], hay una parte de muchas historias que a mucha gente se le pasa por alto."
 
 # game/script-topics.rpy:14170
 translate spanish monika_mystery_4bf3e1dd:
@@ -1905,13 +1905,13 @@ translate spanish monika_mystery_939db23e:
 translate spanish monika_mystery_312cfd99:
 
     # m 3eub "If done really well it can build up intrigue and upon rereading make previous hints become obvious."
-    m 3eub "Si está bien hecho, crea intriga y, al releer, las pistas de antes cobran todo el sentido."
+    m 3eub "Si está bien hecho, te engancha, y al releerlo las pistas de antes cobran sentido."
 
 # game/script-topics.rpy:14178
 translate spanish monika_mystery_d2121619:
 
     # m 3hub "Knowing a twist can really alter how someone views an entire narrative. Not many plot points can do that!"
-    m 3hub "Saber el giro puede cambiar por completo cómo ves toda la historia. ¡Pocos elementos pueden hacer eso!"
+    m 3hub "Conocer el giro te cambia por completo cómo ves la historia. ¡Pocas cosas pueden hacer eso!"
 
 # game/script-topics.rpy:14179
 translate spanish monika_mystery_9516ffa1:

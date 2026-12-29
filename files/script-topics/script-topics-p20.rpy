@@ -195,7 +195,7 @@ translate spanish monika_enjoyingspring_6a6e010a:
 translate spanish monika_enjoyingspring_d7c1ce74:
 
     # m 1eua "The cold snow finally melts away, and the sunshine brings new life to nature."
-    m 1eua "La nieve fría por fin se derrite y la luz del sol le da una nueva vida a la naturaleza."
+    m 1eua "La nieve por fin se derrite y la luz del sol le da vida nueva a la naturaleza."
 
 # game/script-topics.rpy:15158
 translate spanish monika_enjoyingspring_61037e2b:
@@ -399,7 +399,7 @@ translate spanish monika_career_7caa6ad4:
 translate spanish monika_career_dd76fc9a:
 
     # m 3rksdla "I guess an obvious choice would be a writer, or something that has to do with literature..."
-    m 3rksdla "Supongo que una opción obvia sería escritora o algo que tenga que ver con la literatura..."
+    m 3rksdla "Supongo que lo más obvio sería ser escritora o algo que tenga que ver con la literatura..."
 
 # game/script-topics.rpy:15231
 translate spanish monika_career_28bc40f3:
@@ -465,7 +465,7 @@ translate spanish monika_career_fe86c2cf:
 translate spanish monika_career_1f18c8af:
 
     # m 3rksdld "For now though, I think it's safe to say I've still got some time to think about it."
-    m 3rksdld "Pero por ahora creo que se puede decir que todavía tengo tiempo para pensarlo."
+    m 3rksdld "Pero por ahora diría que aún tengo tiempo de sobra para pensarlo."
 
 # game/script-topics.rpy:15243
 translate spanish monika_career_7b342872:
@@ -1005,7 +1005,7 @@ translate spanish monika_catch22_29944ba4:
 translate spanish monika_catch22_e5ca902f:
 
     # m 3rsc "Early on, he finds out that he could be exempted from flying missions if a doctor did a mental evaluation and declared him insane..."
-    m 3rsc "Al principio se entera de que podría librarse de volar misiones si un médico lo evaluaba y lo declaraba loco..."
+    m 3rsc "Al principio se entera de que podría librarse de las misiones de vuelo si un médico lo evaluaba y lo declaraba loco..."
 
 # game/script-topics.rpy:15411
 translate spanish monika_catch22_d230785c:
@@ -1389,7 +1389,7 @@ translate spanish monika_dystopias_95f3489c:
 translate spanish monika_dystopias_0b261276:
 
     # m 1euc "All of these stories are reflections on the challenges society was facing at the time."
-    m 1euc "Todas estas historias son reflexiones sobre los retos a los que se enfrentaba la sociedad en aquella época."
+    m 1euc "Todas estas historias reflejan los problemas a los que se enfrentaba la sociedad en aquella época."
 
 # game/script-topics.rpy:15519
 translate spanish monika_dystopias_33cf19cd:
@@ -1455,7 +1455,7 @@ translate spanish monika_dystopias_702f29cd:
 translate spanish monika_dystopias_80de0795:
 
     # m 1rka "I guess you can see where I'm going with this..."
-    m 1rka "Supongo que puedes ver por dónde voy con esto..."
+    m 1rka "Supongo que ya ves por dónde voy..."
 
 # game/script-topics.rpy:15530
 translate spanish monika_dystopias_7e620993:
@@ -1581,7 +1581,7 @@ translate spanish monika_social_contagion_cd54782b:
 translate spanish monika_social_contagion_1a332214:
 
     # m 1eua "It's pretty gratifying when you start noticing these kinds of things... {w=0.3}{nw}"
-    m 1eua "Es bastante gratificante cuando empiezas a notar este tipo de cosas... {w=0.3}{nw}"
+    m 1eua "Da gusto darte cuenta de estas cosas... {w=0.3}{nw}"
 
 # game/script-topics.rpy:15576
 translate spanish monika_social_contagion_6b65f890:
@@ -1593,7 +1593,7 @@ translate spanish monika_social_contagion_6b65f890:
 translate spanish monika_social_contagion_761ce8ad:
 
     # m 3wud "You'd be surprised how far this kind of influence can reach, too!"
-    m 3wud "¡También te sorprendería ver hasta dónde puede llegar este tipo de influencia!"
+    m 3wud "¡También te sorprendería ver hasta dónde puede llegar algo así!"
 
 # game/script-topics.rpy:15578
 translate spanish monika_social_contagion_2d87b78e:
@@ -1779,7 +1779,7 @@ translate spanish monika_auroras_cd53e69f:
 translate spanish monika_auroras_04ca858a:
 
     # extend 3eud "Since it's something that happens in the sky, clouds can get in the way."
-    extend 3eud "Como es algo que ocurre en el cielo, las nubes pueden interponerse."
+    extend 3eud "Y claro, si las nubes se meten de por medio, no se ve nada."
 
 # game/script-topics.rpy:15642
 translate spanish monika_auroras_273d3a0d:
@@ -1797,7 +1797,7 @@ translate spanish monika_auroras_d8c5e3cc:
 translate spanish monika_auroras_f955c520:
 
     # m 2rksdla "I guess that would make the aurora outside of my window the aurora dokialis..."
-    m 2rksdla "Supongo que eso convertiría a la aurora que hay fuera de mi ventana en la aurora dokialis..."
+    m 2rksdla "Supongo que la de fuera de mi ventana sería la aurora dokialis..."
 
 # game/script-topics.rpy:15646
 translate spanish monika_auroras_a62ca503:
@@ -1887,7 +1887,7 @@ translate spanish monika_boardgames_8b4de26f:
 translate spanish monika_boardgames_ff2270b6:
 
     # m "But I was wondering, do you like board games, [player]?{fast}" nointeract
-    m "Pero me preguntaba, ¿te gustan los juegos de mesa, [player]?{fast}" nointeract
+    m "Pero dime, ¿te gustan los juegos de mesa, [player]?{fast}" nointeract
 
 # game/script-topics.rpy:15691
 translate spanish monika_boardgames_767d510e:
@@ -1899,7 +1899,7 @@ translate spanish monika_boardgames_767d510e:
 translate spanish monika_boardgames_7f08195f:
 
     # m 1hua "Well, if we ever get the chance, I'd love to play some of your favorite games with you."
-    m 1hua "Bueno, si alguna vez tenemos la oportunidad, me encantaría jugar contigo a algunos de tus juegos favoritos."
+    m 1hua "Bueno, si algún día podemos, me encantaría jugar contigo a algunos de tus juegos favoritos."
 
 # game/script-topics.rpy:15693
 translate spanish monika_boardgames_cbb2b8ac:
@@ -1929,7 +1929,7 @@ translate spanish monika_boardgames_6dfc067f:
 translate spanish monika_boardgames_8ad1048b:
 
     # m 1eua "But I'm sure there are plenty of other fun activities you enjoy doing in your free time."
-    m 1eua "Pero seguro que hay muchas otras actividades divertidas que te gusta hacer en tu tiempo libre."
+    m 1eua "Pero seguro que tienes un montón de cosas divertidas que hacer en tu rato libre."
 
 # game/script-topics.rpy:15701
 translate spanish monika_boardgames_19c610c5:

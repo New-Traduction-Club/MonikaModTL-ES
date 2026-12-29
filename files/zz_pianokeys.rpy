@@ -69,7 +69,7 @@ translate spanish mas_piano_result_none_e7bb466e:
 translate spanish mas_piano_result_none_cf7c92ab:
 
     # m 1eka "I really enjoy hearing you play."
-    m 1eka "Disfruto mucho oyéndote tocar."
+    m 1eka "Me encanta oírte tocar."
 
 # game/zz_pianokeys.rpy:228
 translate spanish mas_piano_result_none_4f2ceaa2:
@@ -117,7 +117,7 @@ translate spanish mas_piano_def_fc_8341ba60:
 translate spanish mas_piano_def_prac_64c605d0:
 
     # m 1eua "That was nice, [player]!"
-    m 1eua "¡Ha estado bien, [player]!"
+    m 1eua "¡Ha sonado bien, [player]!"
 
 # game/zz_pianokeys.rpy:253
 translate spanish mas_piano_def_prac_fa0a49ca:
@@ -147,7 +147,7 @@ translate spanish mas_piano_hb_win_169de6ba:
 translate spanish mas_piano_hb_win_e54f56a8:
 
     # m 1hubfb "I'm so happy we can spend this special day sharing our love of music!"
-    m 1hubfb "¡Me alegra muchísimo poder pasar este día especial compartiendo nuestro amor por la música!"
+    m 1hubfb "¡Qué ilusión poder pasar este día tan especial compartiendo lo que nos gusta la música!"
 
 # game/zz_pianokeys.rpy:270
 translate spanish mas_piano_hb_win_281aa92c:
@@ -159,7 +159,7 @@ translate spanish mas_piano_hb_win_281aa92c:
 translate spanish mas_piano_hb_win_c15312ab:
 
     # m 1hua "It's always nice to have a little music to sing along with!"
-    m 1hua "¡Siempre viene bien un poco de música para cantar encima!"
+    m 1hua "¡Siempre viene bien un poco de música para ir cantando!"
 
 # game/zz_pianokeys.rpy:273
 translate spanish mas_piano_hb_win_d70f3474:
@@ -195,7 +195,7 @@ translate spanish mas_piano_hb_fail_c5b66d76:
 translate spanish mas_piano_hb_fail_d06df547:
 
     # m 3hub "It was a neat idea to try to play that on our birthday!"
-    m 3hub "¡Ha sido muy buena idea intentar tocar eso en nuestro cumpleaños!"
+    m 3hub "¡Ha sido muy buena idea intentar tocarla en nuestro cumpleaños!"
 
 # game/zz_pianokeys.rpy:289
 translate spanish mas_piano_hb_fail_1c553166:
@@ -225,7 +225,7 @@ translate spanish mas_piano_hb_fail_4b4ca925:
 translate spanish mas_piano_hb_fail_87242bca:
 
     # m 3hub "It was a neat idea to play that on your birthday while I sung along!"
-    m 3hub "¡Ha sido muy buena idea tocar eso en tu cumpleaños mientras yo cantaba!"
+    m 3hub "¡Ha sido muy buena idea tocarla en tu cumpleaños mientras yo cantaba!"
 
 # game/zz_pianokeys.rpy:296
 translate spanish mas_piano_hb_fail_1c553166_1:
@@ -261,7 +261,7 @@ translate spanish mas_piano_hb_fc_20a94290:
 translate spanish mas_piano_hb_fc_38815ebe:
 
     # m 1eka "Singing the Birthday Song while you play it on the piano on our birthday..."
-    m 1eka "Cantar el Cumpleaños Feliz mientras lo tocas al piano en nuestro cumpleaños..."
+    m 1eka "Cantar el Cumpleaños Feliz mientras la tocas al piano en nuestro cumpleaños..."
 
 # game/zz_pianokeys.rpy:311
 translate spanish mas_piano_hb_fc_fdd6f9b8:
@@ -315,7 +315,7 @@ translate spanish mas_piano_hb_fc_281aa92c:
 translate spanish mas_piano_hb_fc_c15312ab:
 
     # m 1hua "It's always nice to have a little music to sing along with!"
-    m 1hua "¡Siempre viene bien un poco de música para cantar encima!"
+    m 1hua "¡Siempre viene bien un poco de música para ir cantando!"
 
 # game/zz_pianokeys.rpy:324
 translate spanish mas_piano_hb_fc_94163349:
@@ -459,7 +459,7 @@ translate spanish mas_piano_yr_prac_a6618476:
 translate spanish mas_piano_yr_prac_7ad9e4fb:
 
     # m 1eka "Make sure to practice every day for me, okay?~"
-    m 1eka "Acuérdate de practicar todos los días, ¿vale?"
+    m 1eka "Acuérdate de practicar todos los días por mí, ¿vale?"
 
 # game/zz_pianokeys.rpy:1582
 translate spanish mas_piano_dpco_win_39267b02:

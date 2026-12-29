@@ -45,7 +45,7 @@ translate spanish mas_pong_dlg_winner_5687489f:
 translate spanish mas_pong_dlg_winner_b7fb763f:
 
     # m 1hksdla "I know I asked you to go easy on me, but this isn't what I had in mind..."
-    m 1hksdla "Sé que te había pedido que te contuvieras un poco, pero esto no era a lo que me refería..."
+    m 1hksdla "Sé que te pedí que fueras suave conmigo, pero no me refería a esto..."
 
 # game/pong.rpy:621
 translate spanish mas_pong_dlg_winner_2dd452cd:
@@ -111,7 +111,7 @@ translate spanish mas_pong_dlg_winner_a660a3df:
 translate spanish mas_pong_dlg_winner_35008ac8:
 
     # m 5eka "But you know,{w=0.1} I don't mind losing to you every now and then."
-    m 5eka "Pero, oye,{w=0.1} no me molesta perder ante ti de vez en cuando."
+    m 5eka "Pero, oye,{w=0.1} no me molesta perder contigo de vez en cuando."
 
 # game/pong.rpy:664
 translate spanish mas_pong_dlg_winner_e698edb7:
@@ -207,7 +207,7 @@ translate spanish mas_pong_dlg_winner_70d04449:
 translate spanish mas_pong_dlg_winner_a218bfce:
 
     # extend 2tfb "I told you I'd win our next match."
-    extend 2tfb "Te dije que iba a ganar en la partida siguiente."
+    extend 2tfb "Te dije que te ganaría en la siguiente partida."
 
 # game/pong.rpy:720
 translate spanish mas_pong_dlg_winner_70d88cbc:
@@ -231,7 +231,7 @@ translate spanish mas_pong_dlg_winner_99ca4d3e:
 translate spanish mas_pong_dlg_winner_991f1800:
 
     # m 2eksdla "I really hoped you'd win this game."
-    m 2eksdla "Tenía fe en que ibas a ganar esta partida."
+    m 2eksdla "De verdad pensaba que ibas a ganar esta partida."
 
 # game/pong.rpy:729
 translate spanish mas_pong_dlg_winner_8fafe292:
@@ -243,7 +243,7 @@ translate spanish mas_pong_dlg_winner_8fafe292:
 translate spanish mas_pong_dlg_winner_96bf9846:
 
     # m 2eka "Come on, [player], I know you can beat me..."
-    m 2eka "Venga, [player], sé que puedes vencerme..."
+    m 2eka "Venga, [player], sé que puedes ganarme..."
 
 # game/pong.rpy:734
 translate spanish mas_pong_dlg_winner_4d72b34e:
@@ -261,13 +261,13 @@ translate spanish mas_pong_dlg_winner_cad6cf44:
 translate spanish mas_pong_dlg_winner_bd3c8844:
 
     # m 1eka "I wouldn't want you to get upset over a game, after all."
-    m 1eka "Al fin y al cabo, no me gustaría que te disgustaras por un juego."
+    m 1eka "Al fin y al cabo, no me gustaría que te enfadaras por un juego."
 
 # game/pong.rpy:740
 translate spanish mas_pong_dlg_winner_d8fb1dfb:
 
     # m 1hua "We can always take a break and play again later if you want."
-    m 1hua "Siempre podemos tomarnos un respiro y volver a jugar más tarde si quieres."
+    m 1hua "Podemos parar un rato y seguir luego si quieres."
 
 # game/pong.rpy:745
 translate spanish mas_pong_dlg_winner_3772217d:
@@ -315,19 +315,19 @@ translate spanish mas_pong_dlg_winner_4a7da832:
 translate spanish mas_pong_dlg_winner_390096ac:
 
     # m 3eub "Playing against you is really tough, [player]."
-    m 3eub "Jugar contra ti es muy complicado, [player]."
+    m 3eub "Cuesta muchísimo jugar contra ti, [player]."
 
 # game/pong.rpy:764
 translate spanish mas_pong_dlg_winner_84278014:
 
     # m 1hub "Keep it up and you'll beat me, I'm sure of it!"
-    m 1hub "¡Sigue así y me derrotarás, tenlo por seguro!"
+    m 1hub "¡Sigue así y acabas ganándome, seguro!"
 
 # game/pong.rpy:766
 translate spanish mas_pong_dlg_winner_7f98eaa4:
 
     # m 3hub "Well played, [player], you're really good!"
-    m 3hub "Bien jugado, [player], ¡eres increíble!"
+    m 3hub "Bien jugado, [player], ¡qué bien juegas!"
 
 # game/pong.rpy:767
 translate spanish mas_pong_dlg_winner_0fc07073:
@@ -411,7 +411,7 @@ translate spanish mas_pong_dlg_winner_314ed0b1:
 translate spanish mas_pong_dlg_winner_724d899d:
 
     # m 3hub "Keep trying, I know you'll beat me soon!"
-    m 3hub "¡Sigue intentándolo, confío en que me vencerás muy pronto!"
+    m 3hub "¡Sigue intentándolo, seguro que pronto me ganas!"
 
 # game/pong.rpy:810
 translate spanish mas_pong_dlg_winner_748064b0:
@@ -477,7 +477,7 @@ translate spanish mas_pong_dlg_winner_97a25852:
 translate spanish mas_pong_dlg_winner_3019bdbc:
 
     # m 2hub "Don't worry, I'm sure you'll win again soon~"
-    m 2hub "No te preocupes, seguro que volverás a ganar muy pronto."
+    m 2hub "No te preocupes, seguro que pronto vuelves a ganar."
 
 # game/pong.rpy:841
 translate spanish mas_pong_dlg_winner_093ecc1e:
@@ -567,7 +567,7 @@ translate spanish mas_pong_dlg_sorry_assuming_8ea21225:
 translate spanish mas_pong_dlg_sorry_assuming_4d77c45d:
 
     # m 1hub "Keep going, you'll beat me soon!"
-    m 1hub "Dale caña, ¡dentro de poco ya me vencerás!"
+    m 1hub "Dale caña, ¡dentro de poco ya me ganas!"
 
 # game/pong.rpy:902
 translate spanish mas_pong_dlg_loser_3772217d:
@@ -591,13 +591,13 @@ translate spanish mas_pong_dlg_loser_5687489f:
 translate spanish mas_pong_dlg_loser_7f64fa3e:
 
     # m "Maybe I should try a bit harder..."
-    m "Quizá deba ponerle más empeño..."
+    m "Quizá debería esforzarme un poco más..."
 
 # game/pong.rpy:913
 translate spanish mas_pong_dlg_loser_7b30c1c4:
 
     # m "I guess I was a bit too slow there..."
-    m "Creo que he sido un poco lenta ahí..."
+    m "Creo que he ido un poco lenta ahí..."
 
 # game/pong.rpy:919
 translate spanish mas_pong_dlg_loser_0a10b185:
@@ -609,7 +609,7 @@ translate spanish mas_pong_dlg_loser_0a10b185:
 translate spanish mas_pong_dlg_loser_034ba3fa:
 
     # m 2tfu "Let's find out how good you really are, [player]!"
-    m 2tfu "¡Averiguemos lo buen[end_letter_gender] que eres en verdad, [player]!"
+    m 2tfu "¡A ver lo buen[end_letter_gender] que eres de verdad, [player]!"
 
 # game/pong.rpy:924
 translate spanish mas_pong_dlg_loser_f9dcf4f9:
@@ -621,13 +621,13 @@ translate spanish mas_pong_dlg_loser_f9dcf4f9:
 translate spanish mas_pong_dlg_loser_fd895976:
 
     # extend 2hub "I knew you would win a game after enough practice!"
-    extend 2hub "¡Sabía que ganarías una partida después de practicar tanto!"
+    extend 2hub "¡Sabía que con tanta práctica acabarías ganando una partida!"
 
 # game/pong.rpy:926
 translate spanish mas_pong_dlg_loser_9963f134:
 
     # m 4eua "Remember, if you train long enough I'm sure you can reach everything you aim for!"
-    m 4eua "Recuerda: si practicas lo suficiente, seguro que podrás conseguir todo lo que te propongas."
+    m 4eua "Recuerda que si practicas lo suficiente puedes conseguir todo lo que te propongas."
 
 # game/pong.rpy:930
 translate spanish mas_pong_dlg_loser_2e230854:
@@ -741,13 +741,13 @@ translate spanish mas_pong_dlg_loser_536e8a57:
 translate spanish mas_pong_dlg_loser_0f759607:
 
     # m 3hksdlb "I don't know what happened, but I don't stand a chance against you!"
-    m 3hksdlb "No entiendo qué ha pasado, pero no tengo ninguna posibilidad contra ti."
+    m 3hksdlb "No entiendo qué ha pasado, pero contigo no tengo nada que hacer."
 
 # game/pong.rpy:983
 translate spanish mas_pong_dlg_loser_bdd303b3:
 
     # m 1eka "Could you go a little bit easier on me please?{w=0.3} {nw}"
-    m 1eka "¿Podrías ir un poco más suave conmigo, por favor?{w=0.3} {nw}"
+    m 1eka "¿Puedes ir un poco más suave conmigo, por favor?{w=0.3} {nw}"
 
 # game/pong.rpy:984
 translate spanish mas_pong_dlg_loser_a6627fcb:
@@ -789,19 +789,19 @@ translate spanish mas_pong_dlg_loser_a946ae02:
 translate spanish mas_pong_dlg_loser_e2e69960:
 
     # m 1rusdlb "I didn't expect to lose this quickly."
-    m 1rusdlb "No me imaginaba que perdería tan rápido."
+    m 1rusdlb "No pensaba que perdería tan rápido."
 
 # game/pong.rpy:1012
 translate spanish mas_pong_dlg_loser_348c1788:
 
     # m 4eub "You win this round as well."
-    m 4eub "También has ganado esta ronda."
+    m 4eub "Esta ronda también te la llevas tú."
 
 # game/pong.rpy:1015
 translate spanish mas_pong_dlg_loser_302abd24:
 
     # m 1hub "You won again!"
-    m 1hub "¡Has ganado de nuevo!"
+    m 1hub "¡Has vuelto a ganar!"
 
 # game/pong.rpy:1017
 translate spanish mas_pong_dlg_loser_3a5c22c0:
@@ -825,7 +825,7 @@ translate spanish mas_pong_dlg_loser_6e25dd96:
 translate spanish mas_pong_dlg_loser_1f85fd53:
 
     # m 1hub "You won again! {w=0.2}Well done~"
-    m 1hub "¡Has ganado de nuevo!{w=0.2} Bien jugado."
+    m 1hub "¡Has vuelto a ganar!{w=0.2} Bien jugado."
 
 # game/pong.rpy:1030
 translate spanish mas_pong_dlg_loser_1b2e9934:
@@ -849,7 +849,7 @@ translate spanish mas_pong_dlg_loser_b61dff6f:
 translate spanish mas_pong_dlg_loser_72c031f1:
 
     # m 2hub "You won again! {w=0.2}Congrats!"
-    m 2hub "¡Has ganado de nuevo! {w=0.2} ¡Enhorabuena!"
+    m 2hub "¡Has vuelto a ganar! {w=0.2} ¡Enhorabuena!"
 
 # game/pong.rpy:1043
 translate spanish mas_pong_dlg_loser_985307ce:
@@ -879,7 +879,7 @@ translate spanish mas_pong_dlg_loser_05f8c059:
 translate spanish mas_pong_dlg_loser_bb0138a4:
 
     # m 4hub "You won again! {w=0.2}Nice work!"
-    m 4hub "¡Has ganado de nuevo!{w=0.2} ¡Bien hecho!"
+    m 4hub "¡Has vuelto a ganar!{w=0.2} ¡Bien hecho!"
 
 # game/pong.rpy:1057
 translate spanish mas_pong_dlg_loser_2b4131f9:
@@ -921,7 +921,7 @@ translate spanish mas_pong_dlg_loser_fast_9d33b26d:
 translate spanish mas_pong_dlg_loser_fast_472e8059:
 
     # m 3tfu "But I'll beat you next time."
-    m 3tfu "Ya te venceré la próxima vez."
+    m 3tfu "La próxima te gano yo."
 
 # game/pong.rpy:1085
 translate spanish mas_pong_dlg_winner_fast_2606fb83:
@@ -933,7 +933,7 @@ translate spanish mas_pong_dlg_winner_fast_2606fb83:
 translate spanish mas_pong_dlg_winner_fast_6838f013:
 
     # m 1hua "I had a lot of fun! Let's play again sometime soon, okay?"
-    m 1hua "¡Me lo he pasado genial! Volvamos a jugar pronto, ¿vale?"
+    m 1hua "¡Me lo he pasado genial! A ver si jugamos otra vez pronto, ¿vale?"
 
 # game/pong.rpy:1093
 translate spanish mas_pong_dlg_loser_end_f64703da:

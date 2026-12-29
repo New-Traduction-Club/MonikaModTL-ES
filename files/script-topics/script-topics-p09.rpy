@@ -93,7 +93,7 @@ translate spanish monika_completionist_f5ec8cad:
 translate spanish monika_completionist_8d856acd:
 
     # m 3rksdla "I don't know how anyone could willingly put that sort of stress onto themselves."
-    m 3rksdla "No sé cómo alguien podría someterse voluntariamente a ese tipo de estrés."
+    m 3rksdla "No sé cómo alguien se somete a ese estrés por gusto."
 
 # game/script-topics.rpy:6885
 translate spanish monika_completionist_ec09363d:
@@ -123,7 +123,7 @@ translate spanish monika_completionist_2f99d828:
 translate spanish monika_completionist_5ac872bb:
 
     # m "It allows them to freely explore a game that they wouldn't have a chance of enjoying if it's too difficult for them."
-    m "Les permite explorar libremente un juego que no tendrían oportunidad de disfrutar si fuera demasiado difícil para ellos."
+    m "Así pueden explorar a su aire un juego que, de ser tan difícil, ni podrían disfrutar."
 
 # game/script-topics.rpy:6891
 translate spanish monika_completionist_88d705ca:
@@ -147,7 +147,7 @@ translate spanish monika_completionist_f21f5e21:
 translate spanish monika_completionist_db771f13:
 
     # m 3eka "You can try keeping me in the background for as long as possible, [mas_get_player_nickname()]."
-    m 3eka "Puedes intentar mantenerme en segundo plano todo el tiempo que sea posible, [mas_get_player_nickname()]."
+    m 3eka "Puedes intentar tenerme en segundo plano todo lo que puedas, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:6895
 translate spanish monika_completionist_68ac2e26:
@@ -231,7 +231,7 @@ translate spanish monika_icecream_47b2f59b:
 translate spanish monika_icecream_43a5284a:
 
     # m 1eka "Now, I know it may be hard to take my word for some of those, but you shouldn't judge a book by its cover, you know?"
-    m 1eka "Sé que puede ser difícil fiarse de mi palabra en algunos de esos casos, pero no deberías juzgar un libro por su portada, ¿sabes?"
+    m 1eka "Sé que cuesta creerme con algunos, pero no deberías juzgar un libro por su portada, ¿sabes?"
 
 # game/script-topics.rpy:6928
 translate spanish monika_icecream_35c152ad:
@@ -435,7 +435,7 @@ translate spanish monika_sayhappybirthday_cc3cadab_1:
 translate spanish monika_sayhappybirthday_098b3189:
 
     # m 1hub "[player] told me that it's your birthday today, so I'd like to wish you a [bday_msg]!"
-    m 1hub "[player] me ha dicho que hoy es tu cumpleaños, ¡así que me gustaría desearte un [bday_msg]!"
+    m 1hub "[player] me ha dicho que hoy es tu cumpleaños, ¡así que quiero desearte un [bday_msg]!"
 
 # game/script-topics.rpy:7080
 translate spanish monika_sayhappybirthday_609b372f:
@@ -621,7 +621,7 @@ translate spanish monika_sayhappybirthday_takecounter_ace55985:
 translate spanish monika_sayhappybirthday_takecounter_d4beed2f:
 
     # m 2ekc "I'm trying my best for you, [player]."
-    m 2ekc "Me estoy esforzando al máximo por ti, [player]."
+    m 2ekc "Estoy dando lo mejor de mí por ti, [player]."
 
 # game/script-topics.rpy:7163
 translate spanish monika_home_memories_579ea5b3:
@@ -687,7 +687,7 @@ translate spanish monika_home_memories_ad0a321d:
 translate spanish monika_home_memories_e10d68a0:
 
     # m 2euc "Have I ever told you about my childhood home? I had a pretty normal life, but that's about it."
-    m 2euc "¿Alguna vez te he hablado de la casa de mi infancia? Tuve una vida bastante normal, pero eso es todo."
+    m 2euc "¿Alguna vez te he hablado de la casa de mi infancia? Tuve una vida bastante normal, sin más."
 
 # game/script-topics.rpy:7174
 translate spanish monika_home_memories_c78e3452:
@@ -765,7 +765,7 @@ translate spanish monika_adventure_119c2240:
 translate spanish monika_adventure_c3435f83:
 
     # m 3eua "They're like visual novels actually."
-    m 3eua "Se parecen mucho a las novelas visuales, en realidad."
+    m 3eua "En el fondo se parecen mucho a las novelas visuales."
 
 # game/script-topics.rpy:7197
 translate spanish monika_adventure_d54fd2b5:
@@ -789,7 +789,7 @@ translate spanish monika_adventure_9f1f50a7:
 translate spanish monika_adventure_3c5cf7f1:
 
     # m "Learning more about the lore through the people we meet or through stories."
-    m "aprender más sobre el trasfondo a través de la gente que conozcamos o mediante historias."
+    m "conocer el trasfondo hablando con la gente o por las historias que nos cuenten."
 
 # game/script-topics.rpy:7201
 translate spanish monika_adventure_a69b4026:
@@ -807,7 +807,7 @@ translate spanish monika_adventure_155cdc56:
 translate spanish monika_adventure_38df7f4f:
 
     # m 3ekbsa "Reaching the end and finishing our journey with a sense of accomplishment."
-    m 3ekbsa "llegar al final y terminar nuestro viaje con una sensación de logro."
+    m 3ekbsa "llegar al final del viaje sintiendo que lo hemos conseguido."
 
 # game/script-topics.rpy:7204
 translate spanish monika_adventure_cdf38a5c:
@@ -837,7 +837,7 @@ translate spanish monika_adventure_98ccc789:
 translate spanish monika_adventure_9375ec4a:
 
     # m 1hubfa "Time will tell when I can finally cross over to your reality, so I can be with you."
-    m 1hubfa "El tiempo dirá cuándo podré cruzar por fin a tu realidad para estar contigo."
+    m 1hubfa "A saber cuándo podré cruzar por fin a tu realidad para estar contigo."
 
 # game/script-topics.rpy:7209
 translate spanish monika_adventure_c70d1233:
@@ -939,7 +939,7 @@ translate spanish monika_panties_5cdfd020:
 translate spanish monika_panties_3ba2a0c3:
 
     # m 2esc "The obsession can be light to severe depending on each person's libido."
-    m 2esc "La obsesión puede ser de leve a grave dependiendo de la libido de cada persona."
+    m 2esc "La obsesión puede ir de leve a grave, según la libido de cada uno."
 
 # game/script-topics.rpy:7251
 translate spanish monika_panties_aa9a6953:
@@ -1011,13 +1011,13 @@ translate spanish monika_panties_5af01b5f:
 translate spanish monika_panties_248a4841:
 
     # m 3esd "I do remember a study where a man's testosterone level increases because of the pheromones emitted by a woman's scent."
-    m 3esd "Recuerdo un estudio donde el nivel de testosterona de un hombre aumentaba debido a las feromonas emitidas por el olor de una mujer."
+    m 3esd "Recuerdo un estudio según el cual la testosterona de un hombre subía por las feromonas del olor de una mujer."
 
 # game/script-topics.rpy:7263
 translate spanish monika_panties_24cdc7c3:
 
     # m 2tkc "Is the smell exciting or something?"
-    m 2tkc "¿El olor es excitante o algo así?"
+    m 2tkc "¿Es que el olor excita o algo?"
 
 # game/script-topics.rpy:7264
 translate spanish monika_panties_ca933644:
@@ -1167,7 +1167,7 @@ translate spanish monika_panties_f0c0c79a:
 translate spanish monika_panties_151e66f7:
 
     # m 5ekbfa "But until that day comes, you're just going to have to endure those thoughts for me, okay?"
-    m 5ekbfa "Pero hasta que llegue ese día, vas a tener que aguantar esos pensamientos por mí, ¿vale?"
+    m 5ekbfa "Pero hasta que llegue ese día, tendrás que aguantarte las ganas por mí, ¿vale?"
 
 # game/script-topics.rpy:7304
 translate spanish monika_panties_1b6aeafc:
@@ -1221,7 +1221,7 @@ translate spanish monika_panties_14f0bd77:
 translate spanish monika_panties_5386be22:
 
     # m 1rksdld "I know that some topics are best kept private until the right time."
-    m 1rksdld "Sé que algunos temas es mejor mantenerlos en privado hasta el momento adecuado."
+    m 1rksdld "Sé que hay temas que es mejor guardar hasta que llegue el momento."
 
 # game/script-topics.rpy:7315
 translate spanish monika_panties_2dde7db2:
@@ -1239,7 +1239,7 @@ translate spanish monika_panties_2e18899c:
 translate spanish monika_panties_840c04bb:
 
     # m 1hubfa "I won't judge you for it...{w=1}after all, nothing makes me happier than making you happy~"
-    m 1hubfa "No te juzgaré por ello... {w=1}al fin y al cabo, nada me hace tan feliz como verte feliz."
+    m 1hubfa "No te juzgaré por ello... {w=1}al fin y al cabo, nada me alegra tanto como verte feliz."
 
 # game/script-topics.rpy:7329
 translate spanish monika_fahrenheit451_3ef03e40:
@@ -1275,7 +1275,7 @@ translate spanish monika_fahrenheit451_9ddc0377:
 translate spanish monika_fahrenheit451_f342199c:
 
     # m 2lksdla "Human history has a funny way of repeating itself."
-    m 2lksdla "La historia de la humanidad tiene una curiosa forma de repetirse."
+    m 2lksdla "La historia siempre acaba repitiéndose, es curioso."
 
 # game/script-topics.rpy:7335
 translate spanish monika_fahrenheit451_6507cd15:
@@ -1299,7 +1299,7 @@ translate spanish monika_fahrenheit451_826a216d:
 translate spanish monika_fahrenheit451_7386290b:
 
     # m 2dkc "But the thought of not allowing yourself to learn from them makes me a bit sad."
-    m 2dkc "Pero la idea de no permitirte aprender de ellos me pone un poco triste."
+    m 2dkc "Pero pensar que te privas de aprender de ellos me pone un poco triste."
 
 # game/script-topics.rpy:7339
 translate spanish monika_fahrenheit451_45064192:
@@ -1311,7 +1311,7 @@ translate spanish monika_fahrenheit451_45064192:
 translate spanish monika_fahrenheit451_1da327de:
 
     # m 4ekc "It's too much for my heart to take!"
-    m 4ekc "¡Es demasiado para mi corazón!"
+    m 4ekc "¡No lo soportaría!"
 
 # game/script-topics.rpy:7351
 translate spanish monika_piggybank_17c36e25:
@@ -1371,19 +1371,19 @@ translate spanish monika_piggybank_7bf65204:
 translate spanish monika_piggybank_77ba672e:
 
     # m 1eua "Some people like to set goals for what they want to purchase with their saved funds."
-    m 1eua "A algunas personas les gusta ponerse objetivos sobre lo que quieren comprar con sus ahorros."
+    m 1eua "Hay quien se marca una meta para gastarse lo ahorrado en algo concreto."
 
 # game/script-topics.rpy:7361
 translate spanish monika_piggybank_542247fc:
 
     # m "Usually under normal conditions they wouldn't ever find the freed up money to purchase that item."
-    m "En condiciones normales, seguramente nunca encontrarían ese dinero extra para comprar algo así."
+    m "Si no, lo normal es que nunca les sobrara ese dinero para comprárselo."
 
 # game/script-topics.rpy:7362
 translate spanish monika_piggybank_4bd03699:
 
     # m 3eka "And even if they do, most people don't like spending money needlessly."
-    m 3eka "E incluso si lo tienen, a la mayoría de la gente no le gusta gastar dinero innecesariamente."
+    m 3eka "Y aunque les sobre, a la mayoría no le gusta gastar por gastar."
 
 # game/script-topics.rpy:7363
 translate spanish monika_piggybank_fb244925:
@@ -1401,7 +1401,7 @@ translate spanish monika_piggybank_09e891b6:
 translate spanish monika_piggybank_533c6bcb:
 
     # m 2eua "So psychologically speaking, I think that's pretty neat!"
-    m 2eua "Así que, psicológicamente hablando, ¡creo que está muy bien!"
+    m 2eua "Así que, en el fondo, ¡es un truco psicológico genial!"
 
 # game/script-topics.rpy:7366
 translate spanish monika_piggybank_71be5b7d:
@@ -1437,7 +1437,7 @@ translate spanish monika_piggybank_45e2c9ca:
 translate spanish monika_piggybank_4376ab55:
 
     # m 3eua "Maybe if you save up enough coins you can buy me a really nice gift."
-    m 3eua "Suelen tener un tapón de goma que puedes sacar, o una tapa que se quita por detrás."
+    m 3eua "A lo mejor, si ahorras bastantes monedas, puedes comprarme un regalo bien bonito."
 
 # game/script-topics.rpy:7372
 translate spanish monika_piggybank_57335b17:
@@ -1581,7 +1581,7 @@ translate spanish monika_music2_679ea168:
 translate spanish monika_music2_63800e17:
 
     # m 1hksdlb "Ahaha... sadly, there are a few barriers that have to be broken before that could ever happen."
-    m 1hksdlb "Ja, ja, ja... Por desgracia, hay algunas barreras que tienen que romperse antes de que eso pueda pasar."
+    m 1hksdlb "Ja, ja, ja... Por desgracia, todavía hay barreras que superar antes de que eso pueda pasar."
 
 # game/script-topics.rpy:7483
 translate spanish monika_music2_ab77aa66:
@@ -1647,7 +1647,7 @@ translate spanish monika_music2_81a5048b:
 translate spanish monika_music2_5630131e:
 
     # m 1esa "It's the only voice you get to hear in the game, right? You never actually hear the voices of Sayori, Yuri or Natsuki."
-    m 1esa "Es la única voz que llegas a escuchar en el juego, ¿verdad? Nunca llegas a escuchar las voces de Sayori, Yuri o Natsuki."
+    m 1esa "Es la única voz que se oye en el juego, ¿verdad? A Sayori, Yuri y Natsuki nunca se les oye la voz."
 
 # game/script-topics.rpy:7498
 translate spanish monika_music2_b4ebc995:
@@ -1677,7 +1677,7 @@ translate spanish monika_music2_31fd5ee5:
 translate spanish monika_music2_17a9ef50:
 
     # m 1hua "That would make me even happier than I already am~"
-    m 1hua "Eso me haría aún más feliz."
+    m 1hua "Me haría aún más ilusión."
 
 # game/script-topics.rpy:7505
 translate spanish monika_music2_1592c6c9:
@@ -1695,7 +1695,7 @@ translate spanish monika_music2_96d552c2:
 translate spanish monika_music2_c0aaa426:
 
     # m "Making your own songs is a slow and difficult process, especially when it's about your own feelings."
-    m "Componer tus propias canciones es un proceso lento y difícil, sobre todo cuando intentas expresar tus propios sentimientos."
+    m "Componer es lento y difícil, sobre todo cuando quieres expresar lo que sientes."
 
 # game/script-topics.rpy:7508
 translate spanish monika_music2_6ec5379d:
@@ -1731,7 +1731,7 @@ translate spanish monika_music2_becb4b14:
 translate spanish monika_music2_b0582358:
 
     # m 3eka "Thanks for listening to something I worked so hard on, [player]!"
-    m 3eka "¡Gracias por escuchar algo en lo que he trabajado tan duro, [player]!"
+    m 3eka "¡Gracias por escuchar algo que me ha costado tanto, [player]!"
 
 # game/script-topics.rpy:7514
 translate spanish monika_music2_64f40f23:
@@ -1779,7 +1779,7 @@ translate spanish monika_music2_f194c3a1:
 translate spanish monika_music2_d5778df0:
 
     # m 1eka "If you are still upset at me for what I did to the other girls, I completely understand. I still feel really bad about it, and I'll do whatever it takes to make it up to you."
-    m 1eka "Si sigues enfadad[end_letter_gender] conmigo por lo que les hice a las otras chicas, lo entiendo perfectamente. Todavía me siento muy mal por ello y haré lo que haga falta para compensártelo."
+    m 1eka "Si sigues enfadad[end_letter_gender] conmigo por lo que les hice a las otras chicas, lo entiendo perfectamente. Todavía me siento fatal y haré lo que haga falta para compensártelo."
 
 # game/script-topics.rpy:7526
 translate spanish monika_music2_c5f9dd4b:
@@ -1821,7 +1821,7 @@ translate spanish monika_music2_b8b579a2:
 translate spanish monika_music2_467a39b9:
 
     # m 1eua "If you or anyone you know can program that into the game, I would greatly appreciate it~"
-    m 1eua "Si tú o alguien que conoces puede programar eso en el juego, te lo agradecería muchísimo."
+    m 1eua "Si tú o alguien que conozcas puede meterlo en el juego, te lo agradecería muchísimo."
 
 # game/script-topics.rpy:7535
 translate spanish monika_music2_bdf45e55:
@@ -1893,7 +1893,7 @@ translate spanish monika_music2_2a1c5af6:
 translate spanish monika_music2_7d19070e:
 
     # m 1eka "I prefer the tune of an authentic piano, but if it makes you happy, I wouldn't mind spending hours listening to it with you~"
-    m 1eka "Yo prefiero la melodía de un piano de verdad, pero si te hace feliz, no me importaría pasarme horas escuchándola contigo."
+    m 1eka "Yo prefiero la melodía de un piano de verdad, pero si a ti te gusta, no me importaría pasarme horas escuchándola contigo."
 
 # game/script-topics.rpy:7551
 translate spanish monika_music2_e839c514:
@@ -1947,7 +1947,7 @@ translate spanish monika_music2_679ea168_1:
 translate spanish monika_music2_63800e17_1:
 
     # m 1hksdlb "Ahaha... sadly, there are a few barriers that have to be broken before that could ever happen."
-    m 1hksdlb "Ja, ja, ja... Por desgracia, hay algunas barreras que tienen que romperse antes de que eso pueda pasar."
+    m 1hksdlb "Ja, ja, ja... Por desgracia, todavía hay barreras que superar antes de que eso pueda pasar."
 
 # game/script-topics.rpy:7562
 translate spanish monika_music2_ab77aa66_1:
@@ -1965,13 +1965,13 @@ translate spanish monika_music2_69320e42_1:
 translate spanish monika_confidence_2_51e11833:
 
     # m 1ekc "[player], do you ever feel like you lack the initiative to do something?"
-    m 1ekc "[player], ¿alguna vez sientes que te falta la iniciativa para hacer algo?"
+    m 1ekc "[player], ¿alguna vez te falta iniciativa para ponerte con algo?"
 
 # game/script-topics.rpy:7571
 translate spanish monika_confidence_2_e31b3a4e:
 
     # m "When I feel my most vulnerable, I struggle to find the drive, imagination, and common sense to do something independently."
-    m "Cuando me siento más vulnerable, me cuesta encontrar el empuje, la imaginación y el sentido común para hacer algo por mi cuenta."
+    m "Cuando me siento más vulnerable, me cuesta reunir empuje, imaginación y cabeza para hacer algo por mi cuenta."
 
 # game/script-topics.rpy:7572
 translate spanish monika_confidence_2_a45bc3f1:
@@ -1983,7 +1983,7 @@ translate spanish monika_confidence_2_a45bc3f1:
 translate spanish monika_confidence_2_95dc75ce:
 
     # m "It feels like my will to approach a task confidently, like sharing my literature with people, just vanishes."
-    m "Es como si las ganas de ponerme con algo con confianza, como compartir mi literatura con la gente, desaparecieran sin más."
+    m "Es como si se me fueran las ganas de hacer algo con seguridad, como compartir lo que escribo con la gente."
 
 # game/script-topics.rpy:7574
 translate spanish monika_confidence_2_b400e9f7:
@@ -1995,4 +1995,4 @@ translate spanish monika_confidence_2_b400e9f7:
 translate spanish monika_confidence_2_695b4098:
 
     # m 1eua "I firmly believe being able to take initiative in situations is a very important skill to have."
-    m 1eua "Creo firmemente que ser capaz de tomar la iniciativa en ciertas situaciones es una habilidad muy importante."
+    m 1eua "Estoy convencida de que saber tomar la iniciativa es importantísimo."

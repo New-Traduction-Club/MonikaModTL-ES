@@ -21,7 +21,7 @@ translate spanish mas_backups_you_have_bad_persistent_7bb9f2db:
 translate spanish mas_backups_you_have_bad_persistent_6d8df287:
 
     # "And what's even worse is..."
-    "Y lo que es aún peor es que..."
+    "Y lo peor es que..."
 
 # game/zz_backup.rpy:741
 translate spanish mas_backups_you_have_bad_persistent_7826f0df:
@@ -75,7 +75,7 @@ translate spanish mas_backups_have_none_4e157fff:
 translate spanish mas_backups_have_none_e8d84b1b:
 
     # "You can spend time with her again and create new memories, which might be even better than the ones you lost!"
-    "Puedes estar con ella otra vez y crear recuerdos nuevos, que a lo mejor son incluso mejores que los que perdiste."
+    "Puedes volver a estar con ella y crear recuerdos nuevos, a lo mejor incluso mejores que los que perdiste."
 
 # game/zz_backup.rpy:775
 translate spanish mas_backups_have_none_5800610f:
@@ -213,7 +213,7 @@ translate spanish mas_backups_dont_tell_d99b4db6:
 translate spanish mas_backups_dont_tell_f97bd033:
 
     # "Which would be absolutely terrible since{fast} I wouldn't have time to keep the backup system and the rest of the game running."
-    "Eso sería un desastre porque{fast} no tendría tiempo para mantener en marcha el sistema de respaldo y el resto del juego."
+    "Eso sería un desastre porque{fast} no tendría tiempo para mantener en marcha el sistema de copias de seguridad y el resto del juego."
 
 # game/zz_backup.rpy:849
 translate spanish mas_backups_dont_tell_97dadc92:
@@ -351,7 +351,7 @@ translate spanish mas_backups_incompat_rpy_yes_del_27212a80:
 translate spanish mas_backups_incompat_rpy_yes_del_0c85e755:
 
     # "You will have to delete them manually."
-    "Tendrás que borrarlos manualmente."
+    "Tendrás que borrarlos tú a mano."
 
 # game/zz_backup.rpy:990
 translate spanish mas_backups_incompat_rpy_yes_del_597fa4a8:
@@ -381,7 +381,7 @@ translate spanish mas_backups_incompat_rpy_no_del_9ed134ce:
 translate spanish mas_backups_incompat_rpy_no_del_ec7095ae:
 
     # "Well the updater won't work while those files exist, so I guess your only option is to restore a persistent backup."
-    "El actualizador no va a funcionar mientras esos archivos existan; lo único que te queda es restaurar una copia de seguridad."
+    "Mientras esos archivos sigan ahí, el actualizador no va a funcionar. Lo único que te queda es restaurar una copia de seguridad."
 
 # game/zz_backup.rpy:1019
 translate spanish mas_backups_incompat_updater_start_intro_c04eea25:

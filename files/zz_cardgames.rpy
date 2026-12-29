@@ -117,7 +117,7 @@ translate spanish monika_change_nou_house_rules_menu_loop_300eb037:
 translate spanish monika_change_nou_house_rules_menu_loop_44cfa94c:
 
     # m 1eua "Victory points is the number of points you need to reach to win the game."
-    m 1eua "Los puntos de victoria son los puntos que necesitas alcanzar para llevarte la partida."
+    m 1eua "Los puntos de victoria son los que tienes que conseguir para llevarte la partida."
 
 # game/zz_cardgames.rpy:4129
 translate spanish monika_change_nou_house_rules_menu_loop_9389cf04:
@@ -141,7 +141,7 @@ translate spanish monika_change_nou_house_rules_menu_loop_5b31beae:
 translate spanish monika_change_nou_house_rules_menu_loop_bd15364d:
 
     # m 1eua "{i}Stackable Draw 2's{/i} means that every time someone mirrors a {i}Draw Two{/i}, the cards {i}stack{/i}...{w=0.3}{nw}"
-    m 1eua "{i}Roba 2 Acumulables{/i} significa que cada vez que alguien responde a un {i}Roba Dos{/i}, las cartas se acumulan... {w=0.3}{nw}"
+    m 1eua "Con {i}Roba 2 Acumulables{/i}, cada vez que alguien responde a un {i}Roba Dos{/i}, las cartas se van acumulando... {w=0.3}{nw}"
 
 # game/zz_cardgames.rpy:4133
 translate spanish monika_change_nou_house_rules_menu_loop_d40ce0dd:
@@ -153,7 +153,7 @@ translate spanish monika_change_nou_house_rules_menu_loop_d40ce0dd:
 translate spanish monika_change_nou_house_rules_menu_loop_513fbb20:
 
     # m 1eua "That also applies to {i}Wild Draw Four{/i}'s, since you use {i}Draw Two{/i}'s to reflect them."
-    m 1eua "Eso también se aplica a los {i}Comodines Roba Cuatro{/i}, ya que usas los {i}Roba Dos{/i} para contrarrestarlos."
+    m 1eua "Eso vale también para los {i}Comodines Roba Cuatro{/i}, porque los contrarrestas con los {i}Roba Dos{/i}."
 
 # game/zz_cardgames.rpy:4135
 translate spanish monika_change_nou_house_rules_menu_loop_e4032892:
@@ -165,7 +165,7 @@ translate spanish monika_change_nou_house_rules_menu_loop_e4032892:
 translate spanish monika_change_nou_house_rules_menu_loop_350a30ba:
 
     # m 3eud "There's also a rule in the official set that allows you to play a {i}Wild Draw Four{/i} only if you have no cards of the current color."
-    m 3eud "También hay una regla en el reglamento oficial que solo te permite jugar un {i}Comodín Roba Cuatro{/i} si no tienes cartas del color actual."
+    m 3eud "En el reglamento oficial hay una regla que solo te deja jugar un {i}Comodín Roba Cuatro{/i} si no tienes ninguna carta del color que toca."
 
 # game/zz_cardgames.rpy:4137
 translate spanish monika_change_nou_house_rules_menu_loop_dec6485a:
@@ -183,7 +183,7 @@ translate spanish monika_change_nou_house_rules_menu_loop_55e6a42e:
 translate spanish monika_change_nou_house_rules_menu_loop_9bd084e3:
 
     # m 1eud "The Reflect Chaos rule makes the game more {w=0.2}{nw}"
-    m 1eud "La regla de Reflejo de Caos hace que el juego sea más {w=0.2}{nw}"
+    m 1eud "Con la regla de Reflejo de Caos el juego se vuelve más {w=0.2}{nw}"
 
 # game/zz_cardgames.rpy:4140
 translate spanish monika_change_nou_house_rules_menu_loop_e5ace509:
@@ -483,7 +483,7 @@ translate spanish monika_explain_nou_rules_10a7b1e4:
 translate spanish monika_explain_nou_rules_4b3538d4:
 
     # m 1esa "Such scoring makes the game more competitive and strategic."
-    m 1esa "Este sistema de puntos hace el juego más competitivo y estratégico."
+    m 1esa "Con este sistema de puntos, el juego es más competitivo y estratégico."
 
 # game/zz_cardgames.rpy:4346
 translate spanish monika_explain_nou_rules_ab03ec5f:
@@ -495,7 +495,7 @@ translate spanish monika_explain_nou_rules_ab03ec5f:
 translate spanish monika_explain_nou_rules_ee3771c3:
 
     # m 1esa "Such scoring makes the game quicker and more casual."
-    m 1esa "Este sistema de puntos hace el juego más rápido y relajado."
+    m 1esa "Con este sistema de puntos, el juego va más rápido y es más relajado."
 
 # game/zz_cardgames.rpy:4349
 translate spanish monika_explain_nou_rules_d29bf416:
@@ -507,7 +507,7 @@ translate spanish monika_explain_nou_rules_d29bf416:
 translate spanish monika_explain_nou_rules_2e821b80:
 
     # extend 7eub "you should yell 'NOU' so I can know that you're close to victory!"
-    extend 7eub "tienes que gritar '¡NOU!' para que sepa que estás cerca de la victoria."
+    extend 7eub "tienes que gritar '¡NOU!' para avisarme de que estás a punto de ganar."
 
 # game/zz_cardgames.rpy:4351
 translate spanish monika_explain_nou_rules_1107cab8:
@@ -525,19 +525,19 @@ translate spanish monika_explain_nou_rules_bfdea9c3:
 translate spanish monika_explain_nou_rules_b927e9c5:
 
     # m 1eua "If one of us forgot to say 'NOU,' the other can {i}remind{/i} them. That will make the unlucky person draw 2 more cards."
-    m 1eua "Si un[end_letter_gender] de l[end_letter_gender]s dos se olvida de decir '¡NOU!', la otra persona puede recordárselo. Y quien se despiste tendrá que robar 2 cartas más."
+    m 1eua "Si un[end_letter_gender] de l[end_letter_gender]s dos se olvida de decir '¡NOU!', se le puede pillar. Y quien se despiste tendrá que robar 2 cartas más."
 
 # game/zz_cardgames.rpy:4354
 translate spanish monika_explain_nou_rules_723caba0:
 
     # m 3eub "Besides the {i}Number{/i} cards, there are also special cards known as {i}Action{/i} and {i}Wild{/i} cards."
-    m 3eub "Además de las cartas de {i}Número{/i}, también hay cartas especiales conocidas como cartas de {i}Acción{/i} y {i}Comodines{/i}."
+    m 3eub "Además de las cartas de {i}Número{/i}, hay cartas especiales: las de {i}Acción{/i} y los {i}Comodines{/i}."
 
 # game/zz_cardgames.rpy:4355
 translate spanish monika_explain_nou_rules_236de0e1:
 
     # m 3eua "You can distinguish an {i}Action{/i} card by its symbol, and a {i}Wild{/i} card by its black color."
-    m 3eua "Puedes distinguir una carta de {i}Acción{/i} por su símbolo, y un {i}Comodín{/i} por su color negro."
+    m 3eua "Las de {i}Acción{/i} se reconocen por el símbolo, y un {i}Comodín{/i} porque es negro."
 
 # game/zz_cardgames.rpy:4356
 translate spanish monika_explain_nou_rules_eec6cbf9:
@@ -567,7 +567,7 @@ translate spanish monika_explain_nou_rules_892f5a36:
 translate spanish monika_explain_nou_rules_4cd45a56:
 
     # m 3eua "Usually, you can only play them if you have no other cards of the same color as the discard pile, but we're playing with our own rules."
-    m 3eua "Normalmente solo se pueden jugar si no tienes otras cartas del mismo color que hay en el montón de descartes, pero nosotros jugamos con reglas caseras."
+    m 3eua "Normalmente solo puedes jugarlos si no tienes ninguna otra carta del color que hay en el montón de descartes, pero nosotros jugamos con reglas caseras."
 
 # game/zz_cardgames.rpy:4366
 translate spanish monika_explain_nou_rules_23d4d830:
@@ -579,7 +579,7 @@ translate spanish monika_explain_nou_rules_23d4d830:
 translate spanish monika_explain_nou_rules_7fc7ecd0:
 
     # m "As powerful as {i}Wild{/i} and {i}Action{/i} cards may look, you can still save yourself from them."
-    m "Aunque los {i}Comodines{/i} y las cartas de {i}Acción{/i} parezcan muy poderosos, todavía puedes defenderte de ellos."
+    m "Aunque los {i}Comodines{/i} y las cartas de {i}Acción{/i} parezcan muy fuertes, todavía puedes defenderte de ellos."
 
 # game/zz_cardgames.rpy:4368
 translate spanish monika_explain_nou_rules_8d2439c3:
@@ -591,7 +591,7 @@ translate spanish monika_explain_nou_rules_8d2439c3:
 translate spanish monika_explain_nou_rules_79a347f9:
 
     # m 3eua "...Or you can play any {i}Draw Two{/i} to mirror another {i}Draw Two{/i} back to your opponent. The color won't matter in that case."
-    m 3eua "O puedes jugar cualquier {i}Roba Dos{/i} para devolverle otro {i}Roba Dos{/i} a tu oponente. En ese caso, el color no importa."
+    m 3eua "O puedes responder a un {i}Roba Dos{/i} con otro {i}Roba Dos{/i} y devolvérselo a tu oponente. Ahí el color da igual."
 
 # game/zz_cardgames.rpy:4370
 translate spanish monika_explain_nou_rules_a7578a65:
@@ -1771,7 +1771,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:152
     old "Whoops! You have to skip your turn."
-    new "¡Uy! Tienes que saltarte tu turno."
+    new "¡Uy! Tienes que saltarte el turno."
 
     # game/zz_cardgames.rpy:152
     old "Unlucky!"
@@ -2203,7 +2203,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:408
     old "That's a lot of cards for you, ehehe~"
-    new "Son un montón de cartas para ti, je, je, je."
+    new "Menudo montón de cartas te has comido, je, je, je."
 
     # game/zz_cardgames.rpy:414
     old "Ehehe~ Good thing I'm not drawing all those cards!"
@@ -2359,7 +2359,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:515
     old "Thanks, love!"
-    new "¡Gracias, mi amor!"
+    new "¡Gracias, cariño!"
 
     # game/zz_cardgames.rpy:1890
     old "Sorry, I'm not sure, [player]..."
@@ -2447,7 +2447,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:2045
     old " Otherwise you'll have to skip your turn~"
-    new "  Si no, tendrás que saltarte tu turno."
+    new "   Si no, tendrás que saltarte el turno."
 
     # game/zz_cardgames.rpy:2050
     old " Otherwise draw a card and try to play it."

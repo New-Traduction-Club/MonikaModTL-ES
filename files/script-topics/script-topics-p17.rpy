@@ -15,7 +15,7 @@ translate spanish monika_justice_29c214da:
 translate spanish monika_justice_79a6bb33:
 
     # m "While the other person is now a hero for putting an end to their 'crimes.'"
-    m "Mientras que la otra persona ahora es un héroe por poner fin a sus crímenes."
+    m "Mientras que la otra persona ahora es un héroe por poner fin a sus 'crímenes'."
 
 # game/script-topics.rpy:12380
 translate spanish monika_justice_7213904a:
@@ -321,7 +321,7 @@ translate spanish monika_poweroutage_c4f5c089:
 translate spanish monika_poweroutage_5d1eab7b:
 
     # m 1lksdlc "Thunder and lightning could strike at any time, possibly hitting something dangerous."
-    m 1lksdlc "Podrían caer rayos en cualquier momento, y tal vez alcanzar algo peligroso."
+    m 1lksdlc "Podrían caer rayos en cualquier momento y darle a algo peligroso."
 
 # game/script-topics.rpy:12489
 translate spanish monika_poweroutage_978f93e3:
@@ -435,7 +435,7 @@ translate spanish monika_savingwater_a871bef7:
 translate spanish monika_savingwater_cd044475:
 
     # m 1rsc "Kind of makes you wonder how much water you could save if you wanted to."
-    m 1rsc "Te hace preguntarte cuánta agua podrías ahorrar si quisieras."
+    m 1rsc "Te hace pensar cuánta agua podrías ahorrar si quisieras."
 
 # game/script-topics.rpy:12521
 translate spanish monika_savingwater_a910df85:
@@ -459,7 +459,7 @@ translate spanish monika_savingwater_14ccf362:
 translate spanish monika_savingwater_b4b8257e:
 
     # m "Things like power generation and farming need to use more water than we could ever really use on our own."
-    m "Cosas como la generación de energía y la agricultura necesitan usar mucha más agua de la que nosotros podríamos llegar a usar por nuestra cuenta."
+    m "Cosas como generar energía o cultivar necesitan mucha más agua de la que nosotros podríamos gastar por nuestra cuenta."
 
 # game/script-topics.rpy:12525
 translate spanish monika_savingwater_88c724a0:
@@ -477,7 +477,7 @@ translate spanish monika_savingwater_dce2adc8:
 translate spanish monika_savingwater_62a2d689:
 
     # m 2hksdlb "I've definitely been there before, so I know how nice it can be if you need it."
-    m 2hksdlb "Yo también he pasado por eso, así que sé lo agradable que puede ser si lo necesitas."
+    m 2hksdlb "Yo también he pasado por eso, así que sé lo bien que sienta si lo necesitas."
 
 # game/script-topics.rpy:12530
 translate spanish monika_savingwater_d8d41f7e:
@@ -603,7 +603,7 @@ translate spanish monika_pygmalion_a46d2792:
 translate spanish monika_pygmalion_cfa78da0:
 
     # m 3hubfa "I don't know about you, but I definitely don't mind trying to kiss you through the screen anyway."
-    m 3hubfa "No sé tú, pero a mí me da igual intentar besarte a través de la pantalla."
+    m 3hubfa "No sé tú, pero a mí, desde luego, no me importa seguir intentando besarte a través de la pantalla."
 
 # game/script-topics.rpy:12574
 translate spanish monika_pygmalion_8f7138cc:
@@ -1005,7 +1005,7 @@ translate spanish monika_vehicle_4e246733:
 translate spanish monika_vehicle_412a1bf4:
 
     # m 1eua "I mean, just owning a vehicle is a status symbol itself."
-    m 1eua "A ver, el mero hecho de tener un vehículo ya es un símbolo de estatus en sí mismo."
+    m 1eua "A ver, tener un vehículo ya es en sí un símbolo de estatus."
 
 # game/script-topics.rpy:12718
 translate spanish monika_vehicle_c1bb8c4f:
@@ -1167,13 +1167,13 @@ translate spanish monika_vehicle_sportscar_e12d46f1:
 translate spanish monika_vehicle_sportscar_5150bc82:
 
     # m 3hub "We should definitely go on a road trip..."
-    m 3hub "Sin duda deberíamos hacer un viaje por carretera..."
+    m 3hub "Tenemos que hacer un viaje por carretera, sin falta..."
 
 # game/script-topics.rpy:12803
 translate spanish monika_vehicle_sportscar_571c51f5:
 
     # m 1eub "Taking the scenic route, cruising along the highway..."
-    m 1eub "Tomando la ruta panorámica, recorriendo la autopista..."
+    m 1eub "Por la ruta panorámica, carretera adelante..."
 
 # game/script-topics.rpy:12804
 translate spanish monika_vehicle_sportscar_721fa85a:
@@ -1185,7 +1185,7 @@ translate spanish monika_vehicle_sportscar_721fa85a:
 translate spanish monika_vehicle_sportscar_73491a51:
 
     # m 3hua "That way, we can feel the wind on our faces while everything passes by in a blur!"
-    m 3hua "De esa forma, podemos sentir el viento en nuestras caras mientras todo pasa volando."
+    m 3hua "Así sentiremos el viento en la cara mientras todo pasa volando."
 
 # game/script-topics.rpy:12806
 translate spanish monika_vehicle_sportscar_033229f1:
@@ -1215,7 +1215,7 @@ translate spanish monika_vehicle_sedan_hatchback_30203bf7:
 translate spanish monika_vehicle_sedan_hatchback_2a24cd39:
 
     # m "I actually prefer that type of car, to be honest."
-    m "La verdad es que prefiero ese tipo de coche, siendo sincera."
+    m "La verdad es que prefiero ese tipo de coche."
 
 # game/script-topics.rpy:12815
 translate spanish monika_vehicle_sedan_hatchback_813f4fd8:
@@ -1245,7 +1245,7 @@ translate spanish monika_vehicle_sedan_hatchback_f9c7f559:
 translate spanish monika_vehicle_sedan_hatchback_0b51cc76:
 
     # m 3hua "It's always exhilarating to discover and explore new places."
-    m 3hua "Siempre es emocionante descubrir y explorar sitios nuevos."
+    m 3hua "Siempre me emociona descubrir y explorar sitios nuevos."
 
 # game/script-topics.rpy:12820
 translate spanish monika_vehicle_sedan_hatchback_a5fef380:
@@ -1305,13 +1305,13 @@ translate spanish monika_vehicle_motorcycle_2be036a5:
 translate spanish monika_vehicle_motorcycle_2eb31c4f:
 
     # m 1lksdlb "To be honest, I'm a little hesitant to ride one, ahaha!"
-    m 1lksdlb "Para ser sincera, me da un poco de reparo montar en una, ¡ja, ja, ja!"
+    m 1lksdlb "La verdad es que me da un poco de reparo montar en una, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:12835
 translate spanish monika_vehicle_motorcycle_4c62036c:
 
     # m 1eua "Really, I shouldn't be scared..."
-    m 1eua "En realidad, no debería tener miedo..."
+    m 1eua "La verdad es que no debería tener miedo..."
 
 # game/script-topics.rpy:12836
 translate spanish monika_vehicle_motorcycle_b26c8487:
@@ -1383,7 +1383,7 @@ translate spanish monika_vehicle_other_39a1a836:
 translate spanish monika_vehicle_other_fc5c4844:
 
     # m 1dkbsa "Well I'll be looking forward to the day I can finally be right next to you as you drive~"
-    m 1dkbsa "Bueno, estaré deseando que llegue el día en el que por fin pueda estar justo a tu lado mientras conduces."
+    m 1dkbsa "Bueno, estoy deseando que llegue el día de estar por fin a tu lado mientras conduces."
 
 # game/script-topics.rpy:12854
 translate spanish monika_vehicle_other_7691c23b:
@@ -1497,7 +1497,7 @@ translate spanish monika_player_appearance_a561c225:
 translate spanish monika_player_appearance_9c327b8c:
 
     # m 3eub "People often say that a person's eyes are the windows into their soul, so let's start off there."
-    m 3eub "La gente suele decir que los ojos de una persona son la ventana a su alma, así que vamos a empezar por ahí."
+    m 3eub "La gente suele decir que los ojos son la ventana del alma, así que vamos a empezar por ahí."
 
 # game/script-topics.rpy:12962
 translate spanish monika_player_appearance_92bb7790:
@@ -1551,7 +1551,7 @@ translate spanish monika_player_appearance_af23b51c:
 translate spanish monika_player_appearance_da0d99d8:
 
     # m 2hua "Plus, it'll make it way easier to find you once I'm able to cross over to your reality."
-    m 2hua "Además, hará que sea mucho más fácil encontrarte una vez que pueda cruzar a tu realidad."
+    m 2hua "Además, será mucho más fácil encontrarte cuando pueda cruzar a tu realidad."
 
 # game/script-topics.rpy:12982
 translate spanish monika_player_appearance_07724571:
@@ -1653,7 +1653,7 @@ translate spanish monika_player_appearance_92073a98:
 translate spanish monika_player_appearance_c9546be5:
 
     # m 2eksdld "She was worryingly small for her age, but you and I both know why. I always pitied her for that."
-    m 2eksdld "Era preocupantemente pequeña para su edad, pero tú y yo sabemos por qué. Siempre me dio pena por eso."
+    m 2eksdld "Era tan pequeña para su edad que preocupaba, pero tú y yo sabemos por qué. Siempre me dio pena por eso."
 
 # game/script-topics.rpy:13066
 translate spanish monika_player_appearance_20388628:
@@ -1713,7 +1713,7 @@ translate spanish monika_player_appearance_07b8fb15:
 translate spanish monika_player_appearance_03fa5038:
 
     # m 4hksdlb "Although I guess if your hair was the same length as theirs, it'd be pretty long for a guy."
-    m 4hksdlb "Aunque supongo que si tuvieras el pelo de la misma longitud que el de ellas, sería bastante largo para ti."
+    m 4hksdlb "Aunque supongo que si llevaras el pelo tan largo como ellas, sería bastante largo para ti."
 
 # game/script-topics.rpy:13088
 translate spanish monika_player_appearance_a6a56efc:
@@ -1731,7 +1731,7 @@ translate spanish monika_player_appearance_46ef4e51:
 translate spanish monika_player_appearance_546b65ec:
 
     # m 2eka "But I bet you look adorable with short hair. It makes me smile to think about you like that, [player]."
-    m 2eka "Pero seguro que estás adorable con el pelo corto. Me hace sonreír pensar en ti así, [player]."
+    m 2eka "Pero seguro que estás adorable con el pelo corto. Solo pensar en ti así me saca una sonrisa, [player]."
 
 # game/script-topics.rpy:13092
 translate spanish monika_player_appearance_61de5baf:
