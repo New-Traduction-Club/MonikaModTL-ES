@@ -741,7 +741,7 @@ translate spanish monika_favoritegame_099c13d7:
 translate spanish monika_smash_9604842a:
 
     # m 3hua "Hey, have you heard of a game called Super Sma--"
-    m 3hua "Oye, ¿sabes algo de un juego llamado Super Sma..."
+    m 3hua "Oye, ¿sabes algo de un juego llamado Super Sma--"
 
 # game/script-topics.rpy:1700
 translate spanish monika_smash_af27fb20:
@@ -1443,7 +1443,7 @@ translate spanish monika_horror_7f7ce74d:
 translate spanish monika_horror_3413cad6:
 
     # m "Like if you set up a bunch of expectations on what the story is going to be about..."
-    m "Es decir, creas un montón de expectativas sobre de qué va a tratar la historia..."
+    m "Es decir, creas un montón de expectativas de lo que va a tratar la historia..."
 
 # game/script-topics.rpy:1952
 translate spanish monika_horror_2ea1d1da:

@@ -303,7 +303,7 @@ translate spanish monika_habits_3ad2c566:
 translate spanish monika_habits_1ff131df:
 
     # m 1eua "Probably because we have a totally different set of skills than those who came before us."
-    m 1eua "Será porque tenemos unas habilidades distintas a nuestros predecesores."
+    m 1eua "Será porque tenemos unas habilidades distintas de las de nuestros predecesores."
 
 # game/script-topics.rpy:2309
 translate spanish monika_habits_a7863768:

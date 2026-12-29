@@ -387,7 +387,7 @@ translate spanish mas_fun_fact_struck_by_lightning_7b9c243b:
 translate spanish mas_fun_fact_struck_by_lightning_9c6e44fa:
 
     # m 1eud "If men are more likely to be struck by lightning, then it's probably the landscape and circumstances of their work that make them more prone to being hit."
-    m 1eud "Si es más probable que a los hombres les caiga un rayo, probablemente sea el entorno y las circunstancias de su trabajo lo que los hace más propensos a ser alcanzados."
+    m 1eud "Si es más probable que a los hombres les caiga un rayo, probablemente sea el entorno y las circunstancias de su trabajo lo que hace que sea más probable que les caiga uno."
 
 # game/script-fun-facts.rpy:252
 translate spanish mas_fun_fact_struck_by_lightning_72fd0568:
@@ -981,7 +981,7 @@ translate spanish mas_fun_fact_I_am_2ecfe1c0:
 translate spanish mas_fun_fact_I_am_4bd3a339:
 
     # m 2rfb "'{i}Monika! Who's [player]'s loving girlfriend?{/i}'"
-    m 2rfb "'¡Monika! ¿Quién es la adorable novia de [player]?'"
+    m 2rfb "'¡Monika! ¿Quién es la novia que tanto quiere a [player]?'"
 
 # game/script-fun-facts.rpy:519
 translate spanish mas_fun_fact_I_am_7debc54b:
@@ -1197,7 +1197,7 @@ translate spanish mas_fun_fact_dancing_plague_7e1bc34f:
 translate spanish mas_fun_fact_dancing_plague_9bafb93d:
 
     # m 3hksdlb "Reality really is stranger than fiction, I guess!"
-    m 3hksdlb "¡La realidad supera a la ficción, supongo!"
+    m 3hksdlb "¡La realidad supera a la ficción!, supongo."
 
 # game/script-fun-facts.rpy:633
 translate spanish mas_fun_fact_dancing_plague_8f4d1944:

@@ -651,7 +651,7 @@ translate spanish mas_song_with_you_2a54dcf4:
 translate spanish mas_song_with_you_013650ec:
 
     # m 1ekbsa "There is nothing that makes me happier than discovering that I'm in love with you."
-    m 1ekbsa "No hay nada que me haga más feliz que saber que estoy enamorada de ti."
+    m 1ekbsa "No hay nada que me haga más feliz que darme cuenta de que estoy enamorada de ti."
 
 # game/script-songs.rpy:746
 translate spanish mas_song_with_you_3201a8bc:
@@ -1707,13 +1707,13 @@ translate spanish mas_song_my_silver_lining_c57bb898:
 translate spanish mas_song_my_silver_lining_39f0e7fc:
 
     # m 7eua "Do you have time to listen to it now?{nw}"
-    m 7eua "¿Tienes tiempo para escucharlo ahora?{nw}"
+    m 7eua "¿Tienes tiempo para que te lo cuente ahora?{nw}"
 
 # game/script-songs.rpy:1146
 translate spanish mas_song_my_silver_lining_286721d3:
 
     # m "Do you have time to listen to it now?{fast}" nointeract
-    m "¿Tienes tiempo para escucharlo ahora?{fast}" nointeract
+    m "¿Tienes tiempo para que te lo cuente ahora?{fast}" nointeract
 
 # game/script-songs.rpy:1149
 translate spanish mas_song_my_silver_lining_665411de:
@@ -2127,13 +2127,13 @@ translate spanish mas_song_shelter_fac7f895:
 translate spanish mas_song_shelter_f58b2329:
 
     # m 1eka "Would you like to hear more about it right now?{nw}"
-    m 1eka "¿Te gustaría escuchar más al respecto ahora?{nw}"
+    m 1eka "¿Te gustaría que te contara más ahora?{nw}"
 
 # game/script-songs.rpy:1288
 translate spanish mas_song_shelter_66b53a72:
 
     # m "Would you like to hear more about it right now?{fast}" nointeract
-    m "¿Te gustaría escuchar más al respecto ahora?{fast}" nointeract
+    m "¿Te gustaría que te contara más ahora?{fast}" nointeract
 
 # game/script-songs.rpy:1291
 translate spanish mas_song_shelter_3f235f44:
@@ -2697,7 +2697,7 @@ translate spanish mas_song_god_knows_7c589e13:
 translate spanish mas_song_god_knows_8374c099:
 
     # m 3rud "You know, I'm still skeptical about whether some sort of a god exists or not..."
-    m 3rud "Sabes, todavía soy escéptica sobre si existe algún tipo de dios o no..."
+    m 3rud "Sabes, todavía dudo de si existe algún tipo de dios o no..."
 
 # game/script-songs.rpy:1511
 translate spanish mas_song_god_knows_714be355:
@@ -3723,7 +3723,7 @@ translate spanish mas_song_save_the_last_dance_for_me_05fef4ff:
 translate spanish mas_song_save_the_last_dance_for_me_a27397cb:
 
     # m 6rublb "Thank you for continuing to listen to my aching heart..."
-    m 6rublb "Gracias por seguir escuchando lo que me duele en el corazón..."
+    m 6rublb "Gracias por seguir escuchando a mi corazón dolido..."
 
 # game/script-songs.rpy:1935
 translate spanish mas_song_save_the_last_dance_for_me_8d2d7f31:

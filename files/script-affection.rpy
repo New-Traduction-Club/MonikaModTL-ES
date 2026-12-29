@@ -1399,7 +1399,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:1873
     old "Anything specific you'd like to play?"
-    new "¿Quieres jugar algo en particular?"
+    new "¿Quieres jugar a algo en particular?"
 
     # game/script-affection.rpy:1873
     old "What should we play today, [player]?"
@@ -1439,7 +1439,7 @@ translate spanish strings:
 
     # game/script-affection.rpy:1912
     old "I'd love to play something with you, [mas_get_player_nickname()]~"
-    new "Me encantaría jugar algo contigo, [mas_get_player_nickname()]."
+    new "Me encantaría jugar a algo contigo, [mas_get_player_nickname()]."
 
     # game/script-affection.rpy:1912
     old "Sure, I'd love to play with you!"

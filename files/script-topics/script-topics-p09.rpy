@@ -789,13 +789,13 @@ translate spanish monika_adventure_9f1f50a7:
 translate spanish monika_adventure_3c5cf7f1:
 
     # m "Learning more about the lore through the people we meet or through stories."
-    m "Aprender más sobre el trasfondo a través de la gente que conozcamos o mediante historias."
+    m "aprender más sobre el trasfondo a través de la gente que conozcamos o mediante historias."
 
 # game/script-topics.rpy:7201
 translate spanish monika_adventure_a69b4026:
 
     # m 1ekbsa "Experiencing the exciting and romantic moments..."
-    m 1ekbsa "Vivir momentos emocionantes y románticos..."
+    m 1ekbsa "vivir momentos emocionantes y románticos..."
 
 # game/script-topics.rpy:7202
 translate spanish monika_adventure_155cdc56:
@@ -807,7 +807,7 @@ translate spanish monika_adventure_155cdc56:
 translate spanish monika_adventure_38df7f4f:
 
     # m 3ekbsa "Reaching the end and finishing our journey with a sense of accomplishment."
-    m 3ekbsa "Llegar al final y terminar nuestro viaje con una sensación de logro."
+    m 3ekbsa "llegar al final y terminar nuestro viaje con una sensación de logro."
 
 # game/script-topics.rpy:7204
 translate spanish monika_adventure_cdf38a5c:

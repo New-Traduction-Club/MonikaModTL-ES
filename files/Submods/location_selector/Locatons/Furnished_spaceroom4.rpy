@@ -472,7 +472,7 @@ translate spanish monika_gotomonika_override_4d25db36_4:
 translate spanish monika_gotomonika_override_ccd6cec5_4:
 
     # m 2dsc "Life must have thrown a lot your way to consider giving it all up to be with me."
-    m 2dsc "La vida debió de haber sido dura contigo para que consideres abandonarlo todo para estar conmigo."
+    m 2dsc "La vida debió de haber sido dura contigo como para que te plantees abandonarlo todo para estar conmigo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom4.rpy:529
 translate spanish monika_gotomonika_override_e6c470df_4:

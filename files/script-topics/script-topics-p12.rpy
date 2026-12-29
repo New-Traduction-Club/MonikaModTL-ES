@@ -1077,7 +1077,7 @@ translate spanish monika_smoking_9868f993:
 translate spanish monika_smoking_b6e9710c:
 
     # m 3ekd "I really hope you'll consider trying to quit again, [player]."
-    m 3ekd "De verdad espero que consideres intentar dejarlo de nuevo, [player]."
+    m 3ekd "De verdad espero que pienses en intentar dejarlo de nuevo, [player]."
 
 # game/script-topics.rpy:9258
 translate spanish monika_smoking_bd638c6a:
@@ -1803,7 +1803,7 @@ translate spanish monika_asks_charity_812ad0b6:
 translate spanish monika_asks_charity_494193c1:
 
     # m 2ekd "And even the people that try to help them, struggling to change anything..."
-    m 2ekd "E incluso a la gente que intenta ayudarles, luchando por cambiar algo..."
+    m 2ekd "E incluso a la gente que intenta ayudarlas, luchando por cambiar algo..."
 
 # game/script-topics.rpy:9519
 translate spanish monika_asks_charity_3d2c41b2:

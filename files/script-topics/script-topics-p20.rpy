@@ -183,7 +183,7 @@ translate spanish monika_failure_aa1196fa:
 translate spanish monika_failure_00cfc1df:
 
     # m 5hua "We can talk about whatever you're going through for as long as you need."
-    m 5hua "Podemos hablar de lo que sea por lo que estés pasando durante todo el tiempo que necesites."
+    m 5hua "Podemos hablar de lo que sea que estés pasando durante todo el tiempo que necesites."
 
 # game/script-topics.rpy:15156
 translate spanish monika_enjoyingspring_6a6e010a:
@@ -1155,7 +1155,7 @@ translate spanish monika_we_9c57b0df:
 translate spanish monika_we_0138a60e:
 
     # m 3eua "The story takes place in a distant future, within an isolated, transparent glass city named simply the One State, {w=0.2}ruled by a dictator figure named the Benefactor."
-    m 3eua "La historia va de un futuro lejano, en una ciudad de cristal aislada llamada el Estado Único, {w=0.2}gobernada por un dictador, el Bienhechor."
+    m 3eua "La historia transcurre en un futuro lejano, en una ciudad de cristal aislada llamada el Estado Único, {w=0.2}gobernada por un dictador, el Bienhechor."
 
 # game/script-topics.rpy:15455
 translate spanish monika_we_5b6aaab5:

@@ -21,7 +21,7 @@ translate spanish mas_lingerie_intro_0f0c390b:
 translate spanish mas_lingerie_intro_e53b5040:
 
     # m 2rkbfsdla "I've been wanting to do this for a while now actually, but...{w=1}well it's kind of embarrassing..."
-    m 2rkbfsdla "De hecho, he querido hacer esto desde hace un tiempo, pero... {w=1}bueno, es un poco vergonzoso..."
+    m 2rkbfsdla "De hecho, llevo un tiempo queriendo hacer esto, pero... {w=1}bueno, es un poco vergonzoso..."
 
 # game/script-holidays.rpy:151
 translate spanish mas_lingerie_intro_e612037c:
@@ -651,7 +651,7 @@ translate spanish greeting_o31_briaryoung_shuchiin_academy_uniform_59f6ffa0:
 translate spanish greeting_o31_briaryoung_shuchiin_academy_uniform_2b4bc3c6:
 
     # m 3rtu "Or maybe even a love detective, but that's probably a waste, I've already found that..."
-    m 3rtu "O tal vez incluso una detective del amor, pero probablemente sería perder el tiempo, ya he encontrado el amor..."
+    m 3rtu "o tal vez incluso una detective del amor, pero probablemente sería perder el tiempo, ya he encontrado el amor..."
 
 # game/script-holidays.rpy:1124
 translate spanish greeting_o31_briaryoung_shuchiin_academy_uniform_e5d7f16e:
@@ -2589,7 +2589,7 @@ translate spanish mas_d25_spent_time_monika_f90a34a5:
 translate spanish mas_d25_spent_time_monika_da455930:
 
     # m 6ekbfa "...I love you too~"
-    m 6ekbfa "Yo también te quiero."
+    m 6ekbfa "yo también te quiero."
 
 # game/script-holidays.rpy:3261
 translate spanish mas_d25_spent_time_monika_1691936e:
@@ -2613,7 +2613,7 @@ translate spanish mas_d25_spent_time_monika_504f2b08:
 translate spanish mas_d25_spent_time_monika_4ae473f8:
 
     # m 6dkbfa "Under the mistletoe with you..."
-    m 6dkbfa "Bajo el muérdago contigo..."
+    m 6dkbfa "bajo el muérdago contigo..."
 
 # game/script-holidays.rpy:3265
 translate spanish mas_d25_spent_time_monika_824938dd:
@@ -4791,7 +4791,7 @@ translate spanish monika_resolutions_accomplished_resolutions_menu_f85a3575:
 translate spanish monika_resolutions_accomplished_resolutions_menu_c49041f4:
 
     # m 2euc "Oh...{w=1} Well maybe you should try a little harder for next year's resolution."
-    m 2euc "Ah... {w=1}Bueno, tal vez deberías esforzarte un poco más para el propósito del año que viene."
+    m 2euc "Ah... {w=1}Bueno, tal vez deberías esforzarte un poco más con el propósito del año que viene."
 
 # game/script-holidays.rpy:4585
 translate spanish monika_nye_year_review_8580c650:

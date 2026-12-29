@@ -9,7 +9,7 @@ translate spanish monika_boardgames_history_fcc5dec4:
 translate spanish monika_boardgames_history_edef62e2:
 
     # m 3eud "More often than not, they were actually meant to teach or train people to help them deal with different aspects of their lives."
-    m 3eud "Casi siempre estaban pensados para enseñar o formar a la gente, y ayudarlos a afrontar distintos aspectos de su vida."
+    m 3eud "Casi siempre estaban pensados para enseñar o formar a la gente, y ayudarla a afrontar distintos aspectos de su vida."
 
 # game/script-topics.rpy:15737
 translate spanish monika_boardgames_history_9383a80b:

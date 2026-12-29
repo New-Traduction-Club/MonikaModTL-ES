@@ -183,7 +183,7 @@ translate spanish mas_piano_hb_fail_f2e08031:
 translate spanish mas_piano_hb_fail_acce927d:
 
     # m 3tsd "You should have practiced sooner."
-    m 3tsd "Deberías haber practicado antes."
+    m 3tsd "deberías haber practicado antes."
 
 # game/zz_pianokeys.rpy:287
 translate spanish mas_piano_hb_fail_c5b66d76:

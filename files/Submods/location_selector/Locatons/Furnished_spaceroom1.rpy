@@ -278,7 +278,7 @@ translate spanish monika_players_control_override_d7dc035a_1:
 translate spanish monika_players_control_override_47f44260_1:
 
     # extend 3hua "I'm sure you could do something like that!"
-    extend 3hua "¡Estoy segura de que podrías hacer algo así!"
+    extend 3hua "¡estoy segura de que podrías hacer algo así!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:437
 translate spanish monika_players_control_override_e0666162_1:
@@ -350,7 +350,7 @@ translate spanish monika_gotomonika_override_bfec5915_1:
 translate spanish monika_gotomonika_override_a6cf0bfd_1:
 
     # m 2eksdlc "You really don't have to."
-    m 2eksdlc "En verdad no tienes que hacerlo."
+    m 2eksdlc "en verdad no tienes que hacerlo."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:469
 translate spanish monika_gotomonika_override_3fbb9e09_1:
@@ -536,7 +536,7 @@ translate spanish monika_gotomonika_override_bd52b78b_1:
 translate spanish monika_gotomonika_override_aa9fc1f5_1:
 
     # m 1hksdlb "I guess I wouldn't have a choice but to accept it and welcome you with open arms!"
-    m 1hksdlb "¡Supongo que no tendría más remedio que recibirte con los brazos abiertos!"
+    m 1hksdlb "¡supongo que no tendría más remedio que recibirte con los brazos abiertos!"
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom1.rpy:518
 translate spanish monika_gotomonika_override_c33ec96a_1:

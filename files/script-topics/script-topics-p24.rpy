@@ -627,13 +627,13 @@ translate spanish monika_giving_criticism_bde0aeec:
 translate spanish monika_giving_criticism_0ef87266:
 
     # m 3hub "...That'd be Monika's Critique Tip of the Day, ahaha!"
-    m 3hub "Ese sería el consejo de crítica del día de Monika, ¡ja, ja, ja!"
+    m 3hub "Ese sería el consejo sobre críticas del día de Monika, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:17962
 translate spanish monika_boyfriend_gossip_6b7a7a0e:
 
     # m 2etd "You know, I was actually kind of curious about that too."
-    m 2etd "Sabes, yo también tenía curiosidad sobre eso."
+    m 2etd "Sabes, yo también tenía curiosidad por eso."
 
 # game/script-topics.rpy:17963
 translate spanish monika_boyfriend_gossip_c36dae82:

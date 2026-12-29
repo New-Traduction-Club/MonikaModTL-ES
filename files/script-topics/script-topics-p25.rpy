@@ -57,7 +57,7 @@ translate spanish monika_fav_chocolate_1db52fc3:
 translate spanish monika_fav_chocolate_58b568b5:
 
     # m 3etc "However if I were drinking coffee, I think I might prefer milk or white chocolate for balance."
-    m 3etc "Sin embargo, si estuviera tomando café, creo que preferiría el chocolate con leche o el blanco para equilibrar."
+    m 3etc "Sin embargo, si estuviera tomando café, creo que preferiría el chocolate con leche o el blanco para compensarlo."
 
 # game/script-topics.rpy:18436
 translate spanish monika_fav_chocolate_4363c3c9:

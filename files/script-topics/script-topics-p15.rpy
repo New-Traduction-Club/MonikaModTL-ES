@@ -531,7 +531,7 @@ translate spanish monika_dreaming_f4c1519d:
 translate spanish monika_dreaming_9002faba:
 
     # m 1eua "Using the MILD technique, oneironauts learn to recognize certain dream signs to help them realize when they're dreaming."
-    m 1eua "Mediante la técnica MILD, los onironautas aprenden a reconocer ciertas señales oníricas que les ayudan a darse cuenta de que están soñando."
+    m 1eua "Mediante la técnica MILD, los onironautas aprenden a reconocer ciertas señales oníricas que los ayudan a darse cuenta de que están soñando."
 
 # game/script-topics.rpy:11181
 translate spanish monika_dreaming_27276555:

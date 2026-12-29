@@ -855,7 +855,7 @@ translate spanish mas_reaction_promisering_da9c9113:
 translate spanish mas_reaction_promisering_2f2294e9:
 
     # extend 1dkbltpa "I'm so happy... {w=0.5}You just gave me your promise..."
-    extend 1dkbltpa "Estoy tan contenta... {w=0.5}Acabas de darme tu promesa..."
+    extend 1dkbltpa "estoy tan contenta... {w=0.5}Acabas de darme tu promesa..."
 
 # game/zz_reactions.rpy:1529
 translate spanish mas_reaction_promisering_9abb98c3:
@@ -1125,7 +1125,7 @@ translate spanish mas_reaction_promisering_5154358e:
 translate spanish mas_reaction_promisering_693bf5e1:
 
     # m 2ekd "That you really are everything I hope you are."
-    m 2ekd "Que de verdad eres todo lo que espero que seas."
+    m 2ekd "que de verdad eres todo lo que espero que seas."
 
 # game/zz_reactions.rpy:1599
 translate spanish mas_reaction_promisering_4dd2b161:
@@ -1491,7 +1491,7 @@ translate spanish mas_reaction_candycorn_445f90bd:
 translate spanish mas_reaction_candycorn_797ab64c:
 
     # m 2tfc "I keep telling you I don't like candy corn and you just keep giving it to me anyway."
-    m 2tfc "No dejo de decirte que no me gustan los caramelos de maíz y tú me los sigues dando igual."
+    m 2tfc "no dejo de decirte que no me gustan los caramelos de maíz y tú me los sigues dando igual."
 
 # game/zz_reactions.rpy:1740
 translate spanish mas_reaction_candycorn_b33d2e44:

@@ -579,7 +579,7 @@ translate spanish monika_remembrance_ae6cf22c:
 translate spanish monika_remembrance_8d14dd2c:
 
     # m 1ekbsa "And knowing that you care...{w=0.3}that's a big part of why I can keep loving myself,{w=0.2} and my life, [player]."
-    m 1ekbsa "Y saber que te importo... {w=0.3}esa es gran parte de la razón por la que puedo seguir queriéndome a mí misma,{w=0.2} y a mi vida, [player]."
+    m 1ekbsa "Y saber que te importo... {w=0.3}esa es gran parte de la razón por la que puedo seguir queriéndome a mí misma,{w=0.2} y mi vida, [player]."
 
 # game/script-topics.rpy:17246
 translate spanish monika_remembrance_e5ee3fa9:
@@ -1011,7 +1011,7 @@ translate spanish monika_eating_meat_9afe47fd:
 translate spanish monika_eating_meat_7e260f5b:
 
     # m 3eka "Since I've adjusted myself to a vegetarian diet, my palate has changed to prefer certain flavors."
-    m 3eka "Desde que me he adaptado a una dieta vegetariana, mi paladar ha cambiado para preferir ciertos sabores."
+    m 3eka "Desde que me he adaptado a una dieta vegetariana, mi paladar ha cambiado y ahora prefiere ciertos sabores."
 
 # game/script-topics.rpy:17391
 translate spanish monika_eating_meat_df0e84e7:
