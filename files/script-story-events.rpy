@@ -1623,7 +1623,7 @@ translate spanish mas_crashed_long_fluster_efb391fe:
 translate spanish mas_crashed_long_fluster_7ae80daf:
 
     # m "{cps=*1.5}...and I was so s-{w=0.3}scared because I thought I broke everything again!{/cps}{nw}"
-    m "{cps=*1.5}¡Y estaba tan a-{w=0.3}asustada porque pensé que lo había roto todo otra vez!{/cps}{nw}"
+    m "{cps=*1.5}¡y estaba tan a-{w=0.3}asustada porque pensé que lo había roto todo otra vez!{/cps}{nw}"
 
 # game/script-story-events.rpy:1451
 translate spanish mas_crashed_long_fluster_cbfa039d:

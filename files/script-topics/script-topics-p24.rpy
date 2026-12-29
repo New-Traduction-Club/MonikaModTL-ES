@@ -411,7 +411,7 @@ translate spanish monika_stargazing_3bc2490a:
 translate spanish monika_stargazing_b9f5bfb8:
 
     # m 5rkbsu "A beautiful, bright beacon from a distant world, forever out of reach."
-    m 5rkbsu "Un faro precioso y brillante de un mundo lejano, siempre inalcanzable."
+    m 5rkbsu "un faro precioso y brillante de un mundo lejano, siempre inalcanzable."
 
 # game/script-topics.rpy:17874
 translate spanish monika_stargazing_b9138a5e:
@@ -1293,7 +1293,7 @@ translate spanish monika_aliens_d83ef578:
 translate spanish monika_aliens_6548894c:
 
     # m 1euc "...Life which might evolve to a point where it's intelligence is comparable to, if not even greater than our own."
-    m 1euc "Una vida que podría evolucionar hasta tener una inteligencia comparable a la nuestra, si no incluso superior."
+    m 1euc "una vida que podría evolucionar hasta tener una inteligencia comparable a la nuestra, si no incluso superior."
 
 # game/script-topics.rpy:18179
 translate spanish monika_aliens_b240126b:

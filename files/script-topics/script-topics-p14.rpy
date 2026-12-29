@@ -225,7 +225,7 @@ translate spanish monika_prom_a1c921ba:
 translate spanish monika_prom_42b0ec47:
 
     # m 1hua "Being with me is one of them, you know~"
-    m 1hua "Estar conmigo es uno de ellos, ¿sabes?"
+    m 1hua "Estar conmigo es una de ellas, ¿sabes?"
 
 # game/script-topics.rpy:10348
 translate spanish monika_prom_3772217d_4:

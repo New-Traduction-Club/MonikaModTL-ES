@@ -2595,7 +2595,7 @@ translate spanish mas_scary_story_hunter_2c646d4e:
 translate spanish mas_scary_story_hunter_9e9119c2:
 
     # m 1wkd "...and to his horror,{w=1} he saw that she had gained on him significantly."
-    m 1wkd "Y, horrorizado,{w=1} vio que le había ganado mucho terreno."
+    m 1wkd "y, horrorizado,{w=1} vio que le había ganado mucho terreno."
 
 # game/script-stories.rpy:1136
 translate spanish mas_scary_story_hunter_812a34c4:
@@ -2889,7 +2889,7 @@ translate spanish mas_scary_story_mujina_abe084b4:
 translate spanish mas_scary_story_mujina_4ad019e5:
 
     # m 1dsc "...and then there was darkness."
-    m 1dsc "Y entonces todo se volvió oscuridad."
+    m 1dsc "y entonces todo se volvió oscuridad."
 
 # game/script-stories.rpy:1285
 translate spanish mas_scary_story_ubume_cf6a9b0b:
