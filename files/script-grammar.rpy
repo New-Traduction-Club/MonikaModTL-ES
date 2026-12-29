@@ -123,7 +123,7 @@ translate spanish monika_gtod_tip002_c58a1154:
 translate spanish monika_gtod_tip002_60f390db:
 
     # m 3esc "When you join two independent clauses together, this is called a comma splice."
-    m 3esc "Si unes dos oraciones independientes solo con una coma, en inglés a eso lo llamamos 'comma splice' o empalme por comas."
+    m 3esc "Si unes dos oraciones independientes solo con una coma, eso es un empalme por comas."
 
 # game/script-grammar.rpy:134
 translate spanish monika_gtod_tip002_06ce347c:
@@ -627,37 +627,37 @@ translate spanish monika_gtod_tip006_7566f426:
 translate spanish monika_gtod_tip007_2f011a3b:
 
     # m 1eua "Today we will talk about the uses of '{b}who{/b}' and '{b}whom{/b}.'"
-    m 1eua "Hoy toca hablar de los pronombres '{b}quien{/b}' y '{b}a quien{/b}'."
+    m 1eua "Hoy toca hablar de '{b}quien{/b}' y '{b}a quien{/b}', que se lían más de lo que parece."
 
 # game/script-grammar.rpy:323
 translate spanish monika_gtod_tip007_a800a06e:
 
     # m 3hub "Most of the time, it seems like people just use '{b}who{/b}' without bothering to learn the difference, ahaha."
-    m 3hub "Casi siempre la gente tira de '{b}quien{/b}' y ni se molesta en aprender la diferencia, ¡ja, ja, ja!"
+    m 3hub "Casi siempre la gente tira de '{b}que{/b}' para todo y ni se molesta en aprender la diferencia, ¡ja, ja, ja!"
 
 # game/script-grammar.rpy:324
 translate spanish monika_gtod_tip007_6a6aa8a8:
 
     # m 1esd "The difference is that '{b}who{/b}' refers to a subject, and '{b}whom{/b}' refers to an object."
-    m 1esd "'{b}Quien{/b}' va con el sujeto y '{b}a quien{/b}', con el objeto."
+    m 1esd "La clave es esta: '{b}quien{/b}' se refiere a una persona y hace de sujeto, y '{b}a quien{/b}' lleva la 'a' porque hace de objeto."
 
 # game/script-grammar.rpy:325
 translate spanish monika_gtod_tip007_bde71521:
 
     # m 3eub "It turns out that it's pretty easy to figure out when to use one or the other!"
-    m 3eub "¡Pues resulta que distinguirlos es facilísimo!"
+    m 3eub "¡Pues resulta que distinguirlos es facilísimo, ya verás!"
 
 # game/script-grammar.rpy:326
 translate spanish monika_gtod_tip007_f12d9e50:
 
     # m 1euc "'{b}Who{/b}' corresponds to '{b}he{/b}/{b}she{/b}/{b}they{/b}' while '{b}whom{/b}' corresponds to '{b}him{/b}/{b}her{/b}/{b}them{/b}.'"
-    m 1euc "'{b}Quien{/b}' equivale a '{b}él{/b}', '{b}ella{/b}' o '{b}ellos{/b}', y '{b}a quien{/b}', a '{b}a él{/b}', '{b}a ella{/b}' o '{b}a ellos{/b}'."
+    m 1euc "'{b}Quien{/b}' se puede cambiar por '{b}la persona que{/b}', y '{b}a quien{/b}', por '{b}a la persona que{/b}'."
 
 # game/script-grammar.rpy:327
 translate spanish monika_gtod_tip007_c8a67776:
 
     # m 3eud "Simply replace the possible '{b}who{/b}' or '{b}whom{/b}' with '{b}he{/b}/{b}she{/b}/{b}they{/b}' or '{b}him{/b}/{b}her{/b}/{b}them{/b}.'"
-    m 3eud "Cambia el '{b}quien{/b}' o '{b}a quien{/b}' que te haga dudar por '{b}él{/b}/{b}ella{/b}/{b}ellos{/b}' o '{b}a él{/b}/{b}a ella{/b}/{b}a ellos{/b}'."
+    m 3eud "Cambia el '{b}quien{/b}' o '{b}a quien{/b}' que te haga dudar por una de esas dos opciones y mira cuál encaja."
 
 # game/script-grammar.rpy:328
 translate spanish monika_gtod_tip007_d7e1b90c:
@@ -669,25 +669,25 @@ translate spanish monika_gtod_tip007_d7e1b90c:
 translate spanish monika_gtod_tip007_f2caf116:
 
     # m 3eua "Let's take, for example, the title of my poem, {i}The Lady who Knows Everything{/i}."
-    m 3eua "Piensa, por ejemplo, en el título de mi poema, {i}La dama que lo sabe todo{/i}."
+    m 3eua "Piensa, por ejemplo, en mi poema {i}La dama que lo sabe todo{/i}. Ahí el '{b}que{/b}' habla de una persona, así que también podríamos decir '{b}quien lo sabe todo{/b}'."
 
 # game/script-grammar.rpy:330
 translate spanish monika_gtod_tip007_4954852b:
 
     # m 3esd "If we just look at the clause '{b}who knows everything{/b}' and replace the '{b}who{/b},' we get..."
-    m 3esd "Si nos quedamos con la cláusula '{b}quien lo sabe todo{/b}' y cambiamos el '{b}quien{/b}', sale..."
+    m 3esd "Si hacemos la prueba con '{b}quien lo sabe todo{/b}' y lo cambiamos, sale..."
 
 # game/script-grammar.rpy:331
 translate spanish monika_gtod_tip007_3332c9de:
 
     # m 1esd "'{b}She knows everything{/b}' or '{b}her knows everything{/b}.'"
-    m 1esd "'{b}Ella lo sabe todo{/b}' o '{b}a ella lo sabe todo{/b}'."
+    m 1esd "'{b}La persona que lo sabe todo{/b}' o '{b}a la persona que lo sabe todo{/b}'."
 
 # game/script-grammar.rpy:332
 translate spanish monika_gtod_tip007_98795251:
 
     # m 3euc "Only '{b}she knows everything{/b}' makes sense, so the correct phrase is '{b}who knows everything{/b}.'"
-    m 3euc "Como ves, solo '{b}ella lo sabe todo{/b}' tiene sentido, así que la frase correcta usa '{b}quien{/b}'."
+    m 3euc "Como ves, solo la primera encaja como sujeto, así que ahí va '{b}quien{/b}', sin 'a'. La 'a' solo aparece cuando esa persona recibe la acción, como en '{b}la persona a quien quiero{/b}'."
 
 # game/script-grammar.rpy:333
 translate spanish monika_gtod_tip007_28e0370d:
@@ -813,97 +813,97 @@ translate spanish monika_gtod_tip008_564ab8cf:
 translate spanish monika_gtod_tip009_84efe7ba:
 
     # m 1eua "Today we're going to talk about apostrophes. Pretty straightforward, right?"
-    m 1eua "Hoy tocan los apóstrofos. Pan comido, ¿verdad?"
+    m 1eua "Hoy tocan tres palabras que se confunden un montón: '{b}hay{/b}', '{b}ahí{/b}' y '{b}ay{/b}'. Pan comido, ¿verdad?"
 
 # game/script-grammar.rpy:402
 translate spanish monika_gtod_tip009_395010cd:
 
     # m 3eua "Add them to show possession: '{b}Sayori’s fork, Natsuki’s spoon, Yuri’s knife{/b}...'"
-    m 3eua "En inglés se ponen para indicar posesión: '{b}Sayori's fork, Natsuki's spoon, Yuri's knife{/b}'..."
+    m 3eua "Suenan igual, pero cada una va a lo suyo: '{b}hay un cupcake{/b}', '{b}está ahí{/b}', '{b}¡ay, qué rico!{/b}'..."
 
 # game/script-grammar.rpy:403
 translate spanish monika_gtod_tip009_6f9b19a4:
 
     # m 1esd "I guess the issue that can come up is when you have to add an apostrophe to a word that ends with an '{b}s{/b}.'"
-    m 1esd "La duda viene cuando tienes que añadir un apóstrofo a una palabra que ya termina en '{b}s{/b}', supongo."
+    m 1esd "La duda viene al escribirlas, porque al hablarlas no se distingue ni una, supongo."
 
 # game/script-grammar.rpy:404
 translate spanish monika_gtod_tip009_0af44593:
 
     # m 3eub "For plural words, this is simple; just add the apostrophe at the end:{w=0.5} '{b}monkeys’{/b}.'"
-    m 3eub "Con los plurales es fácil: basta con añadir el apóstrofo al final:{w=0.5} '{b}monkeys'{/b}'."
+    m 3eub "Con '{b}hay{/b}' es fácil: es del verbo haber y dice que algo existe:{w=0.5} '{b}hay estrellas en el cielo{/b}'."
 
 # game/script-grammar.rpy:405
 translate spanish monika_gtod_tip009_37dc1efb:
 
     # m 1hksdla "It's pretty clear that '{b}monkey’s{/b},' which would indicate possession belonging to a single monkey, or '{b}monkeys’s{/b}' would be wrong."
-    m 1hksdla "Está claro que '{b}monkey's{/b}' (posesión de un solo mono) y '{b}monkeys's{/b}' estarían mal."
+    m 1hksdla "Está claro que '{b}ahí estrellas en el cielo{/b}' y '{b}ay estrellas en el cielo{/b}' estarían mal."
 
 # game/script-grammar.rpy:406
 translate spanish monika_gtod_tip009_1d0da10b:
 
     # m 1eud "The gray area that comes up is when we bring in people's names, like '{b}Sanders{/b}' or '{b}[tempname]{/b}.'"
-    m 1eud "El lío viene con los nombres de persona, como '{b}Sanders{/b}' o '{b}[tempname]{/b}'."
+    m 1eud "El lío viene con '{b}ahí{/b}', que señala un sitio, como en '{b}déjalo ahí{/b}' o '{b}ahí está [tempname]{/b}'."
 
 # game/script-grammar.rpy:407
 translate spanish monika_gtod_tip009_85b62dca:
 
     # m 1euc "In some style guides I've read, it seems that we usually add an apostrophe and '{b}s{/b}' as usual, with the exception of historical names like '{b}Sophocles{/b}' or '{b}Zeus{/b}.'"
-    m 1euc "Algunas guías que he leído ponen apóstrofo y '{b}s{/b}' como siempre, salvo con nombres históricos como '{b}Sófocles{/b}' o '{b}Zeus{/b}'."
+    m 1euc "Y '{b}ay{/b}' es la interjección: sale cuando algo duele o sorprende, como al golpearte el dedo o al ver algo precioso."
 
 # game/script-grammar.rpy:408
 translate spanish monika_gtod_tip009_418cae0d:
 
     # m 3eub "Personally, I think all that matters here is consistency!"
-    m 3eub "Para mí, ¡lo único que importa aquí es ser coherente!"
+    m 3eub "Para mí, ¡lo único que importa aquí es pensar qué quieres decir antes de escribirla!"
 
 # game/script-grammar.rpy:409
 translate spanish monika_gtod_tip009_78120e5e:
 
     # m 3esd "If you're going to go with '{b}[tempname]’{/b},' then it's fine as long as you use '{b}[tempname]’{/b}' for the entire text."
-    m 3esd "Si eliges '{b}[tempname]'{/b}', vale, pero usa '{b}[tempname]'{/b}' en todo el texto."
+    m 3esd "Si lo puedes cambiar por '{b}existe{/b}', es '{b}hay{/b}', y si señalas un sitio, es '{b}ahí{/b}': '{b}[tempname] está ahí{/b}'."
 
 # game/script-grammar.rpy:410
 translate spanish monika_gtod_tip009_4b444bee:
 
     # m 1tuu "That matters more than honoring some old Greeks to me."
-    m 1tuu "Eso importa más que rendir honores a unos griegos de hace siglos."
+    m 1tuu "Y si es un grito de dolor o de sorpresa, '{b}ay{/b}' y a correr."
 
 # game/script-grammar.rpy:411
 translate spanish monika_gtod_tip009_484088d0:
 
     # m 3eud "One interesting exception is the case of '{b}its{/b}' versus '{b}it’s{/b}.'"
-    m 3eud "Una excepción curiosa: '{b}its{/b}' frente a '{b}it's{/b}'."
+    m 3eud "Las que más se lían son '{b}hay{/b}' y '{b}ahí{/b}' cuando van juntas."
 
 # game/script-grammar.rpy:412
 translate spanish monika_gtod_tip009_c35edfcf:
 
     # m 3etc "You would think that for the possessive form of '{b}it{/b}' you would add an apostrophe, making it '{b}it’s{/b},' right?"
-    m 3etc "Lo lógico sería ponerle apóstrofo al posesivo de '{b}it{/b}' y dejarlo en '{b}it's{/b}', ¿no?"
+    m 3etc "Lo lógico sería escribir '{b}ahí hay un cupcake{/b}', ¿no?"
 
 # game/script-grammar.rpy:413
 translate spanish monika_gtod_tip009_2ac5875f:
 
     # m 3euc "Normally this would be correct, but in this case the possessive form of '{b}it{/b}' is simply '{b}its{/b}.'"
-    m 3euc "Normalmente sí, pero aquí el posesivo de '{b}it{/b}' es '{b}its{/b}' y ya."
+    m 3euc "Y sí, esa es la buena: '{b}ahí{/b}' señala el sitio y '{b}hay{/b}' dice que el cupcake existe."
 
 # game/script-grammar.rpy:414
 translate spanish monika_gtod_tip009_41c5aee5:
 
     # m 1esd "This is because '{b}it’s{/b}' is reserved for the contracted form of '{b}it is{/b}.'"
-    m 1esd "Porque '{b}it's{/b}' ya es la contracción de '{b}it is{/b}'."
+    m 1esd "Porque cada una hace su trabajo y ninguna de las dos sobra."
 
 # game/script-grammar.rpy:415
 translate spanish monika_gtod_tip009_a564d647:
 
     # m 1eua "If you're wondering, a contraction is simply a shortened version of a word or words, with an apostrophe indicating where letters have been left out to make the contraction."
-    m 1eua "Por si te lo preguntas: una contracción no es más que una o varias palabras acortadas, y el apóstrofo marca justo dónde se han quitado letras."
+    m 1eua "Por si te lo preguntas: '{b}ay{/b}' no lleva hache porque es una interjección, como '{b}oh{/b}' o '{b}eh{/b}'. La hache es solo de '{b}hay{/b}' y de '{b}ahí{/b}'."
 
 # game/script-grammar.rpy:416
 translate spanish monika_gtod_tip009_50e7b768:
 
     # m 1eub "Okay, [player], {i}it's{/i} about time to wrap it up...{w=0.5}I think this lesson has run {i}its{/i} course."
-    m 1eub "Vale, [player], creo que ya va siendo hora de terminar... {w=0.5}Esta lección ha dado de sí todo lo que podía. ¡Si hablásemos en inglés, este sería el momento perfecto para usar 'it's' e 'its'!"
+    m 1eub "Vale, [player], creo que ya va siendo hora de terminar... {w=0.5}Ahí lo dejo, que hay mucho que repasar. ¡Ay, qué bien ha quedado!"
 
 # game/script-grammar.rpy:417
 translate spanish monika_gtod_tip009_5ffdf762:
@@ -915,13 +915,13 @@ translate spanish monika_gtod_tip009_5ffdf762:
 translate spanish monika_gtod_tip010_cf2e6935:
 
     # m 3eud "Did you know there's actually a debate about the placement of a specific comma in a list of three items?"
-    m 3eud "¿Sabías que hay debate sobre dónde va una coma en las listas de tres cosas?"
+    m 3eud "¿Sabías que en español la coma antes de la 'y' tiene su norma?"
 
 # game/script-grammar.rpy:440
 translate spanish monika_gtod_tip010_890ed304:
 
     # m 3eub "This is called the Oxford, or serial, comma, and it's been known to completely change the meaning of a sentence!"
-    m 3eub "Es la coma de Oxford, o serial, ¡y puede cambiar por completo el sentido de una frase!"
+    m 3eub "Por norma no se pone coma antes de la 'y' en una lista, ¡pero a veces esa coma cambia por completo el sentido de una frase!"
 
 # game/script-grammar.rpy:441
 translate spanish monika_gtod_tip010_2004644b:
@@ -933,25 +933,25 @@ translate spanish monika_gtod_tip010_2004644b:
 translate spanish monika_gtod_tip010_04f8d78a:
 
     # m 1hub "With the Oxford comma, I would say '{b}I love [player], reading, and writing.{/b}'"
-    m 1hub "Con la coma de Oxford, diría: '{b}Quiero a [player], la lectura, y la escritura.{/b}'"
+    m 1hub "Con la coma antes de la 'y', diría: '{b}Dedico este poema a mis padres, Monika, y Sayori.{/b}'"
 
 # game/script-grammar.rpy:443
 translate spanish monika_gtod_tip010_6c231df4:
 
     # m 1eua "Without the Oxford comma, I would say '{b}I love [player], reading and writing.{/b}'"
-    m 1eua "Sin la coma de Oxford, diría: '{b}Quiero a [player], la lectura y la escritura.{/b}'"
+    m 1eua "Sin esa coma, diría: '{b}Dedico este poema a mis padres, Monika y Sayori.{/b}'"
 
 # game/script-grammar.rpy:444
 translate spanish monika_gtod_tip010_6be40e6a:
 
     # m 3eud "The confusion lies in whether I'm referring to loving three separate things, or if I'm referring to just loving you when you read and write."
-    m 3eud "La duda es si quiero tres cosas distintas o si te quiero a ti cuando lees y escribes."
+    m 3eud "Sin la coma, parece que Monika y Sayori son mis padres; con ella, queda claro que son cuatro personas distintas."
 
 # game/script-grammar.rpy:445
 translate spanish monika_gtod_tip010_af5fe8a0:
 
     # m 3hub "Of course, both of those meanings are true, so there's no confusion there for me, ahaha!"
-    m 3hub "Claro que las dos cosas son verdad, así que para mí no hay duda, ¡ja, ja, ja!"
+    m 3hub "Aunque, entre tú y yo, Monika de madre no me pega nada, ¡ja, ja, ja!"
 
 # game/script-grammar.rpy:446
 translate spanish monika_gtod_tip010_e428a7a8:
@@ -1005,11 +1005,11 @@ translate spanish strings:
 
     # game/script-grammar.rpy:381
     old "Apostrophes"
-    new "Apóstrofos"
+    new "'Hay', 'ahí' y 'ay'"
 
     # game/script-grammar.rpy:425
     old "The Oxford Comma"
-    new "La coma de Oxford"
+    new "La coma antes de la 'y'"
 
     # game/script-grammar.rpy:49
     old "grammar tips"
