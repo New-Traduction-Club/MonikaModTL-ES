@@ -219,7 +219,7 @@ translate spanish monika_prom_bddaa29b:
 translate spanish monika_prom_a1c921ba:
 
     # m "And I'm sure there are plenty of events in your life that'll make up for it."
-    m "Y estoy segura de que hay muchos eventos en tu vida que lo compensarán."
+    m "Y estoy segura de que vivirás muchas cosas que lo compensen."
 
 # game/script-topics.rpy:10347
 translate spanish monika_prom_42b0ec47:
@@ -399,7 +399,7 @@ translate spanish monika_timeconcern_graveyard_night_dc54a940:
 translate spanish monika_timeconcern_graveyard_night_efe30157:
 
     # m 2dsd "It makes being up late at night often be a really lonely situation."
-    m 2dsd "Estar despiert[end_letter_gender] hasta tarde acaba siendo muy solitario, muchas veces."
+    m 2dsd "Estar despiert[end_letter_gender] hasta tarde te deja muy sol[end_letter_gender] muchas veces."
 
 # game/script-topics.rpy:10484
 translate spanish monika_timeconcern_graveyard_night_9fa2b164:
@@ -993,7 +993,7 @@ translate spanish monika_timeconcern_night_6_c3d93ea9:
 translate spanish monika_timeconcern_night_6_148a0caf:
 
     # m 2tkd "How you feel and live means more to me than anything!"
-    m 2tkd "¡Cómo te sientes y cómo vives me importan más que cualquier otra cosa!"
+    m 2tkd "¡Tu bienestar me importa más que nada en el mundo!"
 
 # game/script-topics.rpy:10660
 translate spanish monika_timeconcern_night_6_4fe4cc1d:
@@ -1761,7 +1761,7 @@ translate spanish monika_travelling_247835ca:
 translate spanish monika_travelling_015c1830:
 
     # m 1rka "We might have to find some things to do to keep us busy though..."
-    m 1rka "Aunque puede que tuviéramos que buscar algunas cosas que hacer para entretenernos..."
+    m 1rka "Aunque puede que tuviéramos que buscarnos planes para entretenernos..."
 
 # game/script-topics.rpy:10905
 translate spanish monika_travelling_6be76384:

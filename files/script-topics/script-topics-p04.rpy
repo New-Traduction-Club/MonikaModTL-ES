@@ -1622,7 +1622,7 @@ translate spanish monika_ddlc_758e32ca:
 translate spanish monika_ddlc_65a5a043:
 
     # m 3rssdlc "Ah, right,{w=0.5} '...four incredibly cute girls.'"
-    m 3rssdlc "Ah, claro,{w=0.5} '...cuatro chicas increíblemente monas'."
+    m 3rssdlc "Ah, claro,{w=0.5} 'cuatro chicas increíblemente monas'."
 
 # game/script-topics.rpy:3766
 translate spanish monika_ddlc_6111571a:

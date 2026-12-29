@@ -903,7 +903,7 @@ translate spanish monika_immortality_245eb2b4:
 translate spanish monika_immortality_34b55f9f:
 
     # m 1ekbsa "No matter how much or little time you may have left, spending that time with you would be worth more than a billion years without you."
-    m 1ekbsa "Te quede el tiempo que te quede, pasar ese tiempo contigo valdría más que mil millones de años sin ti."
+    m 1ekbsa "Te quede el tiempo que te quede, estar contigo ese tiempo valdría más que mil millones de años sin ti."
 
 # game/script-topics.rpy:11292
 translate spanish monika_immortality_3e4c8de8:
@@ -1593,7 +1593,7 @@ translate spanish monika_driving_ad0acea6:
 translate spanish monika_driving_e1624db8:
 
     # m 2ekc "It might be a good idea to take a bit of a break to give yourself time to recover mentally."
-    m 2ekc "Puede que sea buena idea tomarte un pequeño descanso para darte tiempo a recuperarte mentalmente."
+    m 2ekc "Puede que te venga bien parar un poco y darte tiempo para recuperarte mentalmente."
 
 # game/script-topics.rpy:11536
 translate spanish monika_driving_6846da1b:
@@ -1965,7 +1965,7 @@ translate spanish monika_bullying_69af24ca:
 translate spanish monika_bullying_4766e295:
 
     # m 2tfc "Some things that go on over the internet are really just terrible."
-    m 2tfc "Algunas cosas que pasan en internet son verdaderamente horribles."
+    m 2tfc "En internet pasan cosas horribles, de verdad."
 
 # game/script-topics.rpy:11647
 translate spanish monika_bullying_358c799d:

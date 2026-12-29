@@ -453,7 +453,7 @@ translate spanish monika_concerts_f24d4141:
 translate spanish monika_concerts_de4441ab:
 
     # m 1hua "Gently swaying our heads to the sound of a soothing orchestra..."
-    m 1hua "Moviendo suavemente la cabeza al son de una relajante orquesta..."
+    m 1hua "moviendo suavemente la cabeza al son de una relajante orquesta..."
 
 # game/script-topics.rpy:9806
 translate spanish monika_concerts_3821d6ea:
@@ -939,7 +939,7 @@ translate spanish monika_beach_a643872e:
 translate spanish monika_beach_e5822f51:
 
     # m 1eua "Actually, I think I'll make it a surprise."
-    m 1eua "En realidad, creo que será mejor que sea una sorpresa."
+    m 1eua "Mejor lo dejo en sorpresa."
 
 # game/script-topics.rpy:9960
 translate spanish monika_beach_282b1a8f:

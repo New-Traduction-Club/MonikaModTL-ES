@@ -1257,7 +1257,7 @@ translate spanish monika_vehicle_sedan_hatchback_a5fef380:
 translate spanish monika_vehicle_sedan_hatchback_c8cac849:
 
     # m 1tsu "...Alone."
-    m 1tsu "A solas."
+    m 1tsu "a solas."
 
 # game/script-topics.rpy:12822
 translate spanish monika_vehicle_sedan_hatchback_3772217d:

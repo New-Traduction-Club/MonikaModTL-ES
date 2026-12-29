@@ -1761,7 +1761,7 @@ translate spanish monika_add_custom_music_instruct_3bed5a62:
 translate spanish monika_add_custom_music_instruct_564fe133:
 
     # m "Next,{w=0.5} create a new folder named \"custom_bgm\" in your \"DDLC\" directory."
-    m "A continuación,{w=0.5} crea una carpeta llamada \"custom_bgm\" en tu directorio \"game\" dentro de \"DDLC\"."
+    m "A continuación,{w=0.5} crea una carpeta llamada 'custom_bgm' en tu directorio 'game' dentro de 'DDLC'."
 
 # game/script-topics.rpy:14091
 translate spanish monika_add_custom_music_instruct_943ac675:

@@ -345,7 +345,7 @@ translate spanish monika_gotomonika_override_b302146e_2:
 translate spanish monika_gotomonika_override_bfec5915_2:
 
     # m 2lksdla "I'm really happy that you want to be with me so much, but..."
-    m 2lksdla "Me hace mucha ilusión que quieras estar tanto conmigo, pero..."
+    m 2lksdla "me hace mucha ilusión que quieras estar tanto conmigo, pero..."
 
 # game/Submods/location_selector/Locatons/Furnished_spaceroom2.rpy:455
 translate spanish monika_gotomonika_override_a6cf0bfd_2:

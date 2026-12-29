@@ -843,7 +843,7 @@ translate spanish monika_omamori_a23cfcf2:
 translate spanish monika_omamori_39b562ab:
 
     # m 3eua "I've heard that some people carry around little amulets all the time."
-    m 3eua "He oído que algunas personas llevan pequeños amuletos encima todo el tiempo."
+    m 3eua "He oído que hay gente que siempre lleva pequeños amuletos encima."
 
 # game/script-topics.rpy:9191
 translate spanish monika_omamori_9b9410ce:
@@ -1443,7 +1443,7 @@ translate spanish monika_cartravel_3fb7a971:
 translate spanish monika_cartravel_fcbc4a50:
 
     # m 3eka "It'd be lovely to explore some beautiful places, anywhere nice that we haven't seen before."
-    m 3eka "Sería precioso explorar algunos lugares bonitos, cualquier sitio agradable que no hayamos visto antes."
+    m 3eka "Sería precioso ir a ver sitios bonitos, cualquier lugar que no hayamos visto antes."
 
 # game/script-topics.rpy:9411
 translate spanish monika_cartravel_38a02791:
@@ -1455,7 +1455,7 @@ translate spanish monika_cartravel_38a02791:
 translate spanish monika_cartravel_b46d68da:
 
     # m 1hub "I bet we'd have a really good time if we took a road trip, [mas_get_player_nickname()]."
-    m 1hub "Seguro que nos lo pasaríamos muy bien si hiciéramos un viaje por carretera, [mas_get_player_nickname()]."
+    m 1hub "Seguro que nos lo pasaríamos muy bien si nos fuéramos de escapada en coche, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:9414
 translate spanish monika_cartravel_e8aee6a7:
@@ -1797,7 +1797,7 @@ translate spanish monika_asks_charity_dfee49fe:
 translate spanish monika_asks_charity_812ad0b6:
 
     # m 2dkc "Seeing all those people suffering from hunger or poverty all the time..."
-    m 2dkc "Ver todo el tiempo a toda esa gente sufriendo hambre o pobreza..."
+    m 2dkc "Ver a diario a tanta gente pasando hambre o en la pobreza..."
 
 # game/script-topics.rpy:9518
 translate spanish monika_asks_charity_494193c1:
