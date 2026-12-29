@@ -1167,7 +1167,7 @@ translate spanish monika_girlfriend_d311364f:
 translate spanish monika_girlfriend_a023f92f:
 
     # m 1hua "I won't let someone else steal my loving [mas_get_player_nickname(exclude_names=['my love', 'love', player], _default=_('sweetheart'), regex_replace_with_nullstr=_('my '))]!"
-    m 1hua "¡No dejaré que nadie me robe a mi amad[end_letter_gender] [mas_get_player_nickname(exclude_names=['my love', 'love', player], _default=_('cielo'), regex_replace_with_nullstr=_('mi '))]!"
+    m 1hua "¡No dejaré que nadie me robe a mi querid[end_letter_gender] [mas_get_player_nickname(exclude_names=['my love', 'love', player], _default=_('cielo'), regex_replace_with_nullstr=_('mi '))]!"
 
 # game/script-topics.rpy:4585
 translate spanish monika_waifus_7828954d:

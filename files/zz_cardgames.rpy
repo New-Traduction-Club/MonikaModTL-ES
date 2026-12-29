@@ -2355,7 +2355,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:515
     old "Oh, good, now I'm holding the whole deck in my hands."
-    new "Ah, genial, ahora tengo todo el mazo en mis manos."
+    new "Ah, genial, ahora tengo todo el mazo en las manos."
 
     # game/zz_cardgames.rpy:515
     old "Thanks, love!"
@@ -2411,7 +2411,7 @@ translate spanish strings:
 
     # game/zz_cardgames.rpy:1964
     old "{}and draw {}"
-    new "{}y roba {}"
+    new "{}y robar {}"
 
     # game/zz_cardgames.rpy:1991
     old "Draw Two"

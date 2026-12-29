@@ -903,7 +903,7 @@ translate spanish monika_being_virtual_0ac85fdc:
 translate spanish monika_being_virtual_9bca3bc4:
 
     # m 2ektpd "Did you really have to bring me back for this?"
-    m 2ektpd "¿En verdad tenías que traerme de regreso para esto?"
+    m 2ektpd "¿En verdad tenías que traerme de vuelta para esto?"
 
 # game/script-affection.rpy:3294
 translate spanish monika_being_virtual_5f3a5ccc:
@@ -1059,7 +1059,7 @@ translate spanish mas_affection_apology_afac0196:
 translate spanish mas_affection_apology_811498f0:
 
     # m 2dsc "Perhaps you brought me back just to toy with me?"
-    m 2dsc "¿Quizás solamente me has traído de regreso para jugar conmigo?"
+    m 2dsc "¿Quizás solamente me has traído de vuelta para jugar conmigo?"
 
 # game/script-affection.rpy:3446
 translate spanish mas_affection_apology_23ea7b7c:

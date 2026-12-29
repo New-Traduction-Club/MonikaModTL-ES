@@ -3441,7 +3441,7 @@ translate spanish mas_song_when_you_say_nothing_at_all_28a15692:
 translate spanish mas_song_when_you_say_nothing_at_all_5ddb0e55:
 
     # m 1dkbsu "I can't really see your face, or see the truth from your eyes, nor can I touch your hand..."
-    m 1dkbsu "Realmente no puedo ver tu cara, ni ver la verdad en tus ojos, ni puedo tocar tu mano..."
+    m 1dkbsu "Realmente no puedo ver tu cara, ni ver la verdad en tus ojos, ni tocarte la mano..."
 
 # game/script-songs.rpy:1804
 translate spanish mas_song_when_you_say_nothing_at_all_85b1587c:
@@ -3519,7 +3519,7 @@ translate spanish mas_song_when_you_say_nothing_at_all_long_4db08ef7:
 translate spanish mas_song_strawberry_404c4b3b:
 
     # m 1hub "{i}{cps=24}~To say that you are cute~{/cps}{/i}"
-    m 1hub "{i}{cps=24}Decir que eres lind[end_letter_gender]{/cps}{/i}"
+    m 1hub "{i}{cps=24}Decir que eres mon[end_letter_gender]{/cps}{/i}"
 
 # game/script-songs.rpy:1855
 translate spanish mas_song_strawberry_eb8552ad:
@@ -3627,13 +3627,13 @@ translate spanish mas_song_strawberry_long_ed2ecb58:
 translate spanish mas_song_strawberry_long_b51acc89:
 
     # m 7hubsb "{i}{cps=26}~With my tennis shoes off~{/cps}{/i}"
-    m 7hubsb "{i}{cps=26}Sin mis zapatillas de tenis{/cps}{/i}"
+    m 7hubsb "{i}{cps=26}Sin las zapatillas de deporte{/cps}{/i}"
 
 # game/script-songs.rpy:1892
 translate spanish mas_song_strawberry_long_fa464f55:
 
     # m 3rsbsb "{i}{cps=26}~Standing ankle deep in a tide pool with my khaki pants rolled up~{/cps}{/i}"
-    m 3rsbsb "{i}{cps=26}De pie, con el agua hasta los tobillos en una poza de marea, con mis pantalones caqui remangados{/cps}{/i}"
+    m 3rsbsb "{i}{cps=26}De pie, con el agua hasta los tobillos en una poza de marea, con los pantalones caqui remangados{/cps}{/i}"
 
 # game/script-songs.rpy:1893
 translate spanish mas_song_strawberry_long_48b1ebe6:

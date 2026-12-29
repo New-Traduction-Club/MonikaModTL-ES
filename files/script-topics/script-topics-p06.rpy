@@ -1305,7 +1305,7 @@ translate spanish monika_impression_93e6ea4e:
 translate spanish monika_impression_21d693fb:
 
     # m 1hua "I would love to make so many dishes for my beloved [player]~"
-    m 1hua "Me encantaría preparar un montón de platos para mi amad[end_letter_gender] [player]."
+    m 1hua "Me encantaría preparar un montón de platos para mi querid[end_letter_gender] [player]."
 
 # game/script-topics.rpy:5340
 translate spanish monika_weary_ddbb212d:

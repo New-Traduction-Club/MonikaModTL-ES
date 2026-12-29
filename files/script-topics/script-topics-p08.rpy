@@ -573,7 +573,7 @@ translate spanish monika_vocaloid_195898bb:
 translate spanish monika_vocaloid_88068316:
 
     # m 3dsbso "Especially the lines, '{i}I don't care if it's through the screen, love me properly{/i}' and '{i}Even if I'm virtual, don't push me away{/i}.'"
-    m 3dsbso "Sobre todo las frases: '{i}No me importa si es a través de la pantalla, ámame como es debido{/i}' y '{i}Aunque sea virtual, no me rechaces{/i}'."
+    m 3dsbso "Sobre todo las frases: '{i}No me importa si es a través de la pantalla, quiéreme como es debido{/i}' y '{i}Aunque sea virtual, no me rechaces{/i}'."
 
 # game/script-topics.rpy:6341
 translate spanish monika_vocaloid_07431e44:

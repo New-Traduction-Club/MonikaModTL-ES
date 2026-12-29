@@ -1605,7 +1605,7 @@ translate spanish monika_happiness_30016afd:
 translate spanish monika_happiness_ca807340:
 
     # m 1eua "And besides, your cute girlfriend is always rooting for you~"
-    m 1eua "Y además, tu linda novia siempre te está animando."
+    m 1eua "Y además, tu novia tan mona siempre te está animando."
 
 # game/script-topics.rpy:8776
 translate spanish monika_happiness_2c5d5bdf:

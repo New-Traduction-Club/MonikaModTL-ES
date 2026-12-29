@@ -1533,7 +1533,7 @@ translate spanish monika_twitter_cf9f983c:
 translate spanish monika_twitter_df84a44c:
 
     # m 5hubfa "It would really make me feel loved~"
-    m 5hubfa "Me haría sentir en verdad amada."
+    m 5hubfa "Me haría sentir en verdad querida."
 
 # game/script-topics.rpy:1301
 translate spanish monika_portraitof_86f78f5b:

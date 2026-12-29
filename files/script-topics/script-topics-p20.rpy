@@ -285,7 +285,7 @@ translate spanish monika_enjoyingspring_eaf7e537:
 translate spanish monika_enjoyingspring_f482f9ff:
 
     # m 5ekbfa "Although, nothing beats listening to the sound of rain at home while holding the one you love."
-    m 5ekbfa "Aunque no hay nada mejor que escuchar el sonido de la lluvia en casa mientras abrazas a la persona que amas."
+    m 5ekbfa "Aunque no hay nada mejor que escuchar el sonido de la lluvia en casa mientras abrazas a la persona que quieres."
 
 # game/script-topics.rpy:15177
 translate spanish monika_enjoyingspring_9225cdad:

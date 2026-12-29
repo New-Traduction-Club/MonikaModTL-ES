@@ -423,7 +423,7 @@ translate spanish greeting_o31_orcaramelo_hatsune_miku_2a2e98d0:
 translate spanish greeting_o31_orcaramelo_hatsune_miku_5dc7ec5d:
 
     # m "{i}~I still want to be l-{/i}"
-    m "{i}Aún quiero ser a...{/i}"
+    m "{i}Aún quiero ser q...{/i}"
 
 # game/script-holidays.rpy:1022
 translate spanish greeting_o31_orcaramelo_hatsune_miku_a418b1e1:
@@ -3525,7 +3525,7 @@ translate spanish mas_d25_night_before_christmas_4ae83558:
 translate spanish mas_d25_night_before_christmas_f0f28aa1:
 
     # m 1kua "A wink of his eye and a twist of his head,"
-    m 1kua "Un guiño de su ojo y un giro de su cabeza,"
+    m 1kua "Un guiño y un giro de cabeza,"
 
 # game/script-holidays.rpy:3651
 translate spanish mas_d25_night_before_christmas_aefa0519:
@@ -3549,7 +3549,7 @@ translate spanish mas_d25_night_before_christmas_f92b5e94:
 translate spanish mas_d25_night_before_christmas_ac10f844:
 
     # m 3esa "And laying his finger aside of his nose,"
-    m 3esa "Y poniendo su dedo a un lado de su nariz,"
+    m 3esa "Y poniéndose el dedo a un lado de la nariz,"
 
 # game/script-holidays.rpy:3656
 translate spanish mas_d25_night_before_christmas_2508cd3d:
@@ -6999,7 +6999,7 @@ translate spanish mas_f14_intro_generic_5b0807df:
 translate spanish mas_f14_intro_generic_32c890d5:
 
     # m 3ekbsu "Spending time with the one you love, {w=0.2}that's all anyone can ask for on Valentine's Day."
-    m 3ekbsu "Pasar tiempo con la persona que amas, {w=0.2}eso es todo lo que alguien puede pedir en San Valentín."
+    m 3ekbsu "Pasar tiempo con la persona que quieres, {w=0.2}eso es todo lo que alguien puede pedir en San Valentín."
 
 # game/script-holidays.rpy:6394
 translate spanish mas_f14_intro_generic_9c641822:
@@ -7407,7 +7407,7 @@ translate spanish mas_f14_happy_vday_bb9d68dd:
 translate spanish mas_f14_happy_vday_ef3898a3:
 
     # m 5hkbla "Isn't it wonderful, having a day dedicated to appreciating the one you love?"
-    m 5hkbla "¿No es maravilloso tener un día dedicado a apreciar a la persona que amas?"
+    m 5hkbla "¿No es maravilloso tener un día dedicado a apreciar a la persona que quieres?"
 
 # game/script-holidays.rpy:6646
 translate spanish mas_f14_happy_vday_c19cf8fc:
@@ -9021,7 +9021,7 @@ translate spanish mas_bday_postbday_notimespent_89abd530:
 translate spanish mas_bday_postbday_notimespent_d34b5da0:
 
     # m 3efd "I mean, you should always visit me! But you {i}have{/i} to spend time with your cute girlfriend on her birthday, you know."
-    m 3efd "Quiero decir, ¡siempre deberías visitarme! Pero tienes que pasar tiempo con tu linda novia en su cumpleaños, ¿sabes?"
+    m 3efd "Quiero decir, ¡siempre deberías visitarme! Pero tienes que pasar tiempo con tu novia tan mona en su cumpleaños, ¿sabes?"
 
 # game/script-holidays.rpy:7955
 translate spanish mas_bday_postbday_notimespent_819433d7:

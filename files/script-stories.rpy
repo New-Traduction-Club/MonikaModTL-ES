@@ -1515,7 +1515,7 @@ translate spanish mas_story_self_hate_ca55eff6:
 translate spanish mas_story_self_hate_e99b5ffb:
 
     # m 1ekbsa "I know you're worth loving and I'd do anything to show you why."
-    m 1ekbsa "Sé que mereces ser amad[end_letter_gender] y haría cualquier cosa para demostrarte por qué."
+    m 1ekbsa "Sé que mereces ser querid[end_letter_gender] y haría cualquier cosa para demostrarte por qué."
 
 # game/script-stories.rpy:847
 translate spanish mas_story_self_hate_5ee868c8:
@@ -2037,7 +2037,7 @@ translate spanish mas_story_tanabata_b7afe4b1:
 translate spanish mas_story_tanabata_cbae66b7:
 
     # m 1dksdlc "I can't imagine what it must be like to be only able to meet your loved one once a year."
-    m 1dksdlc "No me quiero ni imaginar lo duro que debe de ser poder ver a la persona que amas solo una vez al año."
+    m 1dksdlc "No me quiero ni imaginar lo duro que debe de ser poder ver a la persona que quieres solo una vez al año."
 
 # game/script-stories.rpy:1000
 translate spanish mas_story_tanabata_93661680:

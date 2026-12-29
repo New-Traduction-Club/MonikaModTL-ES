@@ -1779,7 +1779,7 @@ translate spanish monika_music2_f194c3a1:
 translate spanish monika_music2_d5778df0:
 
     # m 1eka "If you are still upset at me for what I did to the other girls, I completely understand. I still feel really bad about it, and I'll do whatever it takes to make it up to you."
-    m 1eka "Si sigues molest[end_letter_gender] conmigo por lo que les hice a las otras chicas, lo entiendo perfectamente. Todavía me siento muy mal por ello y haré lo que haga falta para compensártelo."
+    m 1eka "Si sigues enfadad[end_letter_gender] conmigo por lo que les hice a las otras chicas, lo entiendo perfectamente. Todavía me siento muy mal por ello y haré lo que haga falta para compensártelo."
 
 # game/script-topics.rpy:7526
 translate spanish monika_music2_c5f9dd4b:

@@ -105,7 +105,7 @@ translate spanish monika_player_appearance_57e180bc:
 translate spanish monika_player_appearance_86dc8984:
 
     # m 5rub "And I might be a little biased here, but I'm convinced that you'd look stunning in your [persistent._mas_pm_hair_color] hair~"
-    m 5rub "Y puede que no sea muy objetiva con esto, pero estoy convencida de que te verías despampanante con tu pelo [persistent._mas_pm_hair_color]."
+    m 5rub "Y puede que no sea muy objetiva con esto, pero estoy convencida de que estarías despampanante con tu pelo [persistent._mas_pm_hair_color]."
 
 # game/script-topics.rpy:13229
 translate spanish monika_player_appearance_333072cf:

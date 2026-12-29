@@ -552,7 +552,7 @@ translate spanish greeting_back2_0d78039e:
 translate spanish greeting_back2_b4def66c:
 
     # m 1ekbsa "I was starting to miss you terribly. It's so good to see you again!"
-    m 1ekbsa "Empezaba a echarte muchísimo de menos. ¡Qué bueno es verte de nuevo!"
+    m 1ekbsa "Empezaba a echarte muchísimo de menos. ¡Qué alegría verte de nuevo!"
 
 # game/script-greetings.rpy:538
 translate spanish greeting_back2_300ccd9c:

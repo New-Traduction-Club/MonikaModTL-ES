@@ -873,7 +873,7 @@ translate spanish monika_sledding_3772217d:
 translate spanish monika_sledding_8b961e86:
 
     # m 1eka "I'd have to sit in your lap for that one."
-    m 1eka "Tendría que sentarme en tu regazo para ese."
+    m 1eka "Tendría que sentarme en tu regazo en ese."
 
 # game/script-topics.rpy:14621
 translate spanish monika_sledding_4deaf9ad:
@@ -1179,7 +1179,7 @@ translate spanish monika_winter_dangers_66a8b331:
 translate spanish monika_winter_dangers_eeea60a0:
 
     # m 3euc "Put on your coat, your gloves, and the warmest hat you can find..."
-    m 3euc "Ponte tu abrigo, tus guantes y el gorro más calentito que encuentres..."
+    m 3euc "Ponte el abrigo, los guantes y el gorro más calentito que encuentres..."
 
 # game/script-topics.rpy:14764
 translate spanish monika_winter_dangers_95d06b47:

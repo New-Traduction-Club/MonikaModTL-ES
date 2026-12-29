@@ -141,7 +141,7 @@ translate spanish monika_justice_79d08d21:
 translate spanish monika_justice_d9453d13:
 
     # m 5hubfa "Ehehe, you're so cute, [player]~"
-    m 5hubfa "Je, je, je, eres tan lind[end_letter_gender], [player]."
+    m 5hubfa "Je, je, je, eres tan mon[end_letter_gender], [player]."
 
 # game/script-topics.rpy:12420
 translate spanish monika_justice_394ece4d:
@@ -963,7 +963,7 @@ translate spanish monika_vehicle_4296b12f:
 translate spanish monika_vehicle_54390764:
 
     # m 3eud "SUVs or pickup trucks, sports cars, sedans and hatchbacks..."
-    m 3eud "Todoterrenos o camionetas, coches deportivos, berlinas y compactos..."
+    m 3eud "Todoterrenos o pickups, coches deportivos, berlinas y compactos..."
 
 # game/script-topics.rpy:12703
 translate spanish monika_vehicle_fef01014:
@@ -975,7 +975,7 @@ translate spanish monika_vehicle_fef01014:
 translate spanish monika_vehicle_000e2e86:
 
     # m 1eua "What about you?"
-    m 1eua "¿Y qué hay de ti?"
+    m 1eua "¿Y tú?"
 
 # game/script-topics.rpy:12708
 translate spanish monika_vehicle_240f631a:
@@ -1659,7 +1659,7 @@ translate spanish monika_player_appearance_c9546be5:
 translate spanish monika_player_appearance_20388628:
 
     # m 2eksdld "I knew she always hated being so tiny, because of that whole notion that little things are cuter because of their size..."
-    m 2eksdld "Sabía que siempre odiaba ser tan menuda, por toda esa idea de que las cosas pequeñas son más lindas por su tamaño..."
+    m 2eksdld "Sabía que siempre odiaba ser tan menuda, por toda esa idea de que las cosas pequeñas son más monas por su tamaño..."
 
 # game/script-topics.rpy:13067
 translate spanish monika_player_appearance_03e3f7dd:
@@ -1677,7 +1677,7 @@ translate spanish monika_player_appearance_b92f2bf6:
 translate spanish monika_player_appearance_7a0eca4b:
 
     # m 2eku "But despite her hang-ups about it, [player], I think your height makes you that much more cute~"
-    m 2eku "Pero a pesar de sus complejos al respecto, [player], creo que tu altura te hace mucho más lind[end_letter_gender]."
+    m 2eku "Pero a pesar de sus complejos al respecto, [player], creo que tu altura te hace mucho más mon[end_letter_gender]."
 
 # game/script-topics.rpy:13071
 translate spanish monika_player_appearance_ca039a8e:

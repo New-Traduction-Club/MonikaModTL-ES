@@ -1899,7 +1899,7 @@ translate spanish monika_dating_3a0280e2:
 translate spanish monika_dating_cfa3225a:
 
     # m 4lubsb "And cute and funny and romantic and--"
-    m 4lubsb "Y lind[end_letter_gender] y divertid[end_letter_gender] y romántic[end_letter_gender] y..."
+    m 4lubsb "Y guap[end_letter_gender] y divertid[end_letter_gender] y romántic[end_letter_gender] y--"
 
 # game/script-topics.rpy:10978
 translate spanish monika_dating_9c79c907:
