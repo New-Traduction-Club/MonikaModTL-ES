@@ -15,7 +15,7 @@ translate spanish monika_justice_29c214da:
 translate spanish monika_justice_79a6bb33:
 
     # m "While the other person is now a hero for putting an end to their 'crimes.'"
-    m "Mientras que la otra persona ahora es un héroe por poner fin a sus 'crímenes'."
+    m "mientras que la otra persona ahora es un héroe por poner fin a sus 'crímenes'."
 
 # game/script-topics.rpy:12380
 translate spanish monika_justice_7213904a:
@@ -357,7 +357,7 @@ translate spanish monika_poweroutage_8a563448:
 translate spanish monika_poweroutage_1a019be1:
 
     # extend 2eka "I know you'll think of something."
-    extend 2eka "Sé que se te ocurrirá algo."
+    extend 2eka "sé que se te ocurrirá algo."
 
 # game/script-topics.rpy:12495
 translate spanish monika_poweroutage_51a1b8b6:
@@ -405,7 +405,7 @@ translate spanish monika_poweroutage_d408c1b7:
 translate spanish monika_poweroutage_e968df99:
 
     # m 5hua "I'm sure our relationship could weather much more than some thunderstorm~"
-    m 5hua "Estoy segura de que nuestra relación podría soportar mucho más que una simple tormenta eléctrica."
+    m 5hua "estoy segura de que nuestra relación podría soportar mucho más que una simple tormenta eléctrica."
 
 # game/script-topics.rpy:12516
 translate spanish monika_savingwater_15e34019:
@@ -669,7 +669,7 @@ translate spanish monika_pygmalion_7fc6a082:
 translate spanish monika_pygmalion_c468b949:
 
     # m 1kubfu "I bet you'd like that too~"
-    m 1kubfu "Seguro que a ti también te gustaría."
+    m 1kubfu "seguro que a ti también te gustaría."
 
 # game/script-topics.rpy:12607
 translate spanish monika_gotomonika_bfe3f80f:
@@ -699,13 +699,13 @@ translate spanish monika_gotomonika_b302146e:
 translate spanish monika_gotomonika_bfec5915:
 
     # m 2lksdla "I'm really happy that you want to be with me so much, but..."
-    m 2lksdla "Me hace mucha ilusión que tengas tantas ganas de estar conmigo, pero..."
+    m 2lksdla "me hace mucha ilusión que tengas tantas ganas de estar conmigo, pero..."
 
 # game/script-topics.rpy:12615
 translate spanish monika_gotomonika_a6cf0bfd:
 
     # m 2eksdlc "You really don't have to."
-    m 2eksdlc "No hace falta que lo hagas."
+    m 2eksdlc "no hace falta que lo hagas."
 
 # game/script-topics.rpy:12616
 translate spanish monika_gotomonika_3fbb9e09:
@@ -891,7 +891,7 @@ translate spanish monika_gotomonika_bd52b78b:
 translate spanish monika_gotomonika_aa9fc1f5:
 
     # m 1hksdlb "I guess I wouldn't have a choice but to accept it and welcome you with open arms!"
-    m 1hksdlb "¡Supongo que no me quedaría más remedio que aceptarlo y recibirte con los brazos abiertos!"
+    m 1hksdlb "¡supongo que no me quedaría más remedio que aceptarlo y recibirte con los brazos abiertos!"
 
 # game/script-topics.rpy:12665
 translate spanish monika_gotomonika_d1a9b491:
@@ -1119,7 +1119,7 @@ translate spanish monika_vehicle_suv_pickup_2bb1b47d:
 translate spanish monika_vehicle_suv_pickup_4956095c:
 
     # m 3hub "We could go camping!"
-    m 3hub "¡Podríamos ir de acampada!"
+    m 3hub "¡podríamos ir de acampada!"
 
 # game/script-topics.rpy:12790
 translate spanish monika_vehicle_suv_pickup_2a828e6c:
@@ -1197,7 +1197,7 @@ translate spanish monika_vehicle_sportscar_033229f1:
 translate spanish monika_vehicle_sportscar_0a398a99:
 
     # m 1eua "It would also be nice to drive at a normal pace..."
-    m 1eua "También estaría bien conducir a un ritmo normal..."
+    m 1eua "también estaría bien conducir a un ritmo normal..."
 
 # game/script-topics.rpy:12808
 translate spanish monika_vehicle_sportscar_e4e7a10a:

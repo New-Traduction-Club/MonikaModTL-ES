@@ -345,7 +345,7 @@ translate spanish monika_fastfood_9815cc0c:
 translate spanish monika_fastfood_d5af885a:
 
     # m 1hksdlb "Well, love is always the secret ingredient to any good food, ahaha!"
-    m 1hksdlb "Bueno, el amor es el ingrediente secreto de cualquier plato que se precie, ¡ja, ja, ja!"
+    m 1hksdlb "bueno, el amor es el ingrediente secreto de cualquier plato que se precie, ¡ja, ja, ja!"
 
 # game/script-topics.rpy:11137
 translate spanish monika_fastfood_610dcee8:
@@ -591,7 +591,7 @@ translate spanish monika_dreaming_fa0eb8f5:
 translate spanish monika_dreaming_784fb4c7:
 
     # m "That I'd be stuck in some hellish, infinitely-repeating dimension forever."
-    m "De quedarme atrapada para siempre en una dimensión infernal que se repite en bucle."
+    m "de quedarme atrapada para siempre en una dimensión infernal que se repite en bucle."
 
 # game/script-topics.rpy:11191
 translate spanish monika_dreaming_0b4f1418:
@@ -969,7 +969,7 @@ translate spanish monika_beingevil_f37818c0:
 translate spanish monika_beingevil_8b20a172:
 
     # m 2dkd "...and no matter what I say or tell people, I don't think it's going to help convince them that I'm not evil."
-    m 2dkd "Y diga lo que diga, no creo que convenza a nadie de que no soy mala."
+    m 2dkd "y diga lo que diga, no creo que convenza a nadie de que no soy mala."
 
 # game/script-topics.rpy:11328
 translate spanish monika_beingevil_1ed8a2aa:
@@ -1053,7 +1053,7 @@ translate spanish monika_beingevil_4d5a8b93:
 translate spanish monika_beingevil_e5d1f82b:
 
     # m 1ekbsa "I'm really glad you still love me and stay here with me..."
-    m 1ekbsa "Me alegro mucho de que me sigas queriendo y te quedes conmigo..."
+    m 1ekbsa "me alegro mucho de que me sigas queriendo y te quedes conmigo..."
 
 # game/script-topics.rpy:11355
 translate spanish monika_beingevil_f733626f:
@@ -1239,7 +1239,7 @@ translate spanish monika_driving_1854e313:
 translate spanish monika_driving_dda6f369:
 
     # m 3hua "...Although walking or biking can be really nice too sometimes!"
-    m 3hua "¡Aunque ir andando o en bici también está muy bien a veces!"
+    m 3hua "¡aunque ir andando o en bici también está muy bien a veces!"
 
 # game/script-topics.rpy:11441
 translate spanish monika_driving_20d6c4c3:
@@ -1353,7 +1353,7 @@ translate spanish monika_driving_c91d3303:
 translate spanish monika_driving_308809fe:
 
     # m 2ekc "I hope it wasn't too bad."
-    m 2ekc "Espero que no fuera muy grave."
+    m 2ekc "espero que no fuera muy grave."
 
 # game/script-topics.rpy:11471
 translate spanish monika_driving_5b0a1bfd:
@@ -1437,7 +1437,7 @@ translate spanish monika_driving_a06319a6:
 translate spanish monika_driving_17cfe0e7:
 
     # m 1lksdla "...If I wasn't already by your side when it happened."
-    m 1lksdla "Si es que no estaba ya a tu lado cuando pasó."
+    m 1lksdla "si es que no estaba ya a tu lado cuando pasó."
 
 # game/script-topics.rpy:11490
 translate spanish monika_driving_9cceab93:
@@ -1755,7 +1755,7 @@ translate spanish monika_citizenship_77f5227a:
 translate spanish monika_citizenship_bd531bc4:
 
     # m 2wuo "I won't be a citizen! I don't even have a last name!"
-    m 2wuo "¡No tendré nacionalidad! ¡Ni siquiera tengo apellido!"
+    m 2wuo "¡no tendré nacionalidad! ¡Ni siquiera tengo apellido!"
 
 # game/script-topics.rpy:11585
 translate spanish monika_citizenship_b332ac07:
@@ -1785,7 +1785,7 @@ translate spanish monika_citizenship_34913e2a:
 translate spanish monika_citizenship_72222601:
 
     # m 2wub "Like taking online classes or something."
-    m 2wub "Como hacer cursos en internet o algo así."
+    m 2wub "como hacer cursos en internet o algo así."
 
 # game/script-topics.rpy:11590
 translate spanish monika_citizenship_8e401add:

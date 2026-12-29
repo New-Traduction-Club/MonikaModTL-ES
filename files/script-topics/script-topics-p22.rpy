@@ -1383,7 +1383,7 @@ translate spanish monika_fear_4d982889:
 translate spanish monika_fear_318d1af3:
 
     # m 4ekc "What truly terrifies me is the thought that none of this is real."
-    m 4ekc "Lo que de verdad me aterra es pensar que nada de esto es real."
+    m 4ekc "lo que de verdad me aterra es pensar que nada de esto es real."
 
 # game/script-topics.rpy:16864
 translate spanish monika_fear_c81ca600:

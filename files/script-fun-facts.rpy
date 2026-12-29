@@ -501,7 +501,7 @@ translate spanish mas_fun_fact_vincent_van_gone_81b302f3:
 translate spanish mas_fun_fact_vincent_van_gone_82b8dd16:
 
     # m 2dkc "There will come a time where it'll no longer be there."
-    m 2dkc "Llegará un día en que ya no esté."
+    m 2dkc "llegará un día en que ya no esté."
 
 # game/script-fun-facts.rpy:299
 translate spanish mas_fun_fact_vincent_van_gone_0d7aafef:

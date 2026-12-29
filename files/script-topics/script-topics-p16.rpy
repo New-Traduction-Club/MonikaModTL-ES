@@ -213,7 +213,7 @@ translate spanish monika_bullying_9222bee7:
 translate spanish monika_bullying_83a8bb7f:
 
     # m "Including me."
-    m "Y a mí también."
+    m "y a mí también."
 
 # game/script-topics.rpy:11707
 translate spanish monika_bullying_d5458865:
@@ -237,7 +237,7 @@ translate spanish monika_bullying_f775c803:
 translate spanish monika_bullying_7db8335f:
 
     # m 2rksdld "Or if you've had to deal with circumstances that may have made you act a certain way at times..."
-    m 2rksdld "O que hayas tenido que pasar por cosas que a veces te hayan hecho actuar así..."
+    m 2rksdld "o que hayas tenido que pasar por cosas que a veces te hayan hecho actuar así..."
 
 # game/script-topics.rpy:11712
 translate spanish monika_bullying_88a43edf:
@@ -753,7 +753,7 @@ translate spanish monika_players_friends_feels_lonely_ask_8736ebc5:
 translate spanish monika_players_friends_feels_lonely_ask_7a3dfd7e:
 
     # m 3eua "Or you see them doing something that interests you like listening to music or watching a show."
-    m 3eua "O los ves haciendo algo que te interesa, como escuchar música o ver una serie."
+    m 3eua "o los ves haciendo algo que te interesa, como escuchar música o ver una serie."
 
 # game/script-topics.rpy:11905
 translate spanish monika_players_friends_feels_lonely_ask_73cf95d7:
@@ -873,7 +873,7 @@ translate spanish monika_players_friends_feels_lonely_ask_38fc907f:
 translate spanish monika_players_friends_feels_lonely_ask_d3bab3c0:
 
     # m 3ekbfa "It can be useful to know a few people sometimes."
-    m 3ekbfa "A veces viene bien conocer a gente, ¿sabes?"
+    m 3ekbfa "a veces viene bien conocer a gente, ¿sabes?"
 
 # game/script-topics.rpy:11950
 translate spanish monika_players_friends_feels_lonely_ask_613d1303:
@@ -1767,7 +1767,7 @@ translate spanish monika_grad_speech_90bb1887:
 translate spanish monika_grad_speech_5c6ae0ad:
 
     # m 2eua "{w=0.2}I can safely say that each and every one of you now has the tools to climb your way out.{w=0.6}{nw}"
-    m 2eua "{w=0.2}Estoy segura de que todos y cada uno de vosotros tenéis ya las herramientas para salir adelante.{w=0.6}{nw}"
+    m 2eua "{w=0.2}estoy segura de que todos y cada uno de vosotros tenéis ya las herramientas para salir adelante.{w=0.6}{nw}"
 
 # game/script-topics.rpy:12291
 translate spanish monika_grad_speech_c31cae9e:
@@ -1965,7 +1965,7 @@ translate spanish monika_shipping_4531b1af:
 translate spanish monika_shipping_d0451473:
 
     # m 5eua "Well, no one could ever be as sweet and forgiving as you..."
-    m 5eua "Bueno, nadie podría ser jamás tan dulce ni tan comprensiv[end_letter_gender] como tú..."
+    m 5eua "bueno, nadie podría ser jamás tan dulce ni tan comprensiv[end_letter_gender] como tú..."
 
 # game/script-topics.rpy:12372
 translate spanish monika_justice_f4641db2:

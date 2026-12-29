@@ -69,7 +69,7 @@ translate spanish mas_reaction_gift_starter_bday_ffb6535e:
 translate spanish mas_reaction_gift_starter_bday_c33c6a28:
 
     # m "A gift? For me?"
-    m "¿Un regalo? ¿Para mí?"
+    m "¿un regalo? ¿Para mí?"
 
 # game/zz_reactions.rpy:1008
 translate spanish mas_reaction_gift_starter_bday_e6e509f1:
@@ -129,7 +129,7 @@ translate spanish mas_reaction_gift_starter_neutral_ffb6535e:
 translate spanish mas_reaction_gift_starter_neutral_c33c6a28:
 
     # m "A gift? For me?"
-    m "¿Un regalo? ¿Para mí?"
+    m "¿un regalo? ¿Para mí?"
 
 # game/zz_reactions.rpy:1023
 translate spanish mas_reaction_gift_starter_neutral_8002368f:
@@ -153,7 +153,7 @@ translate spanish mas_reaction_gift_starter_d25_200b5e67:
 translate spanish mas_reaction_gift_starter_d25_ca37d828:
 
     # m "A present? For me?"
-    m "¿Un regalo? ¿Para mí?"
+    m "¿un regalo? ¿Para mí?"
 
 # game/zz_reactions.rpy:1032
 translate spanish mas_reaction_gift_starter_d25_6b95b95b:
@@ -195,7 +195,7 @@ translate spanish mas_reaction_gift_starter_f14_200b5e67:
 translate spanish mas_reaction_gift_starter_f14_c33c6a28:
 
     # m "A gift? For me?"
-    m "¿Un regalo? ¿Para mí?"
+    m "¿un regalo? ¿Para mí?"
 
 # game/zz_reactions.rpy:1045
 translate spanish mas_reaction_gift_starter_f14_539ce24d:
@@ -2115,7 +2115,7 @@ translate spanish mas_reaction_gift_chocolates_4e346153:
 translate spanish mas_reaction_gift_chocolates_8a20c104:
 
     # m 1hub "...but I'm not complaining!"
-    m 1hub "¡Pero no me quejo!"
+    m 1hub "¡pero no me quejo!"
 
 # game/zz_reactions.rpy:2498
 translate spanish mas_reaction_gift_chocolates_6e92af18:

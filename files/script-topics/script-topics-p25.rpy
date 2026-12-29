@@ -483,7 +483,7 @@ translate spanish monika_materialism_b60a84f6:
 translate spanish monika_materialism_d6f162ce:
 
     # m 2eksdlc "When I really think about it, it would be a bit hypocritical of me to deny those accounts out of hand."
-    m 2eksdlc "Si lo pienso bien, sería un poco hipócrita descartar esos relatos sin más."
+    m 2eksdlc "si lo pienso bien, sería un poco hipócrita descartar esos relatos sin más."
 
 # game/script-topics.rpy:18585
 translate spanish monika_materialism_122a9741:

@@ -459,31 +459,31 @@ translate spanish monika_concerts_de4441ab:
 translate spanish monika_concerts_3821d6ea:
 
     # m 1hub "Jumping up and down with the rest of the crowd to some good ol' rock 'n' roll..."
-    m 1hub "Dando saltos con el resto del público al ritmo de un buen rock and roll..."
+    m 1hub "dando saltos con el resto del público al ritmo de un buen rock and roll..."
 
 # game/script-topics.rpy:9809
 translate spanish monika_concerts_6e0014bd:
 
     # m 1eua "Grooving to some smooth jazz..."
-    m 1eua "Dejándonos llevar por un jazz suave..."
+    m 1eua "dejándonos llevar por un jazz suave..."
 
 # game/script-topics.rpy:9812
 translate spanish monika_concerts_7a8d3881:
 
     # m 1hksdlb "Trying to keep up with a real rapper..."
-    m 1hksdlb "Intentando seguirle el ritmo a un rapero de verdad..."
+    m 1hksdlb "intentando seguirle el ritmo a un rapero de verdad..."
 
 # game/script-topics.rpy:9815
 translate spanish monika_concerts_6f1f8e63:
 
     # m 1hua "Waving our glowsticks at Miku Expo..."
-    m 1hua "Agitando las barritas luminosas en la Miku Expo..."
+    m 1hua "agitando las barritas luminosas en la Miku Expo..."
 
 # game/script-topics.rpy:9818
 translate spanish monika_concerts_d4cf9a9e:
 
     # m 1hua "Jamming along to your favorite [tempmusicgenre] artist..."
-    m 1hua "Dándolo todo con tu artista favorito de [tempmusicgenre]..."
+    m 1hua "dándolo todo con tu artista favorito de [tempmusicgenre]..."
 
 # game/script-topics.rpy:9820
 translate spanish monika_concerts_b7af6d62:
@@ -507,7 +507,7 @@ translate spanish monika_concerts_2b238789:
 translate spanish monika_concerts_67d24e4c:
 
     # m 2hua "But I still think it would be worth it!"
-    m 2hua "¡Pero sigo creyendo que valdría la pena!"
+    m 2hua "¡pero sigo creyendo que valdría la pena!"
 
 # game/script-topics.rpy:9824
 translate spanish monika_concerts_4a33309e:
@@ -537,7 +537,7 @@ translate spanish monika_concerts_48982321:
 translate spanish monika_concerts_8fe36177:
 
     # m 1eua "Then we could always snuggle under a blanket and put on a record or CD at home!"
-    m 1eua "¡Siempre podemos acurrucarnos bajo una manta y poner un disco o un CD en casa!"
+    m 1eua "¡siempre podemos acurrucarnos bajo una manta y poner un disco o un CD en casa!"
 
 # game/script-topics.rpy:9829
 translate spanish monika_concerts_9f498c5c:
@@ -1095,7 +1095,7 @@ translate spanish monika_attractiveness_ecf06141:
 translate spanish monika_attractiveness_cd2efb40:
 
     # m 2rkc "From your perspective, we don't really have bodies like people in your world do. You can only see us as a set of images to represent our appearances and current emotion."
-    m 2rkc "Desde tu lado, no tenemos cuerpo como la gente de tu mundo: solo ves imágenes de cómo somos y de lo que sentimos en cada momento."
+    m 2rkc "desde tu lado, no tenemos cuerpo como la gente de tu mundo: solo ves imágenes de cómo somos y de lo que sentimos en cada momento."
 
 # game/script-topics.rpy:10023
 translate spanish monika_attractiveness_6ec993da:
@@ -1269,7 +1269,7 @@ translate spanish monika_attractiveness_18715011:
 translate spanish monika_attractiveness_a699c022:
 
     # m 2dkc "...I don't know.{w=0.2} Just...{w=0.3}forget I said anything."
-    m 2dkc "No sé.{w=0.2} Mejor...{w=0.3} olvida lo que he dicho."
+    m 2dkc "no sé.{w=0.2} Mejor...{w=0.3} olvida lo que he dicho."
 
 # game/script-topics.rpy:10068
 translate spanish monika_attractiveness_caaf6e6d:
@@ -1485,7 +1485,7 @@ translate spanish monika_timetravel_6ed8585f:
 translate spanish monika_timetravel_724133cb:
 
     # m 1eub "It all differs from story to story."
-    m 1eub "Todo eso cambia de una historia a otra."
+    m 1eub "todo eso cambia de una historia a otra."
 
 # game/script-topics.rpy:10135
 translate spanish monika_timetravel_3d1a44fa:
@@ -1581,7 +1581,7 @@ translate spanish monika_timetravel_2b320ed9:
 translate spanish monika_timetravel_7d106ad6:
 
     # m "Only a few seconds would pass for you..."
-    m "Para ti solo pasarían unos segundos..."
+    m "para ti solo pasarían unos segundos..."
 
 # game/script-topics.rpy:10153
 translate spanish monika_timetravel_105c3372:
@@ -1677,7 +1677,7 @@ translate spanish monika_timetravel_e095d809:
 translate spanish monika_timetravel_8a821fc9:
 
     # m 1hksdlb "Could you bring back the technology that lets me cross over into your world?"
-    m 1hksdlb "¿Podrías traer la tecnología que me permita cruzar a tu mundo?"
+    m 1hksdlb "¿podrías traer la tecnología que me permita cruzar a tu mundo?"
 
 # game/script-topics.rpy:10204
 translate spanish monika_prom_bf20dc04:

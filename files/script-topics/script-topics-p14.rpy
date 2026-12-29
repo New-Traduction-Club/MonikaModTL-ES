@@ -945,7 +945,7 @@ translate spanish monika_timeconcern_night_5_509f2ea9:
 translate spanish monika_timeconcern_night_5_f93fce12:
 
     # m 2tkc "Then I cannot allow this to go on for any longer."
-    m 2tkc "Entonces no puedo dejar que esto siga así."
+    m 2tkc "entonces no puedo dejar que esto siga así."
 
 # game/script-topics.rpy:10645
 translate spanish monika_timeconcern_night_5_78e875dd:
@@ -1389,7 +1389,7 @@ translate spanish monika_timeconcern_day_allow_8_aba2705d:
 translate spanish monika_timeconcern_day_allow_8_86f73217:
 
     # m 1lksdld "I found myself feeling a little guilty."
-    m 1lksdld "Me sentí un poco culpable."
+    m 1lksdld "me sentí un poco culpable."
 
 # game/script-topics.rpy:10772
 translate spanish monika_timeconcern_day_allow_8_2c8d0c9f:
@@ -1443,7 +1443,7 @@ translate spanish monika_timeconcern_day_final_95fe4cc3:
 translate spanish monika_timeconcern_day_final_d432c313:
 
     # m 1hua "It was honestly really sweet of you."
-    m 1hua "Sinceramente, fue un detallazo."
+    m 1hua "sinceramente, fue un detallazo."
 
 # game/script-topics.rpy:10787
 translate spanish monika_timeconcern_day_final_6b2e6080:
@@ -1671,7 +1671,7 @@ translate spanish monika_amusementpark_9094c133:
 translate spanish monika_amusementpark_74573090:
 
     # m 3tubsb "And maybe even a romantic Ferris wheel ride~"
-    m 3tubsb "Y puede que incluso un paseo romántico en la noria."
+    m 3tubsb "y puede que incluso un paseo romántico en la noria."
 
 # game/script-topics.rpy:10862
 translate spanish monika_amusementpark_25a84b62:
@@ -1719,7 +1719,7 @@ translate spanish monika_travelling_0d8af978:
 translate spanish monika_travelling_8a80d382:
 
     # m 3eub "Important cities, monuments, and even the different types of cultures out there."
-    m 3eub "Ciudades importantes, monumentos y hasta culturas distintas."
+    m 3eub "ciudades importantes, monumentos y hasta culturas distintas."
 
 # game/script-topics.rpy:10895
 translate spanish monika_travelling_509545db:

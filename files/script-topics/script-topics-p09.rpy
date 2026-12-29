@@ -903,7 +903,7 @@ translate spanish monika_panties_964a3290:
 translate spanish monika_panties_8eab561d:
 
     # m 5lsc "I think there was a term for this kind of thing..."
-    m 5lsc "Creo que eso tenía un nombre..."
+    m 5lsc "creo que eso tenía un nombre..."
 
 # game/script-topics.rpy:7245
 translate spanish monika_panties_a4b38bd4:

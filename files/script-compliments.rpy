@@ -165,7 +165,7 @@ translate spanish mas_compliment_goodmood_2_d727c87d:
 translate spanish mas_compliment_goodmood_2_c69e31ed:
 
     # m 7tublb "{i}You{/i} always put {i}me{/i} in a good mood, [mas_get_player_nickname()]!"
-    m 7tublb "¡Eres tú quien siempre me pone de buen humor, [mas_get_player_nickname()]!"
+    m 7tublb "¡eres tú quien siempre me pone de buen humor, [mas_get_player_nickname()]!"
 
 # game/script-compliments.rpy:261
 translate spanish mas_compliment_goodmood_2_61c13cc9:
@@ -1401,7 +1401,7 @@ translate spanish mas_compliment_missed_e1002f99:
 translate spanish mas_compliment_missed_cbd216cf:
 
     # m 1ekblb "Could you give me a hug? {w=0.3}I've been feeling pretty lonely while you were away.{nw}"
-    m 1ekblb "¿Podrías darme un abrazo? {w=0.3}Me he sentido muy sola sin ti.{nw}"
+    m 1ekblb "¿podrías darme un abrazo? {w=0.3}Me he sentido muy sola sin ti.{nw}"
 
 # game/script-compliments.rpy:1079
 translate spanish mas_compliment_missed_6d803def:

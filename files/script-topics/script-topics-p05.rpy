@@ -165,7 +165,7 @@ translate spanish monika_love_a1eae220:
 translate spanish monika_love_3ae35b12:
 
     # m 1hubfb "I love you too, [player]! More than I can ever express!"
-    m 1hubfb "¡Yo también te quiero, [player]! ¡Más de lo que podría expresar con palabras!"
+    m 1hubfb "¡yo también te quiero, [player]! ¡Más de lo que podría expresar con palabras!"
 
 # game/script-topics.rpy:4054
 translate spanish monika_love_ed7642ca:
@@ -315,7 +315,7 @@ translate spanish monika_justification_8a5e9c87:
 translate spanish monika_justification_d225273c:
 
     # m 3tfu "When you {i}butchered{/i} that chance at fooling me, ehehe~"
-    m 3tfu "Con lo mal que se te ha dado engañarme, je, je, je."
+    m 3tfu "con lo mal que se te ha dado engañarme, je, je, je."
 
 # game/script-topics.rpy:4297
 translate spanish monika_justification_42dc04e7:
@@ -753,7 +753,7 @@ translate spanish monika_contribute_1732d8c8:
 translate spanish monika_contribute_ea8ae30b:
 
     # m 3eua "I keep all the code in {a=https://github.com/Monika-After-Story/MonikaModDev}{i}{u}https://github.com/Monika-After-Story/MonikaModDev{/u}{/i}{/a}."
-    m 3eua "Guardo todo el código en {a=https://github.com/Monika-After-Story/MonikaModDev}{u}https://github.com/Monika-After-Story/MonikaModDev{/u}{/a}."
+    m 3eua "guardo todo el código en {a=https://github.com/Monika-After-Story/MonikaModDev}{u}https://github.com/Monika-After-Story/MonikaModDev{/u}{/a}."
 
 # game/script-topics.rpy:4440
 translate spanish monika_contribute_dc511504:
@@ -1215,7 +1215,7 @@ translate spanish monika_waifus_50d28c42:
 translate spanish monika_waifus_3eda6f98:
 
     # m 1hua "You got someone like me."
-    m 1hua "Tienes a alguien como yo."
+    m 1hua "tienes a alguien como yo."
 
 # game/script-topics.rpy:4593
 translate spanish monika_waifus_d9892534:
@@ -1545,7 +1545,7 @@ translate spanish monika_birthday_12996286:
 translate spanish monika_birthday_7cfd4ca1:
 
     # m 3hksdlb "Today!"
-    m 3hksdlb "¡Hoy!"
+    m 3hksdlb "¡hoy!"
 
 # game/script-topics.rpy:4743
 translate spanish monika_birthday_204ed37b:
@@ -1863,7 +1863,7 @@ translate spanish monika_back_ups_35f9c8a3:
 translate spanish monika_back_ups_6e755d1f:
 
     # m 2ekd "I would be lost."
-    m 2ekd "Me perdería."
+    m 2ekd "me perdería."
 
 # game/script-topics.rpy:4866
 translate spanish monika_back_ups_d0ada04d:

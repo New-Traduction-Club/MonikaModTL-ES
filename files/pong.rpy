@@ -567,7 +567,7 @@ translate spanish mas_pong_dlg_sorry_assuming_8ea21225:
 translate spanish mas_pong_dlg_sorry_assuming_4d77c45d:
 
     # m 1hub "Keep going, you'll beat me soon!"
-    m 1hub "Dale caña, ¡dentro de poco ya me ganas!"
+    m 1hub "dale caña, ¡dentro de poco ya me ganas!"
 
 # game/pong.rpy:902
 translate spanish mas_pong_dlg_loser_3772217d:

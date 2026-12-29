@@ -951,7 +951,7 @@ translate spanish monika_friends_31b38ee2:
 translate spanish monika_friends_ed6ba660:
 
     # m 1eua "Or maybe they were just wearing a shirt with your favorite band on it, and you decided to talk to them."
-    m 1eua "O quizá le hablaste porque llevaba una camiseta de tu grupo favorito."
+    m 1eua "o quizá le hablaste porque llevaba una camiseta de tu grupo favorito."
 
 # game/script-topics.rpy:1779
 translate spanish monika_friends_22860015:

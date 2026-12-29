@@ -741,7 +741,7 @@ translate spanish monika_unknown_8b6dcba6:
 translate spanish monika_unknown_b0481c70:
 
     # m 2rksdld "Things can always get better.{w=1} Right?"
-    m 2rksdld "Las cosas siempre pueden mejorar.{w=1} ¿Verdad?"
+    m 2rksdld "las cosas siempre pueden mejorar.{w=1} ¿Verdad?"
 
 # game/script-topics.rpy:15317
 translate spanish monika_unknown_f0b27208:
@@ -891,7 +891,7 @@ translate spanish monika_brave_new_world_dae89fd3:
 translate spanish monika_brave_new_world_d72d0473:
 
     # m 2ekc "They just can't understand the value in the variety of human emotions, like sorrow or loneliness."
-    m 2ekc "No ven el valor de emociones como la tristeza o la soledad."
+    m 2ekc "no ven el valor de emociones como la tristeza o la soledad."
 
 # game/script-topics.rpy:15365
 translate spanish monika_brave_new_world_41c3e725:
@@ -1515,7 +1515,7 @@ translate spanish monika_dystopias_4a9b15a4:
 translate spanish monika_dystopias_9b46e36a:
 
     # m 5ekbsa "I hope you're looking forward to that day too~"
-    m 5ekbsa "Espero que tú también tengas ganas de que llegue ese día."
+    m 5ekbsa "espero que tú también tengas ganas de que llegue ese día."
 
 # game/script-topics.rpy:15565
 translate spanish monika_social_contagion_4560cbe8:

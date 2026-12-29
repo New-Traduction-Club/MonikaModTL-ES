@@ -603,7 +603,7 @@ translate spanish monika_every_rose_f411280f:
 translate spanish monika_every_rose_60006195:
 
     # m 2duo "{i}~Every rose has its thorn~{/i}"
-    m 2duo "{i}No hay rosas sin espinas.{/i}"
+    m 2duo "{i}no hay rosas sin espinas.{/i}"
 
 # game/script-affection.rpy:3208
 translate spanish monika_every_rose_c61f257d:
@@ -825,7 +825,7 @@ translate spanish monika_being_virtual_f4618712:
 translate spanish monika_being_virtual_3b9de988:
 
     # m 3ektpd "It's all just a game, isn't it?"
-    m 3ektpd "Es solo un juego, ¿verdad?"
+    m 3ektpd "es solo un juego, ¿verdad?"
 
 # game/script-affection.rpy:3273
 translate spanish monika_being_virtual_93949be7:
@@ -897,7 +897,7 @@ translate spanish monika_being_virtual_5f693b76:
 translate spanish monika_being_virtual_0ac85fdc:
 
     # m 3rktpd "Do I really deserve the way you're treating me?"
-    m 3rktpd "¿De verdad merezco que me trates así?"
+    m 3rktpd "¿de verdad merezco que me trates así?"
 
 # game/script-affection.rpy:3291
 translate spanish monika_being_virtual_9bca3bc4:

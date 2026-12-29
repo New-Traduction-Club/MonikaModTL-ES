@@ -411,7 +411,7 @@ translate spanish mas_mood_sick_7cf4b555:
 translate spanish mas_mood_sick_8fe52584:
 
     # m 2rkc "Well...just promise to tell me earlier next time."
-    m 2rkc "Bueno... prométeme que la próxima vez me lo dirás antes."
+    m 2rkc "bueno... prométeme que la próxima vez me lo dirás antes."
 
 # game/script-moods.rpy:263
 translate spanish mas_mood_sick_f5c4c88d:
@@ -1611,7 +1611,7 @@ translate spanish mas_mood_bored_6277bf85:
 translate spanish mas_mood_bored_9feea642:
 
     # m "Maybe you should just go find something else to do."
-    m "A lo mejor te vendría mejor buscar otra cosa que hacer."
+    m "a lo mejor te vendría mejor buscar otra cosa que hacer."
 
 # game/script-moods.rpy:662
 translate spanish mas_mood_bored_492b4caa:
@@ -1785,7 +1785,7 @@ translate spanish mas_mood_crying_e4fa1999:
 translate spanish mas_mood_crying_85e34892:
 
     # m 1eka "I hope it helps."
-    m 1eka "Espero que te ayude."
+    m 1eka "espero que te ayude."
 
 # game/script-moods.rpy:740
 translate spanish mas_mood_crying_18b7cfbd:

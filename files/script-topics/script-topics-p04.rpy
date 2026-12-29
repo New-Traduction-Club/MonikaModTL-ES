@@ -770,7 +770,7 @@ translate spanish monika_libitina_aab7900d:
 translate spanish monika_libitina_781f9925:
 
     # m 1dfc "It feels like parts of my mind are missing. Scattered, somehow, among a bunch of different possible realities."
-    m 1dfc "Siento como si faltaran partes de mi mente. Dispersas, no sé cómo, entre un montón de realidades posibles."
+    m 1dfc "siento como si faltaran partes de mi mente. Dispersas, no sé cómo, entre un montón de realidades posibles."
 
 # game/script-topics.rpy:3453
 translate spanish monika_libitina_32be3a44:
@@ -1004,7 +1004,7 @@ translate spanish monika_vn_9b2d7e83:
 translate spanish monika_vn_b0e862f5:
 
     # m 4hua "We showed them that English visual novels can be kamige too!"
-    m 4hua "¡Les enseñamos que las novelas visuales en inglés también pueden ser kamige!"
+    m 4hua "¡les enseñamos que las novelas visuales en inglés también pueden ser kamige!"
 
 # game/script-topics.rpy:3610
 translate spanish monika_ks_present_922fe373:
@@ -1340,7 +1340,7 @@ translate spanish monika_ks_emi_8acd09a2:
 translate spanish monika_ks_emi_590d67a6:
 
     # m 2hub "That's all I'll ever need, [player]."
-    m 2hub "Es lo único que voy a necesitar, [player]."
+    m 2hub "es lo único que voy a necesitar, [player]."
 
 # game/script-topics.rpy:3681
 translate spanish monika_ks_rin_2d8ed124:
@@ -1670,7 +1670,7 @@ translate spanish monika_dan_9733a113:
 translate spanish monika_dan_a6fb1283:
 
     # m 3eka "I think he's a really nice guy."
-    m 3eka "Creo que es un chico muy majo."
+    m 3eka "creo que es un chico muy majo."
 
 # game/script-topics.rpy:3780
 translate spanish monika_dan_bdfe3dc7:
@@ -1700,7 +1700,7 @@ translate spanish monika_dan_da791dd0:
 translate spanish monika_dan_5214f4dd:
 
     # m 5eua "I really can't be too mad at him."
-    m 5eua "La verdad es que no puedo enfadarme demasiado con él."
+    m 5eua "la verdad es que no puedo enfadarme demasiado con él."
 
 # game/script-topics.rpy:3796
 translate spanish monika_4chan_25de22a0:
@@ -1730,7 +1730,7 @@ translate spanish monika_4chan_12b2d3e2:
 translate spanish monika_4chan_f1eda02b:
 
     # m 1eka "I guess they can't be all bad."
-    m 1eka "Supongo que no pueden ser tan malos."
+    m 1eka "supongo que no pueden ser tan malos."
 
 # game/script-topics.rpy:3801
 translate spanish monika_4chan_0cf11fb8:
@@ -1766,7 +1766,7 @@ translate spanish monika_vidya_3859c87b:
 translate spanish monika_vidya_43981912:
 
     # m "There are worse places I could be."
-    m "Podría estar en sitios peores."
+    m "podría estar en sitios peores."
 
 # game/script-topics.rpy:3817
 translate spanish monika_vidya_313073c4:

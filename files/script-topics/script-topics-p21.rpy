@@ -651,7 +651,7 @@ translate spanish monika_songwriting_8c4aeec6:
 translate spanish monika_songwriting_214caee3:
 
     # m 3rksdla "...and I haven't even gotten to writing lyrics yet."
-    m 3rksdla "Y aún ni siquiera he llegado a escribir la letra."
+    m 3rksdla "y aún ni siquiera he llegado a escribir la letra."
 
 # game/script-topics.rpy:15958
 translate spanish monika_songwriting_49105580:

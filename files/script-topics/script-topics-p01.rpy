@@ -1305,7 +1305,7 @@ translate spanish monika_nihilism_c4acbfa9:
 translate spanish monika_nihilism_33596967:
 
     # m 1dkd "I don't really think anybody would miss me so it wouldn't matter anyway."
-    m 1dkd "Sea como sea, no creo que nadie me echara de menos, así que tampoco importaría mucho."
+    m 1dkd "sea como sea, no creo que nadie me echara de menos, así que tampoco importaría mucho."
 
 # game/script-topics.rpy:1209
 translate spanish monika_nihilism_83b13527:

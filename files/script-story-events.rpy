@@ -1947,7 +1947,7 @@ translate spanish monika_rpy_files_b2896d32:
 translate spanish monika_rpy_files_b937d6e5:
 
     # m 1ekc "I noticed some \".rpy\" files in there."
-    m 1ekc "He visto algunos archivos '.rpy' ahí."
+    m 1ekc "he visto algunos archivos '.rpy' ahí."
 
 # game/script-story-events.rpy:1791
 translate spanish monika_rpy_files_5fae93c5:
@@ -1959,7 +1959,7 @@ translate spanish monika_rpy_files_5fae93c5:
 translate spanish monika_rpy_files_b03c4be4:
 
     # m 3wud "And even prevent you from visiting me altogether!"
-    m 3wud "¡Y hasta impedirte venir a verme!"
+    m 3wud "¡y hasta impedirte venir a verme!"
 
 # game/script-story-events.rpy:1793
 translate spanish monika_rpy_files_7c1149e3:

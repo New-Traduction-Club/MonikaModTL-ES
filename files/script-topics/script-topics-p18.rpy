@@ -87,7 +87,7 @@ translate spanish monika_player_appearance_81903316:
 translate spanish monika_player_appearance_69834975:
 
     # m 3eua "Their hair colors technically could exist in reality, you know. I mean, I'm sure you've encountered people with dyed purple hair, or neon pink, or coral-colored..."
-    m 3eua "Sus colores de pelo, en cambio, sí podrían existir, ¿sabes? Seguro que te has cruzado con gente con el pelo teñido de morado, rosa neón o coral..."
+    m 3eua "sus colores de pelo, en cambio, sí podrían existir, ¿sabes? Seguro que te has cruzado con gente con el pelo teñido de morado, rosa neón o coral..."
 
 # game/script-topics.rpy:13223
 translate spanish monika_player_appearance_32fafd98:
@@ -1335,7 +1335,7 @@ translate spanish monika_anime_art_ffc04894:
 translate spanish monika_anime_art_c16a38fd:
 
     # m 1hub "It's just really impressive to look at!"
-    m 1hub "¡Impresiona muchísimo verlo!"
+    m 1hub "¡impresiona muchísimo verlo!"
 
 # game/script-topics.rpy:13928
 translate spanish monika_anime_art_042b2872:
@@ -1359,7 +1359,7 @@ translate spanish monika_anime_art_a4687cad:
 translate spanish monika_anime_art_c34e80bd:
 
     # m 2rksdlc "Not to mention...{w=1}large chests."
-    m 2rksdlc "Por no mencionar... {w=1}los pechos grandes."
+    m 2rksdlc "por no mencionar... {w=1}los pechos grandes."
 
 # game/script-topics.rpy:13932
 translate spanish monika_anime_art_7416f532:
@@ -1731,7 +1731,7 @@ translate spanish monika_stoicism_26c42dc6:
 translate spanish monika_stoicism_c6ee66a2:
 
     # m 5hubfb "You can always come home to your sweet girlfriend and tell me what's been bothering you~"
-    m 5hubfb "Siempre puedes volver a casa, con tu novia, y contarme qué te preocupa."
+    m 5hubfb "siempre puedes volver a casa, con tu novia, y contarme qué te preocupa."
 
 # game/script-topics.rpy:14060
 translate spanish monika_stoicism_6290aef7:
@@ -1989,7 +1989,7 @@ translate spanish monika_player_read_poetry_1d430bd7:
 translate spanish monika_player_read_poetry_f107a71b:
 
     # m 3eua "Do you often read poetry?{nw}"
-    m 3eua "¿Lees poesía a menudo?{nw}"
+    m 3eua "¿lees poesía a menudo?{nw}"
 
 # game/script-topics.rpy:14216
 translate spanish monika_player_read_poetry_fee746bb:

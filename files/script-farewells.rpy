@@ -1245,7 +1245,7 @@ translate spanish bye_long_absence_23121f2f:
 translate spanish bye_long_absence_af9ed590:
 
     # m "Are you going to leave straight away?{nw}"
-    m "¿Te vas a ir ya mismo?{nw}"
+    m "¿te vas a ir ya mismo?{nw}"
 
 # game/script-farewells.rpy:1136
 translate spanish bye_long_absence_4e589e9f:

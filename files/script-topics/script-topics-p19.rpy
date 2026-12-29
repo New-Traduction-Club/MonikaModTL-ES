@@ -123,7 +123,7 @@ translate spanish monika_player_read_poetry_1cb9642d:
 translate spanish monika_player_read_poetry_334f5510:
 
     # m 5hub "Sounds like a wonderful dream to me!"
-    m 5hub "¡Me parece un sueño maravilloso!"
+    m 5hub "¡me parece un sueño maravilloso!"
 
 # game/script-topics.rpy:14250
 translate spanish monika_player_read_poetry_7e59f82c:
@@ -189,7 +189,7 @@ translate spanish monika_trick_55c7214f:
 translate spanish monika_trick_b8f502e8:
 
     # m "Who would you choose?{nw}"
-    m "¿A quién elegirías?{nw}"
+    m "¿a quién elegirías?{nw}"
 
 # game/script-topics.rpy:14284
 translate spanish monika_trick_1b47e8e0:
@@ -435,7 +435,7 @@ translate spanish monika_cares_about_dokis_a33a030a:
 translate spanish monika_cares_about_dokis_75bcad1a:
 
     # m 4wud "...and she was gone for an entire hour! There were teachers in there and she didn't want to talk to them!"
-    m 4wud "¡Y desapareció durante una hora entera! ¡Había profesores dentro y no quería hablar con ellos!"
+    m 4wud "¡y desapareció durante una hora entera! ¡Había profesores dentro y no quería hablar con ellos!"
 
 # game/script-topics.rpy:14390
 translate spanish monika_cares_about_dokis_7bba854c:
@@ -471,7 +471,7 @@ translate spanish monika_cares_about_dokis_b12d876a:
 translate spanish monika_cares_about_dokis_aad42c24:
 
     # m 2ekc "Maybe you care about them enough that it bothers you."
-    m 2ekc "A lo mejor les tienes tanto cariño que te molesta."
+    m 2ekc "a lo mejor les tienes tanto cariño que te molesta."
 
 # game/script-topics.rpy:14396
 translate spanish monika_cares_about_dokis_5e42ff4b:
@@ -555,7 +555,7 @@ translate spanish monika_snow_3698b60e:
 translate spanish monika_snow_aad16f33:
 
     # m "Does it ever snow where you live?{nw}"
-    m "¿Nieva alguna vez donde vives?{nw}"
+    m "¿nieva alguna vez donde vives?{nw}"
 
 # game/script-topics.rpy:14450
 translate spanish monika_snow_3d9e9b9c:

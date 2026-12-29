@@ -543,7 +543,7 @@ translate spanish monika_outdoors_f973d5c0:
 translate spanish monika_outdoors_ea432dc5:
 
     # m 1tubsa "I might need a little help putting it on."
-    m 1tubsa "Igual necesito que me eches una mano para ponérmela."
+    m 1tubsa "igual necesito que me eches una mano para ponérmela."
 
 # game/script-topics.rpy:5066
 translate spanish monika_outdoors_65d2ccc9:
@@ -615,13 +615,13 @@ translate spanish monika_mountain_f80be299:
 translate spanish monika_mountain_404eda78:
 
     # m 1eub "Climbing up cliff faces and trudge through streams..."
-    m 1eub "Escalando paredes de roca y vadeando arroyos..."
+    m 1eub "escalando paredes de roca y vadeando arroyos..."
 
 # game/script-topics.rpy:5102
 translate spanish monika_mountain_e751374c:
 
     # m "Hearing nothing but the birds and the sounds of the mountain as you made your way up its heights."
-    m "Sin oír más que los pájaros y la montaña mientras subías y subías."
+    m "sin oír más que los pájaros y la montaña mientras subías y subías."
 
 # game/script-topics.rpy:5104
 translate spanish monika_mountain_5cce8b60:
@@ -633,7 +633,7 @@ translate spanish monika_mountain_5cce8b60:
 translate spanish monika_mountain_2bfcb336:
 
     # m 5eub "Finding yourself standing at the top, knowing that you made it, seeing the testament to your success around you."
-    m 5eub "Estar de pie en la cima, sabiendo que lo has logrado, con todo lo conseguido a tu alrededor."
+    m 5eub "estar de pie en la cima, sabiendo que lo has logrado, con todo lo conseguido a tu alrededor."
 
 # game/script-topics.rpy:5106
 translate spanish monika_mountain_9381d713:
@@ -855,7 +855,7 @@ translate spanish monika_playersface_012e7a08:
 translate spanish monika_playersface_8337b22e:
 
     # m 5eua "Just thinking about you is enough to make me happy."
-    m 5eua "Solo con pensar en ti ya soy feliz."
+    m 5eua "solo con pensar en ti ya soy feliz."
 
 # game/script-topics.rpy:5189
 translate spanish monika_playersface_f2ded9f0:
@@ -969,7 +969,7 @@ translate spanish monika_spiders_f617ddb8:
 translate spanish monika_spiders_e4c0ffb1:
 
     # m "You should really get medical attention as soon as possible."
-    m "Ve al médico lo antes posible."
+    m "ve al médico lo antes posible."
 
 # game/script-topics.rpy:5219
 translate spanish monika_spiders_61dc85be:
@@ -1035,7 +1035,7 @@ translate spanish monika_nsfw_c0cb1c3a:
 translate spanish monika_nsfw_b4a84981:
 
     # m 1tsbsa "Well, just keep it a secret between us, okay?"
-    m 1tsbsa "Bueno, que quede entre nosotr[end_letter_gender]s, ¿vale?"
+    m 1tsbsa "bueno, que quede entre nosotr[end_letter_gender]s, ¿vale?"
 
 # game/script-topics.rpy:5252
 translate spanish monika_nsfw_d85a74e1:
@@ -1641,7 +1641,7 @@ translate spanish monika_eternity_b3f2a361:
 translate spanish monika_eternity_99c95bf5:
 
     # m 1ekc "Whereas you slowly age as each day passes by."
-    m 1ekc "Mientras tú envejeces poco a poco, día tras día."
+    m 1ekc "mientras tú envejeces poco a poco, día tras día."
 
 # game/script-topics.rpy:5454
 translate spanish monika_eternity_3a5ed67f:
@@ -1827,7 +1827,7 @@ translate spanish monika_eternity_afe82150:
 translate spanish monika_eternity_172bbb20:
 
     # m 5eubfu "I wouldn't mind being held just a {i}little{/i} more..."
-    m 5eubfu "No me importaría que me abrazaras un poco más..."
+    m 5eubfu "no me importaría que me abrazaras un poco más..."
 
 # game/script-topics.rpy:5508
 translate spanish monika_eternity_2_3ed5a417:

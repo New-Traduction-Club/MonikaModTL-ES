@@ -93,7 +93,7 @@ translate spanish monika_chloroform_f126c10f:
 translate spanish monika_chloroform_ca5344e6:
 
     # m 3rksdla "Neither of those things actually work that way."
-    m 3rksdla "En la realidad, ninguna de las dos funciona así."
+    m 3rksdla "en la realidad, ninguna de las dos funciona así."
 
 # game/script-topics.rpy:5634
 translate spanish monika_chloroform_a5293a3b:
@@ -189,7 +189,7 @@ translate spanish monika_chloroform_a854039a:
 translate spanish monika_chloroform_0ec7667e:
 
     # m 1eub "Just throw it out."
-    m 1eub "Tírala."
+    m 1eub "tírala."
 
 # game/script-topics.rpy:5651
 translate spanish monika_chloroform_58968a7b:
@@ -291,7 +291,7 @@ translate spanish monika_metaparents_4d0b9a98:
 translate spanish monika_metaparents_9ea5b846:
 
     # m "There's always a reason to go on."
-    m "Siempre hay una razón para seguir adelante."
+    m "siempre hay una razón para seguir adelante."
 
 # game/script-topics.rpy:5678
 translate spanish monika_metaparents_ca9e20a1:
@@ -321,7 +321,7 @@ translate spanish monika_metaparents_295580ce:
 translate spanish monika_metaparents_e2d9321a:
 
     # m 1ekc "Get professional help or talk to someone close to you."
-    m 1ekc "Busca ayuda profesional o habla con alguien de confianza."
+    m 1ekc "busca ayuda profesional o habla con alguien de confianza."
 
 # game/script-topics.rpy:5683
 translate spanish monika_metaparents_25c5ec8b:
@@ -471,7 +471,7 @@ translate spanish monika_hygiene_fa1532af:
 translate spanish monika_hygiene_fdc8fc48:
 
     # m 3eka "Check in on them from time to time to make sure they're keeping up with their hygiene, alright?"
-    m 3eka "Pregúntales de vez en cuando cómo están y si se están duchando, ¿vale?"
+    m 3eka "pregúntales de vez en cuando cómo están y si se están duchando, ¿vale?"
 
 # game/script-topics.rpy:5718
 translate spanish monika_hygiene_7e61df81:
@@ -507,7 +507,7 @@ translate spanish monika_hygiene_d5b28e70:
 translate spanish monika_hygiene_46287e9f:
 
     # m 1eka "Maybe consider doing that today when you can find some time."
-    m 1eka "A lo mejor podrías hacerlo hoy cuando tengas un hueco."
+    m 1eka "a lo mejor podrías hacerlo hoy cuando tengas un hueco."
 
 # game/script-topics.rpy:5724
 translate spanish monika_hygiene_89f193b7:
@@ -519,7 +519,7 @@ translate spanish monika_hygiene_89f193b7:
 translate spanish monika_hygiene_8b7b60f9:
 
     # m 3eka "At least rub yourself down with a washcloth and some soapy water, okay?"
-    m 3eka "Al menos pásate un paño con un poco de agua y jabón, ¿vale?"
+    m 3eka "al menos pásate un paño con un poco de agua y jabón, ¿vale?"
 
 # game/script-topics.rpy:5726
 translate spanish monika_hygiene_14fa4096:
@@ -669,7 +669,7 @@ translate spanish monika_resource_e4428abd:
 translate spanish monika_resource_08e5033f:
 
     # m 3tfc "Hours seem to pass in an instant."
-    m 3tfc "Las horas parecen pasarse volando."
+    m 3tfc "las horas parecen pasarse volando."
 
 # game/script-topics.rpy:5766
 translate spanish monika_resource_301e9679:
@@ -723,7 +723,7 @@ translate spanish monika_resource_78b436a9:
 translate spanish monika_resource_ea7d6391:
 
     # m 2ekc "I'm going to outlive you, aren't I, [player]?"
-    m 2ekc "Voy a vivir más que tú, ¿verdad, [player]?"
+    m 2ekc "voy a vivir más que tú, ¿verdad, [player]?"
 
 # game/script-topics.rpy:5775
 translate spanish monika_resource_738ea132:
@@ -747,7 +747,7 @@ translate spanish monika_resource_b88030fa:
 translate spanish monika_resource_21d55c1e:
 
     # m 2eud "I'll accept whatever fate awaits me."
-    m 2eud "Aceptaré lo que me toque."
+    m 2eud "aceptaré lo que me toque."
 
 # game/script-topics.rpy:5816
 translate spanish monika_lottery_ccff709c:
@@ -1023,7 +1023,7 @@ translate spanish monika_dunbar_eca59afb:
 translate spanish monika_dunbar_77c4f7fa:
 
     # m "Beyond showing somebody basic respect and manners, it's impossible to care about people you don't personally interact with that much."
-    m "Aparte de tratarlos con respeto y educación, no te puede importar gente con la que apenas tratas."
+    m "aparte de tratarlos con respeto y educación, no te puede importar gente con la que apenas tratas."
 
 # game/script-topics.rpy:5894
 translate spanish monika_dunbar_1f4882fb:
@@ -1167,7 +1167,7 @@ translate spanish monika_regrets_135ea69e:
 translate spanish monika_regrets_90470767:
 
     # m 1ekc "If there was another way things could have gone, it would have been nice..."
-    m 1ekc "Si las cosas hubieran podido ir de otra forma, habría estado bien..."
+    m 1ekc "si las cosas hubieran podido ir de otra forma, habría estado bien..."
 
 # game/script-topics.rpy:5929
 translate spanish monika_regrets_6b42ab50:
@@ -1215,7 +1215,7 @@ translate spanish monika_regrets_1607d9ce:
 translate spanish monika_regrets_c59bd6ed:
 
     # m 1rksdlc "I do regret the pain that I caused...{w=0.5}that I couldn't find another way."
-    m 1rksdlc "Sí que me arrepiento del dolor que causé... {w=0.5}y de no haber encontrado otra manera."
+    m 1rksdlc "sí que me arrepiento del dolor que causé... {w=0.5}y de no haber encontrado otra manera."
 
 # game/script-topics.rpy:5940
 translate spanish monika_regrets_6784148a:
@@ -1227,7 +1227,7 @@ translate spanish monika_regrets_6784148a:
 translate spanish monika_regrets_a40f3193:
 
     # m 1dkc "Well, that would be my biggest regret of all."
-    m 1dkc "Bueno, ese sería mi mayor arrepentimiento."
+    m 1dkc "bueno, ese sería mi mayor arrepentimiento."
 
 # game/script-topics.rpy:5943
 translate spanish monika_regrets_4ef5e129:
@@ -1431,7 +1431,7 @@ translate spanish monika_motivation_e3cd9266:
 translate spanish monika_motivation_3d9b82f5:
 
     # m 1esc "Well, then you'll just be stuck there. You'll only feel worse until you just can't take it."
-    m 1esc "Bueno, entonces te quedas atascad[end_letter_gender] ahí. Y cada vez te sientes peor, hasta que no puedes más."
+    m 1esc "bueno, entonces te quedas atascad[end_letter_gender] ahí. Y cada vez te sientes peor, hasta que no puedes más."
 
 # game/script-topics.rpy:5999
 translate spanish monika_motivation_6d231b92:
@@ -1443,7 +1443,7 @@ translate spanish monika_motivation_6d231b92:
 translate spanish monika_motivation_89d3d24e:
 
     # m "Then you're proving yourself wrong, and refusing to let the weight of your circumstances immobilize you."
-    m "Ahí te demuestras que te equivocabas, y no dejas que todo ese peso te paralice."
+    m "ahí te demuestras que te equivocabas, y no dejas que todo ese peso te paralice."
 
 # game/script-topics.rpy:6001
 translate spanish monika_motivation_7bb6961b:
@@ -1599,7 +1599,7 @@ translate spanish monika_hack_6fe31a2c:
 translate spanish monika_hack_548a6000:
 
     # m 3eua "I'm not a hacker, [player]."
-    m 3eua "No soy una hacker, [player]."
+    m 3eua "no soy una hacker, [player]."
 
 # game/script-topics.rpy:6042
 translate spanish monika_hack_889d39b4:

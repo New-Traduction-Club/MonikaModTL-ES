@@ -945,7 +945,7 @@ translate spanish monika_holdme_reactions_d9c1901f:
 translate spanish monika_holdme_reactions_23afcb59:
 
     # m 3hubsb "You could always hold me again, ahaha!"
-    m 3hubsb "¡Siempre puedes volver a abrazarme, ja, ja, ja!"
+    m 3hubsb "¡siempre puedes volver a abrazarme, ja, ja, ja!"
 
 # game/script-topics.rpy:2666
 translate spanish monika_holdme_reactions_930cbe25:

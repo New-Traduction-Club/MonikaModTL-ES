@@ -1125,7 +1125,7 @@ translate spanish monika_smoking_68f13c31:
 translate spanish monika_smoking_60af90d8:
 
     # m 2euc "Well, I'm sure you wouldn't want me to take drastic measures, [player]."
-    m 2euc "Bueno, estoy segura de que no querrías que tomara medidas drásticas, [player]."
+    m 2euc "bueno, estoy segura de que no querrías que tomara medidas drásticas, [player]."
 
 # game/script-topics.rpy:9271
 translate spanish monika_smoking_8bbfec86:
@@ -1803,13 +1803,13 @@ translate spanish monika_asks_charity_812ad0b6:
 translate spanish monika_asks_charity_494193c1:
 
     # m 2ekd "And even the people that try to help them, struggling to change anything..."
-    m 2ekd "E incluso a quienes intentan ayudar a esa gente, luchando por cambiar algo..."
+    m 2ekd "e incluso a quienes intentan ayudar a esa gente, luchando por cambiar algo..."
 
 # game/script-topics.rpy:9519
 translate spanish monika_asks_charity_3d2c41b2:
 
     # m 2esc "It can be a bit deflating, if not depressing."
-    m 2esc "Puede ser un poco desalentador, si no deprimente."
+    m 2esc "puede ser un poco desalentador, si no deprimente."
 
 # game/script-topics.rpy:9520
 translate spanish monika_asks_charity_baf9eeab:

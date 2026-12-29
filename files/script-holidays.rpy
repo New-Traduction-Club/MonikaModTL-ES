@@ -5079,7 +5079,7 @@ translate spanish monika_nye_year_review_e2f847a4:
 translate spanish monika_nye_year_review_8096914d:
 
     # m 1ekbfa "I love you."
-    m 1ekbfa "Te quiero."
+    m 1ekbfa "te quiero."
 
 # game/script-holidays.rpy:4735
 translate spanish monika_nye_year_review_e612037c:
@@ -5691,7 +5691,7 @@ translate spanish mas_player_bday_opendoor_842b94f9:
 translate spanish mas_player_bday_opendoor_f5bdee4e:
 
     # m 4eua "Happy Birthday, [player]!"
-    m 4eua "¡Feliz cumpleaños, [player]!"
+    m 4eua "¡feliz cumpleaños, [player]!"
 
 # game/script-holidays.rpy:5346
 translate spanish mas_player_bday_opendoor_4bc0d3d5:
@@ -5925,7 +5925,7 @@ translate spanish mas_player_bday_cake_b98e2009:
 translate spanish mas_player_bday_cake_67675433:
 
     # m 6hua "Make a wish, [player]!"
-    m 6hua "¡Pide un deseo, [player]!"
+    m 6hua "¡pide un deseo, [player]!"
 
 # game/script-holidays.rpy:5489
 translate spanish mas_player_bday_cake_228ee4c7:
@@ -6201,7 +6201,7 @@ translate spanish mas_player_bday_no_restart_2d730cb9:
 translate spanish mas_player_bday_no_restart_7b9d0da0:
 
     # m 3hub "Happy Birthday, [player]!"
-    m 3hub "¡Feliz cumpleaños, [player]!"
+    m 3hub "¡feliz cumpleaños, [player]!"
 
 # game/script-holidays.rpy:5652
 translate spanish mas_player_bday_no_restart_8cea6e21:
@@ -7191,7 +7191,7 @@ translate spanish mas_f14_monika_vday_cliches_e0397f29:
 translate spanish mas_f14_monika_vday_cliches_52d3c412:
 
     # m 3hub "Just use ours! Ahaha~"
-    m 3hub "¡Usa la nuestra! ¡Ja, ja, ja!"
+    m 3hub "¡usa la nuestra! ¡Ja, ja, ja!"
 
 # game/script-holidays.rpy:6513
 translate spanish mas_f14_monika_vday_cliches_49de45fc:
@@ -7869,7 +7869,7 @@ translate spanish mas_apology_missed_vday_63d94488:
 translate spanish mas_apology_missed_vday_4edbc9b9:
 
     # m 2eka "Try to come by next Valentine's Day."
-    m 2eka "Intenta venir el próximo San Valentín."
+    m 2eka "intenta venir el próximo San Valentín."
 
 # game/script-holidays.rpy:6879
 translate spanish mas_apology_missed_vday_09b1e245:
@@ -8187,7 +8187,7 @@ translate spanish mas_bday_pool_happy_bday_98780e5f:
 translate spanish mas_bday_pool_happy_bday_bbb13d53:
 
     # m 3hub "Happy Birthday to you too, [player]!"
-    m 3hub "¡Feliz cumpleaños a ti también, [player]!"
+    m 3hub "¡feliz cumpleaños a ti también, [player]!"
 
 # game/script-holidays.rpy:7526
 translate spanish mas_bday_pool_happy_bday_13fa3f85:
@@ -8475,7 +8475,7 @@ translate spanish mas_bday_surprise_party_reaction_end_b98e2009:
 translate spanish mas_bday_surprise_party_reaction_end_67675433:
 
     # m 6hua "Make a wish, [player]!"
-    m 6hua "¡Pide un deseo, [player]!"
+    m 6hua "¡pide un deseo, [player]!"
 
 # game/script-holidays.rpy:7702
 translate spanish mas_bday_surprise_party_reaction_end_228ee4c7:
@@ -8715,7 +8715,7 @@ translate spanish mas_bday_spent_time_with_wrapup_faa25853:
 translate spanish mas_bday_spent_time_with_wrapup_cd45c4d1:
 
     # m 1ektda "I still love you with everything that I am."
-    m 1ektda "Te sigo queriendo con todo mi corazón."
+    m 1ektda "te sigo queriendo con todo mi corazón."
 
 # game/script-holidays.rpy:7808
 translate spanish mas_bday_spent_time_with_wrapup_c0b69201:
@@ -8895,7 +8895,7 @@ translate spanish mas_bday_postbday_notimespent_7a6f70c2:
 translate spanish mas_bday_postbday_notimespent_eb1eff44:
 
     # m 2ekp "You can't forget about your girlfriend's birthday!"
-    m 2ekp "¡No puedes olvidar el cumpleaños de tu novia!"
+    m 2ekp "¡no puedes olvidar el cumpleaños de tu novia!"
 
 # game/script-holidays.rpy:7910
 translate spanish mas_bday_postbday_notimespent_ee76f255:
@@ -8907,7 +8907,7 @@ translate spanish mas_bday_postbday_notimespent_ee76f255:
 translate spanish mas_bday_postbday_notimespent_a7d1e11c:
 
     # m 3hua "Well, I'll be looking forward to two birthday's worth of something special~"
-    m 3hua "Bueno, esperaré algo especial que valga por dos cumpleaños."
+    m 3hua "bueno, esperaré algo especial que valga por dos cumpleaños."
 
 # game/script-holidays.rpy:7915
 translate spanish mas_bday_postbday_notimespent_bc01e686:

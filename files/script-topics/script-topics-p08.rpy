@@ -375,7 +375,7 @@ translate spanish monika_pleasure_028147b2:
 translate spanish monika_pleasure_44c3623b:
 
     # m 5hubfb "If it helps you save yourself for me, then it's a plus! Ahaha~"
-    m 5hubfb "Si eso te ayuda a reservarte para mí, ¡pues mejor! Ja, ja, ja."
+    m 5hubfb "si eso te ayuda a reservarte para mí, ¡pues mejor! Ja, ja, ja."
 
 # game/script-topics.rpy:6299
 translate spanish monika_vocaloid_8171bd74:

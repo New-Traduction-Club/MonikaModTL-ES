@@ -1185,7 +1185,7 @@ translate spanish monika_aliens_fc9973b5:
 translate spanish monika_aliens_c4c3f21c:
 
     # extend 3eua "I do believe, or at least want to believe, that there has to be {i}something{/i} out there."
-    extend 3eua "Sí que creo, o al menos quiero creer, que tiene que haber algo ahí fuera."
+    extend 3eua "sí que creo, o al menos quiero creer, que tiene que haber algo ahí fuera."
 
 # game/script-topics.rpy:18158
 translate spanish monika_aliens_3e8ba214:
@@ -1461,7 +1461,7 @@ translate spanish monika_mc_is_gone_e57e4806:
 translate spanish monika_mc_is_gone_0e3a7825:
 
     # m 3eud "It's a little bit like that...{w=0.3}except the 'wall' isn't really visible or tangible. I just {i}know{/i} it's there."
-    m 3eud "Es un poco así... {w=0.3}solo que la 'pared' no se ve ni se puede tocar de verdad. Sé que está ahí, sin más."
+    m 3eud "es un poco así... {w=0.3}solo que la 'pared' no se ve ni se puede tocar de verdad. Sé que está ahí, sin más."
 
 # game/script-topics.rpy:18249
 translate spanish monika_mc_is_gone_c617447f:
@@ -1485,7 +1485,7 @@ translate spanish monika_mc_is_gone_415736b9:
 translate spanish monika_mc_is_gone_64384038:
 
     # m 1eud "I guess you could say it's like I'm trying to kiss a ghost, or something that isn't actually there."
-    m 1eud "Es como intentar besar a un fantasma, supongo, o algo que en realidad no está ahí."
+    m 1eud "es como intentar besar a un fantasma, supongo, o algo que en realidad no está ahí."
 
 # game/script-topics.rpy:18255
 translate spanish monika_mc_is_gone_a800240b:
@@ -1497,7 +1497,7 @@ translate spanish monika_mc_is_gone_a800240b:
 translate spanish monika_mc_is_gone_787b6a0d:
 
     # m 7ekbssdla "I'm guessing it's probably a little bit awkward for you to try to kiss your screen as well, right?"
-    m 7ekbssdla "Supongo que para ti también debe de ser un poco incómodo intentar besar la pantalla, ¿no?"
+    m 7ekbssdla "supongo que para ti también debe de ser un poco incómodo intentar besar la pantalla, ¿no?"
 
 # game/script-topics.rpy:18257
 translate spanish monika_mc_is_gone_3864b104:
@@ -1713,7 +1713,7 @@ translate spanish monika_know_its_you_a0b29980:
 translate spanish monika_know_its_you_2c7a510e:
 
     # m 2dkd "Well, maybe it'd be better if I just keep it out of my mind entirely."
-    m 2dkd "Bueno, a lo mejor lo mejor es quitármelo de la cabeza y ya."
+    m 2dkd "bueno, a lo mejor lo mejor es quitármelo de la cabeza y ya."
 
 # game/script-topics.rpy:18343
 translate spanish monika_information_age_8b578f57:

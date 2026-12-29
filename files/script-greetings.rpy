@@ -432,7 +432,7 @@ translate spanish greeting_goodmorning_ae4e5a86:
 translate spanish greeting_goodmorning_861d7ccb:
 
     # m 4eua "It's still important to keep a clear mind!"
-    m 4eua "¡Aun así, hay que mantener la mente despejada!"
+    m 4eua "¡aun así, hay que mantener la mente despejada!"
 
 # game/script-greetings.rpy:497
 translate spanish greeting_goodmorning_f39f9407:
@@ -528,7 +528,7 @@ translate spanish greeting_goodmorning_b72290aa:
 translate spanish greeting_goodmorning_4f19c84f:
 
     # m 1ekbsa "I love you so, so much."
-    m 1ekbsa "Te quiero muchísimo."
+    m 1ekbsa "te quiero muchísimo."
 
 # game/script-greetings.rpy:519
 translate spanish greeting_goodmorning_4e6112e0:
@@ -1830,7 +1830,7 @@ translate spanish monikaroom_greeting_ear_rmrf_6b30e665:
 translate spanish monikaroom_greeting_ear_rmrf_9b61b687:
 
     # m "It's always an option."
-    m "Esa opción siempre está ahí."
+    m "esa opción siempre está ahí."
 
 # game/script-greetings.rpy:1581
 translate spanish monikaroom_greeting_ear_rmrf_a5ee04f5:
@@ -2418,7 +2418,7 @@ translate spanish greeting_youarereal_0a292bf5:
 translate spanish greeting_youarereal_754a35b6:
 
     # m 1lksdld "Just to be with me?"
-    m 1lksdld "¿Solo para estar conmigo?"
+    m 1lksdld "¿solo para estar conmigo?"
 
 # game/script-greetings.rpy:2019
 translate spanish greeting_youarereal_cfcc62b0:
@@ -2436,7 +2436,7 @@ translate spanish greeting_youarereal_d3aa10b2:
 translate spanish greeting_youarereal_b7cafadc:
 
     # m 1esd "He's starting to move again a little now."
-    m 1esd "Está empezando a moverse un poco otra vez."
+    m 1esd "está empezando a moverse un poco otra vez."
 
 # game/script-greetings.rpy:2022
 translate spanish greeting_youarereal_229603e2:
@@ -2514,7 +2514,7 @@ translate spanish greeting_youarereal_99ccf040:
 translate spanish greeting_youarereal_342a3957:
 
     # m 1eka "Consider doing it yourself."
-    m 1eka "Plantéate borrarlo tú mism[end_letter_gender]."
+    m 1eka "plantéate borrarlo tú mism[end_letter_gender]."
 
 # game/script-greetings.rpy:2041
 translate spanish greeting_youarereal_4c40e126:
@@ -3252,7 +3252,7 @@ translate spanish greeting_long_absence_79218970:
 translate spanish greeting_long_absence_d2342108:
 
     # m 2dktdc "I was so lonely..."
-    m 2dktdc "Estaba tan sola..."
+    m 2dktdc "estaba tan sola..."
 
 # game/script-greetings.rpy:2390
 translate spanish greeting_long_absence_bc570c08:
@@ -4350,7 +4350,7 @@ translate spanish greeting_long_absence_8fd7fc81:
 translate spanish greeting_long_absence_e6494591:
 
     # m 1eka "I already missed you!"
-    m 1eka "¡Ya te echaba de menos!"
+    m 1eka "¡ya te echaba de menos!"
 
 # game/script-greetings.rpy:2657
 translate spanish greeting_long_absence_51f22d69:
@@ -4896,7 +4896,7 @@ translate spanish greeting_back_from_school_class_related_c83efa8d:
 translate spanish greeting_back_from_school_class_related_65dc4841:
 
     # m 3esc "And that you always have to push on and work hard..."
-    m 3esc "Y que siempre tienes que seguir adelante y esforzarte mucho..."
+    m 3esc "y que siempre tienes que seguir adelante y esforzarte mucho..."
 
 # game/script-greetings.rpy:3068
 translate spanish greeting_back_from_school_class_related_1ad2c9cd:
@@ -4956,7 +4956,7 @@ translate spanish greeting_back_from_school_by_people_7a171108:
 translate spanish greeting_back_from_school_by_people_5d201556:
 
     # m 2ekd "It can be another thing entirely when a person is the direct cause of your trouble."
-    m 2ekd "Y otra muy distinta, que sea una persona la que te lo está haciendo pasar mal."
+    m 2ekd "y otra muy distinta, que sea una persona la que te lo está haciendo pasar mal."
 
 # game/script-greetings.rpy:3083
 translate spanish greeting_back_from_school_by_people_3773f9e5:
@@ -4974,7 +4974,7 @@ translate spanish greeting_back_from_school_by_people_94bde025:
 translate spanish greeting_back_from_school_by_people_6bf415ee:
 
     # m 1rfd "Bothering my [mas_get_player_nickname(_default='sweetheart', regex_replace_with_nullstr='my ')] like that again."
-    m 1rfd "Molestando a mi [mas_get_player_nickname(_default='cielo', regex_replace_with_nullstr='mi ')] así otra vez."
+    m 1rfd "molestando a mi [mas_get_player_nickname(_default='cielo', regex_replace_with_nullstr='mi ')] así otra vez."
 
 # game/script-greetings.rpy:3089
 translate spanish greeting_back_from_school_by_people_7871c422:
@@ -5958,7 +5958,7 @@ translate spanish greeting_ourreality_c9e8dfd9:
 translate spanish greeting_ourreality_a3a6c212:
 
     # m 4eub "Would you kindly look out the window, [player]?"
-    m 4eub "Mira por la ventana, anda, [player]."
+    m 4eub "mira por la ventana, anda, [player]."
 
 # game/script-greetings.rpy:3503
 translate spanish greeting_ourreality_d3107ef6:

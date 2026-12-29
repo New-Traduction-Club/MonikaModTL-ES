@@ -1275,7 +1275,7 @@ translate spanish monika_introverts_extroverts_50fdc4a1:
 translate spanish monika_introverts_extroverts_e98e55c2:
 
     # m 1ekb "Please, remember that {i}I'll{/i} always be there for you no matter what."
-    m 1ekb "Recuerda que yo siempre estaré ahí, pase lo que pase."
+    m 1ekb "recuerda que yo siempre estaré ahí, pase lo que pase."
 
 # game/script-topics.rpy:17519
 translate spanish monika_introverts_extroverts_7b126090:
